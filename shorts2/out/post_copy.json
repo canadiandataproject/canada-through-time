@@ -213,5 +213,115 @@
   "title": "Hamilton from space: how far it spread, 1975 to 2020",
   "desc": "Hamilton in 1975 vs 2020, from satellite pictures. Land covered by buildings went from 58 km² to 100 km².\n\n📊 The numbers (EU Joint Research Centre, GHS-BUILT-S; 100 m squares, inside a fixed square around the city)\n• 1975: 58 km² · 2000: 83 km² · 2020: 100 km²\n• Added after 2000: +17 km², vs +25 km² in the 25 years before\n• ×1.72 since 1975, #8 of 14 Canadian cities\n\n💬 Was your street here in 1975?\n\nThis is the ground under buildings, not the city limits. The counter ticks one year at a time and the picture matches each satellite snapshot (1975, 1985, 1990, 2000, 2010, 2020) exactly; in between, new squares appear outward from built land, an illustration of the order.\n\nSources: Pesaresi M., Politis P. (2023), GHS-BUILT-S R2023A, European Commission, Joint Research Centre (CC BY 4.0). Relief: Copernicus DEM GLO-30 (© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the EU and ESA). Water: ESA WorldCover 2021 (CC BY 4.0).\n\nWatch Canadian cities spread, free: https://canadiandataproject.github.io/canada-through-time/#cl=sprawl/2020\n\n#Hamilton #Canada #FromSpace",
   "x": "Hamilton from space, 1975 to 2020: land covered by buildings went from 58 km² to 100 km², +17 km² of it since 2000.\n\n×1.72 since 1975, #8 of 14 Canadian cities.\n\nData: EU JRC GHS-BUILT-S\nhttps://canadiandataproject.github.io/canada-through-time/#cl=sprawl/2020"
+ },
+ "H-franklin": {
+  "title": "129 men vanished in Canada's Arctic: the Franklin route",
+  "desc": "Franklin's 1845 expedition, mapped: Greenhithe to Beechey Island to the ice off King William Island. 134 sailed, 129 went on from Greenland, none came home. Erebus was found in 2014 and Terror in 2016, where Inuit testimony said they'd be.\n\n💬 Have you seen the wrecks?\n\nHow it's made: the marker moves stop to stop between dated events; the dates come from the sources below. The line between stops is drawn by hand through the places named and is approximate, and the distance counter measures that drawn line.\n\nDates: Parks Canada, Canadian Encyclopedia, Britannica, Royal Museums Greenwich · Route approximate · Map: Natural Earth.\n\nFree explorer: https://canadiandataproject.github.io/canada-through-time/\n\n#History #Maps",
+  "x": "Franklin's 1845 expedition, mapped: Greenhithe to Beechey Island to the ice off King William Island. 134 sailed, 129 went on from Greenland, none came home. Erebus was found in 2014 and Terror in 2016, where Inuit testimony said they'd be. Have you seen the wrecks?"
+ },
+ "H-cortes": {
+  "title": "How did 508 men take the Aztec Empire?",
+  "desc": "Cortés, 1519–1521, mapped: Veracruz, Tlaxcala, the Cholula massacre, Tenochtitlan, the Night of Sorrows, smallpox, and the fall of the city on August 13, 1521. Tlaxcalan and other Indigenous allies fought alongside the Spaniards.\n\n💬 Did you learn this in school?\n\nHow it's made: the marker moves stop to stop between dated events; the dates come from the sources below. The line between stops is drawn by hand through the places named and is approximate, and the distance counter measures that drawn line.\n\nDates: American Historical Association, Newberry Library, Wikipedia · Route drawn through the named stops · Map: Natural Earth.\n\nFree explorer: https://canadiandataproject.github.io/canada-through-time/\n\n#History #Maps",
+  "x": "Cortés, 1519–1521, mapped: Veracruz, Tlaxcala, the Cholula massacre, Tenochtitlan, the Night of Sorrows, smallpox, and the fall of the city on August 13, 1521. Tlaxcalan and other Indigenous allies fought alongside the Spaniards. Did you learn this in school?"
+ },
+ "H-terry-fox": {
+  "title": "Terry Fox's Marathon of Hope, mapped",
+  "desc": "April 12 to September 1, 1980: St. John's to just outside Thunder Bay. 5,373 km in 143 days, about 42 km a day, on one leg. Donations to the Marathon of Hope reached $23.4 million.\n\n💬 Did you do the Terry Fox Run at school?\n\nHow it's made: the marker moves stop to stop between dated events; the dates come from the sources below. The line between stops is drawn by hand through the places named and is approximate; the distance counter uses the published distances at each stop.\n\nDistances and dates: The Canadian Encyclopedia (Terry Fox timeline), Parks Canada · Route between stops approximate · Map: Natural Earth.\n\nFree explorer: https://canadiandataproject.github.io/canada-through-time/\n\n#History #Maps",
+  "x": "April 12 to September 1, 1980: St. John's to just outside Thunder Bay. 5,373 km in 143 days, about 42 km a day, on one leg. Donations to the Marathon of Hope reached $23.4 million. Did you do the Terry Fox Run at school?"
+ },
+ "H-crusade": {
+  "title": "How far did the First Crusade march?",
+  "desc": "The First Crusade, 1096–1099, mapped along Godfrey's route: Constantinople, Nicaea, Antioch, Jerusalem. When the city fell on July 15, 1099, estimates of the Muslims and Jews massacred range from 3,000 to 70,000.\n\n💬 Which crusade should we map next?\n\nHow it's made: the marker moves stop to stop between dated events; the dates come from the sources below. The line between stops is drawn by hand through the places named and is approximate, and the distance counter measures that drawn line.\n\nDates: Britannica, Wikipedia, World History Encyclopedia · Route drawn through the named stops · Map: Natural Earth.\n\nFree explorer: https://canadiandataproject.github.io/canada-through-time/\n\n#History #Maps",
+  "x": "The First Crusade, 1096–1099, mapped along Godfrey's route: Constantinople, Nicaea, Antioch, Jerusalem. When the city fell on July 15, 1099, estimates of the Muslims and Jews massacred range from 3,000 to 70,000. Which crusade should we map next?"
+ },
+ "H-shackleton": {
+  "title": "Shackleton's Endurance: trapped in the ice, every man survived",
+  "desc": "December 5, 1914 to May 1916: frozen in the Weddell Sea, Endurance crushed and sunk, 497 days to the next land, then a 22-ft boat across 1,300 km of ocean. All 28 men survived.\n\n💬 Could you have survived it?\n\nHow it's made: the marker moves stop to stop between dated events; the dates come from the sources below. The line between stops is drawn by hand through the places named and is approximate, and the distance counter measures that drawn line.\n\nDates: Royal Geographical Society, PBS NOVA, Cool Antarctica · Ice drift drawn approximately · Map: Natural Earth.\n\nFree explorer: https://canadiandataproject.github.io/canada-through-time/\n\n#History #Maps",
+  "x": "December 5, 1914 to May 1916: frozen in the Weddell Sea, Endurance crushed and sunk, 497 days to the next land, then a 22-ft boat across 1,300 km of ocean. All 28 men survived. Could you have survived it?"
+ },
+ "H-tariq": {
+  "title": "How Islam took Spain in 7 years (711–732)",
+  "desc": "The Umayyad conquest, mapped: Gibraltar in April 711, King Roderic falls at Guadalete, most of Iberia within about seven years, then into Gaul until the battle near Tours in 732. Army sizes at Tours range from 20,000 to 80,000 depending on the historian.\n\n💬 Turning point, or border skirmish?\n\nHow it's made: the marker moves stop to stop between dated events; the dates come from the sources below. The line between stops is drawn by hand through the places named and is approximate.\n\nSources: Wikipedia, Britannica, World History Encyclopedia · Dates marked by year are approximate · Map: Natural Earth.\n\nFree explorer: https://canadiandataproject.github.io/canada-through-time/\n\n#History #Maps",
+  "x": "The Umayyad conquest, mapped: Gibraltar in April 711, King Roderic falls at Guadalete, most of Iberia within about seven years, then into Gaul until the battle near Tours in 732. Army sizes at Tours range from 20,000 to 80,000 depending on the historian."
+ },
+ "H-mackenzie": {
+  "title": "The first crossing of North America was Canadian",
+  "desc": "Alexander Mackenzie, 1793: from Fort Fork on the Peace River (Alberta) over the Rockies to the Dean Channel, with Nuxalk canoes for the last stretch. 'From Canada, by land', 12 years before Lewis and Clark reached the Pacific.\n\n💬 Have you been to Bella Coola?\n\nHow it's made: the marker moves stop to stop between dated events; the dates come from the sources below. The line between stops is drawn by hand through the places named and is approximate, and the distance counter measures that drawn line.\n\nDates: Canadian Encyclopedia, Parks Canada, CBC, Wikipedia · Route approximate · Map: Natural Earth.\n\nFree explorer: https://canadiandataproject.github.io/canada-through-time/\n\n#History #Maps",
+  "x": "Alexander Mackenzie, 1793: from Fort Fork on the Peace River (Alberta) over the Rockies to the Dean Channel, with Nuxalk canoes for the last stretch. 'From Canada, by land', 12 years before Lewis and Clark reached the Pacific. Have you been to Bella Coola?"
+ },
+ "H-napoleon": {
+  "title": "How Napoleon lost 400,000 men in Russia",
+  "desc": "1812, mapped day by day: 450,000+ cross the Niemen on June 24, Borodino, a burning Moscow, the retreat, the Berezina, and back across the Niemen on December 14 with more than 400,000 men lost.\n\n💬 Should we map Hitler's 1941 invasion next?\n\nHow it's made: the marker moves stop to stop between dated events; the dates come from the sources below. The line between stops is drawn by hand through the places named and is approximate, and the distance counter measures that drawn line.\n\nDates: History.com, World History Encyclopedia, EBSCO · Route drawn through the named stops · Map: Natural Earth.\n\nFree explorer: https://canadiandataproject.github.io/canada-through-time/\n\n#History #Maps",
+  "x": "1812, mapped day by day: 450,000+ cross the Niemen on June 24, Borodino, a burning Moscow, the retreat, the Berezina, and back across the Niemen on December 14 with more than 400,000 men lost. Should we map Hitler's 1941 invasion next?"
+ },
+ "H-magellan": {
+  "title": "The first trip around the world, day by day",
+  "desc": "Magellan–Elcano, 1519–1522: five ships and about 270 men left Sanlúcar. Magellan was killed on Mactan in 1521. One ship, the Victoria, came home on September 6, 1522, with 18 men.\n\n💬 Would you have signed up?\n\nHow it's made: the marker moves stop to stop between dated events; the dates come from the sources below. The line between stops is drawn by hand through the places named and is approximate.\n\nDates: Wikipedia, Ohio State Origins, Fundación Elkano (Google Arts & Culture), History.com · Route approximate · Map: Natural Earth.\n\nFree explorer: https://canadiandataproject.github.io/canada-through-time/\n\n#History #Maps",
+  "x": "Magellan–Elcano, 1519–1522: five ships and about 270 men left Sanlúcar. Magellan was killed on Mactan in 1521. One ship, the Victoria, came home on September 6, 1522, with 18 men. Would you have signed up?"
+ },
+ "H-cartier": {
+  "title": "Cartier's voyage up the St. Lawrence, mapped",
+  "desc": "Jacques Cartier, 1535–36: Saint-Malo to Stadacona (Quebec City) to Hochelaga (Montreal), a winter where 25 men died of scurvy, saved by Domagaya's white-cedar remedy, and home with Donnacona and 9 others who never returned.\n\n💬 Did you know Montreal was Hochelaga?\n\nHow it's made: the marker moves stop to stop between dated events; the dates come from the sources below. The line between stops is drawn by hand through the places named and is approximate, and the distance counter measures that drawn line.\n\nDates: Canadian Museum of History, Parks Canada, Canadian Encyclopedia, EBSCO · Route approximate · Map: Natural Earth.\n\nFree explorer: https://canadiandataproject.github.io/canada-through-time/\n\n#History #Maps",
+  "x": "Jacques Cartier, 1535–36: Saint-Malo to Stadacona (Quebec City) to Hochelaga (Montreal), a winter where 25 men died of scurvy, saved by Domagaya's white-cedar remedy, and home with Donnacona and 9 others who never returned. Did you know Montreal was Hochelaga?"
+ },
+ "H-amundsen": {
+  "title": "The first ship through the Northwest Passage",
+  "desc": "Amundsen and the Gjøa, 1903–1906: Oslo to Beechey Island, two winters at Gjoa Haven, iced in on the Yukon coast, and Nome, Alaska on August 31, 1906.\n\n💬 Would you sail it today?\n\nHow it's made: the marker moves stop to stop between dated events; the dates come from the sources below. The line between stops is drawn by hand through the places named and is approximate, and the distance counter measures that drawn line.\n\nDates: Princeton University Library, Fram Museum, Royal Museums Greenwich, Canadian Encyclopedia · Route approximate · Map: Natural Earth.\n\nFree explorer: https://canadiandataproject.github.io/canada-through-time/\n\n#History #Maps",
+  "x": "Amundsen and the Gjøa, 1903–1906: Oslo to Beechey Island, two winters at Gjoa Haven, iced in on the Yukon coast, and Nome, Alaska on August 31, 1906. Would you sail it today?"
+ },
+ "H-lewis-clark": {
+  "title": "Lewis and Clark: across the continent and back",
+  "desc": "May 1804 to September 1806: up the Missouri, a winter with the Mandan, over the Rockies, to the Pacific and home. Over 8,000 miles with one man lost.\n\n💬 Which route should we map next?\n\nHow it's made: the marker moves stop to stop between dated events; the dates come from the sources below. The line between stops is drawn by hand through the places named and is approximate.\n\nDates: NPS, Monticello, Britannica, World History Encyclopedia · Route drawn through the named stops · Map: Natural Earth.\n\nFree explorer: https://canadiandataproject.github.io/canada-through-time/\n\n#History #Maps",
+  "x": "May 1804 to September 1806: up the Missouri, a winter with the Mandan, over the Rockies, to the Pacific and home. Over 8,000 miles with one man lost. Which route should we map next?"
+ },
+ "H-columbus": {
+  "title": "Columbus 1492, mapped day by day",
+  "desc": "August 3, 1492 to March 15, 1493: Palos, the Canaries, landfall in the Bahamas on October 12, Cuba, the Santa María wrecked on Christmas Day, and home.\n\n💬 Which voyage next?\n\nHow it's made: the marker moves stop to stop between dated events; the dates come from the sources below. The line between stops is drawn by hand through the places named and is approximate, and the distance counter measures that drawn line.\n\nDates: Britannica, EBSCO, History.com · Route approximate · Map: Natural Earth.\n\nFree explorer: https://canadiandataproject.github.io/canada-through-time/\n\n#History #Maps",
+  "x": "August 3, 1492 to March 15, 1493: Palos, the Canaries, landfall in the Bahamas on October 12, Cuba, the Santa María wrecked on Christmas Day, and home. Which voyage next?"
+ },
+ "M-arctic-tern": {
+  "title": "The longest migration on Earth: Arctic terns",
+  "desc": "Arctic terns from the Baltic Sea to Antarctica and back, the longest known migration of any animal. One got 18,140 km from where it started and reached 69°S. Could you guess where it ends? 👇\n\nEach dot is one tagged animal, one position per day (positions rounded); the line in colour is the one that got farthest from where it started.\n\nData: Alerstam et al. 2019 (CC0). Positions ±200 km. Map: Natural Earth.\n\nFree explorer: https://canadiandataproject.github.io/canada-through-time/\n\n#Wildlife #Migration #Maps",
+  "x": "Arctic terns from the Baltic Sea to Antarctica and back, the longest known migration of any animal. One got 18,140 km from where it started and reached 69°S. Could you guess where it ends? 👇"
+ },
+ "M-humpback-aus": {
+  "title": "Where do Australia's humpbacks go?",
+  "desc": "Humpback whales from eastern Australia to the Antarctic: 29 animals with tracking tags. The farthest got 4,290 km from where it started and covered at least 5,850 km in 98 days. Which ocean should we track next? 👇\n\nEach dot is one tagged animal, one position per day (positions rounded); the line in colour is the one that got farthest from where it started.\n\nData: Andrews-Goff et al. 2023 (Movebank, CC0). Map: Natural Earth.\n\nFree explorer: https://canadiandataproject.github.io/canada-through-time/\n\n#Wildlife #Migration #Maps",
+  "x": "Humpback whales from eastern Australia to the Antarctic: 29 animals with tracking tags. The farthest got 4,290 km from where it started and covered at least 5,850 km in 98 days. Which ocean should we track next? 👇"
+ },
+ "M-white-stork": {
+  "title": "Where do German storks go for winter?",
+  "desc": "25 white storks from Bavaria, Germany, followed by satellite for a year. The farthest flew 2,870 km from home in a straight line, and covered at least 11,820 km. Seen a stork nest? 👇\n\nEach dot is one tagged animal, one position per day (positions rounded); the line in colour is the one that got farthest from where it started.\n\nData: Max Planck Institute of Animal Behavior (Movebank, CC0). Map: Natural Earth.\n\nFree explorer: https://canadiandataproject.github.io/canada-through-time/\n\n#Wildlife #Migration #Maps",
+  "x": "25 white storks from Bavaria, Germany, followed by satellite for a year. The farthest flew 2,870 km from home in a straight line, and covered at least 11,820 km. Seen a stork nest? 👇"
+ },
+ "M-blue-whale": {
+  "title": "Where do blue whales go?",
+  "desc": "Blue whales of the eastern North Pacific, California to Central America: 26 animals with tracking tags. The farthest got 4,710 km from where it started and covered at least 6,700 km in 155 days. Ever seen a whale? 👇\n\nEach dot is one tagged animal, one position per day (positions rounded); the line in colour is the one that got farthest from where it started.\n\nData: Bailey, Mate et al. (Movebank, CC0). Map: Natural Earth.\n\nFree explorer: https://canadiandataproject.github.io/canada-through-time/\n\n#Wildlife #Migration #Maps",
+  "x": "Blue whales of the eastern North Pacific, California to Central America: 26 animals with tracking tags. The farthest got 4,710 km from where it started and covered at least 6,700 km in 155 days. Ever seen a whale? 👇"
+ },
+ "M-wildebeest": {
+  "title": "How far do Kenya's wildebeest roam?",
+  "desc": "White-bearded wildebeest of the Mara, Loita and Athi-Kaputiei plains, Kenya: 34 animals with tracking tags. The farthest got 120 km from where it started and covered at least 1,140 km in 364 days. Which animal should we track next? 👇\n\nEach dot is one tagged animal, one position per day (positions rounded); the line in colour is the one that got farthest from where it started.\n\nData: Stabach et al. 2020 (Movebank, CC0). Map: Natural Earth.\n\nFree explorer: https://canadiandataproject.github.io/canada-through-time/\n\n#Wildlife #Migration #Maps",
+  "x": "White-bearded wildebeest of the Mara, Loita and Athi-Kaputiei plains, Kenya: 34 animals with tracking tags. The farthest got 120 km from where it started and covered at least 1,140 km in 364 days. Which animal should we track next? 👇"
+ },
+ "M-golden-eagle": {
+  "title": "Golden eagles fly north to Canada's Arctic",
+  "desc": "13 golden eagles tagged in the US West. 6 of them flew north to Canada for summer, one as far as 68.8°N in the Arctic. The farthest got 3,970 km from where it started. Seen one up north? 👇\n\nEach dot is one tagged animal, one position per day (positions rounded); the line in colour is the one that got farthest from where it started.\n\nData: HawkWatch International (Movebank, CC0). Map: Natural Earth.\n\nFree explorer: https://canadiandataproject.github.io/canada-through-time/\n\n#Wildlife #Migration #Maps",
+  "x": "13 golden eagles tagged in the US West. 6 of them flew north to Canada for summer, one as far as 68.8°N in the Arctic. The farthest got 3,970 km from where it started. Seen one up north? 👇"
+ },
+ "M-zebra": {
+  "title": "Where do Botswana's zebras walk?",
+  "desc": "Zebras of northern Botswana, between the Chobe River wetlands and the Makgadikgadi pans: 7 animals with tracking tags. The farthest got 220 km from where it started and covered at least 750 km in 111 days. Which animal should we track next? 👇\n\nEach dot is one tagged animal, one position per day (positions rounded); the line in colour is the one that got farthest from where it started.\n\nData: Bartlam-Brooks & Harris 2013 (Movebank, CC0). Map: Natural Earth.\n\nFree explorer: https://canadiandataproject.github.io/canada-through-time/\n\n#Wildlife #Migration #Maps",
+  "x": "Zebras of northern Botswana, between the Chobe River wetlands and the Makgadikgadi pans: 7 animals with tracking tags. The farthest got 220 km from where it started and covered at least 750 km in 111 days. Which animal should we track next? 👇"
+ },
+ "M-hudsonian-godwit": {
+  "title": "How far can a shorebird fly?",
+  "desc": "Hudsonian godwits flying north from Chile, over the Pacific to the Gulf of Mexico: 13 animals with tracking tags. The farthest got 8,260 km from where it started and covered at least 8,380 km in 22 days. Would you fly that far? 👇\n\nEach dot is one tagged animal, one position per day (positions rounded); the line in colour is the one that got farthest from where it started.\n\nData: Linscott, Senner et al. (Movebank, CC0). Map: Natural Earth.\n\nFree explorer: https://canadiandataproject.github.io/canada-through-time/\n\n#Wildlife #Migration #Maps",
+  "x": "Hudsonian godwits flying north from Chile, over the Pacific to the Gulf of Mexico: 13 animals with tracking tags. The farthest got 8,260 km from where it started and covered at least 8,380 km in 22 days. Would you fly that far? 👇"
+ },
+ "M-osprey": {
+  "title": "Where do ospreys go for winter?",
+  "desc": "Ospreys from the upper Midwest and Great Lakes to South America and back: 38 animals with tracking tags. The farthest got 4,660 km from where it started and covered at least 7,570 km in 212 days. Is there a nest near you? 👇\n\nEach dot is one tagged animal, one position per day (positions rounded); the line in colour is the one that got farthest from where it started.\n\nData: Martell & Douglas 2019 (Movebank, CC0). Map: Natural Earth.\n\nFree explorer: https://canadiandataproject.github.io/canada-through-time/\n\n#Wildlife #Migration #Maps",
+  "x": "Ospreys from the upper Midwest and Great Lakes to South America and back: 38 animals with tracking tags. The farthest got 4,660 km from where it started and covered at least 7,570 km in 212 days. Is there a nest near you? 👇"
  }
 }
