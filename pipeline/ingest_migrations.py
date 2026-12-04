@@ -45,7 +45,7 @@ STORIES = {
                        en=("Blue whales", "Blue whales of the eastern North Pacific, California to Central America"), fr=("Rorquals bleus", "Rorquals bleus du Pacifique Nord-Est, de la Californie à l’Amérique centrale"),
                        latin="Balaenoptera musculus", region="americas"),
     "hudsonian_godwit": dict(src="movebank_hudsonian_godwits", start="2019-03-01", days=120, round_km=10, proj="laea", n=25,
-                             en=("Hudsonian godwits", "Hudsonian godwits, from Chile across the Pacific and Gulf of Mexico, heading for Canada"), fr=("Barges hudsoniennes", "Barges hudsoniennes, du Chili vers le Canada par le Pacifique et le golfe du Mexique"),
+                             en=("Hudsonian godwits", "Hudsonian godwits flying north from Chile, over the Pacific to the Gulf of Mexico"), fr=("Barges hudsoniennes", "Barges hudsoniennes en route vers le nord depuis le Chili, par le Pacifique jusqu’au golfe du Mexique"),
                              latin="Limosa haemastica", region="americas"),
     "zebra": dict(src="movebank_zebra_botswana", start="2007-10-01", days=500, round_km=1, proj="laea", n=7,
                   en=("Botswana zebras", "Zebras of northern Botswana, between the Chobe River wetlands and the Makgadikgadi pans"), fr=("Zèbres du Botswana", "Zèbres du nord du Botswana, entre les zones humides du Chobe et les pans de Makgadikgadi"),
