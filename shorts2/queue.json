@@ -596,9 +596,12 @@
     "caption": "Halifax, 108 neighbourhoods: household income $42.4K to $168K, born outside Canada 2% to 33%, median age 26 to 59. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#halifax #novascotia #canada #dataviz"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "error"
    },
-   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)"
+   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
+   "errors": {
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+   }
   },
   {
    "num": "44",
@@ -680,9 +683,12 @@
     "caption": "Ottawa–Gatineau, 315 neighbourhoods: French mother tongue 3% to 94%, household income $42.0K to $250K, median age 27 to 61. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#ottawa #gatineau #canada #dataviz"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "error"
    },
-   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)"
+   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
+   "errors": {
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+   }
   },
   {
    "num": "47",
@@ -718,9 +724,12 @@
     "caption": "Hamilton, 205 neighbourhoods: household income $32.4K to $180K, born outside Canada 9% to 45%, median age 29 to 65. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#hamilton #hamont #canada #dataviz"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "error"
    },
-   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)"
+   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
+   "errors": {
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+   }
   },
   {
    "num": "48",
@@ -802,9 +811,12 @@
     "caption": "St. John's, 53 neighbourhoods: household income $47.6K to $131K, median age 30 to 52, renters 8% to 62%. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#stjohns #newfoundland #canada #dataviz"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "error"
    },
-   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)"
+   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
+   "errors": {
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+   }
   },
   {
    "num": "51",
@@ -840,9 +852,12 @@
     "caption": "Québec, 193 neighbourhoods: household income $40.0K to $160K, renters 4% to 91%, median age 27 to 64. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#quebeccity #quebec #canada #dataviz"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "error"
    },
-   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)"
+   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
+   "errors": {
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+   }
   },
   {
    "num": "52",
@@ -878,9 +893,12 @@
     "caption": "Kitchener–Waterloo, 119 neighbourhoods: household income $35.6K to $192K, born outside Canada 4% to 47%, median age 23 to 64. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#kitchener #waterloo #canada #dataviz"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "error"
    },
-   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)"
+   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
+   "errors": {
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+   }
   },
   {
    "num": "53",
@@ -962,9 +980,12 @@
     "caption": "Moncton, 36 neighbourhoods: French mother tongue 2% to 73%, household income $42.8K to $120K, median age 32 to 54. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#moncton #newbrunswick #canada #dataviz"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "error"
    },
-   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)"
+   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
+   "errors": {
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+   }
   },
   {
    "num": "56",
