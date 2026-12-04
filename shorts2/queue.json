@@ -317,9 +317,12 @@
     "caption": "You asked for Athens 🏛️ Land under buildings went 141 → 182 km² since 1975 (×1.29), slower than every Canadian city we've shown. In 1975 it already covered more than Calgary does today (135 km²). Which city next? 👇\n\nFree explorer, link in bio.\n\n#athens #greece #fromspace #urbanplanning #dataviz"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "error"
    },
-   "note": "TikTok-only, viewer request (Whiteout theme)"
+   "note": "TikTok-only, viewer request (Whiteout theme)",
+   "errors": {
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+   }
   },
   {
    "num": "35",
@@ -402,9 +405,12 @@
     "caption": "25 white storks from Bavaria, Germany, followed by satellite for a year. The farthest flew 2,870 km from home in a straight line, and covered at least 11,820 km. Seen a stork nest? 👇\n\nData: Max Planck Institute of Animal Behavior (Movebank, CC0).\n\n#stork #birdmigration #animalmigration #germany #dataviz"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "error"
    },
-   "note": "TikTok-only migration (Whiteout theme)"
+   "note": "TikTok-only migration (Whiteout theme)",
+   "errors": {
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+   }
   },
   {
    "num": "37",
@@ -487,9 +493,12 @@
     "caption": "Arctic terns from the Baltic Sea to Antarctica and back, the longest known migration of any animal. One got 18,140 km from where it started and reached 69°S. Could you guess where it ends? 👇\n\nData: Alerstam et al. 2019 (CC0). Positions ±200 km.\n\n#arctictern #birdmigration #animalmigration #antarctica #dataviz"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "error"
    },
-   "note": "TikTok-only migration (Blue hour theme)"
+   "note": "TikTok-only migration (Blue hour theme)",
+   "errors": {
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+   }
   },
   {
    "num": "39",
@@ -525,9 +534,12 @@
     "caption": "13 golden eagles tagged in the US West. 6 of them flew north to Canada for summer, one as far as 68.8°N in the Arctic. The farthest got 3,970 km from where it started. Seen one up north? 👇\n\nData: HawkWatch International (Movebank, CC0).\n\n#goldeneagle #birdmigration #canada #arctic #dataviz"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "error"
    },
-   "note": "TikTok-only migration (Aurora theme)"
+   "note": "TikTok-only migration (Aurora theme)",
+   "errors": {
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+   }
   },
   {
    "num": "40",
