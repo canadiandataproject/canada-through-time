@@ -56,14 +56,15 @@ def main():
     now, problems = datetime.datetime.now(TZ), []
     for e in qd["shorts"]:
         c = copy.get(e["num"])
-        if not c: problems.append(f'#{e["num"]}: no post copy'); continue
-        if len(c["x"]) > 280: problems.append(f'#{e["num"]}: X text {len(c["x"])} > 280')
+        if not c and ({"youtube", "x"} & set(e["when"])): problems.append(f'#{e["num"]}: no post copy'); continue   # TikTok-only entries carry their own copy
+        if c and "x" in e["when"] and len(c["x"]) > 280: problems.append(f'#{e["num"]}: X text {len(c["x"])} > 280')
         if "tiktok" in e["when"] and (len(e["tiktok"]["caption"]) > 2200 or len(e["tiktok"]["title"]) > 90): problems.append(f'#{e["num"]}: TikTok text too long')
         for site, w in e["when"].items():
             if e.get("status", {}).get(site, "pending") == "pending" and datetime.datetime.fromisoformat(w).replace(tzinfo=TZ) <= now + datetime.timedelta(minutes=10):
                 problems.append(f'#{e["num"]} {site}: {w} is in the past')
         days = {}
     for e in qd["shorts"]:   # never two of our new Shorts on YouTube the same day
+        if "youtube" not in e["when"]: continue   # TikTok-only Shorts
         d = e["when"]["youtube"][:10]
         if d in days: problems.append(f'#{e["num"]} and #{days[d]} both on YouTube {d}')
         days[d] = e["num"]
@@ -91,7 +92,7 @@ def main():
         for site in e["when"]:
             if st.get(site, "pending") != "pending": continue
             if any(p.startswith(f'#{e["num"]} {site}:') or p.startswith(f'#{e["num"]}:') for p in problems): print(f'#{e["num"]} {site}: skipped (see above)'); continue
-            r = q(M, {"i": inputs(e, copy[e["num"]], site)})
+            r = q(M, {"i": inputs(e, copy.get(e["num"], {}), site)})
             res = (r.get("data") or {}).get("createPost") or {}
             if res.get("__typename") == "PostActionSuccess":
                 st[site] = "scheduled"; e.setdefault("buffer_ids", {})[site] = res["post"]["id"]; changed = True
