@@ -85,12 +85,14 @@ def main():
             if "limit reached" in err and e.get("status", {}).get(site) == "error":
                 e["status"][site] = "pending"; del e["errors"][site]; changed = True
         if not e.get("errors"): e.pop("errors", None)
-    for e in qd["shorts"]:
-        st = e.setdefault("status", {})
-        if not any(st.get(s, "pending") == "pending" for s in e["when"]): continue
-        if not media_ok(e["media"]): print(f'#{e["num"]}: {BASE + e["media"]} not reachable, skipped'); continue
-        for site in e["when"]:
-            if st.get(site, "pending") != "pending": continue
+    # earliest due post first on every channel, so Buffer's 10-queued-post cap always holds the next posts in date order
+    todo = sorted(((w, e["num"], site, e) for e in qd["shorts"] for site, w in e["when"].items() if e.setdefault("status", {}).get(site, "pending") == "pending"), key=lambda x: x[0])
+    reach = {}
+    for w, _, site, e in todo:
+        st = e["status"]
+        if e["media"] not in reach: reach[e["media"]] = media_ok(e["media"])
+        if not reach[e["media"]]: print(f'#{e["num"]} {site}: {BASE + e["media"]} not reachable, skipped'); continue
+        if True:
             if any(p.startswith(f'#{e["num"]} {site}:') or p.startswith(f'#{e["num"]}:') for p in problems): print(f'#{e["num"]} {site}: skipped (see above)'); continue
             r = q(M, {"i": inputs(e, copy.get(e["num"], {}), site)})
             res = (r.get("data") or {}).get("createPost") or {}
