@@ -407,11 +407,15 @@
     "caption": "25 white storks from Bavaria, Germany, followed by satellite for a year. The farthest flew 2,870 km from home in a straight line, and covered at least 11,820 km. Seen a stork nest? 👇\n\nData: Max Planck Institute of Animal Behavior (Movebank, CC0).\n\n#stork #birdmigration #animalmigration #germany #dataviz"
    },
    "status": {
-    "tiktok": "error"
+    "tiktok": "error",
+    "youtube": "error",
+    "x": "error"
    },
    "note": "TikTok-only migration (Whiteout theme); YouTube/X cross-post added 2026-12-04",
    "errors": {
-    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "youtube": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
    }
   },
   {
@@ -497,11 +501,15 @@
     "caption": "Arctic terns from the Baltic Sea to Antarctica and back, the longest known migration of any animal. One got 18,140 km from where it started and reached 69°S. Could you guess where it ends? 👇\n\nData: Alerstam et al. 2019 (CC0). Positions ±200 km.\n\n#arctictern #birdmigration #animalmigration #antarctica #dataviz"
    },
    "status": {
-    "tiktok": "error"
+    "tiktok": "error",
+    "youtube": "error",
+    "x": "error"
    },
    "note": "TikTok-only migration (Blue hour theme); YouTube/X cross-post added 2026-12-04",
    "errors": {
-    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "youtube": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
    }
   },
   {
@@ -540,11 +548,15 @@
     "caption": "13 golden eagles tagged in the US West. 6 of them flew north to Canada for summer, one as far as 68.8°N in the Arctic. The farthest got 3,970 km from where it started. Seen one up north? 👇\n\nData: HawkWatch International (Movebank, CC0).\n\n#goldeneagle #birdmigration #canada #arctic #dataviz"
    },
    "status": {
-    "tiktok": "error"
+    "tiktok": "error",
+    "youtube": "error",
+    "x": "error"
    },
    "note": "TikTok-only migration (Aurora theme); YouTube/X cross-post added 2026-12-04",
    "errors": {
-    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "youtube": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
    }
   },
   {
@@ -1317,11 +1329,15 @@
     "caption": "Humpback whales from eastern Australia to the Antarctic: 29 animals with tracking tags. The farthest got 4,290 km from where it started and covered at least 5,850 km in 98 days. Which ocean should we track next? 👇\n\nData: Andrews-Goff et al. 2023 (Movebank, CC0).\n\n#humpbackwhale #whales #australia #antarctica #animalmigration"
    },
    "status": {
-    "tiktok": "error"
+    "tiktok": "error",
+    "youtube": "error",
+    "x": "error"
    },
    "note": "TikTok-only migration (expedition theme); YouTube/X cross-post added 2026-12-04",
    "errors": {
-    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "youtube": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
    }
   },
   {
@@ -1336,7 +1352,17 @@
     "title": "129 men vanished in Canada's Arctic: the Franklin route",
     "caption": "Franklin's 1845 expedition, mapped: Greenhithe to Beechey Island to the ice off King William Island. 134 sailed, 129 went on from Greenland, none came home. Erebus was found in 2014 and Terror in 2016, where Inuit testimony said they'd be. Have you seen the wrecks? 👇\n\nDates and sources in the video; lines between dated stops are approximate.\n\n#franklinexpedition #arctic #nunavut #canadianhistory #history"
    },
-   "note": "History route (world-cities shorts2/journey.py)"
+   "note": "History route (world-cities shorts2/journey.py)",
+   "status": {
+    "youtube": "error",
+    "x": "error",
+    "tiktok": "error"
+   },
+   "errors": {
+    "youtube": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+   }
   },
   {
    "num": "M-zebra",
@@ -1351,11 +1377,15 @@
     "caption": "Zebras of northern Botswana, between the Chobe River wetlands and the Makgadikgadi pans: 7 animals with tracking tags. The farthest got 220 km from where it started and covered at least 750 km in 111 days. Which animal should we track next? 👇\n\nData: Bartlam-Brooks & Harris 2013 (Movebank, CC0).\n\n#zebra #botswana #africa #animalmigration #wildlife"
    },
    "status": {
-    "tiktok": "error"
+    "tiktok": "error",
+    "youtube": "error",
+    "x": "error"
    },
    "note": "TikTok-only migration (light theme); YouTube/X cross-post added 2026-12-04",
    "errors": {
-    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "youtube": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
    }
   },
   {
@@ -1370,7 +1400,17 @@
     "title": "How did 508 men take the Aztec Empire?",
     "caption": "Cortés, 1519–1521, mapped: Veracruz, Tlaxcala, the Cholula massacre, Tenochtitlan, the Night of Sorrows, smallpox, and the fall of the city on August 13, 1521. Tlaxcalan and other Indigenous allies fought alongside the Spaniards. Did you learn this in school? 👇\n\nDates and sources in the video; lines between dated stops are approximate.\n\n#aztec #cortes #mexico #history #maps"
    },
-   "note": "History route (world-cities shorts2/journey.py)"
+   "note": "History route (world-cities shorts2/journey.py)",
+   "status": {
+    "youtube": "error",
+    "x": "error",
+    "tiktok": "error"
+   },
+   "errors": {
+    "youtube": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+   }
   },
   {
    "num": "M-blue-whale",
@@ -1385,11 +1425,15 @@
     "caption": "Blue whales of the eastern North Pacific, California to Central America: 26 animals with tracking tags. The farthest got 4,710 km from where it started and covered at least 6,700 km in 155 days. Ever seen a whale? 👇\n\nData: Bailey, Mate et al. (Movebank, CC0).\n\n#bluewhale #whales #pacific #animalmigration #wildlife"
    },
    "status": {
-    "tiktok": "error"
+    "tiktok": "error",
+    "youtube": "error",
+    "x": "error"
    },
    "note": "TikTok-only migration (dark theme); YouTube/X cross-post added 2026-12-04",
    "errors": {
-    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "youtube": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
    }
   },
   {
@@ -1404,7 +1448,17 @@
     "title": "Terry Fox's Marathon of Hope, mapped",
     "caption": "April 12 to September 1, 1980: St. John's to just outside Thunder Bay. 5,373 km in 143 days, about 42 km a day, on one leg. Donations to the Marathon of Hope reached $23.4 million. Did you do the Terry Fox Run at school? 👇\n\nDates and sources in the video; lines between dated stops are approximate.\n\n#terryfox #marathonofhope #canada #canadianhistory #running"
    },
-   "note": "History route (world-cities shorts2/journey.py)"
+   "note": "History route (world-cities shorts2/journey.py)",
+   "status": {
+    "youtube": "error",
+    "x": "error",
+    "tiktok": "error"
+   },
+   "errors": {
+    "youtube": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+   }
   },
   {
    "num": "M-osprey",
@@ -1419,11 +1473,15 @@
     "caption": "Ospreys from the upper Midwest and Great Lakes to South America and back: 38 animals with tracking tags. The farthest got 4,660 km from where it started and covered at least 7,570 km in 212 days. Is there a nest near you? 👇\n\nData: Martell & Douglas 2019 (Movebank, CC0).\n\n#osprey #birdmigration #raptors #southamerica #animalmigration"
    },
    "status": {
-    "tiktok": "error"
+    "tiktok": "error",
+    "youtube": "error",
+    "x": "error"
    },
    "note": "TikTok-only migration (expedition theme); YouTube/X cross-post added 2026-12-04",
    "errors": {
-    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "youtube": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
    }
   },
   {
@@ -1438,7 +1496,17 @@
     "title": "How far did the First Crusade march?",
     "caption": "The First Crusade, 1096–1099, mapped along Godfrey's route: Constantinople, Nicaea, Antioch, Jerusalem. When the city fell on July 15, 1099, estimates of the Muslims and Jews massacred range from 3,000 to 70,000. Which crusade should we map next? 👇\n\nDates and sources in the video; lines between dated stops are approximate.\n\n#crusades #medievalhistory #jerusalem #history #maps"
    },
-   "note": "History route (world-cities shorts2/journey.py)"
+   "note": "History route (world-cities shorts2/journey.py)",
+   "status": {
+    "youtube": "error",
+    "x": "error",
+    "tiktok": "error"
+   },
+   "errors": {
+    "youtube": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+   }
   },
   {
    "num": "M-wildebeest",
@@ -1453,11 +1521,15 @@
     "caption": "White-bearded wildebeest of the Mara, Loita and Athi-Kaputiei plains, Kenya: 34 animals with tracking tags. The farthest got 120 km from where it started and covered at least 1,140 km in 364 days. Which animal should we track next? 👇\n\nData: Stabach et al. 2020 (Movebank, CC0).\n\n#wildebeest #kenya #maasaimara #animalmigration #wildlife"
    },
    "status": {
-    "tiktok": "error"
+    "tiktok": "error",
+    "youtube": "error",
+    "x": "error"
    },
    "note": "TikTok-only migration (aurora theme); YouTube/X cross-post added 2026-12-04",
    "errors": {
-    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "youtube": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
    }
   },
   {
@@ -1472,7 +1544,17 @@
     "title": "Shackleton's Endurance: trapped in the ice, every man survived",
     "caption": "December 5, 1914 to May 1916: frozen in the Weddell Sea, Endurance crushed and sunk, 497 days to the next land, then a 22-ft boat across 1,300 km of ocean. All 28 men survived. Could you have survived it? 👇\n\nDates and sources in the video; lines between dated stops are approximate.\n\n#shackleton #endurance #antarctica #history #survival"
    },
-   "note": "History route (world-cities shorts2/journey.py)"
+   "note": "History route (world-cities shorts2/journey.py)",
+   "status": {
+    "youtube": "error",
+    "x": "error",
+    "tiktok": "error"
+   },
+   "errors": {
+    "youtube": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+   }
   },
   {
    "num": "M-hudsonian-godwit",
@@ -1487,11 +1569,15 @@
     "caption": "Hudsonian godwits flying north from Chile, over the Pacific to the Gulf of Mexico: 13 animals with tracking tags. The farthest got 8,260 km from where it started and covered at least 8,380 km in 22 days. Would you fly that far? 👇\n\nData: Linscott, Senner et al. (Movebank, CC0).\n\n#shorebirds #birdmigration #chile #godwit #animalmigration"
    },
    "status": {
-    "tiktok": "error"
+    "tiktok": "error",
+    "youtube": "error",
+    "x": "error"
    },
    "note": "TikTok-only migration (expedition theme); YouTube/X cross-post added 2026-12-04",
    "errors": {
-    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "youtube": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
    }
   },
   {
@@ -1506,7 +1592,17 @@
     "title": "How Islam took Spain in 7 years (711–732)",
     "caption": "The Umayyad conquest, mapped: Gibraltar in April 711, King Roderic falls at Guadalete, most of Iberia within about seven years, then into Gaul until the battle near Tours in 732. Army sizes at Tours range from 20,000 to 80,000 depending on the historian. Turning point, or border skirmish? 👇\n\nDates and sources in the video; lines between dated stops are approximate.\n\n#alandalus #spain #medievalhistory #history #maps"
    },
-   "note": "History route (world-cities shorts2/journey.py)"
+   "note": "History route (world-cities shorts2/journey.py)",
+   "status": {
+    "youtube": "error",
+    "x": "error",
+    "tiktok": "error"
+   },
+   "errors": {
+    "youtube": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+   }
   },
   {
    "num": "M-caribou-bc",
@@ -1538,7 +1634,17 @@
     "title": "The first crossing of North America was Canadian",
     "caption": "Alexander Mackenzie, 1793: from Fort Fork on the Peace River (Alberta) over the Rockies to the Dean Channel, with Nuxalk canoes for the last stretch. 'From Canada, by land', 12 years before Lewis and Clark reached the Pacific. Have you been to Bella Coola? 👇\n\nDates and sources in the video; lines between dated stops are approximate.\n\n#canadianhistory #bc #alberta #exploration #history"
    },
-   "note": "History route (world-cities shorts2/journey.py)"
+   "note": "History route (world-cities shorts2/journey.py)",
+   "status": {
+    "youtube": "error",
+    "x": "error",
+    "tiktok": "error"
+   },
+   "errors": {
+    "youtube": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+   }
   },
   {
    "num": "M-wolves-abbc",
@@ -1570,7 +1676,17 @@
     "title": "How Napoleon lost 400,000 men in Russia",
     "caption": "1812, mapped day by day: 450,000+ cross the Niemen on June 24, Borodino, a burning Moscow, the retreat, the Berezina, and back across the Niemen on December 14 with more than 400,000 men lost. Should we map Hitler's 1941 invasion next? 👇\n\nDates and sources in the video; lines between dated stops are approximate.\n\n#napoleon #1812 #russia #history #maps"
    },
-   "note": "History route (world-cities shorts2/journey.py)"
+   "note": "History route (world-cities shorts2/journey.py)",
+   "status": {
+    "youtube": "error",
+    "x": "error",
+    "tiktok": "error"
+   },
+   "errors": {
+    "youtube": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+   }
   },
   {
    "num": "M-elk-banff",
@@ -1602,7 +1718,17 @@
     "title": "The first trip around the world, day by day",
     "caption": "Magellan–Elcano, 1519–1522: five ships and about 270 men left Sanlúcar. Magellan was killed on Mactan in 1521. One ship, the Victoria, came home on September 6, 1522, with 18 men. Would you have signed up? 👇\n\nDates and sources in the video; lines between dated stops are approximate.\n\n#magellan #elcano #exploration #history #maps"
    },
-   "note": "History route (world-cities shorts2/journey.py)"
+   "note": "History route (world-cities shorts2/journey.py)",
+   "status": {
+    "youtube": "error",
+    "x": "error",
+    "tiktok": "error"
+   },
+   "errors": {
+    "youtube": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+   }
   },
   {
    "num": "H-cartier",
@@ -1616,7 +1742,17 @@
     "title": "Cartier's voyage up the St. Lawrence, mapped",
     "caption": "Jacques Cartier, 1535–36: Saint-Malo to Stadacona (Quebec City) to Hochelaga (Montreal), a winter where 25 men died of scurvy, saved by Domagaya's white-cedar remedy, and home with Donnacona and 9 others who never returned. Did you know Montreal was Hochelaga? 👇\n\nDates and sources in the video; lines between dated stops are approximate.\n\n#cartier #quebec #montreal #canadianhistory #history"
    },
-   "note": "History route (world-cities shorts2/journey.py)"
+   "note": "History route (world-cities shorts2/journey.py)",
+   "status": {
+    "youtube": "error",
+    "x": "error",
+    "tiktok": "error"
+   },
+   "errors": {
+    "youtube": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+   }
   },
   {
    "num": "H-amundsen",
@@ -1630,7 +1766,17 @@
     "title": "The first ship through the Northwest Passage",
     "caption": "Amundsen and the Gjøa, 1903–1906: Oslo to Beechey Island, two winters at Gjoa Haven, iced in on the Yukon coast, and Nome, Alaska on August 31, 1906. Would you sail it today? 👇\n\nDates and sources in the video; lines between dated stops are approximate.\n\n#northwestpassage #arctic #nunavut #canadianhistory #exploration"
    },
-   "note": "History route (world-cities shorts2/journey.py)"
+   "note": "History route (world-cities shorts2/journey.py)",
+   "status": {
+    "youtube": "error",
+    "x": "error",
+    "tiktok": "error"
+   },
+   "errors": {
+    "youtube": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+   }
   },
   {
    "num": "H-lewis-clark",
@@ -1644,7 +1790,17 @@
     "title": "Lewis and Clark: across the continent and back",
     "caption": "May 1804 to September 1806: up the Missouri, a winter with the Mandan, over the Rockies, to the Pacific and home. Over 8,000 miles with one man lost. Which route should we map next? 👇\n\nDates and sources in the video; lines between dated stops are approximate.\n\n#lewisandclark #history #exploration #maps #america"
    },
-   "note": "History route (world-cities shorts2/journey.py)"
+   "note": "History route (world-cities shorts2/journey.py)",
+   "status": {
+    "youtube": "error",
+    "x": "error",
+    "tiktok": "error"
+   },
+   "errors": {
+    "youtube": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+   }
   },
   {
    "num": "H-columbus",
@@ -1658,7 +1814,17 @@
     "title": "Columbus 1492, mapped day by day",
     "caption": "August 3, 1492 to March 15, 1493: Palos, the Canaries, landfall in the Bahamas on October 12, Cuba, the Santa María wrecked on Christmas Day, and home. Which voyage next? 👇\n\nDates and sources in the video; lines between dated stops are approximate.\n\n#columbus #1492 #history #exploration #maps"
    },
-   "note": "History route (world-cities shorts2/journey.py)"
+   "note": "History route (world-cities shorts2/journey.py)",
+   "status": {
+    "youtube": "error",
+    "x": "error",
+    "tiktok": "error"
+   },
+   "errors": {
+    "youtube": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+    "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+   }
   }
  ]
 }
