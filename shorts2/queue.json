@@ -1297,6 +1297,141 @@
     "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
     "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
    }
+  },
+  {
+   "num": "M-humpback-aus",
+   "media": "short-m-humpback-aus.mp4",
+   "when": {
+    "tiktok": "2027-01-01T12:30"
+   },
+   "tiktok": {
+    "title": "Where do Australia's humpbacks go?",
+    "caption": "Humpback whales from eastern Australia to the Antarctic: 29 animals with tracking tags. The farthest got 4,290 km from where it started and covered at least 5,850 km in 98 days. Which ocean should we track next? 👇\n\nData: Andrews-Goff et al. 2023 (Movebank, CC0).\n\n#humpbackwhale #whales #australia #antarctica #animalmigration"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only migration (expedition theme)"
+  },
+  {
+   "num": "M-zebra",
+   "media": "short-m-zebra.mp4",
+   "when": {
+    "tiktok": "2027-01-02T12:30"
+   },
+   "tiktok": {
+    "title": "Where do Botswana's zebras walk?",
+    "caption": "Zebras of northern Botswana, between the Chobe River wetlands and the Makgadikgadi pans: 7 animals with tracking tags. The farthest got 220 km from where it started and covered at least 750 km in 111 days. Which animal should we track next? 👇\n\nData: Bartlam-Brooks & Harris 2013 (Movebank, CC0).\n\n#zebra #botswana #africa #animalmigration #wildlife"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only migration (light theme)"
+  },
+  {
+   "num": "M-blue-whale",
+   "media": "short-m-blue-whale.mp4",
+   "when": {
+    "tiktok": "2027-01-03T12:30"
+   },
+   "tiktok": {
+    "title": "Where do blue whales go?",
+    "caption": "Blue whales of the eastern North Pacific, California to Central America: 26 animals with tracking tags. The farthest got 4,710 km from where it started and covered at least 6,700 km in 155 days. Ever seen a whale? 👇\n\nData: Bailey, Mate et al. (Movebank, CC0).\n\n#bluewhale #whales #pacific #animalmigration #wildlife"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only migration (dark theme)"
+  },
+  {
+   "num": "M-osprey",
+   "media": "short-m-osprey.mp4",
+   "when": {
+    "tiktok": "2027-01-04T12:30"
+   },
+   "tiktok": {
+    "title": "Where do ospreys go for winter?",
+    "caption": "Ospreys from the upper Midwest and Great Lakes to South America and back: 38 animals with tracking tags. The farthest got 4,660 km from where it started and covered at least 7,570 km in 212 days. Is there a nest near you? 👇\n\nData: Martell & Douglas 2019 (Movebank, CC0).\n\n#osprey #birdmigration #raptors #southamerica #animalmigration"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only migration (expedition theme)"
+  },
+  {
+   "num": "M-wildebeest",
+   "media": "short-m-wildebeest.mp4",
+   "when": {
+    "tiktok": "2027-01-05T12:30"
+   },
+   "tiktok": {
+    "title": "How far do Kenya's wildebeest roam?",
+    "caption": "White-bearded wildebeest of the Mara, Loita and Athi-Kaputiei plains, Kenya: 34 animals with tracking tags. The farthest got 120 km from where it started and covered at least 1,140 km in 364 days. Which animal should we track next? 👇\n\nData: Stabach et al. 2020 (Movebank, CC0).\n\n#wildebeest #kenya #maasaimara #animalmigration #wildlife"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only migration (aurora theme)"
+  },
+  {
+   "num": "M-hudsonian-godwit",
+   "media": "short-m-hudsonian-godwit.mp4",
+   "when": {
+    "tiktok": "2027-01-06T12:30"
+   },
+   "tiktok": {
+    "title": "How far can a shorebird fly?",
+    "caption": "Hudsonian godwits flying north from Chile, over the Pacific to the Gulf of Mexico: 13 animals with tracking tags. The farthest got 8,260 km from where it started and covered at least 8,380 km in 22 days. Would you fly that far? 👇\n\nData: Linscott, Senner et al. (Movebank, CC0).\n\n#shorebirds #birdmigration #chile #godwit #animalmigration"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only migration (expedition theme)"
+  },
+  {
+   "num": "M-caribou-bc",
+   "media": "short-m-caribou-bc.mp4",
+   "when": {
+    "tiktok": "2027-01-07T12:30"
+   },
+   "tiktok": {
+    "title": "Where do mountain caribou go?",
+    "caption": "South Peace northern mountain caribou, British Columbia: 62 animals with tracking tags. The farthest got 92 km from where it started and covered at least 490 km in 293 days. Ever seen one in the wild? 👇\n\nData: BC Ministry of Environment (Movebank, CC0).\n\n#caribou #britishcolumbia #bc #wildlife #canada"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only migration (light theme)"
+  },
+  {
+   "num": "M-wolves-abbc",
+   "media": "short-m-wolves-abbc.mp4",
+   "when": {
+    "tiktok": "2027-01-08T12:30"
+   },
+   "tiktok": {
+    "title": "How far does a wolf roam?",
+    "caption": "Wolf packs of the Alberta–BC Rockies: 20 animals with tracking tags. The farthest got 62 km from where it started and covered at least 1,380 km in 165 days. Ever heard them howl? 👇\n\nData: Hebblewhite 2025 (Movebank, CC BY 4.0).\n\n#wolves #alberta #rockies #wildlife #canada"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only migration (aurora theme)"
+  },
+  {
+   "num": "M-elk-banff",
+   "media": "short-m-elk-banff.mp4",
+   "when": {
+    "tiktok": "2027-01-09T12:30"
+   },
+   "tiktok": {
+    "title": "Where do Banff's elk go?",
+    "caption": "Elk of the Ya Ha Tinda herd, Banff National Park, Alberta: 46 animals with tracking tags. The farthest got 66 km from where it started and covered at least 600 km in 365 days. Ever met one on the road? 👇\n\nData: Hebblewhite, Merrill et al. (Movebank, CC0).\n\n#elk #banff #alberta #wildlife #canada"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only migration (dark theme)"
   }
  ]
 }
