@@ -586,6 +586,21 @@
    }
   },
   {
+   "num": "N-halifax",
+   "media": "short-n-halifax.mp4",
+   "when": {
+    "tiktok": "2026-12-15T12:30"
+   },
+   "tiktok": {
+    "title": "Halifax: one city, 108 neighbourhoods",
+    "caption": "Halifax, 108 neighbourhoods: household income $42.4K to $168K, born outside Canada 2% to 33%, median age 26 to 59. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#halifax #novascotia #canada #dataviz"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)"
+  },
+  {
    "num": "44",
    "media": "short-44-space-ottawa.mp4",
    "when": {
@@ -655,6 +670,21 @@
    }
   },
   {
+   "num": "N-ottawa-gatineau",
+   "media": "short-n-ottawa-gatineau.mp4",
+   "when": {
+    "tiktok": "2026-12-20T12:30"
+   },
+   "tiktok": {
+    "title": "Ottawa–Gatineau: one city, 315 neighbourhoods",
+    "caption": "Ottawa–Gatineau, 315 neighbourhoods: French mother tongue 3% to 94%, household income $42.0K to $250K, median age 27 to 61. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#ottawa #gatineau #canada #dataviz"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)"
+  },
+  {
    "num": "47",
    "media": "short-47-space-saskatoon.mp4",
    "when": {
@@ -676,6 +706,21 @@
     "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
     "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
    }
+  },
+  {
+   "num": "N-hamilton",
+   "media": "short-n-hamilton.mp4",
+   "when": {
+    "tiktok": "2026-12-22T12:30"
+   },
+   "tiktok": {
+    "title": "Hamilton: one city, 205 neighbourhoods",
+    "caption": "Hamilton, 205 neighbourhoods: household income $32.4K to $180K, born outside Canada 9% to 45%, median age 29 to 65. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#hamilton #hamont #canada #dataviz"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)"
   },
   {
    "num": "48",
@@ -747,6 +792,21 @@
    }
   },
   {
+   "num": "N-st-john-s",
+   "media": "short-n-st-john-s.mp4",
+   "when": {
+    "tiktok": "2026-12-25T12:30"
+   },
+   "tiktok": {
+    "title": "St. John's: one city, 53 neighbourhoods",
+    "caption": "St. John's, 53 neighbourhoods: household income $47.6K to $131K, median age 30 to 52, renters 8% to 62%. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#stjohns #newfoundland #canada #dataviz"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)"
+  },
+  {
    "num": "51",
    "media": "short-51-space-kelowna.mp4",
    "when": {
@@ -770,6 +830,21 @@
    }
   },
   {
+   "num": "N-quebec",
+   "media": "short-n-quebec.mp4",
+   "when": {
+    "tiktok": "2026-12-27T12:30"
+   },
+   "tiktok": {
+    "title": "Québec: one city, 193 neighbourhoods",
+    "caption": "Québec, 193 neighbourhoods: household income $40.0K to $160K, renters 4% to 91%, median age 27 to 64. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#quebeccity #quebec #canada #dataviz"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)"
+  },
+  {
    "num": "52",
    "media": "short-52-oldest-province.mp4",
    "when": {
@@ -791,6 +866,21 @@
     "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
     "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
    }
+  },
+  {
+   "num": "N-kitchener-waterloo",
+   "media": "short-n-kitchener-waterloo.mp4",
+   "when": {
+    "tiktok": "2026-12-28T12:30"
+   },
+   "tiktok": {
+    "title": "Kitchener–Waterloo: one city, 119 neighbourhoods",
+    "caption": "Kitchener–Waterloo, 119 neighbourhoods: household income $35.6K to $192K, born outside Canada 4% to 47%, median age 23 to 64. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#kitchener #waterloo #canada #dataviz"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)"
   },
   {
    "num": "53",
@@ -860,6 +950,21 @@
     "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
     "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
    }
+  },
+  {
+   "num": "N-moncton",
+   "media": "short-n-moncton.mp4",
+   "when": {
+    "tiktok": "2026-12-31T12:30"
+   },
+   "tiktok": {
+    "title": "Moncton: one city, 36 neighbourhoods",
+    "caption": "Moncton, 36 neighbourhoods: French mother tongue 2% to 73%, household income $42.8K to $120K, median age 32 to 54. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#moncton #newbrunswick #canada #dataviz"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)"
   },
   {
    "num": "56",
