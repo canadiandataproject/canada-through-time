@@ -307,6 +307,21 @@
    }
   },
   {
+   "num": "A-athens",
+   "media": "short-a-athens-space.mp4",
+   "when": {
+    "tiktok": "2026-12-06T12:30"
+   },
+   "tiktok": {
+    "title": "You asked: Athens from space, 1975 to 2020",
+    "caption": "You asked for Athens 🏛️ Land under buildings went 141 → 182 km² since 1975 (×1.29), slower than every Canadian city we've shown. In 1975 it already covered more than Calgary does today (135 km²). Which city next? 👇\n\nFree explorer, link in bio.\n\n#athens #greece #fromspace #urbanplanning #dataviz"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only, viewer request (Whiteout theme)"
+  },
+  {
    "num": "35",
    "media": "short-35-fed-balance.mp4",
    "when": {
@@ -375,6 +390,21 @@
     "x": "6b12414a2171fcbd6b0d1acc",
     "tiktok": "6b12414a5d26d3b54c03b28a"
    }
+  },
+  {
+   "num": "M-white-stork",
+   "media": "short-m-white-stork.mp4",
+   "when": {
+    "tiktok": "2026-12-08T12:30"
+   },
+   "tiktok": {
+    "title": "Where do German storks go for winter?",
+    "caption": "25 white storks from Bavaria, Germany, followed by satellite for a year. The farthest flew 2,870 km from home in a straight line, and covered at least 11,820 km. Seen a stork nest? 👇\n\nData: Max Planck Institute of Animal Behavior (Movebank, CC0).\n\n#stork #birdmigration #animalmigration #germany #dataviz"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only migration (Whiteout theme)"
   },
   {
    "num": "37",
@@ -447,6 +477,21 @@
    }
   },
   {
+   "num": "M-arctic-tern",
+   "media": "short-m-arctic-tern.mp4",
+   "when": {
+    "tiktok": "2026-12-10T12:30"
+   },
+   "tiktok": {
+    "title": "The longest migration on Earth: Arctic terns",
+    "caption": "Arctic terns from the Baltic Sea to Antarctica and back, the longest known migration of any animal. One got 18,140 km from where it started and reached 69°S. Could you guess where it ends? 👇\n\nData: Alerstam et al. 2019 (CC0). Positions ±200 km.\n\n#arctictern #birdmigration #animalmigration #antarctica #dataviz"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only migration (Blue hour theme)"
+  },
+  {
    "num": "39",
    "media": "short-39-whos-number-two.mp4",
    "when": {
@@ -468,6 +513,21 @@
     "x": "6b12414d2171fcbd6b0d1c42",
     "tiktok": "6b12414ebc85def9b1a99dc5"
    }
+  },
+  {
+   "num": "M-golden-eagle",
+   "media": "short-m-golden-eagle.mp4",
+   "when": {
+    "tiktok": "2026-12-11T12:30"
+   },
+   "tiktok": {
+    "title": "Golden eagles fly north to Canada's Arctic",
+    "caption": "13 golden eagles tagged in the US West. 6 of them flew north to Canada for summer, one as far as 68.8°N in the Arctic. The farthest got 3,970 km from where it started. Seen one up north? 👇\n\nData: HawkWatch International (Movebank, CC0).\n\n#goldeneagle #birdmigration #canada #arctic #dataviz"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only migration (Aurora theme)"
   },
   {
    "num": "40",
