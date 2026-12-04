@@ -1,0 +1,67 @@
+{
+ "story": "blue_whale",
+ "duration": 32.0,
+ "days": [
+  0,
+  364
+ ],
+ "run": [
+  2.6,
+  21.8
+ ],
+ "hero": "2007CA-Bmu-01385",
+ "facts": {
+  "far_km": 4714.364808908922,
+  "path_km": 6695.1934608664,
+  "hero_days": 29,
+  "hero_span": [
+   23,
+   177
+  ],
+  "animals": 26
+ },
+ "checks": {
+  "far_km": 4710,
+  "path_km": 6700
+ },
+ "cards": [
+  {
+   "t0": 0.0,
+   "t1": 2.9,
+   "kick": "Blue whales, Eastern North Pacific",
+   "big": "Where do blue whales go?"
+  },
+  {
+   "t0": 2.9,
+   "t1": 6.4,
+   "kick": "26 animals with tracking tags",
+   "big": "Follow them",
+   "sub": "pink = the one that went farthest"
+  },
+  {
+   "t0": 22.0,
+   "t1": 25.6,
+   "kick": "The farthest one got",
+   "big": "4,710 km",
+   "sub": "from where it started, in a straight line"
+  },
+  {
+   "t0": 25.8,
+   "t1": 28.8,
+   "kick": "Distance covered in 155 days",
+   "big": "6,700+ km",
+   "sub": "straight lines between its daily positions"
+  },
+  {
+   "t0": 29.0,
+   "t1": 32.0,
+   "kick": "Ever seen a whale?",
+   "big": "Comment below"
+  }
+ ],
+ "credit": "Tracking: Movebank Data Repository (CC0) · Map: Natural Earth",
+ "voice": "/nonexistent/none.wav",
+ "bed": "steady",
+ "mode": "dark",
+ "music": "calm"
+}

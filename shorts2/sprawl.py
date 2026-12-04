@@ -43,7 +43,7 @@ def use_route(mode):
         EPC = [hexrgb(x) for x in ("#5F80B8", "#7493C8", "#8EAED9", "#ADCBEB", "#D3EAFB", "#FFFFFF")]; OFF = (40, 60, 102)
     else:
         LAND = hexrgb(M["land"]); WATER = (150, 182, 222)
-        EPC = [hexrgb(x) for x in ("#B4C2D8", "#8FA3C4", "#6B82AE", "#4A62A0", "#2D45B8", "#1E3CFF")]; OFF = (200, 210, 224)
+        EPC = [hexrgb(x) for x in ("#7F93B8", "#6A80AA", "#566EA0", "#3F5BA6", "#2A47B8", "#1E3CFF")]; OFF = (200, 210, 224)   # 2026-12-04: older shades darker so 1975 reads on white land
     f_big = font("display", 132, 700); f_mid = font("display", 92, 700); f_lab = font("ui", 44, 520)
     f_year = font("mono", 84, 600); f_src = font("mono", 18, 400); f_leg = font("mono", 28, 500)
 
@@ -52,9 +52,10 @@ GLASS = None; OFF = (215, 208, 196)
 def ease(x): x = min(1, max(0, x)); return x * x * (3 - 2 * x)
 
 def load(cues):
-    meta = json.loads((ROOT / "web/data/sprawl/sprawl.json").read_text())
+    SP = ROOT / "web/data/sprawl" / cues.get("set", "")   # "world": cities outside Canada (own folder)
+    meta = json.loads((SP / "sprawl.json").read_text())
     c = next(x for x in meta["cities"] if x["slug"] == cues["city"])
-    ep = np.array(Image.open(ROOT / f"web/data/sprawl/{c['slug']}.png"))
+    ep = np.array(Image.open(SP / f"{c['slug']}.png"))
     assert list(ep.shape) == c["size"] and [int((ep == k).sum()) for k in range(1, 7)] == c["new_cells"]
     # every number on a card is checked against the data file here, so a typo in the cue file can't reach the video
     k = c["km2"]; E = meta["epochs"]
@@ -70,8 +71,8 @@ def load(cues):
         order = dist[new].argsort().argsort() / max(1, new.sum() - 1)
         appear[new] = E_[k - 2] + (E_[k - 1] - E_[k - 2]) * (0.04 + 0.96 * order)
     assert all(((appear <= e) == ((ep >= 1) & (ep <= i + 1))).all() for i, e in enumerate(E_))   # every snapshot year is exact
-    rel = np.array(Image.open(ROOT / f"web/data/sprawl/{c['slug']}_relief.png").convert("L")).astype(np.float32) / 255
-    wat = np.array(Image.open(ROOT / f"web/data/sprawl/{c['slug']}_water.png").convert("L")) > 0
+    rel = np.array(Image.open(SP / f"{c['slug']}_relief.png").convert("L")).astype(np.float32) / 255
+    wat = np.array(Image.open(SP / f"{c['slug']}_water.png").convert("L")) > 0
     if "mode" in cues: use_route(cues["mode"])
     land = np.array(LAND, np.float32) * (0.68 + 0.38 * rel[..., None])            # land tinted by the hillshade
     land[wat] = np.array(WATER, np.float32) * (0.92 + 0.08 * rel[wat][..., None])

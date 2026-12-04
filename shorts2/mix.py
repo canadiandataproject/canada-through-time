@@ -28,7 +28,10 @@ if "--scratch" in sys.argv or not vp.exists():
 else:
     voice = load(vp); voice = voice / max(1e-9, np.abs(voice).max()) * 0.9
 bedf = Path("/tmp") / f"bed_{eng}.wav"
-subprocess.run(["python3", str(ROOT / "tools/make_bed_calm.py"), f"{dur:.3f}", str(bedf)] + ["steady"], check=True)   # always steady: a swelling bed reads as "breathing" (Tyson, 2026-11-17)
+if cues.get("music") == "march":   # Expedition theme: original adventure march (tools/make_march.py)
+    subprocess.run(["python3", str(ROOT / "tools/make_march.py"), f"{dur:.3f}", str(bedf)], check=True)
+else:
+    subprocess.run(["python3", str(ROOT / "tools/make_bed_calm.py"), f"{dur:.3f}", str(bedf)] + ["steady"], check=True)   # always steady: a swelling bed reads as "breathing" (Tyson, 2026-11-17)
 bed = load(bedf); bed = bed / max(1e-9, np.abs(bed).max()) * 0.30
 fx = np.zeros((N, 2), np.float32)
 t_ = np.arange(int(0.6 * SR)) / SR

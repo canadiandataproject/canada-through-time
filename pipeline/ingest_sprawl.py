@@ -38,8 +38,8 @@ CITIES = [("Toronto", "toronto", -79.38, 43.70, 55), ("Montréal", "montreal", -
           ("Victoria", "victoria", -123.40, 48.47, 20), ("Hamilton", "hamilton", -79.87, 43.24, 24)]   # added 2026-12-04
 
 
-def tiles():
-    reg = load_registry()["sources"]["jrc_ghsl_built_s"]
+def tiles(src="jrc_ghsl_built_s"):
+    reg = load_registry()["sources"][src]
     man = verify_raw(reg["raw_file"], reg["sha256"])
     files = json.loads(man.read_text())["files"]
     by_e = {e: [] for e in EPOCHS}
@@ -51,11 +51,18 @@ def tiles():
     return by_e
 
 
+# Cities outside Canada (viewer requests) are kept apart: own raw manifest, own output folder and index, so the Canadian
+# set (sprawl.json, the explorer's "Cities spreading" and the "of N Canadian cities" rankings) never changes because of them.
+WORLD = dict(src="jrc_ghsl_built_s_athens", out="world", cities=[("Athens", "athens", 23.73, 37.98, 25)])   # added 2026-12-04 (TikTok request)
+
+
 def main():
-    by_e = tiles()
-    OUT.mkdir(parents=True, exist_ok=True)
+    world = "--world" in sys.argv
+    by_e = tiles(WORLD["src"] if world else "jrc_ghsl_built_s")
+    out = OUT / WORLD["out"] if world else OUT
+    out.mkdir(parents=True, exist_ok=True)
     meta = []
-    for name, slug, lon, lat, km in CITIES:
+    for name, slug, lon, lat, km in (WORLD["cities"] if world else CITIES):
         h = km * 1000; n = int(2 * h / 100)
         # a square on a local equal-area grid centred on the city (true shapes and areas), filled from GHSL's Mollweide cells
         dst_crs = f"+proj=laea +lat_0={lat} +lon_0={lon} +datum=WGS84 +units=m +no_defs"
@@ -76,11 +83,11 @@ def main():
             km2.append(round(float(np.nansum(a)) / 1e6, 2))     # m2 of buildings per 100 m cell, summed (both grids are equal-area)
             if first is None: first = np.zeros(a.shape, dtype=np.uint8)
             first[(first == 0) & (np.nan_to_num(a) >= THRESH)] = k
-        Image.fromarray(first, mode="L").save(OUT / f"{slug}.png", optimize=True)
+        Image.fromarray(first, mode="L").save(out / f"{slug}.png", optimize=True)
         cells = [int((first == k).sum()) for k in range(1, len(EPOCHS) + 1)]
         meta.append(dict(name=name, slug=slug, lon=lon, lat=lat, half_km=km, size=list(first.shape), km2=km2, new_cells=cells))
         print(f"{name}: built-up {km2[0]} -> {km2[-1]} km2; cells over 20%: {cells}")
-    (OUT / "sprawl.json").write_text(json.dumps(dict(source_id="jrc_ghsl_built_s", epochs=EPOCHS, threshold_m2=THRESH, cell_m=100, cities=meta,
+    (out / "sprawl.json").write_text(json.dumps(dict(source_id=WORLD["src"] if world else "jrc_ghsl_built_s", epochs=EPOCHS, threshold_m2=THRESH, cell_m=100, cities=meta,
         notes=["Built-up surface is the ground covered by buildings, estimated by the European Commission's Joint Research Centre from Landsat and Sentinel-2 satellite images (GHS-BUILT-S R2023A). Years between satellite observations are modelled by the JRC.",
                "On the picture, a 100 m square counts as built up once buildings cover 20% of it; its colour is the first year that happened. The square kilometre totals add up every square's full building area, with no threshold.",
                "The view is a square around the city centre (half-width shown), not the census metropolitan area."]), separators=(",", ":")))

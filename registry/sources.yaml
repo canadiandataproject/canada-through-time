@@ -2117,3 +2117,429 @@ sources:
     - Only class 80 (permanent water) is used, to draw rivers and lakes as a backdrop.
     limitations:
     - 2021 water extent drawn under every year; rivers barely move at this scale.
+  movebank_elk_yahatinda:
+    title: 'Data from: Study "Ya Ha Tinda elk project, Banff National Park, 2001-2020 (females)"'
+    publisher: Hebblewhite M, Merrill E et al. (University of Montana / University of Alberta), Movebank Data Repository
+    doi: https://doi.org/10.5441/001/1.5g4h5t6c
+    landing_url: https://datarepository.movebank.org/handle/10255/move.1129
+    download_url: https://datarepository.movebank.org/server/api/core/bitstreams/80b6ef22-316f-41f0-9348-bd5ee6022122/content
+    raw_file: data/raw/movebank/move_1129/Ya Ha Tinda elk project Banff National Park 2001-2020 (females).csv
+    sha256: 1069cd7531d1d7a519cb817b09d015be91c552ecafab504869a81eb01eff4201
+    retrieved: '2026-12-04'
+    coverage: Ya Ha Tinda and Banff National Park, Alberta
+    reporting_period: 2001-2020
+    units: Latitude and longitude (WGS84 degrees), timestamp (UTC)
+    licence: CC0 1.0 Universal
+    licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+    attribution: 'Hebblewhite M, Merrill E et al. (University of Montana / University of Alberta), Movebank Data Repository. Data from: Study "Ya Ha Tinda elk project, Banff National Park, 2001-2020 (females)". https://doi.org/10.5441/001/1.5g4h5t6c'
+    quality_class: observational
+    methodology_notes:
+    - Daily median of accepted fixes (visible, not flagged as outliers; Argos location classes 3, 2, 1 only); rounded per story (pipeline/ingest_migrations.py).
+    limitations:
+    - Tracks show the tagged animals only, not the whole population.
+    - Days without an accepted fix are left empty.
+  movebank_caribou_southpeace:
+    title: 'Data from: Science update for the South Peace Northern Caribou (Rangifer tarandus caribou pop. 15) in British Columbia'
+    publisher: BC Ministry of Environment, Movebank Data Repository
+    doi: https://doi.org/10.5441/001/1.p5bn656k
+    landing_url: https://datarepository.movebank.org/handle/10255/move.955
+    download_url: https://datarepository.movebank.org/server/api/core/bitstreams/0aaad100-e7b1-4cc6-b931-f3c3ccaf887d/content
+    raw_file: data/raw/movebank/move_955/Mountain caribou in British Columbia-gps.csv
+    sha256: 095f6b169cbba792ea79dfc549ca966785b290ecd55dde05c1cf0267e0eaba5c
+    retrieved: '2026-12-04'
+    coverage: South Peace region, British Columbia
+    reporting_period: 2001-2016
+    units: Latitude and longitude (WGS84 degrees), timestamp (UTC)
+    licence: CC0 1.0 Universal
+    licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+    attribution: 'BC Ministry of Environment, Movebank Data Repository. Data from: Science update for the South Peace Northern Caribou (Rangifer tarandus caribou pop. 15) in British Columbia. https://doi.org/10.5441/001/1.p5bn656k'
+    quality_class: observational
+    methodology_notes:
+    - Daily median of accepted fixes (visible, not flagged as outliers; Argos location classes 3, 2, 1 only); rounded per story (pipeline/ingest_migrations.py).
+    limitations:
+    - Tracks show the tagged animals only, not the whole population.
+    - Days without an accepted fix are left empty.
+  movebank_wolves_abbc:
+    title: 'Data from: Study "Hebblewhite Alberta-BC Wolves"'
+    publisher: Hebblewhite M (2025), Movebank Data Repository
+    doi: https://doi.org/10.5441/001/1.662
+    landing_url: https://datarepository.movebank.org/handle/10255/move.3469
+    download_url: https://datarepository.movebank.org/server/api/core/bitstreams/ef3ba589-c3fc-4ada-84b8-c25bc26dd16e/content
+    raw_file: data/raw/movebank/move_3469/Hebblewhite Alberta-BC Wolves.csv
+    sha256: a13999d3663c65f82b98266d3afa302bc356b65b4f019e04a5bd07cbd0b97f30
+    retrieved: '2026-12-04'
+    coverage: Rocky Mountains of Alberta and British Columbia
+    reporting_period: 2000-2011
+    units: Latitude and longitude (WGS84 degrees), timestamp (UTC)
+    licence: CC BY 4.0
+    licence_url: https://creativecommons.org/licenses/by/4.0/
+    attribution: 'Hebblewhite M (2025), Movebank Data Repository. Data from: Study "Hebblewhite Alberta-BC Wolves". https://doi.org/10.5441/001/1.662'
+    quality_class: observational
+    methodology_notes:
+    - Daily median of accepted fixes (visible, not flagged as outliers; Argos location classes 3, 2, 1 only); rounded per story (pipeline/ingest_migrations.py).
+    limitations:
+    - Tracks show the tagged animals only, not the whole population.
+    - Days without an accepted fix are left empty.
+  movebank_golden_eagles_hawkwatch_argos:
+    title: 'Data from: Study "HawkWatch International Golden Eagles" (Argos file)'
+    publisher: HawkWatch International, Movebank Data Repository
+    doi: https://doi.org/10.5441/001/1.95r77m9k
+    landing_url: https://datarepository.movebank.org/handle/10255/move.951
+    download_url: https://datarepository.movebank.org/server/api/core/bitstreams/a989c4a6-a66f-4614-84f1-35d7876c63aa/content
+    raw_file: data/raw/movebank/move_951/HawkWatch International Golden Eagles-argos.csv
+    sha256: cdb72645058d976b8d2fe743ae417cab9cd1e28ac2e720afb5d2e429f7fa0f06
+    retrieved: '2026-12-04'
+    coverage: Western North America (Mexico to Alaska and northern Canada)
+    reporting_period: 1999-2009
+    units: Latitude and longitude (WGS84 degrees), timestamp (UTC)
+    licence: CC0 1.0 Universal
+    licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+    attribution: 'HawkWatch International, Movebank Data Repository. Data from: Study "HawkWatch International Golden Eagles". https://doi.org/10.5441/001/1.95r77m9k'
+    quality_class: observational
+    methodology_notes:
+    - Daily median of accepted fixes (visible, not flagged as outliers; Argos location classes 3, 2, 1 only); rounded per story (pipeline/ingest_migrations.py).
+    limitations:
+    - Tracks show the tagged animals only, not the whole population.
+    - Days without an accepted fix are left empty.
+  movebank_golden_eagles_hawkwatch_gps:
+    title: 'Data from: Study "HawkWatch International Golden Eagles" (GPS file)'
+    publisher: HawkWatch International, Movebank Data Repository
+    doi: https://doi.org/10.5441/001/1.95r77m9k
+    landing_url: https://datarepository.movebank.org/handle/10255/move.951
+    download_url: https://datarepository.movebank.org/server/api/core/bitstreams/ca217eac-da73-4ac4-ab11-37bb25624ac2/content
+    raw_file: data/raw/movebank/move_951/HawkWatch International Golden Eagles-gps.csv
+    sha256: a6cb8e7396994ae46227b7b6ecf6f79657f78852ddf75d07f174c65a35f81ce8
+    retrieved: '2026-12-04'
+    coverage: Western North America (Mexico to Alaska and northern Canada)
+    reporting_period: 1999-2009
+    units: Latitude and longitude (WGS84 degrees), timestamp (UTC)
+    licence: CC0 1.0 Universal
+    licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+    attribution: 'HawkWatch International, Movebank Data Repository. Data from: Study "HawkWatch International Golden Eagles". https://doi.org/10.5441/001/1.95r77m9k'
+    quality_class: observational
+    methodology_notes:
+    - Daily median of accepted fixes (visible, not flagged as outliers; Argos location classes 3, 2, 1 only); rounded per story (pipeline/ingest_migrations.py).
+    limitations:
+    - Tracks show the tagged animals only, not the whole population.
+    - Days without an accepted fix are left empty.
+  movebank_osprey_martell:
+    title: 'Data from: Fall migration routes, timing, and wintering sites of North American ospreys as determined by satellite telemetry'
+    publisher: Martell MS, Henny CJ, Nye PE, Solensky MJ, Movebank Data Repository
+    doi: https://doi.org/10.5441/001/1.sv6335t3
+    landing_url: https://datarepository.movebank.org/handle/10255/move.736
+    download_url: https://datarepository.movebank.org/server/api/core/bitstreams/d9c00b17-8072-41a1-a44c-1e7612ce9405/content
+    raw_file: data/raw/movebank/move_736/Osprey in North and South America 1995-2002 (Martell).csv
+    sha256: 56c5aac1f3d7814272eec2e5f05f4968be5719863fafbb263a28309405727764
+    retrieved: '2026-12-04'
+    coverage: North and South America
+    reporting_period: 1995-2002
+    units: Latitude and longitude (WGS84 degrees), timestamp (UTC)
+    licence: CC0 1.0 Universal
+    licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+    attribution: 'Martell MS, Henny CJ, Nye PE, Solensky MJ, Movebank Data Repository. Data from: Fall migration routes, timing, and wintering sites of North American ospreys as determined by satellite telemetry.'
+    quality_class: observational
+    methodology_notes:
+    - Daily median of accepted fixes (visible, not flagged as outliers; Argos location classes 3, 2, 1 only); rounded per story (pipeline/ingest_migrations.py).
+    limitations:
+    - Tracks show the tagged animals only, not the whole population.
+    - Days without an accepted fix are left empty.
+  movebank_blue_whales_enp:
+    title: 'Data from: Behavioural estimation of blue whale movements in the Northeast Pacific from state-space model analysis of satellite tracks (Argos data)'
+    publisher: Bailey H, Mate BR et al. (Oregon State University), Movebank Data Repository
+    doi: https://doi.org/10.5441/001/1.5ph88fk2
+    landing_url: https://datarepository.movebank.org/handle/10255/move.837
+    download_url: https://datarepository.movebank.org/server/api/core/bitstreams/bab61b80-771a-4568-bfb4-41ff356ee8c6/content
+    raw_file: data/raw/movebank/move_837/Blue whales Eastern North Pacific 1993-2008 - Argos Data.csv
+    sha256: 43178b0d2313a44d90dbe519d3ef767e5fd65b7a233c8532d42156e7fb53e5a6
+    retrieved: '2026-12-04'
+    coverage: Eastern North Pacific
+    reporting_period: 1993-2009
+    units: Latitude and longitude (WGS84 degrees), timestamp (UTC)
+    licence: CC0 1.0 Universal
+    licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+    attribution: 'Bailey H, Mate BR et al. (Oregon State University), Movebank Data Repository. Data from: Behavioural estimation of blue whale movements in the Northeast Pacific from state-space model analysis of satellite tracks (Argos data). https://doi.org/10.5441/001/1.5ph88fk2'
+    quality_class: observational
+    methodology_notes:
+    - Daily median of accepted fixes (visible, not flagged as outliers; Argos location classes 3, 2, 1 only); rounded per story (pipeline/ingest_migrations.py).
+    limitations:
+    - Tracks show the tagged animals only, not the whole population.
+    - Days without an accepted fix are left empty.
+  movebank_hudsonian_godwits_argos:
+    title: 'Data from: Compensation for wind drift prevails for a shorebird on a long-distance, transoceanic flight (Argos file)'
+    publisher: Linscott JA, Senner NR et al., Movebank Data Repository
+    doi: https://doi.org/10.5441/001/1.t81488n5
+    landing_url: https://datarepository.movebank.org/handle/10255/move.1412
+    download_url: https://datarepository.movebank.org/server/api/core/bitstreams/9264d088-0467-4be2-b6da-5618f9560253/content
+    raw_file: data/raw/movebank/move_1412/Migration of Hudsonian godwits-argos.csv
+    sha256: 0955547cadbf05fae5a794e80a85be673bf7cd06335db6ae4d5eeae69f0c48e5
+    retrieved: '2026-12-04'
+    coverage: Chile to North America
+    reporting_period: 2019-2021
+    units: Latitude and longitude (WGS84 degrees), timestamp (UTC)
+    licence: CC0 1.0 Universal
+    licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+    attribution: 'Linscott JA, Senner NR et al., Movebank Data Repository. Data from: Compensation for wind drift prevails for a shorebird on a long-distance, transoceanic flight. https://doi.org/10.5441/001/1.t81488n5'
+    quality_class: observational
+    methodology_notes:
+    - Daily median of accepted fixes (visible, not flagged as outliers; Argos location classes 3, 2, 1 only); rounded per story (pipeline/ingest_migrations.py).
+    limitations:
+    - Tracks show the tagged animals only, not the whole population.
+    - Days without an accepted fix are left empty.
+  movebank_hudsonian_godwits_gps:
+    title: 'Data from: Compensation for wind drift prevails for a shorebird on a long-distance, transoceanic flight (GPS file)'
+    publisher: Linscott JA, Senner NR et al., Movebank Data Repository
+    doi: https://doi.org/10.5441/001/1.t81488n5
+    landing_url: https://datarepository.movebank.org/handle/10255/move.1412
+    download_url: https://datarepository.movebank.org/server/api/core/bitstreams/75f1d579-dc16-45b1-9135-cc62a419ac74/content
+    raw_file: data/raw/movebank/move_1412/Migration of Hudsonian godwits-gps.csv
+    sha256: 088ccd733f4f533ffd8c13d0a5ffab4e7d617081da6e8d2eb651bdb346d855da
+    retrieved: '2026-12-04'
+    coverage: Chile to North America
+    reporting_period: 2019-2021
+    units: Latitude and longitude (WGS84 degrees), timestamp (UTC)
+    licence: CC0 1.0 Universal
+    licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+    attribution: 'Linscott JA, Senner NR et al., Movebank Data Repository. Data from: Compensation for wind drift prevails for a shorebird on a long-distance, transoceanic flight. https://doi.org/10.5441/001/1.t81488n5'
+    quality_class: observational
+    methodology_notes:
+    - Daily median of accepted fixes (visible, not flagged as outliers; Argos location classes 3, 2, 1 only); rounded per story (pipeline/ingest_migrations.py).
+    limitations:
+    - Tracks show the tagged animals only, not the whole population.
+    - Days without an accepted fix are left empty.
+  movebank_zebra_botswana:
+    title: 'Data from: In search of greener pastures: using satellite images to predict the effects of environmental change on zebra migration'
+    publisher: Bartlam-Brooks HLA, Beck PSA, Bohrer G, Harris S, Movebank Data Repository
+    doi: https://doi.org/10.5441/001/1.f3550b4f
+    landing_url: https://datarepository.movebank.org/handle/10255/move.342
+    download_url: https://datarepository.movebank.org/server/api/core/bitstreams/9672ab98-93db-4943-bbb0-ef1a9435545d/content
+    raw_file: data/raw/movebank/move_342/Migratory Burchell's zebra (Equus burchellii) in northern Botswana.csv
+    sha256: c91054627d7d60d50cd9cb59b3d52609df5d17e6985d147742bcf9a6da488824
+    retrieved: '2026-12-04'
+    coverage: Northern Botswana
+    reporting_period: 2007-2009
+    units: Latitude and longitude (WGS84 degrees), timestamp (UTC)
+    licence: CC0 1.0 Universal
+    licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+    attribution: 'Bartlam-Brooks HLA, Beck PSA, Bohrer G, Harris S, Movebank Data Repository. Data from: In search of greener pastures: using satellite images to predict the effects of environmental change on zebra migration.'
+    quality_class: observational
+    methodology_notes:
+    - Daily median of accepted fixes (visible, not flagged as outliers; Argos location classes 3, 2, 1 only); rounded per story (pipeline/ingest_migrations.py).
+    limitations:
+    - Tracks show the tagged animals only, not the whole population.
+    - Days without an accepted fix are left empty.
+  movebank_wildebeest_kenya:
+    title: 'Data from: Comparison of movement strategies of three populations of white-bearded wildebeest'
+    publisher: Stabach JA, Hughey L, Reid RS, Worden JS, Leimgruber P, Boone RB (2020), Movebank Data Repository
+    doi: https://doi.org/10.5441/001/1.h0t27719
+    landing_url: https://datarepository.movebank.org/handle/10255/move.1095
+    download_url: https://datarepository.movebank.org/server/api/core/bitstreams/1ff949f2-3df4-45fb-ac16-bbf1ddf32108/content
+    raw_file: data/raw/movebank/move_1095/White-bearded wildebeest in Kenya-gps.csv
+    sha256: f323e3224298151dcb6d8570f00d518bc7d3a7934599c2b8c844f7b444604757
+    retrieved: '2026-12-04'
+    coverage: Mara, Loita and Athi-Kaputiei, Kenya
+    reporting_period: 2010-2013
+    units: Latitude and longitude (WGS84 degrees), timestamp (UTC)
+    licence: CC0 1.0 Universal
+    licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+    attribution: 'Stabach JA, Hughey L, Reid RS, Worden JS, Leimgruber P, Boone RB (2020), Movebank Data Repository. Data from: Comparison of movement strategies of three populations of white-bearded wildebeest. https://doi.org/10.5441/001/1.h0t27719'
+    quality_class: observational
+    methodology_notes:
+    - Daily median of accepted fixes (visible, not flagged as outliers; Argos location classes 3, 2, 1 only); rounded per story (pipeline/ingest_migrations.py).
+    limitations:
+    - Tracks show the tagged animals only, not the whole population.
+    - Days without an accepted fix are left empty.
+  movebank_white_stork_bavaria:
+    title: 'Data from: Study "LifeTrack White Stork Bavaria" (2014-2023)'
+    publisher: Max Planck Institute of Animal Behavior (Fiedler W, Wikelski M, Flack A et al.), Movebank Data Repository
+    doi: https://doi.org/10.5441/001/1.v1cs4nn0_2
+    landing_url: https://datarepository.movebank.org/handle/10255/move.1686
+    download_url: https://datarepository.movebank.org/server/api/core/bitstreams/f308f190-7496-413d-9771-2c79f5e5eb35/content
+    raw_file: data/raw/movebank/move_1686/LifeTrack White Stork Bavaria_2014-2023-gps.csv.zip
+    sha256: 887071231fc23cf5a138e17206f404bd44bc529ac5bf65d77be70a031d119305
+    retrieved: '2026-12-04'
+    coverage: Bavaria, Germany, to Europe and Africa
+    reporting_period: 2014-2023
+    units: Latitude and longitude (WGS84 degrees), timestamp (UTC)
+    licence: CC0 1.0 Universal
+    licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+    attribution: 'Max Planck Institute of Animal Behavior (Fiedler W, Wikelski M, Flack A et al.), Movebank Data Repository. Data from: Study "LifeTrack White Stork Bavaria" (2014-2023). https://doi.org/10.5441/001/1.v1cs4nn0_2'
+    quality_class: observational
+    methodology_notes:
+    - Daily median of accepted fixes (visible, not flagged as outliers; Argos location classes 3, 2, 1 only); rounded per story (pipeline/ingest_migrations.py).
+    limitations:
+    - Tracks show the tagged animals only, not the whole population.
+    - Days without an accepted fix are left empty.
+  movebank_humpbacks_eastaus:
+    title: 'Data from: Australia''s east coast humpback whales: satellite tag derived movements on breeding grounds, feeding grounds and along the northern and southern migration'
+    publisher: Andrews-Goff V, Gales N, Childerhouse SJ, Laverick SM, Polanowski AM, Double MC (2023), Movebank Data Repository
+    doi: https://doi.org/10.5441/001/1.294
+    landing_url: https://datarepository.movebank.org/handle/10255/move.1660
+    download_url: https://datarepository.movebank.org/server/api/core/bitstreams/aca1254b-7574-4677-a4d0-5fc23415859f/content
+    raw_file: data/raw/movebank/move_1660/Movements of Australia's east coast humpback whales.csv
+    sha256: 3c7236646e7911f6ae296a74e869296535afa2dce683ac302cc3f410d0ec497d
+    retrieved: '2026-12-04'
+    coverage: Eastern Australia, Southern Ocean and Antarctica
+    reporting_period: 2008-2011
+    units: Latitude and longitude (WGS84 degrees), timestamp (UTC)
+    licence: CC0 1.0 Universal
+    licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+    attribution: 'Andrews-Goff V, Gales N, Childerhouse SJ, Laverick SM, Polanowski AM, Double MC (2023), Movebank Data Repository. Data from: Australia''s east coast humpback whales: satellite tag derived movements on breeding grounds, feeding grounds and along the northern and southern migration. https://doi.org/10.5441/001/1.294'
+    quality_class: observational
+    methodology_notes:
+    - Daily median of accepted fixes (visible, not flagged as outliers; Argos location classes 3, 2, 1 only); rounded per story (pipeline/ingest_migrations.py).
+    limitations:
+    - Tracks show the tagged animals only, not the whole population.
+    - Days without an accepted fix are left empty.
+  zenodo_arctic_tern_alerstam:
+    title: 'Data from: Hypotheses and tracking results about the longest migration: the case of the arctic tern'
+    publisher: Alerstam T, Bäckman J, Grönroos J, Olofsson P, Strandberg R (Lund University), via Dryad/Zenodo
+    doi: https://doi.org/10.5281/zenodo.4987461
+    landing_url: https://zenodo.org/records/4987461
+    download_url: https://zenodo.org/api/records/4987461/files/Arctic_Tern_locations.xlsx/content
+    raw_file: data/raw/zenodo_tern/Arctic_Tern_locations.xlsx
+    sha256: 7f7fbaa75589b96734580ddfbcef0eabb1cd6c30c26073f1db9909135dcd8946
+    retrieved: '2026-12-04'
+    coverage: Baltic Sea to Antarctica
+    reporting_period: 2008-2015 (twice-daily geolocator positions)
+    units: Latitude and longitude (degrees) from light-level geolocators
+    licence: CC0 1.0 Universal
+    licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+    attribution: 'Alerstam T et al. (2019) Hypotheses and tracking results about the longest migration: the case of the arctic tern. Ecology and Evolution 9: 9511–9531. Data: doi:10.5281/zenodo.4987461'
+    quality_class: observational
+    methodology_notes:
+    - Daily median of twice-daily geolocator positions; equinox weeks (6 Mar–3 Apr, 9 Sep–7 Oct) dropped because latitude cannot be measured then.
+    limitations:
+    - Light-level geolocation is accurate to roughly 200 km.
+  jrc_ghsl_built_s_athens:
+    title: 'GHS-BUILT-S R2023A: GHS built-up surface grid, 1975-2030 (5-year epochs), 100 m (tile R5_C21, Athens)'
+    publisher: European Commission, Joint Research Centre (JRC)
+    doi: https://doi.org/10.2905/9F06F36F-4B11-47EC-ABB0-4F8B7B1D72EA
+    landing_url: https://human-settlement.emergency.copernicus.eu/download.php?ds=bu
+    download_url: https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/
+    raw_file: data/raw/ghsl_athens/manifest.json
+    sha256: c7331d8eb5ed5a3dbbb1cefdc4f5bfc36bf334546f6aa085718f309a06992f46
+    retrieved: '2026-12-04'
+    release_in_file: 'R2023A, version 1.0; 42 tiles (7 tiles x 6 epochs: 1975, 1985, 1990, 2000, 2010, 2020) listed with their SHA-256 in the manifest'
+    reporting_period: Epochs (snapshot years)
+    coverage: Attica, Greece (tile R5_C21)
+    units: Square metres of built-up surface per 100 m cell
+    licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+    licence_url: https://creativecommons.org/licenses/by/4.0/
+    attribution: 'Pesaresi M., Politis P. (2023): GHS-BUILT-S R2023A - GHS built-up surface grid, derived from Sentinel2 composite and Landsat, multitemporal (1975-2030). European Commission, Joint Research Centre (JRC).'
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Building footprint area per cell estimated by machine learning from Landsat (1975-2014) and Sentinel-2 (2018) imagery; epochs between observations are interpolated by the JRC.
+    - 2025 and 2030 epochs are projections and are not used.
+    limitations:
+    - Satellite estimate, not a building survey; small or low buildings and dense tree cover can be missed.
+    - The 20% 'built up' threshold on the city pictures is this project's choice; totals use the full values.
+  copernicus_dem_glo30_n37e023:
+    title: Copernicus DEM GLO-30, tile N37 E023
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N37_00_E023_00_DEM/Copernicus_DSM_COG_10_N37_00_E023_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N37_00_E023_00_DEM.tif
+    sha256: c8b33e52681e6d15c4217472e9db7c54fab88f9ccf3b7d9ad177b611891e1d74
+    retrieved: '2026-12-04'
+    coverage: 37-38 N, 23-24 E (Athens)
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  copernicus_dem_glo30_n38e023:
+    title: Copernicus DEM GLO-30, tile N38 E023
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N38_00_E023_00_DEM/Copernicus_DSM_COG_10_N38_00_E023_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N38_00_E023_00_DEM.tif
+    sha256: c289c4a9b2c5c8b5b07e475129134bbb6b64b3ccb86d23eca3428b8e7f5bce28
+    retrieved: '2026-12-04'
+    coverage: 38-39 N, 23-24 E (Athens)
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  esa_worldcover_2021_n36e021:
+    title: ESA WorldCover 10 m 2021 v200, tile N36 E021
+    publisher: European Space Agency (ESA WorldCover consortium)
+    doi: https://doi.org/10.5281/zenodo.7254221
+    landing_url: https://esa-worldcover.org/
+    download_url: https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N36E021_Map.tif
+    raw_file: data/raw/terrain/ESA_WorldCover_10m_2021_v200_N36E021_Map.tif
+    sha256: 54ba01cb227e8e128a80c7c21cb4fc1f1274c2c6d50605ec24604263b6da7044
+    retrieved: '2026-12-04'
+    coverage: 36-39 N, 21-24 E
+    units: Land cover class; 80 = permanent water bodies
+    licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+    licence_url: https://creativecommons.org/licenses/by/4.0/
+    attribution: © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Only class 80 (permanent water) is used, to draw rivers and lakes as a backdrop.
+    limitations:
+    - 2021 water extent drawn under every year; rivers barely move at this scale.
+  copernicus_dem_glo30_n37e024:
+    title: Copernicus DEM GLO-30, tile N37 E024
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N37_00_E024_00_DEM/Copernicus_DSM_COG_10_N37_00_E024_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N37_00_E024_00_DEM.tif
+    sha256: b2fd293b113e38d3aad083fd8f14f2ba30670d7af8ca2d7aa656109d558ca96e
+    retrieved: '2026-12-04'
+    coverage: 37-38 N, 24-25 E (Athens)
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  copernicus_dem_glo30_n38e024:
+    title: Copernicus DEM GLO-30, tile N38 E024
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N38_00_E024_00_DEM/Copernicus_DSM_COG_10_N38_00_E024_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N38_00_E024_00_DEM.tif
+    sha256: bb70e5a17af9a114700b3d642ddd2ca589fb9c7f6b60e512d2225c9339ed0231
+    retrieved: '2026-12-04'
+    coverage: 38-39 N, 24-25 E (Athens)
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  esa_worldcover_2021_n36e024:
+    title: ESA WorldCover 10 m 2021 v200, tile N36 E024
+    publisher: European Space Agency (ESA WorldCover consortium)
+    doi: https://doi.org/10.5281/zenodo.7254221
+    landing_url: https://esa-worldcover.org/
+    download_url: https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N36E024_Map.tif
+    raw_file: data/raw/terrain/ESA_WorldCover_10m_2021_v200_N36E024_Map.tif
+    sha256: 703c4d61a5d2ea8cfec0c6f12b476c2aaecd7bb9598c8a001be9ed7363472e59
+    retrieved: '2026-12-04'
+    coverage: 36-39 N, 24-27 E
+    units: Land cover class; 80 = permanent water bodies
+    licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+    licence_url: https://creativecommons.org/licenses/by/4.0/
+    attribution: © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Only class 80 (permanent water) is used, to draw rivers and lakes as a backdrop.
+    limitations:
+    - 2021 water extent drawn under every year; rivers barely move at this scale.

@@ -29,6 +29,7 @@ CITIES = {   # tiles covering each city's square; elev = plausible median ground
     "edmonton": dict(dem=["copernicus_dem_glo30_n53w114"], water=["esa_worldcover_2021_n51w114"], elev=(550, 800)),
     "calgary": dict(dem=["copernicus_dem_glo30_n50w115", "copernicus_dem_glo30_n50w114", "copernicus_dem_glo30_n51w115", "copernicus_dem_glo30_n51w114"],
                     water=["esa_worldcover_2021_n48w117", "esa_worldcover_2021_n48w114", "esa_worldcover_2021_n51w117", "esa_worldcover_2021_n51w114"], elev=(950, 1300)),
+    "athens": dict(dem=["copernicus_dem_glo30_n37e023", "copernicus_dem_glo30_n38e023", "copernicus_dem_glo30_n37e024", "copernicus_dem_glo30_n38e024"], water=["esa_worldcover_2021_n36e021", "esa_worldcover_2021_n36e024"], elev=(0, 600), wfrac=(0.05, 0.6)),   # world set (--world)
     # added 2026-12-04 (coastal and lake cities: much of the square can be water)
     "toronto": dict(dem=['copernicus_dem_glo30_n43w081', 'copernicus_dem_glo30_n43w080', 'copernicus_dem_glo30_n43w079', 'copernicus_dem_glo30_n44w081', 'copernicus_dem_glo30_n44w080', 'copernicus_dem_glo30_n44w079'], water=['esa_worldcover_2021_n42w081'], elev=(60, 250), wfrac=(0.0, 0.45)),
     "montreal": dict(dem=['copernicus_dem_glo30_n45w075', 'copernicus_dem_glo30_n45w074'], water=['esa_worldcover_2021_n45w075'], elev=(10, 120), wfrac=(0.02, 0.3)),
@@ -47,10 +48,12 @@ CITIES = {   # tiles covering each city's square; elev = plausible median ground
 
 def main():
     reg = load_registry()["sources"]
-    meta = json.loads((ROOT / "web/data/sprawl/sprawl.json").read_text())
-    only = sys.argv[1:]
+    world = "--world" in sys.argv; base = ROOT / "web/data/sprawl" / ("world" if world else "")
+    meta = json.loads((base / "sprawl.json").read_text())
+    only = [a for a in sys.argv[1:] if not a.startswith("--")]
     for slug, src in CITIES.items():
         if only and slug not in only: continue
+        if not any(x["slug"] == slug for x in meta["cities"]): continue
         c = next(x for x in meta["cities"] if x["slug"] == slug); h = c["half_km"] * 1000; px = 2 * h / N
         crs = f"+proj=laea +lat_0={c['lat']} +lon_0={c['lon']} +datum=WGS84 +units=m +no_defs"; tf = from_origin(-h, h, px, px)
         z = np.full((N, N), np.nan, np.float32)
@@ -67,7 +70,7 @@ def main():
         az, alt = np.radians(315), np.radians(40)
         hs = np.sin(alt) * np.cos(slope) + np.cos(alt) * np.sin(slope) * np.cos(az - aspect)
         hs = np.clip((hs - hs.min()) / (np.percentile(hs, 99.5) - hs.min()), 0, 1)
-        Image.fromarray((hs * 255).astype(np.uint8), "L").save(ROOT / f"web/data/sprawl/{slug}_relief.png", optimize=True)
+        Image.fromarray((hs * 255).astype(np.uint8), "L").save(base / f"{slug}_relief.png", optimize=True)
         w = np.zeros((N, N), np.float32)
         for k in src["water"]:
             with rasterio.open(verify_raw(reg[k]["raw_file"], reg[k]["sha256"])) as d:
@@ -79,7 +82,7 @@ def main():
             w = np.where(np.isfinite(part), np.maximum(w, part), w)
         wm = (w >= 0.4).astype(np.uint8) * 255
         wl, wh = src.get("wfrac", (0.002, 0.05)); assert wl <= (wm > 0).mean() < wh, (slug, (wm > 0).mean())     # a river and some lakes, not a flood (coastal squares: per-city bounds)
-        Image.fromarray(wm, "L").save(ROOT / f"web/data/sprawl/{slug}_water.png", optimize=True)
+        Image.fromarray(wm, "L").save(base / f"{slug}_water.png", optimize=True)
         print(f"{slug}: relief {z.min():.0f}-{z.max():.0f} m, water {(wm > 0).mean() * 100:.2f}% of the square")
 
 

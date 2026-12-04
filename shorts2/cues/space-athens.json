@@ -1,0 +1,129 @@
+{
+ "short": "space-athens",
+ "city": "athens",
+ "duration": 32.0,
+ "map_y": 470,
+ "mode": "light",
+ "bed": "steady",
+ "loop": true,
+ "open_zoom": {
+  "from": 1.3,
+  "t1": 2.6
+ },
+ "tick": {
+  "t0": 3.0,
+  "t1": 14.0
+ },
+ "push": [
+  {
+   "t0": 14.4,
+   "t1": 19.2,
+   "ramp": 1.1,
+   "zoom": 1.8,
+   "at": [
+    0.75,
+    0.552
+   ]
+  }
+ ],
+ "credit": "Buildings: EU JRC GHS-BUILT-S · Relief: Copernicus DEM · Water: ESA WorldCover",
+ "checks": [
+  {
+   "epoch": 1975,
+   "value": 141
+  },
+  {
+   "epoch": 2000,
+   "value": 165
+  },
+  {
+   "epoch": 2020,
+   "value": 182
+  },
+  {
+   "a": 2000,
+   "b": 2020,
+   "value": 18
+  }
+ ],
+ "facts": {
+  "km2": [
+   141.22,
+   144.81,
+   146.64,
+   164.51,
+   175.71,
+   182.38
+  ],
+  "ratio": 1.2915,
+  "rank": null,
+  "of": null,
+  "share_after_2000": 43,
+  "canadian_min": [
+   "Victoria",
+   1.4944
+  ],
+  "canadian_max": [
+   "Edmonton",
+   1.9678
+  ]
+ },
+ "voice": "/nonexistent/none.wav",
+ "cards": [
+  {
+   "t0": 0.0,
+   "t1": 3.0,
+   "y": 250,
+   "kick": "Athens from space, 1975",
+   "big": "How far did it spread?"
+  },
+  {
+   "t0": 3.0,
+   "t1": 9.01,
+   "y": 250,
+   "kick": "Land covered by buildings",
+   "big": "Watch it spread",
+   "sub": "deeper blue = newer"
+  },
+  {
+   "t0": 9.11,
+   "t1": 14.1,
+   "y": 250,
+   "kick": "By 2000",
+   "big": "165 km²",
+   "sub": "from 141 km² in 1975"
+  },
+  {
+   "t0": 14.4,
+   "t1": 19.2,
+   "y": 250,
+   "kick": "Since 2000",
+   "big": "+18 km²",
+   "sub": "43% of all its growth since 1975"
+  },
+  {
+   "t0": 19.4,
+   "t1": 24.0,
+   "y": 250,
+   "kick": "1975 to 2020",
+   "big": "141 to 182 km²",
+   "sub": "×1.29"
+  },
+  {
+   "t0": 24.2,
+   "t1": 28.4,
+   "y": 250,
+   "kick": "Athens ×1.29",
+   "big": "Slower than all 14",
+   "sub": "Canadian cities we've shown (slowest: Victoria ×1.49)"
+  },
+  {
+   "t0": 28.6,
+   "t1": 32.0,
+   "y": 250,
+   "kick": "You asked for it. Which city next?",
+   "big": "Comment below"
+  }
+ ],
+ "set": "world"
+}

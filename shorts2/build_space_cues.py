@@ -27,8 +27,8 @@ TICK = (3.0, 14.0)
 year_t = lambda y: TICK[0] + (TICK[1] - TICK[0]) * (y - E[0]) / (E[-1] - E[0])
 
 
-def push_point(slug):
-    ep = np.array(Image.open(ROOT / f"web/data/sprawl/{slug}.png"))
+def push_point(slug, folder=""):
+    ep = np.array(Image.open(ROOT / "web/data/sprawl" / folder / f"{slug}.png"))
     new = gaussian_filter((ep >= 5).astype(np.float32), sigma=ep.shape[0] / 30)   # where most of the 2010 and 2020 ground is
     y, x = np.unravel_index(new.argmax(), new.shape); n = ep.shape[0]
     return [round(float(np.clip(x / n, 0.25, 0.75)), 3), round(float(np.clip(y / n, 0.25, 0.75)), 3)]
@@ -38,7 +38,7 @@ def cues(slug):
     c = CITIES[slug]; k = c["km2"]; name = SHORTNAME.get(slug, c["name"])
     k0, k00, k1 = k[0], k[E.index(2000)], k[-1]
     after = k1 - k00; share = round(after / (k1 - k0) * 100)
-    r, rk = ratio(c), RANK[slug]
+    r, rk = ratio(c), RANK.get(slug, 0)
     place = f"Fastest of {N}" if rk == 1 else f"Slowest of {N}" if rk == N else f"#{rk} of {N}"
     t2000 = round(year_t(2000), 2)
     cards = [
@@ -52,7 +52,7 @@ def cues(slug):
     ]
     return dict(short=f"space-{slug}", city=slug, duration=32.0, map_y=470, mode="dark", bed="steady", loop=True,
                 open_zoom={"from": 1.3, "t1": 2.6}, tick={"t0": TICK[0], "t1": TICK[1]},
-                push=[{"t0": 14.4, "t1": 19.2, "ramp": 1.1, "zoom": 1.8, "at": push_point(slug)}],
+                push=[{"t0": 14.4, "t1": 19.2, "ramp": 1.1, "zoom": 1.8, "at": push_point(slug, "world" if slug not in RANK else "")}],
                 credit="Buildings: EU JRC GHS-BUILT-S · Relief: Copernicus DEM · Water: ESA WorldCover",
                 checks=[{"epoch": 1975, "value": round(k0)}, {"epoch": 2000, "value": round(k00)}, {"epoch": 2020, "value": round(k1)},
                         {"a": 2000, "b": 2020, "value": round(after)}],
@@ -64,3 +64,21 @@ if __name__ == "__main__":
     for s in sys.argv[1:]:
         cu = cues(s); p = ROOT / f"shorts2/cues/space-{s}.json"; p.write_text(json.dumps(cu, indent=1, ensure_ascii=False))
         print(p.relative_to(ROOT), cu["facts"]["ratio"], f"#{cu['facts']['rank']}/{N}", cu["push"][0]["at"])
+
+
+def world_cues(slug, ending="You asked for it. Which city next?"):
+    """A city outside Canada (web/data/sprawl/world): same format; the ranking card compares it with the 14 Canadian cities."""
+    W = json.loads((ROOT / "web/data/sprawl/world/sprawl.json").read_text()); c = next(x for x in W["cities"] if x["slug"] == slug)
+    cu = None
+    global CITIES, RANK
+    k = c["km2"]; r = k[-1] / k[0]; can = sorted(CITIES.values(), key=lambda x: ratio(x)); lo, hi = can[0], can[-1]
+    if r < ratio(lo): place, sub = f"Slower than all {N}", f"Canadian cities we've shown (slowest: {lo['name']} ×{ratio(lo):.2f})"
+    elif r > ratio(hi): place, sub = f"Faster than all {N}", f"Canadian cities we've shown (fastest: {hi['name']} ×{ratio(hi):.2f})"
+    else:
+        above = sum(ratio(x) > r for x in can); place, sub = f"#{above + 1} of {N + 1}", f"against {N} Canadian cities, by how much it multiplied"
+    CITIES = {**CITIES, slug: c}; base = cues(slug); CITIES = {k_: v for k_, v in CITIES.items() if k_ != slug}
+    base["set"] = "world"; base["mode"] = "light"; base["cards"][1]["sub"] = "deeper blue = newer"   # Whiteout: newer squares are a deeper blue
+    base["cards"][5] = dict(t0=24.2, t1=28.4, y=250, kick=f"{c['name']} ×{r:.2f}", big=place, sub=sub)
+    base["cards"][6] = dict(t0=28.6, t1=32.0, y=250, kick=ending, big="Comment below")
+    base["facts"].update(rank=None, of=None, canadian_min=[lo["name"], round(ratio(lo), 4)], canadian_max=[hi["name"], round(ratio(hi), 4)])
+    return base

@@ -1,0 +1,223 @@
+{
+ "stories": [
+  {
+   "id": "ivory_gull",
+   "file": "ivory_gulls.json",
+   "legacy": true,
+   "species": {
+    "en": "Ivory gulls",
+    "fr": "Mouettes blanches",
+    "latin": "Pagophila eburnea"
+   },
+   "title": {
+    "en": "Ivory gulls from Seymour Island, Nunavut",
+    "fr": "Mouettes blanches de l’île Seymour (Nunavut)"
+   },
+   "region": "canada"
+  },
+  {
+   "id": "elk_banff",
+   "file": "elk_banff.json",
+   "species": {
+    "en": "Banff elk",
+    "fr": "Wapitis de Banff",
+    "latin": "Cervus elaphus"
+   },
+   "title": {
+    "en": "Elk of the Ya Ha Tinda herd, Banff National Park, Alberta",
+    "fr": "Wapitis du troupeau de Ya Ha Tinda, parc national Banff (Alberta)"
+   },
+   "region": "canada",
+   "start": "2016-03-01",
+   "animals": 46,
+   "source": "movebank_elk_yahatinda"
+  },
+  {
+   "id": "caribou_bc",
+   "file": "caribou_bc.json",
+   "species": {
+    "en": "Mountain caribou",
+    "fr": "Caribous des montagnes",
+    "latin": "Rangifer tarandus caribou"
+   },
+   "title": {
+    "en": "South Peace northern mountain caribou, British Columbia",
+    "fr": "Caribous des montagnes du nord, région de South Peace (C.-B.)"
+   },
+   "region": "canada",
+   "start": "2008-04-01",
+   "animals": 62,
+   "source": "movebank_caribou_southpeace"
+  },
+  {
+   "id": "wolves_abbc",
+   "file": "wolves_abbc.json",
+   "species": {
+    "en": "Rocky Mountain wolves",
+    "fr": "Loups des Rocheuses",
+    "latin": "Canis lupus"
+   },
+   "title": {
+    "en": "Wolf packs of the Alberta–BC Rockies",
+    "fr": "Meutes de loups des Rocheuses de l’Alberta et de la C.-B."
+   },
+   "region": "canada",
+   "start": "2003-12-01",
+   "animals": 20,
+   "source": "movebank_wolves_abbc"
+  },
+  {
+   "id": "golden_eagle",
+   "file": "golden_eagle.json",
+   "species": {
+    "en": "Golden eagles",
+    "fr": "Aigles royaux",
+    "latin": "Aquila chrysaetos"
+   },
+   "title": {
+    "en": "Golden eagles tagged on migration in the US West; some summer as far north as Canada’s Arctic",
+    "fr": "Aigles royaux marqués en migration dans l’Ouest américain; certains passent l’été jusque dans l’Arctique canadien"
+   },
+   "region": "americas",
+   "start": "2002-11-01",
+   "animals": 13,
+   "source": "movebank_golden_eagles_hawkwatch"
+  },
+  {
+   "id": "osprey",
+   "file": "osprey.json",
+   "species": {
+    "en": "Ospreys",
+    "fr": "Balbuzards",
+    "latin": "Pandion haliaetus"
+   },
+   "title": {
+    "en": "Ospreys from the upper Midwest and Great Lakes to South America and back",
+    "fr": "Balbuzards du Midwest et des Grands Lacs jusqu’en Amérique du Sud, aller-retour"
+   },
+   "region": "americas",
+   "start": "2000-04-01",
+   "animals": 38,
+   "source": "movebank_osprey_martell"
+  },
+  {
+   "id": "blue_whale",
+   "file": "blue_whale.json",
+   "species": {
+    "en": "Blue whales",
+    "fr": "Rorquals bleus",
+    "latin": "Balaenoptera musculus"
+   },
+   "title": {
+    "en": "Blue whales of the eastern North Pacific, California to Central America",
+    "fr": "Rorquals bleus du Pacifique Nord-Est, de la Californie à l’Amérique centrale"
+   },
+   "region": "americas",
+   "start": "2007-10-01",
+   "animals": 26,
+   "source": "movebank_blue_whales_enp"
+  },
+  {
+   "id": "hudsonian_godwit",
+   "file": "hudsonian_godwit.json",
+   "species": {
+    "en": "Hudsonian godwits",
+    "fr": "Barges hudsoniennes",
+    "latin": "Limosa haemastica"
+   },
+   "title": {
+    "en": "Hudsonian godwits, from Chile across the Pacific and Gulf of Mexico, heading for Canada",
+    "fr": "Barges hudsoniennes, du Chili vers le Canada par le Pacifique et le golfe du Mexique"
+   },
+   "region": "americas",
+   "start": "2019-03-01",
+   "animals": 13,
+   "source": "movebank_hudsonian_godwits"
+  },
+  {
+   "id": "zebra",
+   "file": "zebra.json",
+   "species": {
+    "en": "Botswana zebras",
+    "fr": "Zèbres du Botswana",
+    "latin": "Equus quagga (Burchell's)"
+   },
+   "title": {
+    "en": "Zebras of northern Botswana, between the Chobe River wetlands and the Makgadikgadi pans",
+    "fr": "Zèbres du nord du Botswana, entre les zones humides du Chobe et les pans de Makgadikgadi"
+   },
+   "region": "world",
+   "start": "2007-10-01",
+   "animals": 7,
+   "source": "movebank_zebra_botswana"
+  },
+  {
+   "id": "wildebeest",
+   "file": "wildebeest.json",
+   "species": {
+    "en": "Kenya wildebeest",
+    "fr": "Gnous du Kenya",
+    "latin": "Connochaetes taurinus"
+   },
+   "title": {
+    "en": "White-bearded wildebeest of the Mara, Loita and Athi-Kaputiei plains, Kenya",
+    "fr": "Gnous à barbe blanche des plaines du Mara, de Loita et d’Athi-Kaputiei (Kenya)"
+   },
+   "region": "world",
+   "start": "2010-10-01",
+   "animals": 34,
+   "source": "movebank_wildebeest_kenya"
+  },
+  {
+   "id": "white_stork",
+   "file": "white_stork.json",
+   "species": {
+    "en": "White storks",
+    "fr": "Cigognes blanches",
+    "latin": "Ciconia ciconia"
+   },
+   "title": {
+    "en": "White storks from Bavaria, Germany, to Africa and back",
+    "fr": "Cigognes blanches de Bavière jusqu’en Afrique, aller-retour"
+   },
+   "region": "world",
+   "start": "2022-07-01",
+   "animals": 25,
+   "source": "movebank_white_stork_bavaria"
+  },
+  {
+   "id": "humpback_aus",
+   "file": "humpback_aus.json",
+   "species": {
+    "en": "Humpback whales",
+    "fr": "Baleines à bosse",
+    "latin": "Megaptera novaeangliae"
+   },
+   "title": {
+    "en": "Humpback whales from eastern Australia to the Antarctic",
+    "fr": "Baleines à bosse de l’est de l’Australie jusqu’à l’Antarctique"
+   },
+   "region": "world",
+   "start": "2008-10-01",
+   "animals": 29,
+   "source": "movebank_humpbacks_eastaus"
+  },
+  {
+   "id": "arctic_tern",
+   "file": "arctic_tern.json",
+   "species": {
+    "en": "Arctic terns",
+    "fr": "Sternes arctiques",
+    "latin": "Sterna paradisaea"
+   },
+   "title": {
+    "en": "Arctic terns from the Baltic Sea to Antarctica and back, the longest migration of any animal",
+    "fr": "Sternes arctiques de la mer Baltique à l’Antarctique, aller-retour : la plus longue migration animale"
+   },
+   "region": "world",
+   "start": "2008-06-01",
+   "animals": 8,
+   "source": "zenodo_arctic_tern_alerstam"
+  }
+ ]
+}

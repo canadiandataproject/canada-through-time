@@ -1,0 +1,66 @@
+{
+ "story": "zebra",
+ "duration": 32.0,
+ "days": [
+  0,
+  499
+ ],
+ "run": [
+  2.6,
+  21.8
+ ],
+ "hero": "Z6399",
+ "facts": {
+  "far_km": 217.53107269682764,
+  "path_km": 746.7909545226754,
+  "hero_days": 111,
+  "hero_span": [
+   389,
+   499
+  ],
+  "animals": 7
+ },
+ "checks": {
+  "far_km": 220,
+  "path_km": 750
+ },
+ "cards": [
+  {
+   "t0": 0.0,
+   "t1": 2.9,
+   "kick": "Botswana zebras, Northern Botswana",
+   "big": "Where do Botswana's zebras walk?"
+  },
+  {
+   "t0": 2.9,
+   "t1": 6.4,
+   "kick": "7 animals with tracking tags",
+   "big": "Follow them",
+   "sub": "pink = the one that went farthest"
+  },
+  {
+   "t0": 22.0,
+   "t1": 25.6,
+   "kick": "The farthest one got",
+   "big": "220 km",
+   "sub": "from where it started, in a straight line"
+  },
+  {
+   "t0": 25.8,
+   "t1": 28.8,
+   "kick": "Distance covered in 111 days",
+   "big": "750+ km",
+   "sub": "straight lines between its daily positions"
+  },
+  {
+   "t0": 29.0,
+   "t1": 32.0,
+   "kick": "Which animal should we track next?",
+   "big": "Comment below"
+  }
+ ],
+ "credit": "Tracking: Movebank Data Repository (CC0) · Map: Natural Earth",
+ "voice": "/nonexistent/none.wav",
+ "bed": "steady",
+ "mode": "light"
+}

@@ -1,0 +1,67 @@
+{
+ "story": "caribou_bc",
+ "duration": 32.0,
+ "days": [
+  0,
+  364
+ ],
+ "run": [
+  2.6,
+  21.8
+ ],
+ "hero": "NA_car078",
+ "facts": {
+  "far_km": 91.98388189271296,
+  "path_km": 490.6012163452092,
+  "hero_days": 291,
+  "hero_span": [
+   0,
+   292
+  ],
+  "animals": 62
+ },
+ "checks": {
+  "far_km": 92,
+  "path_km": 490
+ },
+ "cards": [
+  {
+   "t0": 0.0,
+   "t1": 2.9,
+   "kick": "Mountain caribou, Northern BC",
+   "big": "Where do mountain caribou go?"
+  },
+  {
+   "t0": 2.9,
+   "t1": 6.4,
+   "kick": "62 animals with tracking tags",
+   "big": "Follow them",
+   "sub": "pink = the one that went farthest"
+  },
+  {
+   "t0": 22.0,
+   "t1": 25.6,
+   "kick": "The farthest one got",
+   "big": "92 km",
+   "sub": "from where it started, in a straight line"
+  },
+  {
+   "t0": 25.8,
+   "t1": 28.8,
+   "kick": "Distance covered in 293 days",
+   "big": "490+ km",
+   "sub": "straight lines between its daily positions"
+  },
+  {
+   "t0": 29.0,
+   "t1": 32.0,
+   "kick": "Ever seen one in the wild?",
+   "big": "Comment below"
+  }
+ ],
+ "credit": "Tracking: Movebank Data Repository (CC0) · Map: Natural Earth",
+ "voice": "/nonexistent/none.wav",
+ "bed": "steady",
+ "mode": "light",
+ "music": "calm"
+}

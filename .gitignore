@@ -28,3 +28,7 @@ data/raw/ghsl/*.zip
 data/raw/terrain/*.tif
 # Labour productivity table (35 MB). Re-download from the registry URL; the pipeline checks its SHA-256.
 data/raw/statcan/36100480-eng.zip
+# Movebank tracking files (635 MB) and GHSL tiles for Athens: re-download from download_url in registry/sources.yaml; the pipeline checks each SHA-256.
+data/raw/movebank/*/*.csv
+data/raw/movebank/*/*.zip
+data/raw/ghsl_athens/*.zip

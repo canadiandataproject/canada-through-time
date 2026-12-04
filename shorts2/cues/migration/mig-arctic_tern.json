@@ -1,0 +1,66 @@
+{
+ "story": "arctic_tern",
+ "duration": 32.0,
+ "days": [
+  0,
+  399
+ ],
+ "run": [
+  2.6,
+  21.8
+ ],
+ "hero": "G1,G2",
+ "facts": {
+  "far_km": 18139.635781099125,
+  "path_km": 122491.78094877627,
+  "hero_days": 329,
+  "hero_span": [
+   0,
+   399
+  ],
+  "animals": 8
+ },
+ "checks": {
+  "far_km": 18140,
+  "path_km": 122490
+ },
+ "cards": [
+  {
+   "t0": 0.0,
+   "t1": 2.9,
+   "kick": "Arctic terns, Baltic Sea",
+   "big": "The longest migration on Earth?"
+  },
+  {
+   "t0": 2.9,
+   "t1": 6.4,
+   "kick": "8 animals with tracking tags",
+   "big": "Follow them",
+   "sub": "pink = the one that went farthest"
+  },
+  {
+   "t0": 22.0,
+   "t1": 25.6,
+   "kick": "The farthest one got",
+   "big": "18,140 km",
+   "sub": "from where it started, in a straight line"
+  },
+  {
+   "t0": 25.8,
+   "t1": 28.8,
+   "kick": "Southernmost point reached",
+   "big": "69°S",
+   "sub": "positions accurate to about 200 km"
+  },
+  {
+   "t0": 29.0,
+   "t1": 32.0,
+   "kick": "Could you guess where it ends?",
+   "big": "Comment below"
+  }
+ ],
+ "credit": "Tracking: Alerstam et al. 2019 (Zenodo, CC0) · Map: Natural Earth",
+ "voice": "/nonexistent/none.wav",
+ "bed": "steady",
+ "mode": "dark"
+}
