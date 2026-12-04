@@ -1,0 +1,78 @@
+{
+ "story": "columbus",
+ "kind": "journey",
+ "duration": 33.9,
+ "mode": "expedition",
+ "music": "march",
+ "voice": "/nonexistent/none.wav",
+ "bed": "steady",
+ "cards": [
+  {
+   "t0": 0.0,
+   "t1": 3.0,
+   "kick": "Columbus's first voyage, 1492–1493",
+   "big": "How long did 1492 take?"
+  },
+  {
+   "t0": 3.0,
+   "t1": 5.4,
+   "kick": "August 3, 1492",
+   "big": "3 ships, 90 men",
+   "sub": "the Niña, the Pinta and the Santa María"
+  },
+  {
+   "t0": 6.534,
+   "t1": 8.934,
+   "kick": "September 6, 1492",
+   "big": "Into the open ocean",
+   "sub": "after almost a month in the Canaries"
+  },
+  {
+   "t0": 11.619,
+   "t1": 14.019,
+   "kick": "October 12, 1492",
+   "big": "Landfall",
+   "sub": "in the Bahamas, probably San Salvador"
+  },
+  {
+   "t0": 14.464,
+   "t1": 16.864,
+   "kick": "October 28",
+   "big": "Cuba",
+   "sub": "he decided it was mainland China"
+  },
+  {
+   "t0": 18.299,
+   "t1": 20.699,
+   "kick": "Christmas Day 1492",
+   "big": "The Santa María wrecks",
+   "sub": "39 to 44 men stay behind (accounts differ)"
+  },
+  {
+   "t0": 24.6,
+   "t1": 27.0,
+   "kick": "March 15, 1493",
+   "big": "Home",
+   "sub": "and within months, a second voyage"
+  },
+  {
+   "t0": 27.3,
+   "t1": 30.7,
+   "kick": "Measured along the route",
+   "big": "14,800 km",
+   "sub": "Palos to the Caribbean and back, 7 months"
+  },
+  {
+   "t0": 30.9,
+   "t1": 33.9,
+   "kick": "Which voyage next?",
+   "big": "Comment below"
+  }
+ ],
+ "checks": {
+  "total_km": 14780.88,
+  "days": 224,
+  "end_big": "14,800 km"
+ },
+ "credit": "Dates: Britannica, EBSCO, History.com · Route approximate · Map: Natural Earth"
+}

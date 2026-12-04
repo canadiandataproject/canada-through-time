@@ -1,0 +1,85 @@
+{
+ "story": "franklin",
+ "kind": "journey",
+ "duration": 35.7,
+ "mode": "aurora",
+ "music": "calm",
+ "voice": "/nonexistent/none.wav",
+ "bed": "steady",
+ "cards": [
+  {
+   "t0": 0.0,
+   "t1": 3.0,
+   "kick": "The Franklin expedition, 1845–1848",
+   "big": "129 men vanished in Canada's Arctic"
+  },
+  {
+   "t0": 3.0,
+   "t1": 5.4,
+   "kick": "May 19, 1845",
+   "big": "134 men set sail",
+   "sub": "HMS Erebus and HMS Terror"
+  },
+  {
+   "t0": 8.651,
+   "t1": 11.051,
+   "kick": "Greenland",
+   "big": "129 go on",
+   "sub": "five men are sent home"
+  },
+  {
+   "t0": 11.713,
+   "t1": 14.113,
+   "kick": "Late July 1845",
+   "big": "Last seen",
+   "sub": "by two whaling ships in Baffin Bay"
+  },
+  {
+   "t0": 15.129,
+   "t1": 17.529,
+   "kick": "Winter 1845–46",
+   "big": "Beechey Island",
+   "sub": "three men die and are buried there"
+  },
+  {
+   "t0": 19.307,
+   "t1": 21.707,
+   "kick": "September 12, 1846",
+   "big": "Trapped in the ice",
+   "sub": "it never lets go"
+  },
+  {
+   "t0": 22.745,
+   "t1": 25.145,
+   "kick": "June 11, 1847",
+   "big": "Franklin dies",
+   "sub": "on board Erebus"
+  },
+  {
+   "t0": 26.4,
+   "t1": 28.8,
+   "kick": "April 22, 1848",
+   "big": "Ships abandoned",
+   "sub": "105 men start walking south"
+  },
+  {
+   "t0": 29.1,
+   "t1": 32.5,
+   "kick": "Of the 129 who went on",
+   "big": "None came home",
+   "sub": "Erebus found 2014, Terror 2016, where Inuit said they'd be"
+  },
+  {
+   "t0": 32.7,
+   "t1": 35.7,
+   "kick": "Have you seen the wrecks?",
+   "big": "Comment below"
+  }
+ ],
+ "checks": {
+  "total_km": 7267.79,
+  "days": 1069,
+  "end_big": "None came home"
+ },
+ "credit": "Dates: Parks Canada, Canadian Encyclopedia, Britannica, Royal Museums Greenwich · Route approximate · Map: Natural Earth"
+}

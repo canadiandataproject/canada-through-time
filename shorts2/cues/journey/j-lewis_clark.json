@@ -1,0 +1,71 @@
+{
+ "story": "lewis_clark",
+ "kind": "journey",
+ "duration": 33.9,
+ "mode": "expedition",
+ "music": "march",
+ "voice": "/nonexistent/none.wav",
+ "bed": "steady",
+ "cards": [
+  {
+   "t0": 0.0,
+   "t1": 3.0,
+   "kick": "Lewis and Clark, 1804–1806",
+   "big": "Across a continent and back"
+  },
+  {
+   "t0": 3.0,
+   "t1": 5.4,
+   "kick": "May 14, 1804",
+   "big": "Up the Missouri",
+   "sub": "the Corps of Discovery, about 45 men"
+  },
+  {
+   "t0": 7.867,
+   "t1": 10.267,
+   "kick": "October 26, 1804",
+   "big": "Winter with the Mandan",
+   "sub": "their villages held 4,500 people, more than St. Louis"
+  },
+  {
+   "t0": 14.117,
+   "t1": 16.517,
+   "kick": "October 16, 1805",
+   "big": "The Columbia",
+   "sub": "over the Rockies, now downstream to the sea"
+  },
+  {
+   "t0": 17.106,
+   "t1": 19.506,
+   "kick": "November 15, 1805",
+   "big": "The Pacific",
+   "sub": "a wet winter at Fort Clatsop follows"
+  },
+  {
+   "t0": 24.6,
+   "t1": 27.0,
+   "kick": "September 23, 1806",
+   "big": "Back in St. Louis",
+   "sub": "people had thought they were dead"
+  },
+  {
+   "t0": 27.3,
+   "t1": 30.7,
+   "kick": "Over 8,000 miles (13,000 km)",
+   "big": "1 man lost",
+   "sub": "in about 2½ years (NPS)"
+  },
+  {
+   "t0": 30.9,
+   "t1": 33.9,
+   "kick": "Which route should we map next?",
+   "big": "Comment below"
+  }
+ ],
+ "checks": {
+  "total_km": null,
+  "days": 862,
+  "end_big": "1 man lost"
+ },
+ "credit": "Dates: NPS, Monticello, Britannica, World History Encyclopedia · Route drawn through the named stops · Map: Natural Earth"
+}

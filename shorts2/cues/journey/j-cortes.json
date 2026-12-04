@@ -1,0 +1,106 @@
+{
+ "story": "cortes",
+ "kind": "journey",
+ "duration": 42.9,
+ "mode": "expedition",
+ "music": "march",
+ "voice": "/nonexistent/none.wav",
+ "bed": "steady",
+ "cards": [
+  {
+   "t0": 0.0,
+   "t1": 3.0,
+   "kick": "Cortés and the Aztecs, 1519–1521",
+   "big": "How did 508 men take an empire?"
+  },
+  {
+   "t0": 3.0,
+   "t1": 5.4,
+   "kick": "April 1519",
+   "big": "508 Spaniards land",
+   "sub": "on the Gulf coast, near today's Veracruz"
+  },
+  {
+   "t0": 6.063,
+   "t1": 8.463,
+   "kick": "August 8, 1519",
+   "big": "The march inland",
+   "sub": "his ships already sunk: no way back"
+  },
+  {
+   "t0": 9.471,
+   "t1": 11.871,
+   "kick": "September 1519",
+   "big": "Enemies become allies",
+   "sub": "after weeks of fighting, Tlaxcala joins Cortés"
+  },
+  {
+   "t0": 12.362,
+   "t1": 14.762,
+   "kick": "October 1519",
+   "big": "Cholula massacre",
+   "sub": "Cortés claimed 3,000 killed; another count says 6,000"
+  },
+  {
+   "t0": 15.21,
+   "t1": 17.61,
+   "kick": "November 8, 1519",
+   "big": "Tenochtitlan",
+   "sub": "Moctezuma welcomes them; 6 days later he's a hostage"
+  },
+  {
+   "t0": 19.833,
+   "t1": 22.233,
+   "kick": "May 1520",
+   "big": "Spaniard vs Spaniard",
+   "sub": "Cortés rushes back to fight a force sent to arrest him"
+  },
+  {
+   "t0": 24.121,
+   "t1": 26.521,
+   "kick": "June 30 – July 1520",
+   "big": "The Night of Sorrows",
+   "sub": "driven out of the city, the survivors flee to Tlaxcala"
+  },
+  {
+   "t0": 26.978,
+   "t1": 29.378,
+   "kick": "October 1520",
+   "big": "Smallpox",
+   "sub": "the epidemic ravages Tenochtitlan; the new emperor dies of it"
+  },
+  {
+   "t0": 30.776,
+   "t1": 33.176,
+   "kick": "May 1521",
+   "big": "The siege",
+   "sub": "with Tlaxcalan and other Indigenous allies"
+  },
+  {
+   "t0": 33.6,
+   "t1": 36.0,
+   "kick": "August 13, 1521",
+   "big": "Tenochtitlan falls",
+   "sub": "the capital of the Mexica is taken"
+  },
+  {
+   "t0": 36.3,
+   "t1": 39.7,
+   "kick": "Measured along the route",
+   "big": "1,200 km",
+   "sub": "in a little over 2 years"
+  },
+  {
+   "t0": 39.9,
+   "t1": 42.9,
+   "kick": "Did you learn this in school?",
+   "big": "Comment below"
+  }
+ ],
+ "checks": {
+  "total_km": 1197.73,
+  "days": 844,
+  "end_big": "1,200 km"
+ },
+ "credit": "Dates: American Historical Association, Newberry Library, Wikipedia · Route drawn through the named stops · Map: Natural Earth"
+}

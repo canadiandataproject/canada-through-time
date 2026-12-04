@@ -1,0 +1,64 @@
+{
+ "story": "terry_fox",
+ "kind": "journey",
+ "duration": 33.9,
+ "mode": "light",
+ "music": "calm",
+ "voice": "/nonexistent/none.wav",
+ "bed": "steady",
+ "cards": [
+  {
+   "t0": 0.0,
+   "t1": 3.0,
+   "kick": "Terry Fox's Marathon of Hope, 1980",
+   "big": "How far did Terry Fox run?"
+  },
+  {
+   "t0": 3.0,
+   "t1": 5.4,
+   "kick": "April 12, 1980",
+   "big": "Mile 0",
+   "sub": "he dips his artificial leg in the Atlantic"
+  },
+  {
+   "t0": 9.956,
+   "t1": 12.356,
+   "kick": "May 1980",
+   "big": "The Maritimes",
+   "sub": "Nova Scotia, then P.E.I."
+  },
+  {
+   "t0": 16.212,
+   "t1": 18.612,
+   "kick": "July 1, 1980 · Ottawa",
+   "big": "16,000 stand for him",
+   "sub": "a standing ovation at a CFL game"
+  },
+  {
+   "t0": 24.6,
+   "t1": 27.0,
+   "kick": "September 1, 1980 · near Thunder Bay",
+   "big": "He has to stop",
+   "sub": "the cancer has spread to his lungs"
+  },
+  {
+   "t0": 27.3,
+   "t1": 30.7,
+   "kick": "143 days, about 42 km a day",
+   "big": "5,373 km",
+   "sub": "donations reached $23.4 million"
+  },
+  {
+   "t0": 30.9,
+   "t1": 33.9,
+   "kick": "Did you do the Terry Fox Run at school?",
+   "big": "Comment below"
+  }
+ ],
+ "checks": {
+  "total_km": 5373.0,
+  "days": 142,
+  "end_big": "5,373 km"
+ },
+ "credit": "Distances and dates: The Canadian Encyclopedia (Terry Fox timeline), Parks Canada · Route between stops approximate · Map: Natural Earth"
+}

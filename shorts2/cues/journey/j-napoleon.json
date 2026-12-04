@@ -1,0 +1,99 @@
+{
+ "story": "napoleon",
+ "kind": "journey",
+ "duration": 40.5,
+ "mode": "expedition",
+ "music": "march",
+ "voice": "/nonexistent/none.wav",
+ "bed": "steady",
+ "cards": [
+  {
+   "t0": 0.0,
+   "t1": 3.0,
+   "kick": "Napoleon's march on Moscow, 1812",
+   "big": "How did the biggest army in Europe vanish?"
+  },
+  {
+   "t0": 3.0,
+   "t1": 5.4,
+   "kick": "June 24, 1812",
+   "big": "450,000+ cross",
+   "sub": "some estimates say as many as 650,000"
+  },
+  {
+   "t0": 7.998,
+   "t1": 10.398,
+   "kick": "August 16–18",
+   "big": "Smolensk",
+   "sub": "the Russians keep falling back"
+  },
+  {
+   "t0": 11.571,
+   "t1": 13.971,
+   "kick": "September 7",
+   "big": "Borodino",
+   "sub": "terrible losses on both sides"
+  },
+  {
+   "t0": 14.428,
+   "t1": 16.828,
+   "kick": "September 14",
+   "big": "Moscow",
+   "sub": "almost empty, and soon on fire"
+  },
+  {
+   "t0": 17.631,
+   "t1": 20.031,
+   "kick": "October 19",
+   "big": "The retreat",
+   "sub": "no peace, no food, winter coming"
+  },
+  {
+   "t0": 20.428,
+   "t1": 22.828,
+   "kick": "October 24",
+   "big": "The road south is blocked",
+   "sub": "back the way they came, through land already stripped bare"
+  },
+  {
+   "t0": 24.03,
+   "t1": 26.43,
+   "kick": "November 9 · Smolensk again",
+   "big": "60,000 left to fight",
+   "sub": "World History Encyclopedia"
+  },
+  {
+   "t0": 27.691,
+   "t1": 30.091,
+   "kick": "November 26–29",
+   "big": "The Berezina",
+   "sub": "they escape, leaving thousands of wounded behind"
+  },
+  {
+   "t0": 31.2,
+   "t1": 33.6,
+   "kick": "December 14 · back across the Niemen",
+   "big": "400,000+ men lost",
+   "sub": "History.com; estimates vary"
+  },
+  {
+   "t0": 33.9,
+   "t1": 37.3,
+   "kick": "Measured along the route",
+   "big": "1,900 km",
+   "sub": "there and back, in under 6 months"
+  },
+  {
+   "t0": 37.5,
+   "t1": 40.5,
+   "kick": "Should we map Hitler's 1941 invasion next?",
+   "big": "Comment below"
+  }
+ ],
+ "checks": {
+  "total_km": 1901.71,
+  "days": 173,
+  "end_big": "1,900 km"
+ },
+ "credit": "Dates: History.com, World History Encyclopedia, EBSCO · Route drawn through the named stops · Map: Natural Earth"
+}

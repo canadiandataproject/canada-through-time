@@ -1,0 +1,92 @@
+{
+ "story": "tariq",
+ "kind": "journey",
+ "duration": 38.1,
+ "mode": "expedition",
+ "music": "march",
+ "voice": "/nonexistent/none.wav",
+ "bed": "steady",
+ "cards": [
+  {
+   "t0": 0.0,
+   "t1": 3.0,
+   "kick": "The Umayyad conquest, 711–732",
+   "big": "How Islam took Spain in 7 years"
+  },
+  {
+   "t0": 3.0,
+   "t1": 5.4,
+   "kick": "April 30, 711",
+   "big": "~7,000 men cross",
+   "sub": "mostly Berbers, led by Tariq ibn Ziyad"
+  },
+  {
+   "t0": 5.682,
+   "t1": 8.082,
+   "kick": "July 711",
+   "big": "King Roderic falls",
+   "sub": "the Visigothic kingdom was already split by infighting"
+  },
+  {
+   "t0": 9.554,
+   "t1": 11.954,
+   "kick": "The Visigothic capital",
+   "big": "Toledo",
+   "sub": "taken within months"
+  },
+  {
+   "t0": 15.2,
+   "t1": 17.6,
+   "kick": "By about 718",
+   "big": "Most of Iberia",
+   "sub": "conquered in roughly seven years"
+  },
+  {
+   "t0": 18.659,
+   "t1": 21.059,
+   "kick": "720",
+   "big": "Narbonne falls",
+   "sub": "the push continues into Gaul"
+  },
+  {
+   "t0": 21.748,
+   "t1": 24.148,
+   "kick": "721",
+   "big": "Stopped at Toulouse",
+   "sub": "by Duke Odo of Aquitaine; raids go on for years"
+  },
+  {
+   "t0": 25.568,
+   "t1": 27.968,
+   "kick": "June 732",
+   "big": "Bordeaux sacked",
+   "sub": "a new army comes over the western Pyrenees"
+  },
+  {
+   "t0": 28.8,
+   "t1": 31.2,
+   "kick": "October 10, 732",
+   "big": "Stopped near Tours",
+   "sub": "Charles Martel's Franks win; the battlefield is still unknown"
+  },
+  {
+   "t0": 31.5,
+   "t1": 34.9,
+   "kick": "From Gibraltar to the Loire",
+   "big": "21 years",
+   "sub": "army sizes at Tours: 20,000 to 80,000, depending who you read"
+  },
+  {
+   "t0": 35.1,
+   "t1": 38.1,
+   "kick": "Turning point, or border skirmish?",
+   "big": "Comment below"
+  }
+ ],
+ "checks": {
+  "total_km": null,
+  "days": 7834,
+  "end_big": "21 years"
+ },
+ "credit": "Sources: Wikipedia, Britannica, World History Encyclopedia · Dates marked by year are approximate · Map: Natural Earth"
+}

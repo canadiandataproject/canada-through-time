@@ -125,11 +125,8 @@ def dash(dl, pts, col, w, on, off):
             if acc >= (on if draw else off) - 1e-6: acc, draw = 0.0, not draw
 
 
-def setup(cues):
-    theme(cues.get("mode", "dark"))
-    st = json.loads((ROOT / f"web/data/wildlife/{cues['story']}.json").read_text())
-    s = stats(st)    # every number on a card is re-checked against the data here
-    assert cues["hero"] == s["id"] and abs(s["far"] - cues["facts"]["far_km"]) < 1e-6 and abs(s["path"] - cues["facts"]["path_km"]) < 1e-6
+def draw_base(st):
+    """The map image for a story dict with land/lakes/rivers (km coordinates), crs and bounds; also used by journey.py."""
     b = st["bounds"]; cx, cy = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2; side = max(b[2] - b[0], b[3] - b[1]) * 1.02
     k = MAP * SS / side
     P = lambda x, y: ((x - cx) * k + MAP * SS / 2, (cy - y) * k + MAP * SS / 2)
@@ -170,6 +167,15 @@ def setup(cues):
         a *= (1 + rng.normal(0, 0.035, a.shape[:2]))[..., None]
         yy, xx = np.mgrid[0:MAP, 0:MAP] / MAP - 0.5; a *= (1 - 0.35 * (xx ** 2 + yy ** 2))[..., None]
         base = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+    return base, P, k
+
+
+def setup(cues):
+    theme(cues.get("mode", "dark"))
+    st = json.loads((ROOT / f"web/data/wildlife/{cues['story']}.json").read_text())
+    s = stats(st)    # every number on a card is re-checked against the data here
+    assert cues["hero"] == s["id"] and abs(s["far"] - cues["facts"]["far_km"]) < 1e-6 and abs(s["path"] - cues["facts"]["path_km"]) < 1e-6
+    base, P, k = draw_base(st)
     an = [dict(id=a["id"], days=a["days"], by={x[0]: x for x in a["days"]}, hero=a["id"] == cues["hero"]) for a in st["animals"]]
     return st, an, base, P, k
 
@@ -234,7 +240,12 @@ def card(d, c, a):
     d.rounded_rectangle([50, top, W - 50, bot], 28, fill=(*GLASS[:3], int(GLASS[3] * a * 1.3)))
     if c.get("kick"): d.text((W // 2, y - 98), c["kick"], font=f_lab, fill=(*ACC, int(255 * a)), anchor="mm")
     for i, l in enumerate(lines): d.text((W // 2, y + i * 92 + (-10 if len(lines) > 1 else 0)), l, font=fb, fill=(*INK, int(255 * a)), anchor="mm")
-    if c.get("sub"): d.text((W // 2, y + 104 + extra), c["sub"], font=f_sub, fill=(*INK2, int(255 * a)), anchor="mm")
+    if c.get("sub"):
+        fs = f_sub
+        for sz in (40, 36, 32, 29):
+            fs = font("ui", sz, 480)
+            if d.textlength(c["sub"], font=fs) <= W - 150: break
+        d.text((W // 2, y + 104 + extra), c["sub"], font=fs, fill=(*INK2, int(255 * a)), anchor="mm")
 
 
 def main():

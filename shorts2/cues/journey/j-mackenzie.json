@@ -1,0 +1,64 @@
+{
+ "story": "mackenzie",
+ "kind": "journey",
+ "duration": 33.9,
+ "mode": "light",
+ "music": "march",
+ "voice": "/nonexistent/none.wav",
+ "bed": "steady",
+ "cards": [
+  {
+   "t0": 0.0,
+   "t1": 3.0,
+   "kick": "Alexander Mackenzie, 1793",
+   "big": "The first crossing of North America"
+  },
+  {
+   "t0": 3.0,
+   "t1": 5.4,
+   "kick": "May 9, 1793",
+   "big": "10 men, one canoe",
+   "sub": "up the Peace River, from today's Alberta"
+  },
+  {
+   "t0": 13.171,
+   "t1": 15.571,
+   "kick": "June 1793",
+   "big": "Over the Rockies",
+   "sub": "warned the Fraser canyon ahead was impassable"
+  },
+  {
+   "t0": 21.619,
+   "t1": 24.019,
+   "kick": "July 19, 1793",
+   "big": "Bella Coola",
+   "sub": "Nuxalk people lend them canoes to the sea"
+  },
+  {
+   "t0": 24.6,
+   "t1": 27.0,
+   "kick": "July 22, 1793",
+   "big": "\"From Canada, by land\"",
+   "sub": "painted on a rock in vermilion and grease"
+  },
+  {
+   "t0": 27.3,
+   "t1": 30.7,
+   "kick": "Measured along the route",
+   "big": "1,220 km",
+   "sub": "74 days, 12 years before Lewis and Clark"
+  },
+  {
+   "t0": 30.9,
+   "t1": 33.9,
+   "kick": "Have you been to Bella Coola?",
+   "big": "Comment below"
+  }
+ ],
+ "checks": {
+  "total_km": 1219.98,
+  "days": 74,
+  "end_big": "1,220 km"
+ },
+ "credit": "Dates: Canadian Encyclopedia, Parks Canada, CBC, Wikipedia · Route approximate · Map: Natural Earth"
+}

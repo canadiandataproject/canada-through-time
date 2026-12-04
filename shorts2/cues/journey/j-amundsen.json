@@ -1,0 +1,78 @@
+{
+ "story": "amundsen",
+ "kind": "journey",
+ "duration": 33.9,
+ "mode": "aurora",
+ "music": "calm",
+ "voice": "/nonexistent/none.wav",
+ "bed": "steady",
+ "cards": [
+  {
+   "t0": 0.0,
+   "t1": 3.0,
+   "kick": "Amundsen's Northwest Passage, 1903–1906",
+   "big": "The first ship through the Northwest Passage"
+  },
+  {
+   "t0": 3.0,
+   "t1": 5.4,
+   "kick": "June 16, 1903",
+   "big": "7 men, one small ship",
+   "sub": "the Gjøa, a 72-foot herring boat"
+  },
+  {
+   "t0": 8.718,
+   "t1": 11.118,
+   "kick": "August 22, 1903",
+   "big": "Beechey Island",
+   "sub": "where Franklin's men had wintered"
+  },
+  {
+   "t0": 11.577,
+   "t1": 13.977,
+   "kick": "Two winters",
+   "big": "Gjoa Haven",
+   "sub": "locating the North Magnetic Pole"
+  },
+  {
+   "t0": 16.561,
+   "t1": 18.961,
+   "kick": "August 13, 1905",
+   "big": "Into the unknown part",
+   "sub": "south of Victoria Island, west to the Beaufort Sea"
+  },
+  {
+   "t0": 19.999,
+   "t1": 22.399,
+   "kick": "Winter 1905–06",
+   "big": "Iced in again",
+   "sub": "on the Yukon coast, near Herschel Island"
+  },
+  {
+   "t0": 24.6,
+   "t1": 27.0,
+   "kick": "August 31, 1906",
+   "big": "Nome, Alaska",
+   "sub": "first through the Northwest Passage"
+  },
+  {
+   "t0": 27.3,
+   "t1": 30.7,
+   "kick": "Measured along the route",
+   "big": "10,300 km",
+   "sub": "in a little over three years"
+  },
+  {
+   "t0": 30.9,
+   "t1": 33.9,
+   "kick": "Would you sail it today?",
+   "big": "Comment below"
+  }
+ ],
+ "checks": {
+  "total_km": 10303.53,
+  "days": 1172,
+  "end_big": "10,300 km"
+ },
+ "credit": "Dates: Princeton University Library, Fram Museum, Royal Museums Greenwich, Canadian Encyclopedia · Route approximate · Map: Natural Earth"
+}

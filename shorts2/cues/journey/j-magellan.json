@@ -1,0 +1,71 @@
+{
+ "story": "magellan",
+ "kind": "journey",
+ "duration": 33.9,
+ "mode": "expedition",
+ "music": "march",
+ "voice": "/nonexistent/none.wav",
+ "bed": "steady",
+ "cards": [
+  {
+   "t0": 0.0,
+   "t1": 3.0,
+   "kick": "Magellan–Elcano, 1519–1522",
+   "big": "The first trip around the world"
+  },
+  {
+   "t0": 3.0,
+   "t1": 5.4,
+   "kick": "September 20, 1519",
+   "big": "5 ships, ~270 men",
+   "sub": "looking for a western route to the Spice Islands"
+  },
+  {
+   "t0": 8.99,
+   "t1": 11.39,
+   "kick": "October 21, 1520",
+   "big": "The strait",
+   "sub": "38 days to thread it"
+  },
+  {
+   "t0": 11.633,
+   "t1": 14.033,
+   "kick": "November 28, 1520",
+   "big": "Into the Pacific",
+   "sub": "no one in Europe knew how wide it was"
+  },
+  {
+   "t0": 16.912,
+   "t1": 19.312,
+   "kick": "April 27, 1521",
+   "big": "Magellan is killed",
+   "sub": "in battle with Lapulapu's warriors on Mactan"
+  },
+  {
+   "t0": 24.6,
+   "t1": 27.0,
+   "kick": "September 6, 1522 · one ship, the Victoria",
+   "big": "18 came home",
+   "sub": "out of about 270"
+  },
+  {
+   "t0": 27.3,
+   "t1": 30.7,
+   "kick": "Days at sea and ashore",
+   "big": "1,082 days",
+   "sub": "almost three years"
+  },
+  {
+   "t0": 30.9,
+   "t1": 33.9,
+   "kick": "Would you have signed up?",
+   "big": "Comment below"
+  }
+ ],
+ "checks": {
+  "total_km": null,
+  "days": 1082,
+  "end_big": "1,082 days"
+ },
+ "credit": "Dates: Wikipedia, Ohio State Origins, Fundación Elkano (Google Arts & Culture), History.com · Route approximate · Map: Natural Earth"
+}

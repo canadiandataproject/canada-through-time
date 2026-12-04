@@ -1,0 +1,71 @@
+{
+ "story": "cartier",
+ "kind": "journey",
+ "duration": 33.9,
+ "mode": "expedition",
+ "music": "march",
+ "voice": "/nonexistent/none.wav",
+ "bed": "steady",
+ "cards": [
+  {
+   "t0": 0.0,
+   "t1": 3.0,
+   "kick": "Cartier up the St. Lawrence, 1535–1536",
+   "big": "How Canada got its first map"
+  },
+  {
+   "t0": 3.0,
+   "t1": 5.4,
+   "kick": "May 19, 1535",
+   "big": "3 ships, 110 men",
+   "sub": "Jacques Cartier's second voyage"
+  },
+  {
+   "t0": 10.048,
+   "t1": 12.448,
+   "kick": "September 1535",
+   "big": "Stadacona",
+   "sub": "today's Quebec City, home of chief Donnacona"
+  },
+  {
+   "t0": 12.759,
+   "t1": 15.159,
+   "kick": "October 2, 1535",
+   "big": "Hochelaga",
+   "sub": "a town of nearly 2,000 people: today's Montreal"
+  },
+  {
+   "t0": 16.858,
+   "t1": 19.258,
+   "kick": "Winter 1535–36",
+   "big": "25 men die of scurvy",
+   "sub": "the rest saved by Domagaya's white-cedar remedy"
+  },
+  {
+   "t0": 24.6,
+   "t1": 27.0,
+   "kick": "July 16, 1536",
+   "big": "Home, with captives",
+   "sub": "Donnacona and 9 others were taken; none returned"
+  },
+  {
+   "t0": 27.3,
+   "t1": 30.7,
+   "kick": "Measured along the route",
+   "big": "10,900 km",
+   "sub": "Saint-Malo to Hochelaga and back, 14 months"
+  },
+  {
+   "t0": 30.9,
+   "t1": 33.9,
+   "kick": "Did you know Montreal was Hochelaga?",
+   "big": "Comment below"
+  }
+ ],
+ "checks": {
+  "total_km": 10931.78,
+  "days": 424,
+  "end_big": "10,900 km"
+ },
+ "credit": "Dates: Canadian Museum of History, Parks Canada, Canadian Encyclopedia, EBSCO · Route approximate · Map: Natural Earth"
+}

@@ -1,0 +1,2871 @@
+{
+ "_note": "History route Shorts (2026-12-04). Each stop: [name, date, lat, lon] plus optional card, approx (date not exact: never printed), km (published distance at that stop), jump (no line from the previous stop: a new campaign), via (shape points before this stop). Dates and figures are from the sources listed per story; the line between dated stops is drawn by hand through the places named and is approximate.",
+ "crusade": {
+  "title": "The First Crusade",
+  "years": "1096–1099",
+  "mode": "expedition",
+  "music": "march",
+  "chip": "month",
+  "odometer": "route",
+  "hook": "How far did they march?",
+  "end_q": "Which crusade should we map next?",
+  "stops": [
+   {
+    "n": "Bouillon",
+    "d": "1096-08-15",
+    "ll": [
+     49.79,
+     5.07
+    ],
+    "approx": true,
+    "card": {
+     "kick": "Late summer 1096",
+     "big": "The armies set out",
+     "sub": "answering Pope Urban II's call of 1095"
+    }
+   },
+   {
+    "n": "Constantinople",
+    "d": "1096-12-23",
+    "ll": [
+     41.01,
+     28.98
+    ],
+    "via": [
+     [
+      49.01,
+      12.1
+     ],
+     [
+      48.2,
+      16.37
+     ],
+     [
+      44.82,
+      20.46
+     ],
+     [
+      42.7,
+      23.32
+     ],
+     [
+      42.14,
+      24.75
+     ],
+     [
+      41.68,
+      26.56
+     ]
+    ],
+    "card": {
+     "kick": "December 1096",
+     "big": "Constantinople",
+     "sub": "Godfrey's army reaches the Byzantine capital"
+    }
+   },
+   {
+    "n": "Constantinople",
+    "d": "1097-05-01",
+    "ll": [
+     41.01,
+     28.98
+    ],
+    "approx": true
+   },
+   {
+    "n": "Nicaea",
+    "d": "1097-06-19",
+    "ll": [
+     40.43,
+     29.72
+    ],
+    "card": {
+     "kick": "June 1097",
+     "big": "Nicaea taken",
+     "sub": "with Byzantine help"
+    }
+   },
+   {
+    "n": "Dorylaeum",
+    "d": "1097-07-01",
+    "ll": [
+     39.78,
+     30.52
+    ],
+    "card": {
+     "kick": "July 1, 1097",
+     "big": "Battle of Dorylaeum",
+     "sub": "a first big win against the Seljuk Turks"
+    }
+   },
+   {
+    "n": "Antioch",
+    "d": "1097-10-20",
+    "ll": [
+     36.2,
+     36.16
+    ],
+    "via": [
+     [
+      37.87,
+      32.48
+     ],
+     [
+      37.51,
+      34.05
+     ],
+     [
+      38.72,
+      35.49
+     ],
+     [
+      37.58,
+      36.93
+     ]
+    ],
+    "card": {
+     "kick": "October 1097",
+     "big": "Siege of Antioch",
+     "sub": "Nicaea to here: about 4 months on foot"
+    }
+   },
+   {
+    "n": "Antioch",
+    "d": "1098-06-03",
+    "ll": [
+     36.2,
+     36.16
+    ],
+    "card": {
+     "kick": "June 3, 1098",
+     "big": "Antioch falls",
+     "sub": "after more than 7 months"
+    }
+   },
+   {
+    "n": "Antioch",
+    "d": "1099-01-13",
+    "ll": [
+     36.2,
+     36.16
+    ]
+   },
+   {
+    "n": "Jerusalem",
+    "d": "1099-06-07",
+    "ll": [
+     31.778,
+     35.235
+    ],
+    "via": [
+     [
+      35.65,
+      36.67
+     ],
+     [
+      34.53,
+      36.05
+     ],
+     [
+      34.43,
+      35.84
+     ],
+     [
+      33.89,
+      35.5
+     ],
+     [
+      33.27,
+      35.2
+     ],
+     [
+      32.92,
+      35.07
+     ],
+     [
+      32.5,
+      34.89
+     ],
+     [
+      31.93,
+      34.87
+     ]
+    ],
+    "card": {
+     "kick": "June 7, 1099",
+     "big": "Jerusalem",
+     "sub": "a five-week siege begins"
+    }
+   },
+   {
+    "n": "Jerusalem",
+    "d": "1099-07-15",
+    "ll": [
+     31.778,
+     35.235
+    ],
+    "card": {
+     "kick": "July 15, 1099 · the city falls",
+     "big": "3,000 to 70,000 killed",
+     "sub": "estimates of Muslims and Jews massacred vary widely"
+    }
+   }
+  ],
+  "end": {
+   "kick": "Measured along the route",
+   "sub": "Bouillon to Jerusalem, almost 3 years"
+  },
+  "credit": "Dates: Britannica, Wikipedia, World History Encyclopedia · Route drawn through the named stops · Map: Natural Earth"
+ },
+ "cortes": {
+  "title": "Cortés and the Aztecs",
+  "years": "1519–1521",
+  "mode": "expedition",
+  "music": "march",
+  "chip": "month",
+  "odometer": "route",
+  "hook": "How did 508 men take an empire?",
+  "end_q": "Did you learn this in school?",
+  "stops": [
+   {
+    "n": "Veracruz",
+    "d": "1519-04-22",
+    "ll": [
+     19.21,
+     -96.13
+    ],
+    "card": {
+     "kick": "April 1519",
+     "big": "508 Spaniards land",
+     "sub": "on the Gulf coast, near today's Veracruz"
+    }
+   },
+   {
+    "n": "Cempoala",
+    "d": "1519-06-03",
+    "ll": [
+     19.44,
+     -96.4
+    ]
+   },
+   {
+    "n": "Cempoala",
+    "d": "1519-08-08",
+    "ll": [
+     19.44,
+     -96.4
+    ],
+    "card": {
+     "kick": "August 8, 1519",
+     "big": "The march inland",
+     "sub": "his ships already sunk: no way back"
+    }
+   },
+   {
+    "n": "Tlaxcala",
+    "d": "1519-09-18",
+    "ll": [
+     19.32,
+     -98.24
+    ],
+    "via": [
+     [
+      19.53,
+      -96.92
+     ],
+     [
+      19.42,
+      -97.01
+     ],
+     [
+      19.4,
+      -97.6
+     ]
+    ],
+    "card": {
+     "kick": "September 1519",
+     "big": "Enemies become allies",
+     "sub": "after weeks of fighting, Tlaxcala joins Cortés"
+    }
+   },
+   {
+    "n": "Cholula",
+    "d": "1519-10-12",
+    "ll": [
+     19.06,
+     -98.3
+    ],
+    "approx": true
+   },
+   {
+    "n": "Cholula",
+    "d": "1519-11-01",
+    "ll": [
+     19.06,
+     -98.3
+    ],
+    "approx": true,
+    "card": {
+     "kick": "October 1519",
+     "big": "Cholula massacre",
+     "sub": "Cortés claimed 3,000 killed; another count says 6,000"
+    }
+   },
+   {
+    "n": "Tenochtitlan",
+    "d": "1519-11-08",
+    "ll": [
+     19.4326,
+     -99.1332
+    ],
+    "via": [
+     [
+      19.08,
+      -98.64
+     ],
+     [
+      19.12,
+      -98.77
+     ],
+     [
+      19.36,
+      -99.09
+     ]
+    ],
+    "card": {
+     "kick": "November 8, 1519",
+     "big": "Tenochtitlan",
+     "sub": "Moctezuma welcomes them; 6 days later he's a hostage"
+    }
+   },
+   {
+    "n": "Tenochtitlan",
+    "d": "1520-05-01",
+    "ll": [
+     19.4326,
+     -99.1332
+    ],
+    "approx": true
+   },
+   {
+    "n": "Cempoala",
+    "d": "1520-05-28",
+    "ll": [
+     19.44,
+     -96.4
+    ],
+    "approx": true,
+    "via": [
+     [
+      19.36,
+      -99.09
+     ],
+     [
+      19.12,
+      -98.77
+     ],
+     [
+      19.08,
+      -98.64
+     ],
+     [
+      19.06,
+      -98.3
+     ],
+     [
+      19.4,
+      -97.6
+     ],
+     [
+      19.53,
+      -96.92
+     ]
+    ],
+    "card": {
+     "kick": "May 1520",
+     "big": "Spaniard vs Spaniard",
+     "sub": "Cortés rushes back to fight a force sent to arrest him"
+    }
+   },
+   {
+    "n": "Tenochtitlan",
+    "d": "1520-06-24",
+    "ll": [
+     19.4326,
+     -99.1332
+    ],
+    "approx": true,
+    "via": [
+     [
+      19.53,
+      -96.92
+     ],
+     [
+      19.4,
+      -97.6
+     ],
+     [
+      19.32,
+      -98.24
+     ],
+     [
+      19.45,
+      -98.7
+     ]
+    ]
+   },
+   {
+    "n": "Tlaxcala",
+    "d": "1520-07-10",
+    "ll": [
+     19.32,
+     -98.24
+    ],
+    "approx": true,
+    "via": [
+     [
+      19.55,
+      -99.05
+     ],
+     [
+      19.7,
+      -98.85
+     ],
+     [
+      19.65,
+      -98.55
+     ]
+    ],
+    "card": {
+     "kick": "June 30 – July 1520",
+     "big": "The Night of Sorrows",
+     "sub": "driven out of the city, the survivors flee to Tlaxcala"
+    }
+   },
+   {
+    "n": "Tlaxcala",
+    "d": "1520-10-15",
+    "ll": [
+     19.32,
+     -98.24
+    ],
+    "approx": true,
+    "card": {
+     "kick": "October 1520",
+     "big": "Smallpox",
+     "sub": "the epidemic ravages Tenochtitlan; the new emperor dies of it"
+    }
+   },
+   {
+    "n": "Tenochtitlan",
+    "d": "1521-05-15",
+    "ll": [
+     19.4326,
+     -99.1332
+    ],
+    "approx": true,
+    "via": [
+     [
+      19.45,
+      -98.7
+     ],
+     [
+      19.51,
+      -98.88
+     ]
+    ],
+    "card": {
+     "kick": "May 1521",
+     "big": "The siege",
+     "sub": "with Tlaxcalan and other Indigenous allies"
+    }
+   },
+   {
+    "n": "Tenochtitlan",
+    "d": "1521-08-13",
+    "ll": [
+     19.4326,
+     -99.1332
+    ],
+    "card": {
+     "kick": "August 13, 1521",
+     "big": "Tenochtitlan falls",
+     "sub": "the capital of the Mexica is taken"
+    }
+   }
+  ],
+  "end": {
+   "kick": "Measured along the route",
+   "sub": "in a little over 2 years"
+  },
+  "credit": "Dates: American Historical Association, Newberry Library, Wikipedia · Route drawn through the named stops · Map: Natural Earth"
+ },
+ "napoleon": {
+  "title": "Napoleon's march on Moscow",
+  "years": "1812",
+  "mode": "expedition",
+  "music": "march",
+  "chip": "day",
+  "odometer": "route",
+  "hook": "How did the biggest army in Europe vanish?",
+  "end_q": "Should we map Hitler's 1941 invasion next?",
+  "stops": [
+   {
+    "n": "Niemen",
+    "d": "1812-06-24",
+    "ll": [
+     54.9,
+     23.9
+    ],
+    "card": {
+     "kick": "June 24, 1812",
+     "big": "450,000+ cross",
+     "sub": "some estimates say as many as 650,000"
+    }
+   },
+   {
+    "n": "Vilnius",
+    "d": "1812-06-28",
+    "ll": [
+     54.69,
+     25.28
+    ]
+   },
+   {
+    "n": "Smolensk",
+    "d": "1812-08-16",
+    "ll": [
+     54.78,
+     32.05
+    ],
+    "via": [
+     [
+      55.14,
+      27.68
+     ],
+     [
+      55.19,
+      30.2
+     ]
+    ],
+    "card": {
+     "kick": "August 16–18",
+     "big": "Smolensk",
+     "sub": "the Russians keep falling back"
+    }
+   },
+   {
+    "n": "Borodino",
+    "d": "1812-09-07",
+    "ll": [
+     55.52,
+     35.82
+    ],
+    "via": [
+     [
+      55.21,
+      34.29
+     ],
+     [
+      55.55,
+      35.0
+     ]
+    ],
+    "card": {
+     "kick": "September 7",
+     "big": "Borodino",
+     "sub": "terrible losses on both sides"
+    }
+   },
+   {
+    "n": "Moscow",
+    "d": "1812-09-14",
+    "ll": [
+     55.75,
+     37.62
+    ],
+    "card": {
+     "kick": "September 14",
+     "big": "Moscow",
+     "sub": "almost empty, and soon on fire"
+    }
+   },
+   {
+    "n": "Moscow",
+    "d": "1812-10-19",
+    "ll": [
+     55.75,
+     37.62
+    ],
+    "card": {
+     "kick": "October 19",
+     "big": "The retreat",
+     "sub": "no peace, no food, winter coming"
+    }
+   },
+   {
+    "n": "Maloyaroslavets",
+    "d": "1812-10-24",
+    "ll": [
+     55.01,
+     36.46
+    ],
+    "card": {
+     "kick": "October 24",
+     "big": "The road south is blocked",
+     "sub": "back the way they came, through land already stripped bare"
+    }
+   },
+   {
+    "n": "Smolensk",
+    "d": "1812-11-09",
+    "ll": [
+     54.78,
+     32.05
+    ],
+    "via": [
+     [
+      55.5,
+      36.03
+     ],
+     [
+      55.21,
+      34.29
+     ]
+    ],
+    "card": {
+     "kick": "November 9 · Smolensk again",
+     "big": "60,000 left to fight",
+     "sub": "World History Encyclopedia"
+    }
+   },
+   {
+    "n": "Berezina",
+    "d": "1812-11-26",
+    "ll": [
+     54.33,
+     28.35
+    ],
+    "via": [
+     [
+      54.51,
+      30.42
+     ]
+    ]
+   },
+   {
+    "n": "Berezina",
+    "d": "1812-11-29",
+    "ll": [
+     54.33,
+     28.35
+    ],
+    "card": {
+     "kick": "November 26–29",
+     "big": "The Berezina",
+     "sub": "they escape, leaving thousands of wounded behind"
+    }
+   },
+   {
+    "n": "Niemen",
+    "d": "1812-12-14",
+    "ll": [
+     54.9,
+     23.9
+    ],
+    "via": [
+     [
+      54.31,
+      26.85
+     ],
+     [
+      54.69,
+      25.28
+     ]
+    ],
+    "card": {
+     "kick": "December 14 · back across the Niemen",
+     "big": "400,000+ men lost",
+     "sub": "History.com; estimates vary"
+    }
+   }
+  ],
+  "end": {
+   "kick": "Measured along the route",
+   "sub": "there and back, in under 6 months"
+  },
+  "credit": "Dates: History.com, World History Encyclopedia, EBSCO · Route drawn through the named stops · Map: Natural Earth"
+ },
+ "magellan": {
+  "title": "Magellan–Elcano",
+  "years": "1519–1522",
+  "mode": "expedition",
+  "music": "march",
+  "chip": "day",
+  "odometer": null,
+  "proj": "eqearth",
+  "lon_0": 90,
+  "hook": "The first trip around the world",
+  "end_q": "Would you have signed up?",
+  "stops": [
+   {
+    "n": "Sanlúcar",
+    "d": "1519-09-20",
+    "ll": [
+     36.78,
+     -6.35
+    ],
+    "card": {
+     "kick": "September 20, 1519",
+     "big": "5 ships, ~270 men",
+     "sub": "looking for a western route to the Spice Islands"
+    }
+   },
+   {
+    "n": "Tenerife",
+    "d": "1519-09-26",
+    "ll": [
+     28.47,
+     -16.25
+    ]
+   },
+   {
+    "n": "Tenerife",
+    "d": "1519-10-03",
+    "ll": [
+     28.47,
+     -16.25
+    ]
+   },
+   {
+    "n": "Rio de Janeiro",
+    "d": "1519-12-13",
+    "ll": [
+     -22.9,
+     -43.17
+    ],
+    "via": [
+     [
+      12,
+      -22
+     ],
+     [
+      2,
+      -28
+     ],
+     [
+      -10,
+      -33
+     ]
+    ]
+   },
+   {
+    "n": "Río de la Plata",
+    "d": "1520-01-12",
+    "ll": [
+     -35.0,
+     -56.0
+    ],
+    "via": [
+     [
+      -28,
+      -46
+     ]
+    ]
+   },
+   {
+    "n": "San Julián",
+    "d": "1520-04-01",
+    "ll": [
+     -49.3,
+     -67.7
+    ],
+    "approx": true,
+    "via": [
+     [
+      -40,
+      -60
+     ],
+     [
+      -45,
+      -64
+     ]
+    ]
+   },
+   {
+    "n": "San Julián",
+    "d": "1520-08-24",
+    "ll": [
+     -49.3,
+     -67.7
+    ],
+    "approx": true
+   },
+   {
+    "n": "Strait entrance",
+    "d": "1520-10-21",
+    "ll": [
+     -52.33,
+     -68.35
+    ],
+    "card": {
+     "kick": "October 21, 1520",
+     "big": "The strait",
+     "sub": "38 days to thread it"
+    }
+   },
+   {
+    "n": "Pacific",
+    "d": "1520-11-28",
+    "ll": [
+     -52.72,
+     -74.68
+    ],
+    "via": [
+     [
+      -53.6,
+      -70.9
+     ],
+     [
+      -53.3,
+      -72.5
+     ]
+    ],
+    "card": {
+     "kick": "November 28, 1520",
+     "big": "Into the Pacific",
+     "sub": "no one in Europe knew how wide it was"
+    }
+   },
+   {
+    "n": "Guam",
+    "d": "1521-03-06",
+    "ll": [
+     13.44,
+     144.79
+    ],
+    "approx": true
+   },
+   {
+    "n": "Cebu",
+    "d": "1521-04-07",
+    "ll": [
+     10.31,
+     123.89
+    ],
+    "via": [
+     [
+      10.5,
+      126
+     ]
+    ]
+   },
+   {
+    "n": "Mactan",
+    "d": "1521-04-27",
+    "ll": [
+     10.29,
+     123.97
+    ],
+    "card": {
+     "kick": "April 27, 1521",
+     "big": "Magellan is killed",
+     "sub": "in battle with Lapulapu's warriors on Mactan"
+    }
+   },
+   {
+    "n": "Tidore",
+    "d": "1521-11-08",
+    "ll": [
+     0.68,
+     127.4
+    ],
+    "approx": true,
+    "via": [
+     [
+      7,
+      122
+     ],
+     [
+      3,
+      125
+     ]
+    ]
+   },
+   {
+    "n": "Tidore",
+    "d": "1521-12-21",
+    "ll": [
+     0.68,
+     127.4
+    ],
+    "approx": true
+   },
+   {
+    "n": "Timor",
+    "d": "1522-02-11",
+    "ll": [
+     -9.5,
+     124.5
+    ],
+    "approx": true
+   },
+   {
+    "n": "Cape of Good Hope",
+    "d": "1522-05-19",
+    "ll": [
+     -35.0,
+     19.0
+    ],
+    "approx": true,
+    "via": [
+     [
+      -20,
+      90
+     ],
+     [
+      -35,
+      40
+     ]
+    ]
+   },
+   {
+    "n": "Cape Verde",
+    "d": "1522-07-09",
+    "ll": [
+     15.0,
+     -23.5
+    ],
+    "approx": true,
+    "via": [
+     [
+      -20,
+      8
+     ],
+     [
+      0,
+      -10
+     ]
+    ]
+   },
+   {
+    "n": "Sanlúcar",
+    "d": "1522-09-06",
+    "ll": [
+     36.78,
+     -6.35
+    ],
+    "via": [
+     [
+      30,
+      -20
+     ]
+    ],
+    "card": {
+     "kick": "September 6, 1522 · one ship, the Victoria",
+     "big": "18 came home",
+     "sub": "out of about 270"
+    }
+   }
+  ],
+  "end": {
+   "kick": "Days at sea and ashore",
+   "big_days": true,
+   "sub": "almost three years"
+  },
+  "credit": "Dates: Wikipedia, Ohio State Origins, Fundación Elkano (Google Arts & Culture), History.com · Route approximate · Map: Natural Earth"
+ },
+ "lewis_clark": {
+  "title": "Lewis and Clark",
+  "years": "1804–1806",
+  "mode": "expedition",
+  "music": "march",
+  "chip": "day",
+  "odometer": null,
+  "hook": "Across a continent and back",
+  "end_q": "Which route should we map next?",
+  "stops": [
+   {
+    "n": "Camp Dubois",
+    "d": "1804-05-14",
+    "ll": [
+     38.83,
+     -90.12
+    ],
+    "card": {
+     "kick": "May 14, 1804",
+     "big": "Up the Missouri",
+     "sub": "the Corps of Discovery, about 45 men"
+    }
+   },
+   {
+    "n": "Platte River",
+    "d": "1804-07-21",
+    "ll": [
+     41.05,
+     -95.88
+    ],
+    "via": [
+     [
+      38.78,
+      -90.48
+     ],
+     [
+      38.6,
+      -92.2
+     ],
+     [
+      39.1,
+      -94.6
+     ],
+     [
+      40.0,
+      -95.3
+     ]
+    ]
+   },
+   {
+    "n": "Fort Mandan",
+    "d": "1804-10-26",
+    "ll": [
+     47.3,
+     -101.28
+    ],
+    "via": [
+     [
+      41.47,
+      -96.0
+     ],
+     [
+      42.5,
+      -96.4
+     ],
+     [
+      42.9,
+      -98.0
+     ],
+     [
+      44.37,
+      -100.35
+     ],
+     [
+      45.9,
+      -100.6
+     ]
+    ],
+    "card": {
+     "kick": "October 26, 1804",
+     "big": "Winter with the Mandan",
+     "sub": "their villages held 4,500 people, more than St. Louis"
+    }
+   },
+   {
+    "n": "Fort Mandan",
+    "d": "1805-04-07",
+    "ll": [
+     47.3,
+     -101.28
+    ]
+   },
+   {
+    "n": "Columbia River",
+    "d": "1805-10-16",
+    "ll": [
+     46.23,
+     -119.1
+    ],
+    "via": [
+     [
+      48.15,
+      -103.6
+     ],
+     [
+      48.0,
+      -106.4
+     ],
+     [
+      47.6,
+      -109.5
+     ],
+     [
+      47.5,
+      -111.3
+     ],
+     [
+      45.92,
+      -111.51
+     ],
+     [
+      44.97,
+      -113.44
+     ],
+     [
+      46.75,
+      -114.08
+     ],
+     [
+      46.38,
+      -115.94
+     ],
+     [
+      46.42,
+      -117.02
+     ]
+    ],
+    "card": {
+     "kick": "October 16, 1805",
+     "big": "The Columbia",
+     "sub": "over the Rockies, now downstream to the sea"
+    }
+   },
+   {
+    "n": "Pacific",
+    "d": "1805-11-15",
+    "ll": [
+     46.25,
+     -124.05
+    ],
+    "via": [
+     [
+      45.6,
+      -121.18
+     ],
+     [
+      45.62,
+      -122.7
+     ],
+     [
+      46.15,
+      -123.3
+     ]
+    ],
+    "card": {
+     "kick": "November 15, 1805",
+     "big": "The Pacific",
+     "sub": "a wet winter at Fort Clatsop follows"
+    }
+   },
+   {
+    "n": "Fort Clatsop",
+    "d": "1806-03-23",
+    "ll": [
+     46.13,
+     -123.88
+    ]
+   },
+   {
+    "n": "St. Louis",
+    "d": "1806-09-23",
+    "ll": [
+     38.63,
+     -90.2
+    ],
+    "via": [
+     [
+      46.15,
+      -123.3
+     ],
+     [
+      45.62,
+      -122.7
+     ],
+     [
+      45.6,
+      -121.18
+     ],
+     [
+      46.23,
+      -119.1
+     ],
+     [
+      46.42,
+      -117.02
+     ],
+     [
+      46.38,
+      -115.94
+     ],
+     [
+      46.75,
+      -114.08
+     ],
+     [
+      47.5,
+      -111.3
+     ],
+     [
+      47.6,
+      -109.5
+     ],
+     [
+      48.0,
+      -106.4
+     ],
+     [
+      48.15,
+      -103.6
+     ],
+     [
+      47.3,
+      -101.28
+     ],
+     [
+      45.9,
+      -100.6
+     ],
+     [
+      44.37,
+      -100.35
+     ],
+     [
+      42.9,
+      -98.0
+     ],
+     [
+      42.5,
+      -96.4
+     ],
+     [
+      41.47,
+      -96.0
+     ],
+     [
+      40.0,
+      -95.3
+     ],
+     [
+      39.1,
+      -94.6
+     ],
+     [
+      38.6,
+      -92.2
+     ]
+    ],
+    "card": {
+     "kick": "September 23, 1806",
+     "big": "Back in St. Louis",
+     "sub": "people had thought they were dead"
+    }
+   }
+  ],
+  "end": {
+   "kick": "Over 8,000 miles (13,000 km)",
+   "big": "1 man lost",
+   "sub": "in about 2½ years (NPS)"
+  },
+  "credit": "Dates: NPS, Monticello, Britannica, World History Encyclopedia · Route drawn through the named stops · Map: Natural Earth"
+ },
+ "tariq": {
+  "title": "The Umayyad conquest",
+  "years": "711–732",
+  "mode": "expedition",
+  "music": "march",
+  "chip": "month",
+  "odometer": null,
+  "hook": "How Islam took Spain in 7 years",
+  "end_q": "Turning point, or border skirmish?",
+  "stops": [
+   {
+    "n": "Gibraltar",
+    "d": "0711-04-30",
+    "ll": [
+     36.14,
+     -5.35
+    ],
+    "card": {
+     "kick": "April 30, 711",
+     "big": "~7,000 men cross",
+     "sub": "mostly Berbers, led by Tariq ibn Ziyad"
+    }
+   },
+   {
+    "n": "Guadalete",
+    "d": "0711-07-19",
+    "ll": [
+     36.6,
+     -5.85
+    ],
+    "card": {
+     "kick": "July 711",
+     "big": "King Roderic falls",
+     "sub": "the Visigothic kingdom was already split by infighting"
+    }
+   },
+   {
+    "n": "Toledo",
+    "d": "0712-01-01",
+    "ll": [
+     39.86,
+     -4.02
+    ],
+    "approx": true,
+    "via": [
+     [
+      37.88,
+      -4.78
+     ]
+    ],
+    "card": {
+     "kick": "The Visigothic capital",
+     "big": "Toledo",
+     "sub": "taken within months"
+    }
+   },
+   {
+    "n": "Zaragoza",
+    "d": "0714-06-01",
+    "ll": [
+     41.65,
+     -0.88
+    ],
+    "approx": true
+   },
+   {
+    "n": "Pyrenees",
+    "d": "0718-06-01",
+    "ll": [
+     42.6,
+     1.0
+    ],
+    "approx": true,
+    "card": {
+     "kick": "By about 718",
+     "big": "Most of Iberia",
+     "sub": "conquered in roughly seven years"
+    }
+   },
+   {
+    "n": "Narbonne",
+    "d": "0720-06-01",
+    "ll": [
+     43.18,
+     3.0
+    ],
+    "approx": true,
+    "card": {
+     "kick": "720",
+     "big": "Narbonne falls",
+     "sub": "the push continues into Gaul"
+    }
+   },
+   {
+    "n": "Toulouse",
+    "d": "0721-06-01",
+    "ll": [
+     43.6,
+     1.44
+    ],
+    "approx": true,
+    "card": {
+     "kick": "721",
+     "big": "Stopped at Toulouse",
+     "sub": "by Duke Odo of Aquitaine; raids go on for years"
+    }
+   },
+   {
+    "n": "Pamplona",
+    "d": "0732-05-01",
+    "ll": [
+     42.81,
+     -1.64
+    ],
+    "approx": true,
+    "jump": true
+   },
+   {
+    "n": "Bordeaux",
+    "d": "0732-06-15",
+    "ll": [
+     44.84,
+     -0.58
+    ],
+    "approx": true,
+    "via": [
+     [
+      43.49,
+      -1.47
+     ]
+    ],
+    "card": {
+     "kick": "June 732",
+     "big": "Bordeaux sacked",
+     "sub": "a new army comes over the western Pyrenees"
+    }
+   },
+   {
+    "n": "Tours",
+    "d": "0732-10-10",
+    "ll": [
+     46.7,
+     0.45
+    ],
+    "via": [
+     [
+      46.58,
+      0.34
+     ]
+    ],
+    "card": {
+     "kick": "October 10, 732",
+     "big": "Stopped near Tours",
+     "sub": "Charles Martel's Franks win; the battlefield is still unknown"
+    }
+   }
+  ],
+  "end": {
+   "kick": "From Gibraltar to the Loire",
+   "big": "21 years",
+   "sub": "army sizes at Tours: 20,000 to 80,000, depending who you read"
+  },
+  "credit": "Sources: Wikipedia, Britannica, World History Encyclopedia · Dates marked by year are approximate · Map: Natural Earth"
+ },
+ "franklin": {
+  "title": "The Franklin expedition",
+  "years": "1845–1848",
+  "mode": "aurora",
+  "music": "calm",
+  "chip": "month",
+  "odometer": "route",
+  "hook": "129 men vanished in Canada's Arctic",
+  "end_q": "Have you seen the wrecks?",
+  "stops": [
+   {
+    "n": "Greenhithe",
+    "d": "1845-05-19",
+    "ll": [
+     51.45,
+     0.28
+    ],
+    "card": {
+     "kick": "May 19, 1845",
+     "big": "134 men set sail",
+     "sub": "HMS Erebus and HMS Terror"
+    }
+   },
+   {
+    "n": "Disko Bay",
+    "d": "1845-07-04",
+    "ll": [
+     68.98,
+     -53.5
+    ],
+    "approx": true,
+    "via": [
+     [
+      58.96,
+      -3.3
+     ],
+     [
+      59.5,
+      -25
+     ],
+     [
+      59.0,
+      -44.5
+     ],
+     [
+      63.5,
+      -53.5
+     ]
+    ],
+    "card": {
+     "kick": "Greenland",
+     "big": "129 go on",
+     "sub": "five men are sent home"
+    }
+   },
+   {
+    "n": "Baffin Bay",
+    "d": "1845-07-28",
+    "ll": [
+     74.5,
+     -70.0
+    ],
+    "approx": true,
+    "card": {
+     "kick": "Late July 1845",
+     "big": "Last seen",
+     "sub": "by two whaling ships in Baffin Bay"
+    }
+   },
+   {
+    "n": "Beechey Island",
+    "d": "1845-09-15",
+    "ll": [
+     74.72,
+     -91.83
+    ],
+    "approx": true,
+    "via": [
+     [
+      74.2,
+      -82.0
+     ],
+     [
+      74.35,
+      -89.5
+     ],
+     [
+      75.3,
+      -92.4
+     ],
+     [
+      76.9,
+      -92.0
+     ],
+     [
+      75.6,
+      -95.0
+     ],
+     [
+      74.9,
+      -94.0
+     ]
+    ],
+    "card": {
+     "kick": "Winter 1845–46",
+     "big": "Beechey Island",
+     "sub": "three men die and are buried there"
+    }
+   },
+   {
+    "n": "Beechey Island",
+    "d": "1846-07-15",
+    "ll": [
+     74.72,
+     -91.83
+    ],
+    "approx": true
+   },
+   {
+    "n": "Off King William Island",
+    "d": "1846-09-12",
+    "ll": [
+     70.0,
+     -98.5
+    ],
+    "via": [
+     [
+      74.2,
+      -95.0
+     ],
+     [
+      73.0,
+      -96.6
+     ],
+     [
+      71.6,
+      -97.6
+     ]
+    ],
+    "card": {
+     "kick": "September 12, 1846",
+     "big": "Trapped in the ice",
+     "sub": "it never lets go"
+    }
+   },
+   {
+    "n": "Off King William Island",
+    "d": "1847-06-11",
+    "ll": [
+     69.9,
+     -98.6
+    ],
+    "card": {
+     "kick": "June 11, 1847",
+     "big": "Franklin dies",
+     "sub": "on board Erebus"
+    }
+   },
+   {
+    "n": "Victory Point",
+    "d": "1848-04-22",
+    "ll": [
+     69.17,
+     -98.0
+    ],
+    "card": {
+     "kick": "April 22, 1848",
+     "big": "Ships abandoned",
+     "sub": "105 men start walking south"
+    }
+   }
+  ],
+  "end": {
+   "kick": "Of the 129 who went on",
+   "big": "None came home",
+   "sub": "Erebus found 2014, Terror 2016, where Inuit said they'd be"
+  },
+  "credit": "Dates: Parks Canada, Canadian Encyclopedia, Britannica, Royal Museums Greenwich · Route approximate · Map: Natural Earth"
+ },
+ "amundsen": {
+  "title": "Amundsen's Northwest Passage",
+  "years": "1903–1906",
+  "mode": "aurora",
+  "music": "calm",
+  "chip": "month",
+  "odometer": "route",
+  "hook": "The first ship through the Northwest Passage",
+  "end_q": "Would you sail it today?",
+  "stops": [
+   {
+    "n": "Christiania (Oslo)",
+    "d": "1903-06-16",
+    "ll": [
+     59.91,
+     10.75
+    ],
+    "card": {
+     "kick": "June 16, 1903",
+     "big": "7 men, one small ship",
+     "sub": "the Gjøa, a 72-foot herring boat"
+    }
+   },
+   {
+    "n": "Beechey Island",
+    "d": "1903-08-22",
+    "ll": [
+     74.72,
+     -91.83
+    ],
+    "via": [
+     [
+      58.5,
+      3.0
+     ],
+     [
+      59.5,
+      -25
+     ],
+     [
+      59.0,
+      -44.5
+     ],
+     [
+      64.0,
+      -54.0
+     ],
+     [
+      69.24,
+      -53.5
+     ],
+     [
+      74.5,
+      -70.0
+     ],
+     [
+      74.2,
+      -82.0
+     ]
+    ],
+    "card": {
+     "kick": "August 22, 1903",
+     "big": "Beechey Island",
+     "sub": "where Franklin's men had wintered"
+    }
+   },
+   {
+    "n": "Gjoa Haven",
+    "d": "1903-09-12",
+    "ll": [
+     68.63,
+     -95.88
+    ],
+    "approx": true,
+    "via": [
+     [
+      74.2,
+      -95.0
+     ],
+     [
+      73.0,
+      -96.6
+     ],
+     [
+      71.0,
+      -96.0
+     ],
+     [
+      69.9,
+      -96.2
+     ]
+    ],
+    "card": {
+     "kick": "Two winters",
+     "big": "Gjoa Haven",
+     "sub": "locating the North Magnetic Pole"
+    }
+   },
+   {
+    "n": "Gjoa Haven",
+    "d": "1905-08-13",
+    "ll": [
+     68.63,
+     -95.88
+    ],
+    "card": {
+     "kick": "August 13, 1905",
+     "big": "Into the unknown part",
+     "sub": "south of Victoria Island, west to the Beaufort Sea"
+    }
+   },
+   {
+    "n": "Yukon coast",
+    "d": "1905-09-15",
+    "ll": [
+     69.1,
+     -137.9
+    ],
+    "approx": true,
+    "via": [
+     [
+      68.5,
+      -97.5
+     ],
+     [
+      68.3,
+      -101.0
+     ],
+     [
+      68.9,
+      -106.0
+     ],
+     [
+      68.2,
+      -112.0
+     ],
+     [
+      69.0,
+      -115.5
+     ],
+     [
+      70.5,
+      -123.0
+     ],
+     [
+      70.6,
+      -128.0
+     ],
+     [
+      69.8,
+      -133.5
+     ]
+    ],
+    "card": {
+     "kick": "Winter 1905–06",
+     "big": "Iced in again",
+     "sub": "on the Yukon coast, near Herschel Island"
+    }
+   },
+   {
+    "n": "Yukon coast",
+    "d": "1906-07-10",
+    "ll": [
+     69.1,
+     -137.9
+    ],
+    "approx": true
+   },
+   {
+    "n": "Nome",
+    "d": "1906-08-31",
+    "ll": [
+     64.5,
+     -165.41
+    ],
+    "via": [
+     [
+      70.2,
+      -145.0
+     ],
+     [
+      71.4,
+      -156.5
+     ],
+     [
+      69.0,
+      -166.0
+     ],
+     [
+      65.8,
+      -168.7
+     ]
+    ],
+    "card": {
+     "kick": "August 31, 1906",
+     "big": "Nome, Alaska",
+     "sub": "first through the Northwest Passage"
+    }
+   }
+  ],
+  "end": {
+   "kick": "Measured along the route",
+   "sub": "in a little over three years"
+  },
+  "credit": "Dates: Princeton University Library, Fram Museum, Royal Museums Greenwich, Canadian Encyclopedia · Route approximate · Map: Natural Earth"
+ },
+ "shackleton": {
+  "title": "Shackleton's Endurance",
+  "years": "1914–1916",
+  "mode": "light",
+  "music": "calm",
+  "chip": "day",
+  "odometer": "route",
+  "hook": "Trapped in Antarctic ice for a year",
+  "end_q": "Could you have survived it?",
+  "stops": [
+   {
+    "n": "Grytviken",
+    "d": "1914-12-05",
+    "ll": [
+     -54.28,
+     -36.51
+    ],
+    "card": {
+     "kick": "December 5, 1914",
+     "big": "28 men sail south",
+     "sub": "to cross Antarctica on foot"
+    }
+   },
+   {
+    "n": "Beset",
+    "d": "1915-01-18",
+    "ll": [
+     -76.57,
+     -31.0
+    ],
+    "via": [
+     [
+      -57.5,
+      -30.0
+     ],
+     [
+      -62.0,
+      -25.0
+     ],
+     [
+      -66.55,
+      -22.0
+     ],
+     [
+      -71.0,
+      -21.0
+     ],
+     [
+      -74.5,
+      -27.0
+     ]
+    ],
+    "card": {
+     "kick": "January 18, 1915",
+     "big": "Frozen in",
+     "sub": "a day's sail from the coast"
+    }
+   },
+   {
+    "n": "Furthest south",
+    "d": "1915-02-22",
+    "ll": [
+     -77.0,
+     -35.0
+    ]
+   },
+   {
+    "n": "Abandon ship",
+    "d": "1915-10-27",
+    "ll": [
+     -69.08,
+     -51.5
+    ],
+    "approx": true,
+    "via": [
+     [
+      -75.8,
+      -42.0
+     ],
+     [
+      -73.5,
+      -46.5
+     ],
+     [
+      -71.0,
+      -49.5
+     ]
+    ],
+    "card": {
+     "kick": "October 27, 1915",
+     "big": "Abandon ship",
+     "sub": "the ice is crushing Endurance"
+    }
+   },
+   {
+    "n": "Endurance sinks",
+    "d": "1915-11-21",
+    "ll": [
+     -68.73,
+     -52.33
+    ],
+    "card": {
+     "kick": "November 21, 1915",
+     "big": "She sinks",
+     "sub": "28 men, camped on drifting ice"
+    }
+   },
+   {
+    "n": "Into the boats",
+    "d": "1916-04-09",
+    "ll": [
+     -62.3,
+     -53.6
+    ],
+    "approx": true,
+    "via": [
+     [
+      -67.0,
+      -53.0
+     ],
+     [
+      -64.5,
+      -53.6
+     ]
+    ]
+   },
+   {
+    "n": "Elephant Island",
+    "d": "1916-04-15",
+    "ll": [
+     -61.1,
+     -54.85
+    ],
+    "card": {
+     "kick": "April 15, 1916",
+     "big": "Land, after 497 days",
+     "sub": "Elephant Island"
+    }
+   },
+   {
+    "n": "Elephant Island",
+    "d": "1916-04-24",
+    "ll": [
+     -61.1,
+     -54.85
+    ],
+    "card": {
+     "kick": "April 24, 1916",
+     "big": "6 men, a 22-ft boat",
+     "sub": "1,300 km of open ocean to get help"
+    }
+   },
+   {
+    "n": "King Haakon Bay",
+    "d": "1916-05-10",
+    "ll": [
+     -54.17,
+     -37.3
+    ],
+    "via": [
+     [
+      -59.5,
+      -48.5
+     ],
+     [
+      -56.8,
+      -41.5
+     ]
+    ],
+    "card": {
+     "kick": "May 10, 1916",
+     "big": "They make it",
+     "sub": "then cross South Georgia's mountains on foot"
+    }
+   },
+   {
+    "n": "Stromness",
+    "d": "1916-05-20",
+    "ll": [
+     -54.16,
+     -36.71
+    ]
+   }
+  ],
+  "end": {
+   "kick": "August 30, 1916: the last are rescued",
+   "big": "All 28 survived",
+   "sub": "every man from Endurance"
+  },
+  "credit": "Dates: Royal Geographical Society, PBS NOVA, Cool Antarctica · Ice drift drawn approximately · Map: Natural Earth"
+ },
+ "cartier": {
+  "title": "Cartier up the St. Lawrence",
+  "years": "1535–1536",
+  "mode": "expedition",
+  "music": "march",
+  "chip": "day",
+  "odometer": "route",
+  "hook": "How Canada got its first map",
+  "end_q": "Did you know Montreal was Hochelaga?",
+  "stops": [
+   {
+    "n": "Saint-Malo",
+    "d": "1535-05-19",
+    "ll": [
+     48.65,
+     -2.01
+    ],
+    "card": {
+     "kick": "May 19, 1535",
+     "big": "3 ships, 110 men",
+     "sub": "Jacques Cartier's second voyage"
+    }
+   },
+   {
+    "n": "Blanc-Sablon",
+    "d": "1535-07-15",
+    "ll": [
+     51.42,
+     -57.13
+    ],
+    "via": [
+     [
+      49.0,
+      -8.0
+     ],
+     [
+      50.5,
+      -30.0
+     ],
+     [
+      51.6,
+      -50.0
+     ],
+     [
+      51.8,
+      -55.5
+     ]
+    ]
+   },
+   {
+    "n": "Stadacona",
+    "d": "1535-09-19",
+    "ll": [
+     46.81,
+     -71.21
+    ],
+    "via": [
+     [
+      50.25,
+      -60.5
+     ],
+     [
+      50.0,
+      -63.5
+     ],
+     [
+      49.3,
+      -66.0
+     ],
+     [
+      48.7,
+      -68.2
+     ],
+     [
+      48.1,
+      -69.5
+     ],
+     [
+      47.3,
+      -70.4
+     ],
+     [
+      46.95,
+      -70.9
+     ]
+    ],
+    "card": {
+     "kick": "September 1535",
+     "big": "Stadacona",
+     "sub": "today's Quebec City, home of chief Donnacona"
+    }
+   },
+   {
+    "n": "Hochelaga",
+    "d": "1535-10-02",
+    "ll": [
+     45.5,
+     -73.58
+    ],
+    "via": [
+     [
+      46.65,
+      -71.9
+     ],
+     [
+      46.35,
+      -72.54
+     ],
+     [
+      46.2,
+      -72.85
+     ],
+     [
+      45.85,
+      -73.25
+     ]
+    ],
+    "card": {
+     "kick": "October 2, 1535",
+     "big": "Hochelaga",
+     "sub": "a town of nearly 2,000 people: today's Montreal"
+    }
+   },
+   {
+    "n": "Stadacona",
+    "d": "1535-10-11",
+    "ll": [
+     46.81,
+     -71.21
+    ],
+    "via": [
+     [
+      45.85,
+      -73.25
+     ],
+     [
+      46.2,
+      -72.85
+     ],
+     [
+      46.35,
+      -72.54
+     ],
+     [
+      46.65,
+      -71.9
+     ]
+    ]
+   },
+   {
+    "n": "Stadacona",
+    "d": "1536-02-01",
+    "ll": [
+     46.81,
+     -71.21
+    ],
+    "approx": true,
+    "card": {
+     "kick": "Winter 1535–36",
+     "big": "25 men die of scurvy",
+     "sub": "the rest saved by Domagaya's white-cedar remedy"
+    }
+   },
+   {
+    "n": "Stadacona",
+    "d": "1536-05-06",
+    "ll": [
+     46.81,
+     -71.21
+    ]
+   },
+   {
+    "n": "Saint-Malo",
+    "d": "1536-07-16",
+    "ll": [
+     48.65,
+     -2.01
+    ],
+    "via": [
+     [
+      46.95,
+      -70.9
+     ],
+     [
+      47.3,
+      -70.4
+     ],
+     [
+      48.1,
+      -69.5
+     ],
+     [
+      48.7,
+      -68.2
+     ],
+     [
+      49.3,
+      -66.0
+     ],
+     [
+      48.5,
+      -63.0
+     ],
+     [
+      47.4,
+      -59.6
+     ],
+     [
+      46.5,
+      -52.0
+     ],
+     [
+      47.5,
+      -30.0
+     ],
+     [
+      48.4,
+      -8.0
+     ]
+    ],
+    "card": {
+     "kick": "July 16, 1536",
+     "big": "Home, with captives",
+     "sub": "Donnacona and 9 others were taken; none returned"
+    }
+   }
+  ],
+  "end": {
+   "kick": "Measured along the route",
+   "sub": "Saint-Malo to Hochelaga and back, 14 months"
+  },
+  "credit": "Dates: Canadian Museum of History, Parks Canada, Canadian Encyclopedia, EBSCO · Route approximate · Map: Natural Earth"
+ },
+ "columbus": {
+  "title": "Columbus's first voyage",
+  "years": "1492–1493",
+  "mode": "expedition",
+  "music": "march",
+  "chip": "day",
+  "odometer": "route",
+  "hook": "How long did 1492 take?",
+  "end_q": "Which voyage next?",
+  "stops": [
+   {
+    "n": "Palos",
+    "d": "1492-08-03",
+    "ll": [
+     37.23,
+     -6.89
+    ],
+    "card": {
+     "kick": "August 3, 1492",
+     "big": "3 ships, 90 men",
+     "sub": "the Niña, the Pinta and the Santa María"
+    }
+   },
+   {
+    "n": "La Gomera",
+    "d": "1492-08-12",
+    "ll": [
+     28.09,
+     -17.11
+    ],
+    "approx": true,
+    "via": [
+     [
+      35.5,
+      -9.0
+     ],
+     [
+      31.0,
+      -13.0
+     ]
+    ]
+   },
+   {
+    "n": "La Gomera",
+    "d": "1492-09-06",
+    "ll": [
+     28.09,
+     -17.11
+    ],
+    "card": {
+     "kick": "September 6, 1492",
+     "big": "Into the open ocean",
+     "sub": "after almost a month in the Canaries"
+    }
+   },
+   {
+    "n": "San Salvador",
+    "d": "1492-10-12",
+    "ll": [
+     24.05,
+     -74.48
+    ],
+    "via": [
+     [
+      28.0,
+      -30.0
+     ],
+     [
+      26.8,
+      -50.0
+     ],
+     [
+      25.2,
+      -66.0
+     ]
+    ],
+    "card": {
+     "kick": "October 12, 1492",
+     "big": "Landfall",
+     "sub": "in the Bahamas, probably San Salvador"
+    }
+   },
+   {
+    "n": "Cuba",
+    "d": "1492-10-28",
+    "ll": [
+     21.1,
+     -75.66
+    ],
+    "via": [
+     [
+      23.6,
+      -75.6
+     ],
+     [
+      22.4,
+      -75.9
+     ]
+    ],
+    "card": {
+     "kick": "October 28",
+     "big": "Cuba",
+     "sub": "he decided it was mainland China"
+    }
+   },
+   {
+    "n": "Cuba",
+    "d": "1492-12-05",
+    "ll": [
+     20.25,
+     -74.15
+    ],
+    "via": [
+     [
+      21.0,
+      -75.2
+     ],
+     [
+      20.6,
+      -74.6
+     ]
+    ]
+   },
+   {
+    "n": "Hispaniola",
+    "d": "1492-12-06",
+    "ll": [
+     19.8,
+     -73.38
+    ]
+   },
+   {
+    "n": "Santa María wreck",
+    "d": "1492-12-25",
+    "ll": [
+     19.78,
+     -72.2
+    ],
+    "via": [
+     [
+      20.05,
+      -72.8
+     ]
+    ],
+    "card": {
+     "kick": "Christmas Day 1492",
+     "big": "The Santa María wrecks",
+     "sub": "39 to 44 men stay behind (accounts differ)"
+    }
+   },
+   {
+    "n": "Hispaniola",
+    "d": "1493-01-16",
+    "ll": [
+     19.85,
+     -71.0
+    ],
+    "via": [
+     [
+      19.85,
+      -71.6
+     ]
+    ]
+   },
+   {
+    "n": "Lisbon",
+    "d": "1493-03-04",
+    "ll": [
+     38.7,
+     -9.14
+    ],
+    "via": [
+     [
+      27.0,
+      -62.0
+     ],
+     [
+      35.0,
+      -50.0
+     ],
+     [
+      37.0,
+      -32.0
+     ],
+     [
+      36.97,
+      -25.1
+     ],
+     [
+      38.0,
+      -14.0
+     ]
+    ]
+   },
+   {
+    "n": "Palos",
+    "d": "1493-03-15",
+    "ll": [
+     37.23,
+     -6.89
+    ],
+    "via": [
+     [
+      37.0,
+      -8.9
+     ]
+    ],
+    "card": {
+     "kick": "March 15, 1493",
+     "big": "Home",
+     "sub": "and within months, a second voyage"
+    }
+   }
+  ],
+  "end": {
+   "kick": "Measured along the route",
+   "sub": "Palos to the Caribbean and back, 7 months"
+  },
+  "credit": "Dates: Britannica, EBSCO, History.com · Route approximate · Map: Natural Earth"
+ },
+ "mackenzie": {
+  "title": "Alexander Mackenzie",
+  "years": "1793",
+  "mode": "light",
+  "music": "march",
+  "chip": "day",
+  "odometer": "route",
+  "hook": "The first crossing of North America",
+  "end_q": "Have you been to Bella Coola?",
+  "stops": [
+   {
+    "n": "Fort Fork",
+    "d": "1793-05-09",
+    "ll": [
+     56.23,
+     -117.29
+    ],
+    "card": {
+     "kick": "May 9, 1793",
+     "big": "10 men, one canoe",
+     "sub": "up the Peace River, from today's Alberta"
+    }
+   },
+   {
+    "n": "Peace forks",
+    "d": "1793-05-31",
+    "ll": [
+     55.98,
+     -123.8
+    ],
+    "approx": true,
+    "via": [
+     [
+      55.92,
+      -118.6
+     ],
+     [
+      56.15,
+      -120.7
+     ],
+     [
+      56.03,
+      -121.9
+     ],
+     [
+      56.0,
+      -122.9
+     ]
+    ]
+   },
+   {
+    "n": "Fraser River",
+    "d": "1793-06-18",
+    "ll": [
+     54.0,
+     -122.7
+    ],
+    "via": [
+     [
+      55.4,
+      -123.2
+     ],
+     [
+      54.95,
+      -122.75
+     ],
+     [
+      54.6,
+      -122.55
+     ]
+    ],
+    "card": {
+     "kick": "June 1793",
+     "big": "Over the Rockies",
+     "sub": "warned the Fraser canyon ahead was impassable"
+    }
+   },
+   {
+    "n": "West Road River",
+    "d": "1793-07-04",
+    "ll": [
+     53.13,
+     -122.43
+    ],
+    "approx": true,
+    "via": [
+     [
+      53.5,
+      -122.6
+     ],
+     [
+      52.63,
+      -122.45
+     ]
+    ]
+   },
+   {
+    "n": "Bella Coola",
+    "d": "1793-07-19",
+    "ll": [
+     52.37,
+     -126.75
+    ],
+    "via": [
+     [
+      52.95,
+      -124.0
+     ],
+     [
+      52.6,
+      -125.5
+     ]
+    ],
+    "card": {
+     "kick": "July 19, 1793",
+     "big": "Bella Coola",
+     "sub": "Nuxalk people lend them canoes to the sea"
+    }
+   },
+   {
+    "n": "Dean Channel",
+    "d": "1793-07-22",
+    "ll": [
+     52.38,
+     -127.47
+    ],
+    "card": {
+     "kick": "July 22, 1793",
+     "big": "\"From Canada, by land\"",
+     "sub": "painted on a rock in vermilion and grease"
+    }
+   }
+  ],
+  "end": {
+   "kick": "Measured along the route",
+   "sub": "74 days, 12 years before Lewis and Clark"
+  },
+  "credit": "Dates: Canadian Encyclopedia, Parks Canada, CBC, Wikipedia · Route approximate · Map: Natural Earth"
+ },
+ "terry_fox": {
+  "title": "Terry Fox's Marathon of Hope",
+  "years": "1980",
+  "mode": "light",
+  "music": "calm",
+  "chip": "day",
+  "odometer": "stops",
+  "hook": "How far did Terry Fox run?",
+  "end_q": "Did you do the Terry Fox Run at school?",
+  "stops": [
+   {
+    "n": "St. John's",
+    "d": "1980-04-12",
+    "ll": [
+     47.56,
+     -52.71
+    ],
+    "km": 0,
+    "card": {
+     "kick": "April 12, 1980",
+     "big": "Mile 0",
+     "sub": "he dips his artificial leg in the Atlantic"
+    }
+   },
+   {
+    "n": "Port aux Basques",
+    "d": "1980-05-06",
+    "ll": [
+     47.57,
+     -59.14
+    ],
+    "km": 882,
+    "via": [
+     [
+      47.6,
+      -53.4
+     ],
+     [
+      48.95,
+      -54.6
+     ],
+     [
+      48.95,
+      -55.65
+     ],
+     [
+      48.95,
+      -57.95
+     ],
+     [
+      48.55,
+      -58.55
+     ],
+     [
+      47.85,
+      -59.2
+     ]
+    ]
+   },
+   {
+    "n": "Charlottetown",
+    "d": "1980-05-25",
+    "ll": [
+     46.24,
+     -63.13
+    ],
+    "km": 1699,
+    "via": [
+     [
+      46.21,
+      -60.25
+     ],
+     [
+      45.62,
+      -61.35
+     ],
+     [
+      44.65,
+      -63.57
+     ],
+     [
+      45.36,
+      -63.28
+     ],
+     [
+      45.6,
+      -62.65
+     ],
+     [
+      45.95,
+      -62.65
+     ]
+    ],
+    "card": {
+     "kick": "May 1980",
+     "big": "The Maritimes",
+     "sub": "Nova Scotia, then P.E.I."
+    }
+   },
+   {
+    "n": "Bristol, N.B.",
+    "d": "1980-06-06",
+    "ll": [
+     46.47,
+     -67.58
+    ],
+    "km": 2214,
+    "via": [
+     [
+      46.24,
+      -63.7
+     ],
+     [
+      46.1,
+      -64.8
+     ],
+     [
+      45.95,
+      -66.65
+     ]
+    ]
+   },
+   {
+    "n": "Quebec",
+    "d": "1980-06-11",
+    "ll": [
+     47.6,
+     -68.8
+    ],
+    "km": 2426,
+    "via": [
+     [
+      47.2,
+      -67.95
+     ]
+    ]
+   },
+   {
+    "n": "Ottawa",
+    "d": "1980-07-01",
+    "ll": [
+     45.42,
+     -75.7
+    ],
+    "km": 3123,
+    "via": [
+     [
+      47.6,
+      -69.55
+     ],
+     [
+      46.81,
+      -71.21
+     ],
+     [
+      46.35,
+      -72.54
+     ],
+     [
+      45.5,
+      -73.57
+     ]
+    ],
+    "card": {
+     "kick": "July 1, 1980 · Ottawa",
+     "big": "16,000 stand for him",
+     "sub": "a standing ovation at a CFL game"
+    }
+   },
+   {
+    "n": "Toronto",
+    "d": "1980-07-11",
+    "ll": [
+     43.65,
+     -79.38
+    ],
+    "km": 3523,
+    "via": [
+     [
+      44.9,
+      -76.0
+     ],
+     [
+      44.23,
+      -76.49
+     ],
+     [
+      43.95,
+      -78.2
+     ]
+    ]
+   },
+   {
+    "n": "Hamilton",
+    "d": "1980-07-14",
+    "ll": [
+     43.26,
+     -79.87
+    ],
+    "km": 3622
+   },
+   {
+    "n": "Terrace Bay",
+    "d": "1980-08-27",
+    "ll": [
+     48.78,
+     -87.1
+    ],
+    "km": 5153,
+    "via": [
+     [
+      44.39,
+      -79.69
+     ],
+     [
+      45.33,
+      -79.22
+     ],
+     [
+      46.49,
+      -80.99
+     ],
+     [
+      46.25,
+      -82.6
+     ],
+     [
+      46.52,
+      -84.35
+     ],
+     [
+      47.3,
+      -84.6
+     ],
+     [
+      47.99,
+      -84.77
+     ],
+     [
+      48.6,
+      -85.3
+     ],
+     [
+      48.7,
+      -86.3
+     ]
+    ]
+   },
+   {
+    "n": "Thunder Bay",
+    "d": "1980-09-01",
+    "ll": [
+     48.45,
+     -89.0
+    ],
+    "km": 5373,
+    "via": [
+     [
+      48.85,
+      -87.9
+     ],
+     [
+      48.6,
+      -88.6
+     ]
+    ],
+    "card": {
+     "kick": "September 1, 1980 · near Thunder Bay",
+     "big": "He has to stop",
+     "sub": "the cancer has spread to his lungs"
+    }
+   }
+  ],
+  "end": {
+   "kick": "143 days, about 42 km a day",
+   "big": "5,373 km",
+   "sub": "donations reached $23.4 million"
+  },
+  "credit": "Distances and dates: The Canadian Encyclopedia (Terry Fox timeline), Parks Canada · Route between stops approximate · Map: Natural Earth"
+ }
+}
