@@ -540,6 +540,21 @@
    }
   },
   {
+   "num": "N-calgary",
+   "media": "short-n-calgary.mp4",
+   "when": {
+    "tiktok": "2026-12-13T12:30"
+   },
+   "tiktok": {
+    "title": "Calgary: one city, 328 neighbourhoods",
+    "caption": "Calgary, 328 neighbourhoods: household income $46.8K to $264K, born outside Canada 7% to 65%, median age 31 to 60. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#calgary #yyc #alberta #canada #dataviz"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)"
+  },
+  {
    "num": "42",
    "media": "short-42-canadians-leave.mp4",
    "when": {
@@ -561,6 +576,21 @@
     "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
     "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
    }
+  },
+  {
+   "num": "N-red-deer",
+   "media": "short-n-red-deer.mp4",
+   "when": {
+    "tiktok": "2026-12-14T12:30"
+   },
+   "tiktok": {
+    "title": "Red Deer: one city, 28 neighbourhoods",
+    "caption": "Red Deer, 28 neighbourhoods: household income $43.6K to $122K, median age 33 to 50, renters 7% to 80%. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#reddeer #alberta #canada #dataviz"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)"
   },
   {
    "num": "43",
@@ -604,6 +634,21 @@
    }
   },
   {
+   "num": "N-saskatoon",
+   "media": "short-n-saskatoon.mp4",
+   "when": {
+    "tiktok": "2026-12-16T12:30"
+   },
+   "tiktok": {
+    "title": "Saskatoon: one city, 65 neighbourhoods",
+    "caption": "Saskatoon, 65 neighbourhoods: household income $50.8K to $146K, median age 26 to 64, renters 4% to 75%. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#saskatoon #yxe #canada #dataviz"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)"
+  },
+  {
    "num": "44",
    "media": "short-44-space-ottawa.mp4",
    "when": {
@@ -627,6 +672,36 @@
    }
   },
   {
+   "num": "N-fort-mcmurray-wood-buffalo",
+   "media": "short-n-fort-mcmurray-wood-buffalo.mp4",
+   "when": {
+    "tiktok": "2026-12-17T12:30"
+   },
+   "tiktok": {
+    "title": "Fort McMurray (Wood Buffalo): one city, 24 neighbourhoods",
+    "caption": "Fort McMurray (Wood Buffalo), 24 neighbourhoods: household income $72.0K to $240K, median age 28 to 37, renters 5% to 71%. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#fortmcmurray #woodbuffalo #alberta #canada #dataviz"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)"
+  },
+  {
+   "num": "N-regina",
+   "media": "short-n-regina.mp4",
+   "when": {
+    "tiktok": "2026-12-18T12:30"
+   },
+   "tiktok": {
+    "title": "Regina: one city, 61 neighbourhoods",
+    "caption": "Regina, 61 neighbourhoods: household income $27.8K to $180K, born outside Canada 2% to 40%, median age 30 to 68. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#regina #yqr #canada #dataviz"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)"
+  },
+  {
    "num": "45",
    "media": "short-45-space-winnipeg.mp4",
    "when": {
@@ -648,6 +723,21 @@
     "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
     "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
    }
+  },
+  {
+   "num": "N-kelowna",
+   "media": "short-n-kelowna.mp4",
+   "when": {
+    "tiktok": "2026-12-19T12:30"
+   },
+   "tiktok": {
+    "title": "Kelowna: one city, 52 neighbourhoods",
+    "caption": "Kelowna, 52 neighbourhoods: household income $56.8K to $145K, born outside Canada 10% to 21%, median age 35 to 63. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#kelowna #okanagan #canada #dataviz"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)"
   },
   {
    "num": "46",
@@ -714,6 +804,21 @@
    }
   },
   {
+   "num": "N-lethbridge",
+   "media": "short-n-lethbridge.mp4",
+   "when": {
+    "tiktok": "2026-12-21T12:30"
+   },
+   "tiktok": {
+    "title": "Lethbridge: one city, 34 neighbourhoods",
+    "caption": "Lethbridge, 34 neighbourhoods: household income $29.6K to $141K, median age 27 to 68, renters 6% to 64%. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#lethbridge #alberta #canada #dataviz"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)"
+  },
+  {
    "num": "N-hamilton",
    "media": "short-n-hamilton.mp4",
    "when": {
@@ -755,6 +860,21 @@
    }
   },
   {
+   "num": "N-victoria",
+   "media": "short-n-victoria.mp4",
+   "when": {
+    "tiktok": "2026-12-23T12:30"
+   },
+   "tiktok": {
+    "title": "Victoria: one city, 84 neighbourhoods",
+    "caption": "Victoria, 84 neighbourhoods: household income $45.6K to $166K, median age 32 to 64, renters 7% to 83%. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#victoria #yyj #canada #dataviz"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)"
+  },
+  {
    "num": "49",
    "media": "short-49-top-income.mp4",
    "when": {
@@ -776,6 +896,21 @@
     "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
     "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
    }
+  },
+  {
+   "num": "N-winnipeg",
+   "media": "short-n-winnipeg.mp4",
+   "when": {
+    "tiktok": "2026-12-24T12:30"
+   },
+   "tiktok": {
+    "title": "Winnipeg: one city, 187 neighbourhoods",
+    "caption": "Winnipeg, 187 neighbourhoods: household income $37.6K to $159K, born outside Canada 5% to 59%, median age 28 to 63. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#winnipeg #manitoba #canada #dataviz"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)"
   },
   {
    "num": "50",
@@ -817,6 +952,21 @@
    "errors": {
     "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
    }
+  },
+  {
+   "num": "N-london",
+   "media": "short-n-london.mp4",
+   "when": {
+    "tiktok": "2026-12-26T12:30"
+   },
+   "tiktok": {
+    "title": "London: one city, 109 neighbourhoods",
+    "caption": "London, 109 neighbourhoods: household income $44.8K to $140K, born outside Canada 5% to 42%, median age 25 to 63. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#londonontario #ldnont #canada #dataviz"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)"
   },
   {
    "num": "51",
@@ -924,6 +1074,21 @@
    }
   },
   {
+   "num": "N-kamloops",
+   "media": "short-n-kamloops.mp4",
+   "when": {
+    "tiktok": "2026-12-29T12:30"
+   },
+   "tiktok": {
+    "title": "Kamloops: one city, 31 neighbourhoods",
+    "caption": "Kamloops, 31 neighbourhoods: household income $50.4K to $123K, median age 36 to 60, renters 4% to 67%. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#kamloops #bc #canada #dataviz"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)"
+  },
+  {
    "num": "54",
    "media": "short-54-most-babies.mp4",
    "when": {
@@ -945,6 +1110,21 @@
     "x": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
     "tiktok": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
    }
+  },
+  {
+   "num": "N-windsor",
+   "media": "short-n-windsor.mp4",
+   "when": {
+    "tiktok": "2026-12-30T12:30"
+   },
+   "tiktok": {
+    "title": "Windsor: one city, 82 neighbourhoods",
+    "caption": "Windsor, 82 neighbourhoods: household income $34.0K to $145K, born outside Canada 6% to 54%, median age 26 to 58. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#windsor #yqg #canada #dataviz"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)"
   },
   {
    "num": "55",
