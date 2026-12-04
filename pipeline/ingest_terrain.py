@@ -29,13 +29,28 @@ CITIES = {   # tiles covering each city's square; elev = plausible median ground
     "edmonton": dict(dem=["copernicus_dem_glo30_n53w114"], water=["esa_worldcover_2021_n51w114"], elev=(550, 800)),
     "calgary": dict(dem=["copernicus_dem_glo30_n50w115", "copernicus_dem_glo30_n50w114", "copernicus_dem_glo30_n51w115", "copernicus_dem_glo30_n51w114"],
                     water=["esa_worldcover_2021_n48w117", "esa_worldcover_2021_n48w114", "esa_worldcover_2021_n51w117", "esa_worldcover_2021_n51w114"], elev=(950, 1300)),
+    # added 2026-12-04 (coastal and lake cities: much of the square can be water)
+    "toronto": dict(dem=['copernicus_dem_glo30_n43w081', 'copernicus_dem_glo30_n43w080', 'copernicus_dem_glo30_n43w079', 'copernicus_dem_glo30_n44w081', 'copernicus_dem_glo30_n44w080', 'copernicus_dem_glo30_n44w079'], water=['esa_worldcover_2021_n42w081'], elev=(60, 250), wfrac=(0.0, 0.45)),
+    "montreal": dict(dem=['copernicus_dem_glo30_n45w075', 'copernicus_dem_glo30_n45w074'], water=['esa_worldcover_2021_n45w075'], elev=(10, 120), wfrac=(0.02, 0.3)),
+    "vancouver": dict(dem=['copernicus_dem_glo30_n48w124', 'copernicus_dem_glo30_n48w123', 'copernicus_dem_glo30_n49w124', 'copernicus_dem_glo30_n49w123'], water=['esa_worldcover_2021_n48w126', 'esa_worldcover_2021_n48w123'], elev=(-5, 250), wfrac=(0.05, 0.5)),
+    "ottawa": dict(dem=['copernicus_dem_glo30_n45w077', 'copernicus_dem_glo30_n45w076'], water=['esa_worldcover_2021_n45w078'], elev=(40, 160), wfrac=(0.005, 0.15)),
+    "winnipeg": dict(dem=['copernicus_dem_glo30_n49w098', 'copernicus_dem_glo30_n49w097', 'copernicus_dem_glo30_n50w098', 'copernicus_dem_glo30_n50w097'], water=['esa_worldcover_2021_n48w099'], elev=(200, 280), wfrac=(0.001, 0.05)),
+    "quebec": dict(dem=['copernicus_dem_glo30_n46w072', 'copernicus_dem_glo30_n46w071', 'copernicus_dem_glo30_n47w072', 'copernicus_dem_glo30_n47w071'], water=['esa_worldcover_2021_n45w072'], elev=(-5, 220), wfrac=(0.02, 0.3)),
+    "halifax": dict(dem=['copernicus_dem_glo30_n44w064'], water=['esa_worldcover_2021_n42w066'], elev=(-5, 150), wfrac=(0.05, 0.6)),
+    "saskatoon": dict(dem=['copernicus_dem_glo30_n51w107', 'copernicus_dem_glo30_n52w107'], water=['esa_worldcover_2021_n51w108'], elev=(440, 560), wfrac=(0.002, 0.06)),
+    "regina": dict(dem=['copernicus_dem_glo30_n50w105'], water=['esa_worldcover_2021_n48w105'], elev=(540, 620), wfrac=(0.0, 0.05)),
+    "kelowna": dict(dem=['copernicus_dem_glo30_n49w120', 'copernicus_dem_glo30_n50w120'], water=['esa_worldcover_2021_n48w120'], elev=(300, 1300), wfrac=(0.03, 0.3)),
+    "victoria": dict(dem=['copernicus_dem_glo30_n48w124'], water=['esa_worldcover_2021_n48w126'], elev=(-5, 200), wfrac=(0.1, 0.7)),
+    "hamilton": dict(dem=['copernicus_dem_glo30_n43w081', 'copernicus_dem_glo30_n43w080'], water=['esa_worldcover_2021_n42w081'], elev=(40, 250), wfrac=(0.05, 0.45)),
 }
 
 
 def main():
     reg = load_registry()["sources"]
     meta = json.loads((ROOT / "web/data/sprawl/sprawl.json").read_text())
+    only = sys.argv[1:]
     for slug, src in CITIES.items():
+        if only and slug not in only: continue
         c = next(x for x in meta["cities"] if x["slug"] == slug); h = c["half_km"] * 1000; px = 2 * h / N
         crs = f"+proj=laea +lat_0={c['lat']} +lon_0={c['lon']} +datum=WGS84 +units=m +no_defs"; tf = from_origin(-h, h, px, px)
         z = np.full((N, N), np.nan, np.float32)
@@ -63,7 +78,7 @@ def main():
                 reproject(src_a, part, src_transform=d.window_transform(win), src_crs=d.crs, dst_transform=tf, dst_crs=crs, resampling=Resampling.average, dst_nodata=np.nan)
             w = np.where(np.isfinite(part), np.maximum(w, part), w)
         wm = (w >= 0.4).astype(np.uint8) * 255
-        assert 0.002 < (wm > 0).mean() < 0.05, (wm > 0).mean()     # a river and some lakes, not a flood
+        wl, wh = src.get("wfrac", (0.002, 0.05)); assert wl <= (wm > 0).mean() < wh, (slug, (wm > 0).mean())     # a river and some lakes, not a flood (coastal squares: per-city bounds)
         Image.fromarray(wm, "L").save(ROOT / f"web/data/sprawl/{slug}_water.png", optimize=True)
         print(f"{slug}: relief {z.min():.0f}-{z.max():.0f} m, water {(wm > 0).mean() * 100:.2f}% of the square")
 

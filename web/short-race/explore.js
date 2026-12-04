@@ -37,7 +37,7 @@ const LEADER = RANK.map(r => Object.keys(r).find(c => r[c] === LR));
 const LEADS = LEADER.map((L, k) => LR ? [L] : NAMES.filter(c => V[c][k] != null && V[c][k] === V[L][k]).sort((a, b) => RANK[k][a] - RANK[k][b]));
 const short = c => (SC.short || {})[c] || c.replace(/, (People's |Federal |Islamic |Democratic )?Republic of$/, '').replace(/ SAR$/, '');
 const sgn = n => (SC.signed && n > 0 ? '+' : '') + (n < 0 ? '−' : '');
-const fmt = SC.valueFormat === 'pct1' ? n => n.toFixed(1) + '%' : SC.valueFormat === 'dec1' ? n => n.toFixed(1) : SC.valueFormat === 'pct2' ? n => sgn(n) + Math.abs(n).toFixed(2) + '%' : n => sgn(n) + Math.abs(n).toLocaleString('en-CA');
+const fmt = SC.valueFormat === 'pct1' ? n => n.toFixed(1) + '%' : SC.valueFormat === 'dec1' ? n => n.toFixed(1) : SC.valueFormat === 'dec2' ? n => n.toFixed(2) : SC.valueFormat === 'pct2' ? n => sgn(n) + Math.abs(n).toFixed(2) + '%' : n => sgn(n) + (SC.valuePrefix || '') + Math.abs(n).toLocaleString('en-CA');
 const lerp = (a, b, t) => a + (b - a) * t, clamp01 = x => Math.max(0, Math.min(1, x)), ease = t => t * t * (3 - 2 * t);
 
 // ---------------------------------------------------------------- timeline (steps from the configuration)
@@ -73,11 +73,12 @@ const valAt = (c, uu) => { const i = Math.max(0, Math.min(K - 1, Math.floor(uu))
 const posAt = (c, uu) => { const i = Math.max(0, Math.min(K - 1, Math.floor(uu))), j = Math.min(K - 1, i + 1), t = ease(clamp01(uu - i)), r = k => Math.min(RANK[k][c] ?? TOP + 1, TOP + 1); return lerp(r(i), r(j), t); };
 function drawBars(uu, alpha, focus) {
   const k = Math.round(uu), vis = [...SHOW].map(c => ({ c, v: valAt(c, uu), p: posAt(c, uu) })).filter(d => d.p < TOP + 0.99);
-  const vmax = Math.max(...vis.map(d => d.v), 1) * 1.02;
+  const mag = v => SC.barAbs ? Math.abs(v) : v;   // barAbs: bar length = size of the value (for races of losses)
+  const vmax = Math.max(...vis.map(d => mag(d.v)), 1) * 1.02;
   for (const c of SHOW) {
     const el = els[c], d = vis.find(x => x.c === c);
     if (!d) { el.style.opacity = 0; continue; }
-    const w = Math.max(6, d.v / vmax * MAXW), nameW = measure.measureText(UPPER ? short(c).toUpperCase() : short(c)).width + 28, inside = w > nameW;
+    const w = Math.max(6, mag(d.v) / vmax * MAXW), nameW = measure.measureText(UPPER ? short(c).toUpperCase() : short(c)).width + 28, inside = w > nameW;
     const fade = clamp01((TOP - 0.2 - d.p) / 0.8) * alpha * (focus && !focus.has(c) ? 0.22 : 1);
     el.style.top = (d.p * ROW).toFixed(1) + 'px'; el.style.opacity = fade.toFixed(3);
     const bar = el.querySelector('i'); bar.style.width = w.toFixed(1) + 'px'; bar.style.background = colorOf(c);

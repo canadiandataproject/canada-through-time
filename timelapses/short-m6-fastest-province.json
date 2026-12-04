@@ -1,0 +1,207 @@
+{
+ "format": "9x16",
+ "fps": 30,
+ "theme": "bluehour",
+ "channel": "The Canadian Data Project",
+ "autoInk": true,
+ "otherColor": "#2C5190",
+ "id": "short-m6-fastest-province",
+ "title": "Canada's fastest-growing province, every year since 1972",
+ "years": [
+  1972,
+  2026
+ ],
+ "top": 10,
+ "row": 50,
+ "valueFormat": "pct2",
+ "noun": "province",
+ "kicker": "Population growth in one year, July 1 to July 1",
+ "short": {
+  "Newfoundland and Labrador": "Newfoundland",
+  "Prince Edward Island": "P.E.I.",
+  "British Columbia": "B.C.",
+  "Nova Scotia": "Nova Scotia",
+  "Northwest Territories and Nunavut": "N.W.T. & Nunavut"
+ },
+ "hook": {
+  "seconds": 3.0,
+  "question": "Which province is <em>growing fastest</em>?"
+ },
+ "colors": {
+  "Alberta": "#F09AC4",
+  "British Columbia": "#BDEBFF",
+  "Prince Edward Island": "#9FE3CF",
+  "Ontario": "#8FBDF2"
+ },
+ "plan": [
+  {
+   "kind": "run",
+   "to": 1.0,
+   "s": 3.0,
+   "ease": "linear"
+  },
+  {
+   "kind": "run",
+   "to": 46,
+   "s": 10.0,
+   "ease": "linear"
+  },
+  {
+   "kind": "run",
+   "to": 50,
+   "s": 2.4,
+   "ease": "linear"
+  },
+  {
+   "kind": "beat",
+   "s": 2.8,
+   "kicker": "2019–2022",
+   "big": "P.E.I.",
+   "line": "#1 four years in a row. The smallest province",
+   "focus": [
+    "Prince Edward Island"
+   ],
+   "cardTop": 720
+  },
+  {
+   "kind": "run",
+   "to": 52,
+   "s": 1.6,
+   "ease": "inout"
+  },
+  {
+   "kind": "beat",
+   "s": 3.0,
+   "kicker": "2024 · fastest of any province since 2000",
+   "big": "4.56%",
+   "line": "<em>Alberta</em>, in one year",
+   "focus": [
+    "Alberta"
+   ],
+   "sfx": "hit",
+   "cardTop": 720
+  },
+  {
+   "kind": "run",
+   "to": 54,
+   "s": 1.6,
+   "ease": "out"
+  },
+  {
+   "kind": "summary",
+   "s": 4.2
+  },
+  {
+   "kind": "loop",
+   "s": 0.8
+  }
+ ],
+ "summary": {
+  "country": "Alberta",
+  "chartCaption": "Alberta's growth each year, 1972–2026",
+  "kicker": "2026: Alberta again",
+  "big": "28 yrs",
+  "line": "<em>Alberta</em> #1 in 28 years since 1972. B.C. 12.",
+  "sub": "Who takes 2027? 👇"
+ },
+ "between": "Between cards, the year counts up; the box shows the province whose population grew fastest in the year to July 1 (ties shown together).",
+ "note": "<b>Source:</b> Statistics Canada, table 17-10-0009-01, population estimates on July 1, 1971–2026 (recent years preliminary). Growth = July 1 to July 1. Bars glide between years as animation.",
+ "sources": [
+  "statcan_17100009"
+ ],
+ "method": "Growth for year Y is the July 1 population estimate for Y divided by July 1 of Y−1, minus one, rounded to 2 decimals. Ranked highest first; ties for #1 shown together and not counted as anyone's year. Recent estimates are preliminary.",
+ "figures": {
+  "leaders": {
+   "1972": "BC",
+   "1973": "BC",
+   "1974": "BC",
+   "1975": "AB",
+   "1976": "AB",
+   "1977": "AB",
+   "1978": "AB",
+   "1979": "AB",
+   "1980": "AB",
+   "1981": "AB",
+   "1982": "AB",
+   "1983": "SK",
+   "1984": "ON",
+   "1985": "ON",
+   "1986": "ON",
+   "1987": "ON",
+   "1988": "BC",
+   "1989": "ON",
+   "1990": "BC",
+   "1991": "BC",
+   "1992": "BC",
+   "1993": "BC",
+   "1994": "BC",
+   "1995": "BC",
+   "1996": "BC",
+   "1997": "AB",
+   "1998": "AB",
+   "1999": "AB",
+   "2000": "AB",
+   "2001": "ON",
+   "2002": "AB",
+   "2003": "AB",
+   "2004": "AB",
+   "2005": "AB",
+   "2006": "AB",
+   "2007": "AB",
+   "2008": "AB",
+   "2009": "AB",
+   "2010": "SK",
+   "2011": "PE",
+   "2012": "AB",
+   "2013": "AB",
+   "2014": "AB",
+   "2015": "AB",
+   "2016": "BC",
+   "2017": "PE",
+   "2018": "ON",
+   "2019": "PE",
+   "2020": "PE",
+   "2021": "PE",
+   "2022": "PE",
+   "2023": "AB",
+   "2024": "AB",
+   "2025": "AB",
+   "2026": "AB"
+  },
+  "counts": {
+   "BC": 12,
+   "AB": 28,
+   "SK": 2,
+   "ON": 6,
+   "PE": 6
+  },
+  "record_since_2000": [
+   4.56,
+   2024,
+   "AB"
+  ]
+ },
+ "post": {
+  "title": "Canada's fastest-growing province, every year since 1972",
+  "caption": "Alberta has been Canada's fastest-growing province 28 times since 1972. P.E.I. took it 4 years straight (2019–22). Record since 2000: Alberta 4.56% (2024). 2026: Alberta again. Who takes 2027? 👇\n\nFree explorer, link in bio.\n\n#alberta #pei #bc #canada #dataviz",
+  "desc_hook": "The province whose population grew fastest, every year since 1972.",
+  "x": "Canada's fastest-growing province, 1972–2026: Alberta #1 28 times, B.C. 12. P.E.I. 4 straight (2019–22). Fastest since 2000: Alberta 4.56% (2024). StatCan 17-10-0009 (recent years preliminary)."
+ },
+ "data": {
+  "kind": "generic",
+  "file": "../data/shorts/race-fastest-province.json",
+  "field": "v",
+  "names": {
+   "NL": "Newfoundland and Labrador",
+   "PE": "Prince Edward Island",
+   "NS": "Nova Scotia",
+   "NB": "New Brunswick",
+   "QC": "Quebec",
+   "ON": "Ontario",
+   "MB": "Manitoba",
+   "SK": "Saskatchewan",
+   "AB": "Alberta",
+   "BC": "British Columbia"
+  }
+ }
+}

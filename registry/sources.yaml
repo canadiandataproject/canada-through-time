@@ -1404,3 +1404,716 @@ sources:
     quality_class: reference
     limitations:
       - "Names only (labels and the neighbourhood of the busiest square km); no numbers come from these. Each script can override a name after a manual check."
+  copernicus_dem_glo30_n43w081:
+    title: Copernicus DEM GLO-30, tile N43 W081
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N43_00_W081_00_DEM/Copernicus_DSM_COG_10_N43_00_W081_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N43_00_W081_00_DEM.tif
+    sha256: ce500be12c16bb123176752fbc6820ee1e690c6a5ddc99ad72ef25a363ce0e18
+    retrieved: '2026-12-04'
+    coverage: 43-44 N, 81-80 W
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  copernicus_dem_glo30_n43w080:
+    title: Copernicus DEM GLO-30, tile N43 W080
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N43_00_W080_00_DEM/Copernicus_DSM_COG_10_N43_00_W080_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N43_00_W080_00_DEM.tif
+    sha256: 60a99ae689e93ee9f4610f74ed5ee76117644be78e4cf1a7a7805e7d160f6f35
+    retrieved: '2026-12-04'
+    coverage: 43-44 N, 80-79 W
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  copernicus_dem_glo30_n43w079:
+    title: Copernicus DEM GLO-30, tile N43 W079
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N43_00_W079_00_DEM/Copernicus_DSM_COG_10_N43_00_W079_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N43_00_W079_00_DEM.tif
+    sha256: 7d559be04506af3007ae80d6ffe74f4dce0dc12c4ad3085f0798daa04c1501cb
+    retrieved: '2026-12-04'
+    coverage: 43-44 N, 79-78 W
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  copernicus_dem_glo30_n44w081:
+    title: Copernicus DEM GLO-30, tile N44 W081
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N44_00_W081_00_DEM/Copernicus_DSM_COG_10_N44_00_W081_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N44_00_W081_00_DEM.tif
+    sha256: 9d6eab73e68044123608d8f4688d79e714159adf13ec3706fa4fe4c61f314508
+    retrieved: '2026-12-04'
+    coverage: 44-45 N, 81-80 W
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  copernicus_dem_glo30_n44w080:
+    title: Copernicus DEM GLO-30, tile N44 W080
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N44_00_W080_00_DEM/Copernicus_DSM_COG_10_N44_00_W080_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N44_00_W080_00_DEM.tif
+    sha256: d9547ff4b08c7b0a5f0932cc3d6a09feb279ec361b8712f9945e02bf36552f79
+    retrieved: '2026-12-04'
+    coverage: 44-45 N, 80-79 W
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  copernicus_dem_glo30_n44w079:
+    title: Copernicus DEM GLO-30, tile N44 W079
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N44_00_W079_00_DEM/Copernicus_DSM_COG_10_N44_00_W079_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N44_00_W079_00_DEM.tif
+    sha256: 7b9ca761a8a56f92a061addb38577ea7718bd451624e1fe4b4350709fc37558b
+    retrieved: '2026-12-04'
+    coverage: 44-45 N, 79-78 W
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  esa_worldcover_2021_n42w081:
+    title: ESA WorldCover 10 m 2021 v200, tile N42 W081
+    publisher: European Space Agency (ESA WorldCover consortium)
+    doi: https://doi.org/10.5281/zenodo.7254221
+    landing_url: https://esa-worldcover.org/
+    download_url: https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N42W081_Map.tif
+    raw_file: data/raw/terrain/ESA_WorldCover_10m_2021_v200_N42W081_Map.tif
+    sha256: 7b6dab292ed47d67e624b8948396e2a5bcc6cb470c19815a7fd46563a3dc62b7
+    retrieved: '2026-12-04'
+    coverage: 42-45 N, 81-78 W
+    units: Land cover class; 80 = permanent water bodies
+    licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+    licence_url: https://creativecommons.org/licenses/by/4.0/
+    attribution: © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Only class 80 (permanent water) is used, to draw rivers and lakes as a backdrop.
+    limitations:
+    - 2021 water extent drawn under every year; rivers barely move at this scale.
+  copernicus_dem_glo30_n45w075:
+    title: Copernicus DEM GLO-30, tile N45 W075
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N45_00_W075_00_DEM/Copernicus_DSM_COG_10_N45_00_W075_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N45_00_W075_00_DEM.tif
+    sha256: 624894b783fe5ce823b601f9ee9e92584c0563ee6f3d530c37ef2bee8dbf1e21
+    retrieved: '2026-12-04'
+    coverage: 45-46 N, 75-74 W
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  copernicus_dem_glo30_n45w074:
+    title: Copernicus DEM GLO-30, tile N45 W074
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N45_00_W074_00_DEM/Copernicus_DSM_COG_10_N45_00_W074_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N45_00_W074_00_DEM.tif
+    sha256: 75aca18ce146881a1bcd38da1bbcfc19af655b56eba10e7be0afda1c12660dc9
+    retrieved: '2026-12-04'
+    coverage: 45-46 N, 74-73 W
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  esa_worldcover_2021_n45w075:
+    title: ESA WorldCover 10 m 2021 v200, tile N45 W075
+    publisher: European Space Agency (ESA WorldCover consortium)
+    doi: https://doi.org/10.5281/zenodo.7254221
+    landing_url: https://esa-worldcover.org/
+    download_url: https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N45W075_Map.tif
+    raw_file: data/raw/terrain/ESA_WorldCover_10m_2021_v200_N45W075_Map.tif
+    sha256: 1fb8fb26baf8a33d6b61c793b44f151ba9bf75a75d7a9f40e320944e6428e2cb
+    retrieved: '2026-12-04'
+    coverage: 45-48 N, 75-72 W
+    units: Land cover class; 80 = permanent water bodies
+    licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+    licence_url: https://creativecommons.org/licenses/by/4.0/
+    attribution: © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Only class 80 (permanent water) is used, to draw rivers and lakes as a backdrop.
+    limitations:
+    - 2021 water extent drawn under every year; rivers barely move at this scale.
+  copernicus_dem_glo30_n48w124:
+    title: Copernicus DEM GLO-30, tile N48 W124
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N48_00_W124_00_DEM/Copernicus_DSM_COG_10_N48_00_W124_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N48_00_W124_00_DEM.tif
+    sha256: 337d2ab656beb030e39784677c483eae1225ae3104616ec6f52121290fb57734
+    retrieved: '2026-12-04'
+    coverage: 48-49 N, 124-123 W
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  copernicus_dem_glo30_n48w123:
+    title: Copernicus DEM GLO-30, tile N48 W123
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N48_00_W123_00_DEM/Copernicus_DSM_COG_10_N48_00_W123_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N48_00_W123_00_DEM.tif
+    sha256: 23a7509523262e14f2e7b691d0b470bd614b8ce464146f658366779d45ee8d2c
+    retrieved: '2026-12-04'
+    coverage: 48-49 N, 123-122 W
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  copernicus_dem_glo30_n49w124:
+    title: Copernicus DEM GLO-30, tile N49 W124
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N49_00_W124_00_DEM/Copernicus_DSM_COG_10_N49_00_W124_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N49_00_W124_00_DEM.tif
+    sha256: 792d723aa1af11eab8d8738b2e73ed0285de4d8c62bbc7d462e0cf112811d83c
+    retrieved: '2026-12-04'
+    coverage: 49-50 N, 124-123 W
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  copernicus_dem_glo30_n49w123:
+    title: Copernicus DEM GLO-30, tile N49 W123
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N49_00_W123_00_DEM/Copernicus_DSM_COG_10_N49_00_W123_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N49_00_W123_00_DEM.tif
+    sha256: bf958587e4ea18408e64e4b5eab00c55557666d6a6d3842d61c0dc4d9752b410
+    retrieved: '2026-12-04'
+    coverage: 49-50 N, 123-122 W
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  esa_worldcover_2021_n48w126:
+    title: ESA WorldCover 10 m 2021 v200, tile N48 W126
+    publisher: European Space Agency (ESA WorldCover consortium)
+    doi: https://doi.org/10.5281/zenodo.7254221
+    landing_url: https://esa-worldcover.org/
+    download_url: https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N48W126_Map.tif
+    raw_file: data/raw/terrain/ESA_WorldCover_10m_2021_v200_N48W126_Map.tif
+    sha256: bb40cf48726615b29703c4f4bfaafdd73c8ab743e19809a20379838dbf58aa20
+    retrieved: '2026-12-04'
+    coverage: 48-51 N, 126-123 W
+    units: Land cover class; 80 = permanent water bodies
+    licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+    licence_url: https://creativecommons.org/licenses/by/4.0/
+    attribution: © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Only class 80 (permanent water) is used, to draw rivers and lakes as a backdrop.
+    limitations:
+    - 2021 water extent drawn under every year; rivers barely move at this scale.
+  esa_worldcover_2021_n48w123:
+    title: ESA WorldCover 10 m 2021 v200, tile N48 W123
+    publisher: European Space Agency (ESA WorldCover consortium)
+    doi: https://doi.org/10.5281/zenodo.7254221
+    landing_url: https://esa-worldcover.org/
+    download_url: https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N48W123_Map.tif
+    raw_file: data/raw/terrain/ESA_WorldCover_10m_2021_v200_N48W123_Map.tif
+    sha256: b3e12f393b1b8c4450d3f21ed677b1b1402d51dc5d3879b05e1eef4fdf919a2a
+    retrieved: '2026-12-04'
+    coverage: 48-51 N, 123-120 W
+    units: Land cover class; 80 = permanent water bodies
+    licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+    licence_url: https://creativecommons.org/licenses/by/4.0/
+    attribution: © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Only class 80 (permanent water) is used, to draw rivers and lakes as a backdrop.
+    limitations:
+    - 2021 water extent drawn under every year; rivers barely move at this scale.
+  copernicus_dem_glo30_n45w077:
+    title: Copernicus DEM GLO-30, tile N45 W077
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N45_00_W077_00_DEM/Copernicus_DSM_COG_10_N45_00_W077_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N45_00_W077_00_DEM.tif
+    sha256: 9af17dea0bd5079ffa0e3976c3fa07cab9c6ebadb6f2bd7c85c89a53bf7e85dc
+    retrieved: '2026-12-04'
+    coverage: 45-46 N, 77-76 W
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  copernicus_dem_glo30_n45w076:
+    title: Copernicus DEM GLO-30, tile N45 W076
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N45_00_W076_00_DEM/Copernicus_DSM_COG_10_N45_00_W076_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N45_00_W076_00_DEM.tif
+    sha256: 7df8385bce6755359ca1b5bc500bab00699c330e275ac53fb0de53aa3bbfe813
+    retrieved: '2026-12-04'
+    coverage: 45-46 N, 76-75 W
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  esa_worldcover_2021_n45w078:
+    title: ESA WorldCover 10 m 2021 v200, tile N45 W078
+    publisher: European Space Agency (ESA WorldCover consortium)
+    doi: https://doi.org/10.5281/zenodo.7254221
+    landing_url: https://esa-worldcover.org/
+    download_url: https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N45W078_Map.tif
+    raw_file: data/raw/terrain/ESA_WorldCover_10m_2021_v200_N45W078_Map.tif
+    sha256: 50191922dab079fb9c161546eb96e72f214ee19778856f276156232cc3ceb864
+    retrieved: '2026-12-04'
+    coverage: 45-48 N, 78-75 W
+    units: Land cover class; 80 = permanent water bodies
+    licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+    licence_url: https://creativecommons.org/licenses/by/4.0/
+    attribution: © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Only class 80 (permanent water) is used, to draw rivers and lakes as a backdrop.
+    limitations:
+    - 2021 water extent drawn under every year; rivers barely move at this scale.
+  copernicus_dem_glo30_n49w098:
+    title: Copernicus DEM GLO-30, tile N49 W098
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N49_00_W098_00_DEM/Copernicus_DSM_COG_10_N49_00_W098_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N49_00_W098_00_DEM.tif
+    sha256: 16cb5f5c40376069cb24cee965a041de768464ed132751f870802416412dd431
+    retrieved: '2026-12-04'
+    coverage: 49-50 N, 98-97 W
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  copernicus_dem_glo30_n49w097:
+    title: Copernicus DEM GLO-30, tile N49 W097
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N49_00_W097_00_DEM/Copernicus_DSM_COG_10_N49_00_W097_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N49_00_W097_00_DEM.tif
+    sha256: 1b73eecb3386f416cf134d14dce04cbb962b197c76c255db98d50f63afbbf735
+    retrieved: '2026-12-04'
+    coverage: 49-50 N, 97-96 W
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  copernicus_dem_glo30_n50w098:
+    title: Copernicus DEM GLO-30, tile N50 W098
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N50_00_W098_00_DEM/Copernicus_DSM_COG_10_N50_00_W098_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N50_00_W098_00_DEM.tif
+    sha256: 77a9e32b72a2b3103da3e5251bd7b05b4dab3a954d19f190f48f3d63559b5352
+    retrieved: '2026-12-04'
+    coverage: 50-51 N, 98-97 W
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  copernicus_dem_glo30_n50w097:
+    title: Copernicus DEM GLO-30, tile N50 W097
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N50_00_W097_00_DEM/Copernicus_DSM_COG_10_N50_00_W097_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N50_00_W097_00_DEM.tif
+    sha256: 2440d90972f5113fd84ae7c9e1506d4a121b907d3f23f246a72a944715e7a01a
+    retrieved: '2026-12-04'
+    coverage: 50-51 N, 97-96 W
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  esa_worldcover_2021_n48w099:
+    title: ESA WorldCover 10 m 2021 v200, tile N48 W099
+    publisher: European Space Agency (ESA WorldCover consortium)
+    doi: https://doi.org/10.5281/zenodo.7254221
+    landing_url: https://esa-worldcover.org/
+    download_url: https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N48W099_Map.tif
+    raw_file: data/raw/terrain/ESA_WorldCover_10m_2021_v200_N48W099_Map.tif
+    sha256: 2208c7335cd9675b27329c4a20bb7267b68e5a8952aab4e54caa04620aa3b7b9
+    retrieved: '2026-12-04'
+    coverage: 48-51 N, 99-96 W
+    units: Land cover class; 80 = permanent water bodies
+    licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+    licence_url: https://creativecommons.org/licenses/by/4.0/
+    attribution: © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Only class 80 (permanent water) is used, to draw rivers and lakes as a backdrop.
+    limitations:
+    - 2021 water extent drawn under every year; rivers barely move at this scale.
+  copernicus_dem_glo30_n46w072:
+    title: Copernicus DEM GLO-30, tile N46 W072
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N46_00_W072_00_DEM/Copernicus_DSM_COG_10_N46_00_W072_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N46_00_W072_00_DEM.tif
+    sha256: d8aa3e01694e89676843efaea56ab01af44fd7dde8e5b5bc1fabcb6385cafc08
+    retrieved: '2026-12-04'
+    coverage: 46-47 N, 72-71 W
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  copernicus_dem_glo30_n46w071:
+    title: Copernicus DEM GLO-30, tile N46 W071
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N46_00_W071_00_DEM/Copernicus_DSM_COG_10_N46_00_W071_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N46_00_W071_00_DEM.tif
+    sha256: 9b55af1d9ed8a1b5691204059fa80fd3cbd233847ecaa014f52ce5cb11b0ea15
+    retrieved: '2026-12-04'
+    coverage: 46-47 N, 71-70 W
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  copernicus_dem_glo30_n47w072:
+    title: Copernicus DEM GLO-30, tile N47 W072
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N47_00_W072_00_DEM/Copernicus_DSM_COG_10_N47_00_W072_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N47_00_W072_00_DEM.tif
+    sha256: e9509807e045d1ea17a384c2b1d4bec365719c30fb48f0e1b9bb469e204162f3
+    retrieved: '2026-12-04'
+    coverage: 47-48 N, 72-71 W
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  copernicus_dem_glo30_n47w071:
+    title: Copernicus DEM GLO-30, tile N47 W071
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N47_00_W071_00_DEM/Copernicus_DSM_COG_10_N47_00_W071_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N47_00_W071_00_DEM.tif
+    sha256: 2fb43d89161906b527324f71882ef8c576980dd0217de844181ef98cfc789dc3
+    retrieved: '2026-12-04'
+    coverage: 47-48 N, 71-70 W
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  esa_worldcover_2021_n45w072:
+    title: ESA WorldCover 10 m 2021 v200, tile N45 W072
+    publisher: European Space Agency (ESA WorldCover consortium)
+    doi: https://doi.org/10.5281/zenodo.7254221
+    landing_url: https://esa-worldcover.org/
+    download_url: https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N45W072_Map.tif
+    raw_file: data/raw/terrain/ESA_WorldCover_10m_2021_v200_N45W072_Map.tif
+    sha256: ce410b094cb4b8f6355ee05584cb10310f61ab0ad54ad403aba003d5257d58b2
+    retrieved: '2026-12-04'
+    coverage: 45-48 N, 72-69 W
+    units: Land cover class; 80 = permanent water bodies
+    licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+    licence_url: https://creativecommons.org/licenses/by/4.0/
+    attribution: © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Only class 80 (permanent water) is used, to draw rivers and lakes as a backdrop.
+    limitations:
+    - 2021 water extent drawn under every year; rivers barely move at this scale.
+  copernicus_dem_glo30_n44w064:
+    title: Copernicus DEM GLO-30, tile N44 W064
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N44_00_W064_00_DEM/Copernicus_DSM_COG_10_N44_00_W064_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N44_00_W064_00_DEM.tif
+    sha256: 935d17461bf780da80a42845249d0dc8e1c50c67d28ff7655c333731bae43940
+    retrieved: '2026-12-04'
+    coverage: 44-45 N, 64-63 W
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  esa_worldcover_2021_n42w066:
+    title: ESA WorldCover 10 m 2021 v200, tile N42 W066
+    publisher: European Space Agency (ESA WorldCover consortium)
+    doi: https://doi.org/10.5281/zenodo.7254221
+    landing_url: https://esa-worldcover.org/
+    download_url: https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N42W066_Map.tif
+    raw_file: data/raw/terrain/ESA_WorldCover_10m_2021_v200_N42W066_Map.tif
+    sha256: 15880151e9ba0a44ccfdec002b1393c8f171427da0c6a34434bd7939b2b02131
+    retrieved: '2026-12-04'
+    coverage: 42-45 N, 66-63 W
+    units: Land cover class; 80 = permanent water bodies
+    licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+    licence_url: https://creativecommons.org/licenses/by/4.0/
+    attribution: © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Only class 80 (permanent water) is used, to draw rivers and lakes as a backdrop.
+    limitations:
+    - 2021 water extent drawn under every year; rivers barely move at this scale.
+  copernicus_dem_glo30_n51w107:
+    title: Copernicus DEM GLO-30, tile N51 W107
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N51_00_W107_00_DEM/Copernicus_DSM_COG_10_N51_00_W107_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N51_00_W107_00_DEM.tif
+    sha256: c44004db94bf8282df65674d4b7bad3af4b58323b17ea544c3d4058c87f013fa
+    retrieved: '2026-12-04'
+    coverage: 51-52 N, 107-106 W
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  copernicus_dem_glo30_n52w107:
+    title: Copernicus DEM GLO-30, tile N52 W107
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N52_00_W107_00_DEM/Copernicus_DSM_COG_10_N52_00_W107_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N52_00_W107_00_DEM.tif
+    sha256: e4df35d56098e52d723a2695347ac7e8c030e54285d9f14c740b619cfb6e32b9
+    retrieved: '2026-12-04'
+    coverage: 52-53 N, 107-106 W
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  esa_worldcover_2021_n51w108:
+    title: ESA WorldCover 10 m 2021 v200, tile N51 W108
+    publisher: European Space Agency (ESA WorldCover consortium)
+    doi: https://doi.org/10.5281/zenodo.7254221
+    landing_url: https://esa-worldcover.org/
+    download_url: https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N51W108_Map.tif
+    raw_file: data/raw/terrain/ESA_WorldCover_10m_2021_v200_N51W108_Map.tif
+    sha256: b52d5929a5bc6cfeec52f63d3564b2eef07cde7acbbc86db165d52ec9d88780b
+    retrieved: '2026-12-04'
+    coverage: 51-54 N, 108-105 W
+    units: Land cover class; 80 = permanent water bodies
+    licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+    licence_url: https://creativecommons.org/licenses/by/4.0/
+    attribution: © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Only class 80 (permanent water) is used, to draw rivers and lakes as a backdrop.
+    limitations:
+    - 2021 water extent drawn under every year; rivers barely move at this scale.
+  copernicus_dem_glo30_n50w105:
+    title: Copernicus DEM GLO-30, tile N50 W105
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N50_00_W105_00_DEM/Copernicus_DSM_COG_10_N50_00_W105_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N50_00_W105_00_DEM.tif
+    sha256: 59ec4a9153d8ba83e72d554cd92d65036626294445e1d1755f204b1e619bf4a9
+    retrieved: '2026-12-04'
+    coverage: 50-51 N, 105-104 W
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  esa_worldcover_2021_n48w105:
+    title: ESA WorldCover 10 m 2021 v200, tile N48 W105
+    publisher: European Space Agency (ESA WorldCover consortium)
+    doi: https://doi.org/10.5281/zenodo.7254221
+    landing_url: https://esa-worldcover.org/
+    download_url: https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N48W105_Map.tif
+    raw_file: data/raw/terrain/ESA_WorldCover_10m_2021_v200_N48W105_Map.tif
+    sha256: 5fee331d3a74ede1a147327411b251f30dc7979a7bef2c64dabaf1087d73956a
+    retrieved: '2026-12-04'
+    coverage: 48-51 N, 105-102 W
+    units: Land cover class; 80 = permanent water bodies
+    licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+    licence_url: https://creativecommons.org/licenses/by/4.0/
+    attribution: © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Only class 80 (permanent water) is used, to draw rivers and lakes as a backdrop.
+    limitations:
+    - 2021 water extent drawn under every year; rivers barely move at this scale.
+  copernicus_dem_glo30_n49w120:
+    title: Copernicus DEM GLO-30, tile N49 W120
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N49_00_W120_00_DEM/Copernicus_DSM_COG_10_N49_00_W120_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N49_00_W120_00_DEM.tif
+    sha256: 68af9fb2b6a2842c1410ed4b891d3758238e2c201b29d80aefcc3ed1aa05fbf5
+    retrieved: '2026-12-04'
+    coverage: 49-50 N, 120-119 W
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  copernicus_dem_glo30_n50w120:
+    title: Copernicus DEM GLO-30, tile N50 W120
+    publisher: European Space Agency / Copernicus (data © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018)
+    landing_url: https://registry.opendata.aws/copernicus-dem/
+    download_url: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N50_00_W120_00_DEM/Copernicus_DSM_COG_10_N50_00_W120_00_DEM.tif
+    raw_file: data/raw/terrain/Copernicus_DSM_COG_10_N50_00_W120_00_DEM.tif
+    sha256: 8f4c29a852178de76b66433e653451164a3576e4c89f5e4756a00e01fcddda3e
+    retrieved: '2026-12-04'
+    coverage: 50-51 N, 120-119 W
+    units: Metres above the EGM2008 geoid; 30 m grid
+    licence: Copernicus DEM licence (free use with attribution)
+    licence_url: https://spacedata.copernicus.eu/documents/20123/121286/CSCDA_ESA_Mission-specific+Annex_31_Oct_22.pdf
+    attribution: Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Used only as a shaded-relief backdrop (4x vertical exaggeration); no number is read from it.
+    limitations:
+    - 'A surface model: it includes buildings and tree tops, not bare ground.'
+  esa_worldcover_2021_n48w120:
+    title: ESA WorldCover 10 m 2021 v200, tile N48 W120
+    publisher: European Space Agency (ESA WorldCover consortium)
+    doi: https://doi.org/10.5281/zenodo.7254221
+    landing_url: https://esa-worldcover.org/
+    download_url: https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N48W120_Map.tif
+    raw_file: data/raw/terrain/ESA_WorldCover_10m_2021_v200_N48W120_Map.tif
+    sha256: 7af526e2fc12da67131a54578d6260a28f3d31f7472665aa6cbc91d985d300bf
+    retrieved: '2026-12-04'
+    coverage: 48-51 N, 120-117 W
+    units: Land cover class; 80 = permanent water bodies
+    licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+    licence_url: https://creativecommons.org/licenses/by/4.0/
+    attribution: © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium.
+    quality_class: modelled_estimate
+    methodology_notes:
+    - Only class 80 (permanent water) is used, to draw rivers and lakes as a backdrop.
+    limitations:
+    - 2021 water extent drawn under every year; rivers barely move at this scale.

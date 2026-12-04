@@ -1,0 +1,201 @@
+{
+ "format": "9x16",
+ "fps": 30,
+ "theme": "bluehour",
+ "channel": "The Canadian Data Project",
+ "autoInk": true,
+ "otherColor": "#2C5190",
+ "id": "short-m3-top-income",
+ "title": "Which province has the highest median income? Every year since 1976",
+ "years": [
+  1976,
+  2024
+ ],
+ "top": 8,
+ "row": 62,
+ "noun": "province",
+ "kicker": "Median after-tax income, families and singles · 2024 dollars",
+ "short": {
+  "Newfoundland and Labrador": "Newfoundland",
+  "Prince Edward Island": "P.E.I.",
+  "British Columbia": "B.C.",
+  "Nova Scotia": "Nova Scotia",
+  "Northwest Territories and Nunavut": "N.W.T. & Nunavut"
+ },
+ "valuePrefix": "$",
+ "hook": {
+  "seconds": 3.0,
+  "question": "Which province has the <em>highest income</em>?"
+ },
+ "colors": {
+  "Alberta": "#F09AC4",
+  "Ontario": "#BDEBFF",
+  "British Columbia": "#9FE3CF"
+ },
+ "plan": [
+  {
+   "kind": "run",
+   "to": 1.0,
+   "s": 3.0,
+   "ease": "linear"
+  },
+  {
+   "kind": "run",
+   "to": 24,
+   "s": 8.0,
+   "ease": "linear"
+  },
+  {
+   "kind": "beat",
+   "s": 2.8,
+   "kicker": "1984–2000",
+   "big": "Ontario",
+   "line": "#1 for 17 years straight",
+   "focus": [
+    "Ontario"
+   ],
+   "cardTop": 720
+  },
+  {
+   "kind": "run",
+   "to": 29,
+   "s": 2.6,
+   "ease": "inout"
+  },
+  {
+   "kind": "beat",
+   "s": 2.8,
+   "kicker": "2005",
+   "big": "Alberta",
+   "line": "takes #1, and hasn't let go since",
+   "focus": [
+    "Alberta",
+    "Ontario"
+   ],
+   "sfx": "hit",
+   "cardTop": 720
+  },
+  {
+   "kind": "run",
+   "to": 48,
+   "s": 5.6,
+   "ease": "linear"
+  },
+  {
+   "kind": "summary",
+   "s": 4.2
+  },
+  {
+   "kind": "loop",
+   "s": 0.8
+  }
+ ],
+ "summary": {
+  "country": "Alberta",
+  "chartCaption": "Alberta median after-tax income, 1976–2024 (2024 dollars)",
+  "kicker": "2024 · Alberta ahead of Ontario by",
+  "big": "$5,800",
+  "line": "<em>Alberta</em> #1 20 years in a row",
+  "sub": "Does that match your paycheque? 👇"
+ },
+ "between": "Between cards, the year counts up; the box shows the province with the highest median after-tax income that year.",
+ "note": "<b>Source:</b> Statistics Canada, table 11-10-0190-01, median after-tax income of economic families and persons not in an economic family, 1976–2024, 2024 constant dollars. Survey changes in 1993 and 2012. Bars glide between years as animation.",
+ "sources": [
+  "statcan_11100190"
+ ],
+ "method": "Median after-tax income, economic families and persons not in an economic family, 2024 constant dollars, as published. Survey of Consumer Finances 1976–1992, SLID 1993–2011, Canadian Income Survey 2012 on (series breaks).",
+ "figures": {
+  "leaders": {
+   "1976": "BC",
+   "1977": "ON",
+   "1978": "AB",
+   "1979": "ON",
+   "1980": "AB",
+   "1981": "AB",
+   "1982": "AB",
+   "1983": "AB",
+   "1984": "ON",
+   "1985": "ON",
+   "1986": "ON",
+   "1987": "ON",
+   "1988": "ON",
+   "1989": "ON",
+   "1990": "ON",
+   "1991": "ON",
+   "1992": "ON",
+   "1993": "ON",
+   "1994": "ON",
+   "1995": "ON",
+   "1996": "ON",
+   "1997": "ON",
+   "1998": "ON",
+   "1999": "ON",
+   "2000": "ON",
+   "2001": "AB",
+   "2002": "ON",
+   "2003": "ON",
+   "2004": "AB",
+   "2005": "AB",
+   "2006": "AB",
+   "2007": "AB",
+   "2008": "AB",
+   "2009": "AB",
+   "2010": "AB",
+   "2011": "AB",
+   "2012": "AB",
+   "2013": "AB",
+   "2014": "AB",
+   "2015": "AB",
+   "2016": "AB",
+   "2017": "AB",
+   "2018": "AB",
+   "2019": "AB",
+   "2020": "AB",
+   "2021": "AB",
+   "2022": "AB",
+   "2023": "AB",
+   "2024": "AB"
+  },
+  "counts": {
+   "BC": 1,
+   "ON": 21,
+   "AB": 27
+  },
+  "ab_since": 2005,
+  "latest": {
+   "NL": 68000.0,
+   "PE": 65900.0,
+   "NS": 64200.0,
+   "NB": 65100.0,
+   "QC": 68800.0,
+   "ON": 79500.0,
+   "MB": 72000.0,
+   "SK": 75500.0,
+   "AB": 85300.0,
+   "BC": 75800.0
+  }
+ },
+ "post": {
+  "title": "Highest median income by province, every year since 1976",
+  "caption": "Ontario had Canada's highest median after-tax income 17 years straight (1984–2000). Alberta has been #1 every year since 2005. 2024: Alberta ahead by $5,800. Match your paycheque? 👇\n\nFree explorer, link in bio.\n\n#alberta #ontario #income #canada #dataviz",
+  "desc_hook": "The province with Canada's highest median after-tax income, every year since 1976 (2024 dollars).",
+  "x": "Highest median after-tax income by province, 1976–2024 (2024 $). Ontario #1 for 17 straight years (1984–2000); Alberta #1 every year since 2005, ahead by $5,800 in 2024. StatCan 11-10-0190."
+ },
+ "data": {
+  "kind": "generic",
+  "file": "../data/shorts/race-top-income.json",
+  "field": "v",
+  "names": {
+   "NL": "Newfoundland and Labrador",
+   "PE": "Prince Edward Island",
+   "NS": "Nova Scotia",
+   "NB": "New Brunswick",
+   "QC": "Quebec",
+   "ON": "Ontario",
+   "MB": "Manitoba",
+   "SK": "Saskatchewan",
+   "AB": "Alberta",
+   "BC": "British Columbia"
+  }
+ }
+}

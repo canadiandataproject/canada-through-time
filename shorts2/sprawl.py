@@ -89,6 +89,8 @@ def city_frame(ep, appear, year, bg, size):
 
 def card(d, c, a):
     y = c.get("y", 250); big = c["big"]; fb = f_big if len(big) <= 14 else f_mid
+    if d.textlength(big, font=fb) > W - 180: fb = f_mid                        # keep long lines inside the card (2026-12-04)
+    if d.textlength(big, font=fb) > W - 180: fb = font("display", 72, 700)
     top = y - (150 if c.get("kick") else 95); bot = y + (150 if c.get("sub") else 85)
     d.rounded_rectangle([50, top, W - 50, bot], 28, fill=(*GLASS[:3], int(GLASS[3] * a * 1.3)) if GLASS else (*PAPER, int(236 * a)))
     if c.get("kick"): d.text((W // 2, y - 98), c["kick"], font=f_lab, fill=(*ACC, int(255 * a)), anchor="mm")

@@ -1,0 +1,189 @@
+{
+ "format": "9x16",
+ "fps": 30,
+ "theme": "bluehour",
+ "channel": "The Canadian Data Project",
+ "autoInk": true,
+ "otherColor": "#2C5190",
+ "id": "short-m5-most-babies",
+ "title": "Which province has the most babies? Every year since 1971",
+ "years": [
+  1971,
+  2025
+ ],
+ "top": 10,
+ "row": 50,
+ "valueFormat": "dec2",
+ "noun": "province",
+ "kicker": "Births per 1,000 people, July to June",
+ "short": {
+  "Newfoundland and Labrador": "Newfoundland",
+  "Prince Edward Island": "P.E.I.",
+  "British Columbia": "B.C.",
+  "Nova Scotia": "Nova Scotia",
+  "Northwest Territories and Nunavut": "N.W.T. & Nunavut"
+ },
+ "hook": {
+  "seconds": 3.0,
+  "question": "Which province has the <em>most babies</em>?"
+ },
+ "colors": {
+  "Newfoundland and Labrador": "#F09AC4",
+  "Alberta": "#BDEBFF",
+  "Saskatchewan": "#9FE3CF"
+ },
+ "plan": [
+  {
+   "kind": "run",
+   "to": 0.2,
+   "s": 2.0,
+   "ease": "linear"
+  },
+  {
+   "kind": "beat",
+   "s": 3.0,
+   "kicker": "1971–72",
+   "big": "24.01",
+   "line": "births per 1,000 in <em>Newfoundland</em>. #1 in Canada",
+   "focus": [
+    "Newfoundland and Labrador"
+   ],
+   "cardTop": 720
+  },
+  {
+   "kind": "run",
+   "to": 24,
+   "s": 8.0,
+   "ease": "linear"
+  },
+  {
+   "kind": "beat",
+   "s": 2.8,
+   "kicker": "Now look at the bottom",
+   "big": "Last",
+   "line": "<em>Newfoundland</em>: fewest births per person in 36 of 55 years",
+   "focus": [
+    "Newfoundland and Labrador"
+   ],
+   "cardTop": 720
+  },
+  {
+   "kind": "run",
+   "to": 54,
+   "s": 7.0,
+   "ease": "linear"
+  },
+  {
+   "kind": "summary",
+   "s": 4.2
+  },
+  {
+   "kind": "loop",
+   "s": 0.8
+  }
+ ],
+ "summary": {
+  "country": "Alberta",
+  "chartCaption": "Alberta births per 1,000 people, 1971–2025",
+  "kicker": "#1 most often",
+  "big": "33 yrs",
+  "line": "<em>Alberta</em>, out of 55. Saskatchewan 14.",
+  "sub": "How many siblings do you have? 👇"
+ },
+ "between": "Between cards, the year counts up; the box shows the province with the most births per 1,000 people that year.",
+ "note": "<b>Source:</b> Statistics Canada, tables 17-10-0008-01 (births, July 1 to June 30) and 17-10-0009-01 (population on July 1), 1971–2025. Rate = births in the year starting July 1 ÷ population on that July 1 × 1,000, two decimals. Bars glide between years as animation.",
+ "sources": [
+  "statcan_17100008",
+  "statcan_17100009"
+ ],
+ "method": "Births from the components of growth (July 1 of year Y to June 30 of Y+1) divided by the July 1, Y population estimate, times 1,000, rounded to two decimals (no ties for #1 or last). Recent years are preliminary.",
+ "figures": {
+  "leaders": {
+   "1971": "NL",
+   "1972": "NL",
+   "1973": "NL",
+   "1974": "NL",
+   "1975": "NL",
+   "1976": "NL",
+   "1977": "NL",
+   "1978": "AB",
+   "1979": "AB",
+   "1980": "AB",
+   "1981": "AB",
+   "1982": "AB",
+   "1983": "AB",
+   "1984": "AB",
+   "1985": "AB",
+   "1986": "AB",
+   "1987": "AB",
+   "1988": "AB",
+   "1989": "AB",
+   "1990": "AB",
+   "1991": "AB",
+   "1992": "AB",
+   "1993": "AB",
+   "1994": "MB",
+   "1995": "AB",
+   "1996": "AB",
+   "1997": "AB",
+   "1998": "AB",
+   "1999": "AB",
+   "2000": "AB",
+   "2001": "AB",
+   "2002": "AB",
+   "2003": "AB",
+   "2004": "AB",
+   "2005": "AB",
+   "2006": "AB",
+   "2007": "AB",
+   "2008": "AB",
+   "2009": "AB",
+   "2010": "SK",
+   "2011": "SK",
+   "2012": "SK",
+   "2013": "SK",
+   "2014": "SK",
+   "2015": "SK",
+   "2016": "SK",
+   "2017": "SK",
+   "2018": "SK",
+   "2019": "SK",
+   "2020": "SK",
+   "2021": "SK",
+   "2022": "SK",
+   "2023": "SK",
+   "2024": "AB",
+   "2025": "AB"
+  },
+  "counts": {
+   "NL": 7,
+   "AB": 33,
+   "MB": 1,
+   "SK": 14
+  },
+  "nl_last_years": 36
+ },
+ "post": {
+  "title": "Which province has the most babies? Every year since 1971",
+  "caption": "In 1971, Newfoundland had the most births per person in Canada (24.01 per 1,000). It's been last in 36 of 55 years since. Alberta has been #1 33 times. How many siblings do you have? 👇\n\nFree explorer, link in bio.\n\n#alberta #newfoundland #canada #babies #dataviz",
+  "desc_hook": "The province with the most births per 1,000 people, every year since 1971.",
+  "x": "Most births per 1,000 people by province, 1971–2025. Newfoundland #1 in 1971 (24.01), then last in 36 of 55 years. Alberta #1 33 times. StatCan 17-10-0008, 17-10-0009."
+ },
+ "data": {
+  "kind": "generic",
+  "file": "../data/shorts/race-most-babies.json",
+  "field": "v",
+  "names": {
+   "NL": "Newfoundland and Labrador",
+   "PE": "Prince Edward Island",
+   "NS": "Nova Scotia",
+   "NB": "New Brunswick",
+   "QC": "Quebec",
+   "ON": "Ontario",
+   "MB": "Manitoba",
+   "SK": "Saskatchewan",
+   "AB": "Alberta",
+   "BC": "British Columbia"
+  }
+ }
+}

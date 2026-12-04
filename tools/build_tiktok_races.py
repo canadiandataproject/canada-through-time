@@ -46,7 +46,7 @@ gap21 = P(OG, 2021) - P(CAL, 2021); assert 0 < gap21 < 100, gap21
 gap25_ed = P(OG, Y1) - P(ED, Y1); assert rank(Y1)[3:6] == [CAL, OG, ED] and 0 < gap25_ed < 10000, gap25_ed
 assert Y1 >= m["prelim_from"]   # latest year is preliminary: said in the note
 print(f"T6: 4th place swaps {swaps}; 2021 gap {gap21}; {Y1} Ottawa–Gatineau ahead of Edmonton by {gap25_ed}")
-top8 = set(c for y in YRS for c in rank(y)[:9])
+top8 = sorted(set(c for y in YRS for c in rank(y)[:9]))
 code = {c: f"C{i}" for i, c in enumerate(sorted(top8))}
 idx = lambda y: y - Y0
 t6 = write("fourth-city", {code[c]: {str(y): {"v": P(c, y)} for y in YRS} for c in top8}, {code[c]: c for c in top8}, dict(
@@ -138,7 +138,8 @@ assert all(lead8[y] == "AB" for y in range(2022, PER[-1] + 1))
 assert [y for y in PER if lead8[y] == "ON"] == list(range(1982, 1988))
 NAME8 = {**PROV, "YT": "Yukon", "NT+NU": "Northwest Territories and Nunavut", "NT": "Northwest Territories", "NU": "Nunavut"}
 ix8 = lambda y: y - PER[0]
-t8 = write("where-canadians-move", {k: {str(y): {"v": net[y][k]} for y in PER} for k in UNITS}, {k: NAME8[k] for k in UNITS}, dict(
+PRESENT = {y: {k for o, d, n in f["data"][str(y)] for k in (o, d)} for y in PER}   # N.W.T. + Nunavut are one unit to 1990, two after: missing is not zero
+t8 = write("where-canadians-move", {k: {str(y): {"v": net[y][k]} for y in PER if k in PRESENT[y]} for k in UNITS}, {k: NAME8[k] for k in UNITS}, dict(
     id="short-t8-where-canadians-move", title="Where Canadians move: every year since 1971", years=[PER[0], PER[-1]], top=6, signed=True, noun="province",
     kicker="Gained from other provinces, minus lost to them", short=SHORTP,
     hook=dict(seconds=3.0, question="Which province do Canadians <em>move to</em> most?"),

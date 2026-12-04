@@ -1,0 +1,249 @@
+{
+ "format": "9x16",
+ "fps": 30,
+ "theme": "bluehour",
+ "channel": "The Canadian Data Project",
+ "autoInk": true,
+ "otherColor": "#2C5190",
+ "id": "short-m4-oldest-province",
+ "title": "Canada's oldest province, every year since 1971",
+ "years": [
+  1971,
+  2026
+ ],
+ "top": 10,
+ "row": 50,
+ "valueFormat": "dec1",
+ "noun": "province",
+ "kicker": "Median age, July 1 each year",
+ "short": {
+  "Newfoundland and Labrador": "Newfoundland",
+  "Prince Edward Island": "P.E.I.",
+  "British Columbia": "B.C.",
+  "Nova Scotia": "Nova Scotia",
+  "Northwest Territories and Nunavut": "N.W.T. & Nunavut"
+ },
+ "hook": {
+  "seconds": 3.0,
+  "question": "Which province is <em>the oldest</em>?"
+ },
+ "colors": {
+  "Newfoundland and Labrador": "#F09AC4",
+  "British Columbia": "#BDEBFF",
+  "Quebec": "#9FE3CF",
+  "Nova Scotia": "#8FBDF2"
+ },
+ "plan": [
+  {
+   "kind": "run",
+   "to": 0.2,
+   "s": 2.0,
+   "ease": "linear"
+  },
+  {
+   "kind": "beat",
+   "s": 3.0,
+   "kicker": "1971",
+   "big": "Youngest",
+   "line": "<em>Newfoundland</em>: median age 20.9, last of 10",
+   "focus": [
+    "Newfoundland and Labrador"
+   ],
+   "cardTop": 720,
+   "instant": false
+  },
+  {
+   "kind": "run",
+   "to": 35,
+   "s": 10.0,
+   "ease": "linear"
+  },
+  {
+   "kind": "beat",
+   "s": 3.0,
+   "kicker": "2006",
+   "big": "Oldest",
+   "line": "<em>Newfoundland</em> alone at #1. Every year since.",
+   "focus": [
+    "Newfoundland and Labrador"
+   ],
+   "sfx": "hit",
+   "cardTop": 720
+  },
+  {
+   "kind": "run",
+   "to": 55,
+   "s": 5.0,
+   "ease": "linear"
+  },
+  {
+   "kind": "summary",
+   "s": 4.2
+  },
+  {
+   "kind": "loop",
+   "s": 0.8
+  }
+ ],
+ "summary": {
+  "country": "Newfoundland and Labrador",
+  "chartCaption": "Newfoundland median age, 1971–2026",
+  "kicker": "Newfoundland, 1971 → 2026",
+  "big": "+26.9",
+  "line": "years: median age 20.9 → <em>47.8</em>. Youngest to oldest.",
+  "sub": "Why do you think? 👇"
+ },
+ "between": "Between cards, the year counts up; the box shows the province with the highest median age that year.",
+ "note": "<b>Source:</b> Statistics Canada, table 17-10-0005-01, population estimates on July 1 by age, 1971–2026 (2026 preliminary). Median age as published. Bars glide between years as animation.",
+ "sources": [
+  "statcan_17100005"
+ ],
+ "method": "Median age as published by Statistics Canada in table 17-10-0005-01 (the 'Median age' row), July 1 each year. The latest year is preliminary.",
+ "figures": {
+  "leaders": {
+   "1971": "BC",
+   "1972": "BC",
+   "1973": "BC",
+   "1974": "BC",
+   "1975": "BC",
+   "1976": "BC",
+   "1977": "BC",
+   "1978": "BC",
+   "1979": "BC",
+   "1980": "BC",
+   "1981": "BC",
+   "1982": "BC",
+   "1983": "BC",
+   "1984": "BC",
+   "1985": "BC",
+   "1986": "BC",
+   "1987": "BC",
+   "1988": "BC",
+   "1989": "BC",
+   "1990": "BC",
+   "1991": "BC",
+   "1992": "BC",
+   "1993": "BC",
+   "1994": "QC",
+   "1995": "QC",
+   "1996": "QC",
+   "1997": "QC",
+   "1998": "QC",
+   "1999": "QC",
+   "2000": "QC",
+   "2001": "NS",
+   "2002": "NS",
+   "2003": "NS",
+   "2004": "NS",
+   "2005": "NL",
+   "2006": "NL",
+   "2007": "NL",
+   "2008": "NL",
+   "2009": "NL",
+   "2010": "NL",
+   "2011": "NL",
+   "2012": "NL",
+   "2013": "NL",
+   "2014": "NL",
+   "2015": "NL",
+   "2016": "NL",
+   "2017": "NL",
+   "2018": "NL",
+   "2019": "NL",
+   "2020": "NL",
+   "2021": "NL",
+   "2022": "NL",
+   "2023": "NL",
+   "2024": "NL",
+   "2025": "NL",
+   "2026": "NL"
+  },
+  "counts": {
+   "BC": 23,
+   "QC": 7,
+   "NS": 4,
+   "NL": 22
+  },
+  "nl": {
+   "1971": 20.9,
+   "1972": 21.2,
+   "1973": 21.6,
+   "1974": 21.9,
+   "1975": 22.3,
+   "1976": 22.7,
+   "1977": 23.2,
+   "1978": 23.7,
+   "1979": 24.2,
+   "1980": 24.7,
+   "1981": 25.3,
+   "1982": 25.8,
+   "1983": 26.2,
+   "1984": 26.7,
+   "1985": 27.3,
+   "1986": 27.9,
+   "1987": 28.4,
+   "1988": 29.0,
+   "1989": 29.6,
+   "1990": 30.2,
+   "1991": 30.7,
+   "1992": 31.2,
+   "1993": 31.8,
+   "1994": 32.5,
+   "1995": 33.3,
+   "1996": 34.1,
+   "1997": 35.0,
+   "1998": 35.9,
+   "1999": 36.7,
+   "2000": 37.4,
+   "2001": 38.1,
+   "2002": 38.8,
+   "2003": 39.4,
+   "2004": 40.0,
+   "2005": 40.7,
+   "2006": 41.3,
+   "2007": 41.9,
+   "2008": 42.3,
+   "2009": 42.6,
+   "2010": 43.0,
+   "2011": 43.4,
+   "2012": 43.8,
+   "2013": 44.3,
+   "2014": 44.7,
+   "2015": 45.1,
+   "2016": 45.6,
+   "2017": 46.0,
+   "2018": 46.6,
+   "2019": 47.1,
+   "2020": 47.6,
+   "2021": 48.0,
+   "2022": 48.1,
+   "2023": 48.0,
+   "2024": 47.9,
+   "2025": 47.8,
+   "2026": 47.8
+  }
+ },
+ "post": {
+  "title": "Canada's oldest province, every year since 1971",
+  "caption": "In 1971, Newfoundland was Canada's youngest province (median age 20.9). Since 2006 it's been the oldest. Now: 47.8. Why do you think? 👇\n\nFree explorer, link in bio.\n\n#newfoundland #canada #aging #demographics #dataviz",
+  "desc_hook": "In 1971 Newfoundland was Canada's youngest province. Since 2006 it has been the oldest.",
+  "x": "Canada's oldest province by median age, 1971–2026. Newfoundland went from youngest (20.9 in 1971) to oldest (#1 every year since 2006; 47.8 now). StatCan 17-10-0005."
+ },
+ "data": {
+  "kind": "generic",
+  "file": "../data/shorts/race-oldest-province.json",
+  "field": "v",
+  "names": {
+   "NL": "Newfoundland and Labrador",
+   "PE": "Prince Edward Island",
+   "NS": "Nova Scotia",
+   "NB": "New Brunswick",
+   "QC": "Quebec",
+   "ON": "Ontario",
+   "MB": "Manitoba",
+   "SK": "Saskatchewan",
+   "AB": "Alberta",
+   "BC": "British Columbia"
+  }
+ }
+}

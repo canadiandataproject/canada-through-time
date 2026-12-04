@@ -171,15 +171,15 @@
   "file": "../data/shorts/race-fourth-city.json",
   "field": "v",
   "names": {
-   "C8": "Winnipeg",
-   "C6": "Toronto",
-   "C1": "Edmonton",
-   "C7": "Vancouver",
-   "C4": "Ottawa - Gatineau",
-   "C2": "Hamilton",
    "C0": "Calgary",
+   "C1": "Edmonton",
+   "C2": "Hamilton",
+   "C3": "Montréal",
+   "C4": "Ottawa - Gatineau",
    "C5": "Québec",
-   "C3": "Montréal"
+   "C6": "Toronto",
+   "C7": "Vancouver",
+   "C8": "Winnipeg"
   }
  }
 }

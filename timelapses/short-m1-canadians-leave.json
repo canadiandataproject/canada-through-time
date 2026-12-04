@@ -1,0 +1,220 @@
+{
+ "format": "9x16",
+ "fps": 30,
+ "theme": "bluehour",
+ "channel": "The Canadian Data Project",
+ "autoInk": true,
+ "otherColor": "#2C5190",
+ "id": "short-m1-canadians-leave",
+ "title": "Which province do Canadians leave? Every year since 1971",
+ "years": [
+  1971,
+  2025
+ ],
+ "top": 6,
+ "order": "asc",
+ "signed": true,
+ "barAbs": true,
+ "noun": "province",
+ "kicker": "Lost to other provinces, minus gained from them",
+ "short": {
+  "Newfoundland and Labrador": "Newfoundland",
+  "Prince Edward Island": "P.E.I.",
+  "British Columbia": "B.C.",
+  "Nova Scotia": "Nova Scotia",
+  "Northwest Territories and Nunavut": "N.W.T. & Nunavut"
+ },
+ "hook": {
+  "seconds": 3.0,
+  "question": "Which province do Canadians <em>leave</em> the most?"
+ },
+ "colors": {
+  "Quebec": "#BDEBFF",
+  "Ontario": "#F09AC4",
+  "Saskatchewan": "#9FE3CF",
+  "Alberta": "#8FBDF2",
+  "British Columbia": "#C9B6FF"
+ },
+ "plan": [
+  {
+   "kind": "run",
+   "to": 1.2,
+   "s": 3.0,
+   "ease": "linear"
+  },
+  {
+   "kind": "run",
+   "to": 6,
+   "s": 3.2,
+   "ease": "inout"
+  },
+  {
+   "kind": "beat",
+   "s": 3.2,
+   "kicker": "1977–78 · the most any province has lost",
+   "big": "−46,429",
+   "line": "people from <em>Quebec</em> to the rest of Canada",
+   "focus": [
+    "Quebec"
+   ],
+   "sfx": "hit",
+   "cardTop": 720
+  },
+  {
+   "kind": "run",
+   "to": 51,
+   "s": 10.0,
+   "ease": "linear"
+  },
+  {
+   "kind": "run",
+   "to": 52,
+   "s": 1.2,
+   "ease": "inout"
+  },
+  {
+   "kind": "beat",
+   "s": 3.2,
+   "kicker": "2023–24 · the second-most ever",
+   "big": "−42,689",
+   "line": "from <em>Ontario</em>",
+   "focus": [
+    "Ontario"
+   ],
+   "sfx": "hit",
+   "cardTop": 720
+  },
+  {
+   "kind": "run",
+   "to": 54,
+   "s": 1.6,
+   "ease": "out"
+  },
+  {
+   "kind": "summary",
+   "s": 4.2
+  },
+  {
+   "kind": "loop",
+   "s": 0.8
+  }
+ ],
+ "summary": {
+  "country": "Ontario",
+  "chartCaption": "Ontario, 1971–2025 (below the line = lost people)",
+  "kicker": "5 provinces have been #1",
+  "big": "21 yrs",
+  "line": "<em>Ontario</em> lost the most in 21 of 55 years. Quebec 17.",
+  "sub": "Did you leave yours? 👇"
+ },
+ "between": "Between cards, the year counts up; the box shows the province with the largest net loss to other provinces that year. Bar length = size of the loss.",
+ "note": "<b>Source:</b> Statistics Canada, table 17-10-0045-01, interprovincial migrants, July 1 to June 30 (1971 = July 1971 to June 1972; last: 2025–26). Net = departures to other provinces minus arrivals from them. Bars glide between years as animation.",
+ "sources": [
+  "statcan_17100045"
+ ],
+ "method": "Net interprovincial migration summed over the four quarters of each July–June year; each year's nets sum to zero (checked). Ranked lowest first; bar length is the size of the net loss.",
+ "figures": {
+  "leaders": {
+   "1971": "QC",
+   "1972": "QC",
+   "1973": "QC",
+   "1974": "ON",
+   "1975": "ON",
+   "1976": "QC",
+   "1977": "QC",
+   "1978": "QC",
+   "1979": "QC",
+   "1980": "ON",
+   "1981": "QC",
+   "1982": "QC",
+   "1983": "AB",
+   "1984": "AB",
+   "1985": "SK",
+   "1986": "AB",
+   "1987": "AB",
+   "1988": "SK",
+   "1989": "SK",
+   "1990": "SK",
+   "1991": "QC",
+   "1992": "ON",
+   "1993": "ON",
+   "1994": "QC",
+   "1995": "QC",
+   "1996": "QC",
+   "1997": "QC",
+   "1998": "BC",
+   "1999": "BC",
+   "2000": "QC",
+   "2001": "SK",
+   "2002": "SK",
+   "2003": "ON",
+   "2004": "ON",
+   "2005": "ON",
+   "2006": "ON",
+   "2007": "ON",
+   "2008": "ON",
+   "2009": "ON",
+   "2010": "QC",
+   "2011": "ON",
+   "2012": "ON",
+   "2013": "ON",
+   "2014": "QC",
+   "2015": "AB",
+   "2016": "AB",
+   "2017": "SK",
+   "2018": "SK",
+   "2019": "SK",
+   "2020": "ON",
+   "2021": "ON",
+   "2022": "ON",
+   "2023": "ON",
+   "2024": "ON",
+   "2025": "ON"
+  },
+  "counts": {
+   "QC": 17,
+   "ON": 21,
+   "AB": 6,
+   "SK": 9,
+   "BC": 2
+  },
+  "changes": 21,
+  "worst": [
+   -46429,
+   1977,
+   "QC"
+  ],
+  "second": [
+   -42689,
+   2023,
+   "ON"
+  ]
+ },
+ "post": {
+  "title": "Which province do Canadians leave? Every year since 1971",
+  "caption": "Every year since 1971, one province loses the most people to the rest of Canada. 5 have been #1. Biggest ever: Quebec −46,429 in 1977–78. Second: Ontario −42,689 in 2023–24. Did you leave yours? 👇\n\nFree explorer, link in bio.\n\n#ontario #quebec #canada #moving #dataviz",
+  "desc_hook": "Every year since 1971, one province loses the most people to the rest of Canada. Five different provinces have been #1.",
+  "x": "Which province do Canadians leave most? Every year since 1971 (net interprovincial migration). Biggest loss ever: Quebec −46,429 (1977–78). Second: Ontario −42,689 (2023–24). Ontario has been #1 in 21 of 55 years. StatCan 17-10-0045."
+ },
+ "data": {
+  "kind": "generic",
+  "file": "../data/shorts/race-canadians-leave.json",
+  "field": "v",
+  "names": {
+   "AB": "Alberta",
+   "BC": "British Columbia",
+   "MB": "Manitoba",
+   "NB": "New Brunswick",
+   "NL": "Newfoundland and Labrador",
+   "NS": "Nova Scotia",
+   "NT+NU": "Northwest Territories and Nunavut",
+   "ON": "Ontario",
+   "PE": "Prince Edward Island",
+   "QC": "Quebec",
+   "SK": "Saskatchewan",
+   "YT": "Yukon",
+   "NT": "Northwest Territories",
+   "NU": "Nunavut"
+  }
+ }
+}

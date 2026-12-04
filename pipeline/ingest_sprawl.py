@@ -34,7 +34,8 @@ OUT = ROOT / "web/data/sprawl"
 CITIES = [("Toronto", "toronto", -79.38, 43.70, 55), ("Montréal", "montreal", -73.62, 45.52, 45), ("Vancouver", "vancouver", -122.95, 49.22, 42),
           ("Calgary", "calgary", -114.07, 51.04, 28), ("Edmonton", "edmonton", -113.49, 53.54, 30), ("Ottawa-Gatineau", "ottawa", -75.70, 45.40, 32),
           ("Winnipeg", "winnipeg", -97.14, 49.88, 24), ("Québec", "quebec", -71.25, 46.81, 26), ("Halifax", "halifax", -63.60, 44.68, 24),
-          ("Saskatoon", "saskatoon", -106.65, 52.13, 18), ("Regina", "regina", -104.62, 50.45, 16), ("Kelowna", "kelowna", -119.45, 49.90, 20)]
+          ("Saskatoon", "saskatoon", -106.65, 52.13, 18), ("Regina", "regina", -104.62, 50.45, 16), ("Kelowna", "kelowna", -119.45, 49.90, 20),
+          ("Victoria", "victoria", -123.40, 48.47, 20), ("Hamilton", "hamilton", -79.87, 43.24, 24)]   # added 2026-12-04
 
 
 def tiles():

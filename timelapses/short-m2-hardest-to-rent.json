@@ -1,0 +1,415 @@
+{
+ "format": "9x16",
+ "fps": 30,
+ "theme": "bluehour",
+ "channel": "The Canadian Data Project",
+ "autoInk": true,
+ "otherColor": "#2C5190",
+ "id": "short-m2-hardest-to-rent",
+ "title": "Canada's hardest city to rent in, every year since 1990",
+ "years": [
+  1990,
+  2025
+ ],
+ "top": 8,
+ "row": 62,
+ "order": "asc",
+ "valueFormat": "pct1",
+ "noun": "city",
+ "kicker": "Apartment vacancy rate, October · lowest ranked #1",
+ "short": {
+  "Kitchener-Cambridge-Waterloo": "Kitchener–Waterloo",
+  "Abbotsford-Mission": "Abbotsford",
+  "Ottawa-Gatineau": "Ottawa–Gatineau",
+  "St. Catharines-Niagara": "St. Catharines"
+ },
+ "hook": {
+  "seconds": 3.0,
+  "question": "Which Canadian city is <em>hardest to rent</em> in?"
+ },
+ "colors": {
+  "Kelowna": "#F09AC4",
+  "Greater Sudbury": "#9FE3CF",
+  "Victoria": "#BDEBFF",
+  "Barrie": "#8FBDF2",
+  "Québec": "#C9B6FF"
+ },
+ "plan": [
+  {
+   "kind": "run",
+   "to": 1.0,
+   "s": 3.0,
+   "ease": "linear"
+  },
+  {
+   "kind": "run",
+   "to": 16,
+   "s": 6.6,
+   "ease": "linear"
+  },
+  {
+   "kind": "run",
+   "to": 17,
+   "s": 1.2,
+   "ease": "inout"
+  },
+  {
+   "kind": "beat",
+   "s": 3.2,
+   "kicker": "2007 · Kelowna",
+   "big": "0.0%",
+   "line": "Rounded, zero empty apartments. Only Barrie (2000) has matched it",
+   "focus": [
+    "Kelowna"
+   ],
+   "sfx": "hit",
+   "cardTop": 720
+  },
+  {
+   "kind": "run",
+   "to": 35,
+   "s": 9.8,
+   "ease": "linear"
+  },
+  {
+   "kind": "beat",
+   "s": 2.8,
+   "kicker": "2025 · #1 now",
+   "big": "Sudbury",
+   "line": "<em>Greater Sudbury</em>, 1.3%",
+   "focus": [
+    "Greater Sudbury"
+   ],
+   "cardTop": 720
+  },
+  {
+   "kind": "summary",
+   "s": 4.2
+  },
+  {
+   "kind": "loop",
+   "s": 0.8
+  }
+ ],
+ "summary": {
+  "country": "Greater Sudbury",
+  "chartCaption": "Greater Sudbury vacancy rate, 1990–2025",
+  "kicker": "Since 1990",
+  "big": "17",
+  "line": "different cities have been the hardest to rent in",
+  "sub": "Is yours worse? 👇"
+ },
+ "between": "Between cards, the year counts up; the box shows the city with the lowest apartment vacancy rate that year (ties shown together).",
+ "note": "<b>Source:</b> CMHC Rental Market Survey via Statistics Canada table 34-10-0127-01: vacancy rate, apartments in structures of 6+ units, October, census metropolitan areas, 1990–2025. Lowest ranked #1; ties shared. Bars glide between years as animation.",
+ "sources": [
+  "statcan_34100127"
+ ],
+ "method": "CMHC October vacancy rates for privately initiated apartment structures of six units and over, by CMA, as published (one decimal). Ranked lowest first; ties for #1 are shown together. Cities with no published rate for a year are left out that year.",
+ "figures": {
+  "leaders": {
+   "1990": [
+    [
+     "Victoria"
+    ],
+    0.3
+   ],
+   "1991": [
+    [
+     "Greater Sudbury"
+    ],
+    0.5
+   ],
+   "1992": [
+    [
+     "Victoria"
+    ],
+    1.5
+   ],
+   "1993": [
+    [
+     "Vancouver"
+    ],
+    1.1
+   ],
+   "1994": [
+    [
+     "Vancouver"
+    ],
+    0.8
+   ],
+   "1995": [
+    [
+     "Toronto"
+    ],
+    0.8
+   ],
+   "1996": [
+    [
+     "Saskatoon"
+    ],
+    0.7
+   ],
+   "1997": [
+    [
+     "Calgary"
+    ],
+    0.5
+   ],
+   "1998": [
+    [
+     "Calgary"
+    ],
+    0.5
+   ],
+   "1999": [
+    [
+     "Toronto"
+    ],
+    0.8
+   ],
+   "2000": [
+    [
+     "Barrie"
+    ],
+    0.0
+   ],
+   "2001": [
+    [
+     "Victoria"
+    ],
+    0.5
+   ],
+   "2002": [
+    [
+     "Québec"
+    ],
+    0.4
+   ],
+   "2003": [
+    [
+     "Québec"
+    ],
+    0.4
+   ],
+   "2004": [
+    [
+     "Victoria"
+    ],
+    0.6
+   ],
+   "2005": [
+    [
+     "Victoria"
+    ],
+    0.5
+   ],
+   "2006": [
+    [
+     "Calgary",
+     "Victoria"
+    ],
+    0.5
+   ],
+   "2007": [
+    [
+     "Kelowna"
+    ],
+    0.0
+   ],
+   "2008": [
+    [
+     "Kelowna"
+    ],
+    0.2
+   ],
+   "2009": [
+    [
+     "Québec",
+     "St. John's"
+    ],
+    0.5
+   ],
+   "2010": [
+    [
+     "Winnipeg"
+    ],
+    0.8
+   ],
+   "2011": [
+    [
+     "Regina"
+    ],
+    0.6
+   ],
+   "2012": [
+    [
+     "Regina"
+    ],
+    0.9
+   ],
+   "2013": [
+    [
+     "Calgary"
+    ],
+    1.0
+   ],
+   "2014": [
+    [
+     "Kelowna"
+    ],
+    0.9
+   ],
+   "2015": [
+    [
+     "Victoria"
+    ],
+    0.6
+   ],
+   "2016": [
+    [
+     "Abbotsford-Mission"
+    ],
+    0.4
+   ],
+   "2017": [
+    [
+     "Abbotsford-Mission",
+     "Kelowna"
+    ],
+    0.2
+   ],
+   "2018": [
+    [
+     "Kingston"
+    ],
+    0.5
+   ],
+   "2019": [
+    [
+     "Halifax",
+     "Victoria"
+    ],
+    1.0
+   ],
+   "2020": [
+    [
+     "Abbotsford-Mission"
+    ],
+    0.6
+   ],
+   "2021": [
+    [
+     "Kelowna"
+    ],
+    0.6
+   ],
+   "2022": [
+    [
+     "Saguenay"
+    ],
+    0.6
+   ],
+   "2023": [
+    [
+     "Trois-Rivières"
+    ],
+    0.4
+   ],
+   "2024": [
+    [
+     "Québec",
+     "Trois-Rivières"
+    ],
+    1.0
+   ],
+   "2025": [
+    [
+     "Greater Sudbury"
+    ],
+    1.3
+   ]
+  },
+  "cities_at_1": [
+   "Abbotsford-Mission",
+   "Barrie",
+   "Calgary",
+   "Greater Sudbury",
+   "Halifax",
+   "Kelowna",
+   "Kingston",
+   "Québec",
+   "Regina",
+   "Saguenay",
+   "Saskatoon",
+   "St. John's",
+   "Toronto",
+   "Trois-Rivières",
+   "Vancouver",
+   "Victoria",
+   "Winnipeg"
+  ],
+  "lowest": [
+   0.0,
+   [
+    [
+     2000,
+     [
+      "Barrie"
+     ]
+    ],
+    [
+     2007,
+     [
+      "Kelowna"
+     ]
+    ]
+   ]
+  ]
+ },
+ "post": {
+  "title": "Canada's hardest city to rent in, every year since 1990",
+  "caption": "Lowest apartment vacancy rate in Canada, every year since 1990: 17 different cities have been #1. Record: Kelowna, 0.0% empty (2007). 2025: Greater Sudbury, 1.3%. Is yours worse? 👇\n\nFree explorer, link in bio.\n\n#rent #housing #canada #sudbury #dataviz",
+  "desc_hook": "The city with Canada's lowest apartment vacancy rate, every year since 1990. 17 different cities have held #1.",
+  "x": "Canada's hardest city to rent in, every year since 1990 (lowest apartment vacancy rate). 17 different cities have been #1. Record low: Kelowna 0.0% (2007), matched only by Barrie (2000). 2025: Greater Sudbury 1.3%. CMHC via StatCan 34-10-0127."
+ },
+ "data": {
+  "kind": "generic",
+  "file": "../data/shorts/race-hardest-to-rent.json",
+  "field": "v",
+  "names": {
+   "C0": "Abbotsford-Mission",
+   "C1": "Barrie",
+   "C2": "Brantford",
+   "C3": "Calgary",
+   "C4": "Edmonton",
+   "C5": "Greater Sudbury",
+   "C6": "Guelph",
+   "C7": "Halifax",
+   "C8": "Hamilton",
+   "C9": "Kelowna",
+   "C10": "Kingston",
+   "C11": "Kitchener-Cambridge-Waterloo",
+   "C12": "London",
+   "C13": "Moncton",
+   "C14": "Montréal",
+   "C15": "Oshawa",
+   "C16": "Ottawa-Gatineau",
+   "C17": "Peterborough",
+   "C18": "Québec",
+   "C19": "Regina",
+   "C20": "Saguenay",
+   "C21": "Saint John",
+   "C22": "Saskatoon",
+   "C23": "Sherbrooke",
+   "C24": "St. Catharines-Niagara",
+   "C25": "St. John's",
+   "C26": "Thunder Bay",
+   "C27": "Toronto",
+   "C28": "Trois-Rivières",
+   "C29": "Vancouver",
+   "C30": "Victoria",
+   "C31": "Windsor",
+   "C32": "Winnipeg"
+  }
+ }
+}
