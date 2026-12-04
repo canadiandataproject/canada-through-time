@@ -31,11 +31,13 @@ const TOT = D.total ? YR.map(y => { const t = D.total[y]; if (t == null) throw n
 const ASC = SC.order === 'asc';   // asc: the lowest value ranks #1
 const RANK = YR.map((y, k) => { const r = {}; NAMES.filter(c => V[c][k] != null).sort((a, b) => (ASC ? V[a][k] - V[b][k] : V[b][k] - V[a][k]) || a.localeCompare(b)).forEach((c, i) => r[c] = i); return r; });
 const SHOW = new Set(); RANK.forEach(r => Object.entries(r).forEach(([c, i]) => i < TOP && SHOW.add(c)));
-const LEADER = RANK.map(r => Object.keys(r).find(c => r[c] === 0));
+const LR = SC.leadRank || 0;   // which place the lead box follows (0 = #1; 3 = #4)
+const LEADER = RANK.map(r => Object.keys(r).find(c => r[c] === LR));
 // ties for #1 are shown as shared, never broken alphabetically on screen
-const LEADS = LEADER.map((L, k) => NAMES.filter(c => V[c][k] != null && V[c][k] === V[L][k]).sort((a, b) => RANK[k][a] - RANK[k][b]));
+const LEADS = LEADER.map((L, k) => LR ? [L] : NAMES.filter(c => V[c][k] != null && V[c][k] === V[L][k]).sort((a, b) => RANK[k][a] - RANK[k][b]));
 const short = c => (SC.short || {})[c] || c.replace(/, (People's |Federal |Islamic |Democratic )?Republic of$/, '').replace(/ SAR$/, '');
-const fmt = SC.valueFormat === 'pct1' ? n => n.toFixed(1) + '%' : n => n.toLocaleString('en-CA');
+const sgn = n => (SC.signed && n > 0 ? '+' : '') + (n < 0 ? '−' : '');
+const fmt = SC.valueFormat === 'pct1' ? n => n.toFixed(1) + '%' : SC.valueFormat === 'dec1' ? n => n.toFixed(1) : SC.valueFormat === 'pct2' ? n => sgn(n) + Math.abs(n).toFixed(2) + '%' : n => sgn(n) + Math.abs(n).toLocaleString('en-CA');
 const lerp = (a, b, t) => a + (b - a) * t, clamp01 = x => Math.max(0, Math.min(1, x)), ease = t => t * t * (3 - 2 * t);
 
 // ---------------------------------------------------------------- timeline (steps from the configuration)
@@ -63,6 +65,7 @@ for (const c of SHOW) { const d = document.createElement('div'); d.className = '
 const REF = D.ref ? YR.map(y => D.ref[y] ?? null) : null;
 let refEl = null;
 if (REF) { refEl = document.createElement('div'); refEl.id = 'ref'; refEl.innerHTML = '<b></b>'; barsEl.appendChild(refEl); }
+const lum = h => { const n = parseInt(h.slice(1), 16); return (0.2126 * (n >> 16 & 255) + 0.7152 * (n >> 8 & 255) + 0.0722 * (n & 255)) / 255; };
 const colorOf = c => (SC.colors || {})[c] || SC.otherColor || T.other;
 const measure = document.createElement('canvas').getContext('2d'); measure.font = getComputedStyle(Object.assign(document.body.appendChild(document.createElement('span')), { className: 'bar' }).appendChild(Object.assign(document.createElement('span'), { className: 'nm' }))).font;
 const UPPER = SC.theme === 'broadcast';
@@ -79,6 +82,7 @@ function drawBars(uu, alpha, focus) {
     el.style.top = (d.p * ROW).toFixed(1) + 'px'; el.style.opacity = fade.toFixed(3);
     const bar = el.querySelector('i'); bar.style.width = w.toFixed(1) + 'px'; bar.style.background = colorOf(c);
     const nm = el.querySelector('.nm'); nm.textContent = short(c); nm.className = 'nm' + (inside ? '' : ' out'); nm.style.left = (inside ? 14 : w + 12) + 'px';
+    if (SC.autoInk) nm.style.color = inside && lum(colorOf(c)) > 0.45 ? '#071330' : '';
     const pub = V[c][k], val = el.querySelector('.val');
     val.textContent = pub == null ? '' : fmt(pub); val.style.left = ((inside ? w : w + nameW - 2) + 12).toFixed(1) + 'px';
   }
@@ -91,10 +95,11 @@ function drawBars(uu, alpha, focus) {
 
 // ---------------------------------------------------------------- summary chart: one country's published yearly admissions
 function sumChart(grow) {
-  const c = SC.summary.country, vals = V[c], mx = Math.max(...vals), W = 640, H = 210, bw = W / K;
-  let out = '';
-  vals.forEach((v, i) => { const g = clamp01(grow * K - i); if (v == null || g <= 0) return; const h = v / mx * (H - 34) * ease(g);
-    out += `<rect x="${(i * bw + 2).toFixed(1)}" y="${(H - 22 - h).toFixed(1)}" width="${(bw - 4).toFixed(1)}" height="${h.toFixed(1)}" rx="2" fill="${colorOf(c)}" opacity="${i === K - 1 ? 1 : 0.55}"/>`; });
+  const c = SC.summary.country, vals = V[c], nn = vals.filter(v => v != null), mx = Math.max(0, ...nn), mn = Math.min(0, ...nn), W = 640, H = 210, bw = W / K;
+  const span = (H - 34) / Math.max(1e-9, mx - mn), zero = H - 22 + mn * span;   // negative years hang below a zero line
+  let out = mn < 0 ? `<line x1="0" x2="${W}" y1="${zero.toFixed(1)}" y2="${zero.toFixed(1)}" stroke="${T.ink3}" stroke-width="1.5"/>` : '';
+  vals.forEach((v, i) => { const g = clamp01(grow * K - i); if (v == null || g <= 0) return; const h = Math.abs(v) * span * ease(g);
+    out += `<rect x="${(i * bw + 2).toFixed(1)}" y="${(v >= 0 ? zero - h : zero).toFixed(1)}" width="${(bw - 4).toFixed(1)}" height="${h.toFixed(1)}" rx="2" fill="${colorOf(c)}" opacity="${v < 0 ? 0.35 : i === K - 1 ? 1 : 0.55}"/>`; });
   const lab = (i, a) => `<text x="${a === 'end' ? W : 0}" y="${H - 4}" text-anchor="${a}" font-family="${T.sans}" font-size="15" fill="${T.ink3}">${YR[i]}: ${fmt(vals[i])}</text>`;
   return `<svg width="${W}" height="${H}">${out}${grow >= 1 ? lab(0, 'start') + lab(K - 1, 'end') : ''}</svg>`;
 }
@@ -157,5 +162,6 @@ function renderFrame(f) {
 }
 window.CTT = { ready: false, frameCount: N, fps, renderFrame, config: SC, years: YR.map(String) };
 window.CTX = { V, RANK, LEADER, LEADS, TOT, YR, SEG, where };
+if (LR) $('lead').querySelector('.k').textContent = '#' + (LR + 1);
 renderFrame(0);
 setTimeout(() => { window.CTT.ready = true; }, 300);

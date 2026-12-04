@@ -1,0 +1,57 @@
+/* BLUE HOUR — the channel's dark look (shorts2/style.py MODE['dark']): deep night-blue sky, icy accent, glass panels,
+   Funnel Display for titles and big figures, Funnel Sans for text, Martian Mono for numbers. No orange, no paper, no serif,
+   no tiny letter-spaced capitals, no chart cards. */
+@font-face { font-family: "Funnel Display"; font-weight: 300 800; src: url(../fonts/funnel-display-latin-wght-normal.woff2) format("woff2"); }
+@font-face { font-family: "Funnel Sans"; font-weight: 300 800; src: url(../fonts/funnel-sans-latin-wght-normal.woff2) format("woff2"); }
+@font-face { font-family: "Martian Mono"; font-weight: 100 800; src: url(../fonts/martian-mono-latin-wght-normal.woff2) format("woff2"); }
+:root { --page: #0B1A3D; --ink-1: #F2F7FF; --ink-2: #BFD0EA; --ink-3: #8EA6CC; --accent: #BDEBFF; --accent-deep: #8FBDF2;
+  --serif: "Funnel Display", sans-serif; --sans: "Funnel Sans", sans-serif; --mono: "Martian Mono", monospace;
+  --t-page: #0B1A3D; --t-ink1: #F2F7FF; --t-ink2: #BFD0EA; --t-ink3: #8EA6CC; --t-accent: #BDEBFF; --t-land: #2B4776; --t-land-stroke: #A9C3EA;
+  --t-grid: #1D3A6E; --t-zero: #8EA6CC; --t-other: #2C5190; --t-bar-ink: #F2F7FF; --t-halo: #0B1A3D; --t-sans: "Funnel Sans"; --t-num: "Martian Mono";
+  --t-fonts: 640 20px "Funnel Display" | 500 20px "Funnel Sans" | 600 20px "Funnel Sans" | 450 20px "Martian Mono"; }
+html, body { background: #0B1A3D; }
+#sky { background: linear-gradient(180deg, #071330 0%, #0B1A3D 45%, #1A3366 82%, #3E63A0 100%); }
+/* small stepped cubes along the bottom edge, the explorer's sea */
+.deco-a { position: absolute; left: 0; right: 0; bottom: 0; height: 150px; opacity: .55;
+  background: linear-gradient(90deg, rgba(17,38,79,.9) 50%, rgba(22,46,92,.9) 50%) 0 0 / 24px 24px,
+              linear-gradient(0deg, rgba(29,58,110,.8) 50%, rgba(44,81,144,.5) 50%) 0 0 / 24px 24px;
+  -webkit-mask: linear-gradient(0deg, #000 0%, transparent 100%); mask: linear-gradient(0deg, #000 0%, transparent 100%); }
+.deco-b { position: absolute; left: -160px; top: -220px; width: 900px; height: 700px; border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(189,235,255,.10), rgba(189,235,255,0)); }
+.deco-c { display: none; }
+#glow { background: radial-gradient(closest-side, rgba(143,189,242,.22), rgba(143,189,242,0)); }
+
+#head { top: 92px; }
+#kicker { font: 500 19px/1.2 var(--sans); letter-spacing: 0; text-transform: none; color: var(--ink-3); }
+#q { margin-top: 12px; font: 680 50px/1.04 var(--serif); letter-spacing: -.015em; color: var(--ink-1); }
+#q em { color: var(--accent); }
+
+#yearbox { top: 304px; }
+#year { font: 700 112px/.84 var(--serif); letter-spacing: -.03em; color: var(--ink-1); }
+#lead .k { font: 700 18px/1 var(--sans); letter-spacing: 0; color: #071330; background: var(--accent); padding: 6px 10px 5px; border-radius: 6px; }
+#lead .n { font: 650 34px/1 var(--serif); color: var(--ink-1); }
+#lead .v { font: 450 20px/1 var(--mono); color: var(--accent); }
+
+.bar i { border-radius: 4px 10px 10px 4px; }
+.bar .nm { font: 600 24px/1 var(--sans); color: #F2F7FF; }
+.bar .nm.out { color: var(--ink-1); }
+.bar .val { font: 450 19px/1 var(--mono); color: var(--ink-2); }
+
+#beat { background: rgba(8,19,48,.72); border: 1px solid rgba(234,247,255,.14); border-left: 1px solid rgba(234,247,255,.14); border-radius: 18px;
+  box-shadow: 0 24px 60px rgba(3,8,22,.55); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+.kick { font: 500 21px/1.2 var(--sans); letter-spacing: 0; text-transform: none; color: var(--accent); }
+.big { font: 720 104px/.9 var(--serif); letter-spacing: -.03em; color: var(--ink-1); }
+.line { font: 500 30px/1.22 var(--sans); color: var(--ink-1); }
+.line em { color: var(--accent); }
+#summary .big { font-size: 140px; color: var(--accent); }
+#summary .line { font: 560 36px/1.18 var(--sans); }
+#summary .sub { font: 450 21px/1.4 var(--sans); color: var(--ink-2); }
+#summary .ccap { font: 500 19px/1.2 var(--sans); letter-spacing: 0; text-transform: none; color: var(--ink-3); }
+
+#note { font: 400 13.5px/1.38 var(--sans); color: var(--ink-3); }
+#note b { color: var(--ink-2); }
+#flash { background: #D7F1FF; }
+#ref { border-left-color: var(--accent); }
+#ref b { color: #071330; background: var(--accent); }
+#bug { position: absolute; left: 40px; top: 44px; font: 600 17px/1 var(--sans); color: var(--ink-3); }
+#bug::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 9px; background: var(--accent); border-radius: 3px; vertical-align: 0; }

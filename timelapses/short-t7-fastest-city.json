@@ -1,0 +1,207 @@
+{
+ "format": "9x16",
+ "fps": 30,
+ "theme": "bluehour",
+ "channel": "The Canadian Data Project",
+ "autoInk": true,
+ "otherColor": "#2C5190",
+ "id": "short-t7-fastest-city",
+ "title": "Canada's fastest-growing big city, every year since 2002",
+ "years": [
+  2002,
+  2025
+ ],
+ "top": 8,
+ "row": 62,
+ "valueFormat": "pct2",
+ "noun": "metro area",
+ "kicker": "Population growth in one year · 13 metros over 500,000",
+ "short": {
+  "Ottawa - Gatineau": "Ottawa–Gatineau",
+  "Kitchener - Cambridge - Waterloo": "Kitchener–Waterloo",
+  "St. Catharines - Niagara": "St. Catharines–Niagara"
+ },
+ "hook": {
+  "seconds": 3.0,
+  "question": "Which big Canadian city is growing <em>fastest</em>?"
+ },
+ "colors": {
+  "Calgary": "#F09AC4",
+  "Edmonton": "#9FE3CF",
+  "Kitchener - Cambridge - Waterloo": "#BDEBFF",
+  "London": "#8FBDF2",
+  "Halifax": "#C9B6FF",
+  "Vancouver": "#7FB2FF"
+ },
+ "plan": [
+  {
+   "kind": "run",
+   "to": 1.0,
+   "s": 3.0,
+   "ease": "linear"
+  },
+  {
+   "kind": "run",
+   "to": 13,
+   "s": 6.4,
+   "ease": "linear"
+  },
+  {
+   "kind": "beat",
+   "s": 2.8,
+   "kicker": "2002–2015",
+   "big": "Alberta",
+   "line": "<em>Calgary</em> or <em>Edmonton</em> led 13 of 14 years",
+   "focus": [
+    "Calgary",
+    "Edmonton"
+   ],
+   "cardTop": 780
+  },
+  {
+   "kind": "run",
+   "to": 20,
+   "s": 5.2,
+   "ease": "linear"
+  },
+  {
+   "kind": "beat",
+   "s": 2.8,
+   "kicker": "2016–2022",
+   "big": "New #1s",
+   "line": "<em>Kitchener–Waterloo</em>, <em>London</em> and <em>Halifax</em> took over",
+   "focus": [
+    "Kitchener - Cambridge - Waterloo",
+    "London",
+    "Halifax"
+   ],
+   "cardTop": 720
+  },
+  {
+   "kind": "run",
+   "to": 22,
+   "s": 2.6,
+   "ease": "inout"
+  },
+  {
+   "kind": "beat",
+   "s": 3.0,
+   "kicker": "2024 · fastest of any year",
+   "big": "6.15%",
+   "line": "<em>Calgary</em>, in a single year",
+   "focus": [
+    "Calgary"
+   ],
+   "sfx": "hit",
+   "cardTop": 780
+  },
+  {
+   "kind": "run",
+   "to": 23,
+   "s": 1.4,
+   "ease": "out"
+  },
+  {
+   "kind": "summary",
+   "s": 4.2
+  },
+  {
+   "kind": "loop",
+   "s": 0.8
+  }
+ ],
+ "summary": {
+  "country": "Calgary",
+  "chartCaption": "Calgary's growth each year, 2002–2025",
+  "kicker": "6 cities have been #1",
+  "big": "6",
+  "line": "2025: <em>Edmonton</em>. Who's #1 next year?",
+  "sub": "Comment your city 👇"
+ },
+ "between": "Between cards, the year counts up; the box shows the fastest-growing metro that year and its growth.",
+ "note": "<b>Source:</b> Statistics Canada, table 17-10-0148-01, July 1 population estimates, census metropolitan areas over 500,000 in 2025 (2021 boundaries; 2025 preliminary). Growth = change from July 1 of the year before. Bars glide between years as animation.",
+ "sources": [
+  "statcan_17100148"
+ ],
+ "method": "Growth for year Y is the July 1 estimate for Y divided by July 1 of Y−1, minus one, rounded to 2 decimals. Metros: CMAs with at least 500,000 people in 2025 (2021 boundaries). The latest year is preliminary.",
+ "figures": {
+  "metros": [
+   "Halifax",
+   "Québec",
+   "Montréal",
+   "Ottawa - Gatineau",
+   "Toronto",
+   "Hamilton",
+   "St. Catharines - Niagara",
+   "Kitchener - Cambridge - Waterloo",
+   "London",
+   "Winnipeg",
+   "Calgary",
+   "Edmonton",
+   "Vancouver"
+  ],
+  "leaders": {
+   "2002": "Calgary",
+   "2003": "Calgary",
+   "2004": "Calgary",
+   "2005": "Calgary",
+   "2006": "Calgary",
+   "2007": "Edmonton",
+   "2008": "Calgary",
+   "2009": "Edmonton",
+   "2010": "Vancouver",
+   "2011": "Calgary",
+   "2012": "Calgary",
+   "2013": "Calgary",
+   "2014": "Edmonton",
+   "2015": "Edmonton",
+   "2016": "Kitchener - Cambridge - Waterloo",
+   "2017": "London",
+   "2018": "London",
+   "2019": "Kitchener - Cambridge - Waterloo",
+   "2020": "Halifax",
+   "2021": "Halifax",
+   "2022": "Kitchener - Cambridge - Waterloo",
+   "2023": "Calgary",
+   "2024": "Calgary",
+   "2025": "Edmonton"
+  },
+  "lead_counts": {
+   "Calgary": 11,
+   "Edmonton": 5,
+   "Vancouver": 1,
+   "Kitchener - Cambridge - Waterloo": 3,
+   "London": 2,
+   "Halifax": 2
+  },
+  "record": [
+   "Calgary",
+   2024,
+   6.15
+  ]
+ },
+ "post": {
+  "title": "Canada's fastest-growing big city, every year",
+  "caption": "6 different cities have been Canada's fastest-growing big metro since 2002. Calgary hit 6.15% in one year (2024). 2025: Edmonton. Who's next? 👇\n\nFree explorer, link in bio.\n\n#calgary #edmonton #kitchener #halifax #canada"
+ },
+ "data": {
+  "kind": "generic",
+  "file": "../data/shorts/race-fastest-city.json",
+  "field": "v",
+  "names": {
+   "C2": "Halifax",
+   "C8": "Québec",
+   "C6": "Montréal",
+   "C7": "Ottawa - Gatineau",
+   "C10": "Toronto",
+   "C3": "Hamilton",
+   "C9": "St. Catharines - Niagara",
+   "C4": "Kitchener - Cambridge - Waterloo",
+   "C5": "London",
+   "C12": "Winnipeg",
+   "C0": "Calgary",
+   "C1": "Edmonton",
+   "C11": "Vancouver"
+  }
+ }
+}

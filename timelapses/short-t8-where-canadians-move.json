@@ -1,0 +1,213 @@
+{
+ "format": "9x16",
+ "fps": 30,
+ "theme": "bluehour",
+ "channel": "The Canadian Data Project",
+ "autoInk": true,
+ "otherColor": "#2C5190",
+ "id": "short-t8-where-canadians-move",
+ "title": "Where Canadians move: every year since 1971",
+ "years": [
+  1971,
+  2025
+ ],
+ "top": 6,
+ "signed": true,
+ "noun": "province",
+ "kicker": "Gained from other provinces, minus lost to them",
+ "short": {
+  "Newfoundland and Labrador": "Newfoundland",
+  "Prince Edward Island": "P.E.I.",
+  "British Columbia": "B.C.",
+  "Northwest Territories": "N.W.T.",
+  "Northwest Territories and Nunavut": "N.W.T. & Nunavut"
+ },
+ "hook": {
+  "seconds": 3.0,
+  "question": "Which province do Canadians <em>move to</em> most?"
+ },
+ "colors": {
+  "Alberta": "#F09AC4",
+  "British Columbia": "#BDEBFF",
+  "Ontario": "#9FE3CF"
+ },
+ "plan": [
+  {
+   "kind": "run",
+   "to": 1.2,
+   "s": 3.0,
+   "ease": "linear"
+  },
+  {
+   "kind": "run",
+   "to": 16,
+   "s": 7.2,
+   "ease": "linear"
+  },
+  {
+   "kind": "beat",
+   "s": 2.6,
+   "kicker": "1982–1987",
+   "big": "Ontario",
+   "line": "was #1 for six years. Not since.",
+   "focus": [
+    "Ontario"
+   ],
+   "cardTop": 760
+  },
+  {
+   "kind": "run",
+   "to": 50,
+   "s": 7.0,
+   "ease": "linear"
+  },
+  {
+   "kind": "run",
+   "to": 52,
+   "s": 1.4,
+   "ease": "inout"
+  },
+  {
+   "kind": "beat",
+   "s": 3.4,
+   "kicker": "2023–24 · most of any province, any year",
+   "big": "+48,394",
+   "line": "to <em>Alberta</em>. Ontario: −42,689, its worst year on record",
+   "focus": [
+    "Alberta",
+    "Ontario"
+   ],
+   "sfx": "hit",
+   "cardTop": 740
+  },
+  {
+   "kind": "run",
+   "to": 54,
+   "s": 1.6,
+   "ease": "out"
+  },
+  {
+   "kind": "summary",
+   "s": 4.2
+  },
+  {
+   "kind": "loop",
+   "s": 0.8
+  }
+ ],
+ "summary": {
+  "country": "Alberta",
+  "chartCaption": "Alberta, 1971–2025 (below the line = lost people)",
+  "kicker": "8 lead changes since 1971",
+  "big": "30 yrs",
+  "line": "<em>Alberta</em> #1 in 30 of 55 years. B.C. 19. Ontario 6.",
+  "sub": "Where did you move from? 👇"
+ },
+ "between": "Between cards, the year counts up; the box shows the province with the largest net gain that year. Bars at the bottom can be negative (a stub with a minus sign).",
+ "note": "<b>Source:</b> Statistics Canada, table 17-10-0045-01, interprovincial migrants, sum of four quarters, July 1 to June 30 (1971 = July 1971 to June 1972; last: 2025–26). Net = arrivals from other provinces minus departures to them. Bars glide between years as animation.",
+ "sources": [
+  "statcan_17100045"
+ ],
+ "method": "Net interprovincial migration = in-migrants from every other province or territory minus out-migrants to them, summed over the four quarters of each July–June year. Each year's nets sum to zero (checked). Negative values are drawn as a short stub with a minus sign.",
+ "figures": {
+  "leaders": {
+   "1971": "BC",
+   "1972": "BC",
+   "1973": "BC",
+   "1974": "AB",
+   "1975": "AB",
+   "1976": "AB",
+   "1977": "AB",
+   "1978": "AB",
+   "1979": "AB",
+   "1980": "AB",
+   "1981": "AB",
+   "1982": "ON",
+   "1983": "ON",
+   "1984": "ON",
+   "1985": "ON",
+   "1986": "ON",
+   "1987": "ON",
+   "1988": "BC",
+   "1989": "BC",
+   "1990": "BC",
+   "1991": "BC",
+   "1992": "BC",
+   "1993": "BC",
+   "1994": "BC",
+   "1995": "BC",
+   "1996": "AB",
+   "1997": "AB",
+   "1998": "AB",
+   "1999": "AB",
+   "2000": "AB",
+   "2001": "AB",
+   "2002": "AB",
+   "2003": "AB",
+   "2004": "AB",
+   "2005": "AB",
+   "2006": "AB",
+   "2007": "AB",
+   "2008": "AB",
+   "2009": "BC",
+   "2010": "AB",
+   "2011": "AB",
+   "2012": "AB",
+   "2013": "AB",
+   "2014": "AB",
+   "2015": "BC",
+   "2016": "BC",
+   "2017": "BC",
+   "2018": "BC",
+   "2019": "BC",
+   "2020": "BC",
+   "2021": "BC",
+   "2022": "AB",
+   "2023": "AB",
+   "2024": "AB",
+   "2025": "AB"
+  },
+  "lead_counts": {
+   "BC": 19,
+   "AB": 30,
+   "ON": 6
+  },
+  "changes": 8,
+  "best": [
+   48394,
+   2023,
+   "AB"
+  ],
+  "worst_any": [
+   -46429,
+   1977,
+   "QC"
+  ],
+  "ontario_2023": -42689
+ },
+ "post": {
+  "title": "Where Canadians move, every year since 1971",
+  "caption": "Every year since 1971, one province gains the most people from the rest of Canada. Only 3 have ever been #1. 2023–24: Alberta +48,394, the most any province has ever gained. Ontario −42,689, its worst year on record. Where did you move from? 👇\n\nFree explorer, link in bio.\n\n#alberta #ontario #bc #canada #dataviz"
+ },
+ "data": {
+  "kind": "generic",
+  "file": "../data/shorts/race-where-canadians-move.json",
+  "field": "v",
+  "names": {
+   "AB": "Alberta",
+   "BC": "British Columbia",
+   "MB": "Manitoba",
+   "NB": "New Brunswick",
+   "NL": "Newfoundland and Labrador",
+   "NS": "Nova Scotia",
+   "NT": "Northwest Territories",
+   "NT+NU": "Northwest Territories and Nunavut",
+   "NU": "Nunavut",
+   "ON": "Ontario",
+   "PE": "Prince Edward Island",
+   "QC": "Quebec",
+   "SK": "Saskatchewan",
+   "YT": "Yukon"
+  }
+ }
+}

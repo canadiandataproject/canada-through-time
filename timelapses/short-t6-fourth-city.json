@@ -1,0 +1,185 @@
+{
+ "format": "9x16",
+ "fps": 30,
+ "theme": "bluehour",
+ "channel": "The Canadian Data Project",
+ "autoInk": true,
+ "otherColor": "#2C5190",
+ "id": "short-t6-fourth-city",
+ "title": "Canada's 4th-biggest city keeps changing",
+ "years": [
+  2001,
+  2025
+ ],
+ "top": 8,
+ "leadRank": 3,
+ "noun": "metro area",
+ "kicker": "Metro population, July 1 each year",
+ "short": {
+  "Ottawa - Gatineau": "Ottawa–Gatineau",
+  "Kitchener - Cambridge - Waterloo": "Kitchener–Waterloo"
+ },
+ "hook": {
+  "seconds": 3.0,
+  "question": "Who’s Canada’s <em>#4 city</em> right now?"
+ },
+ "colors": {
+  "Calgary": "#F09AC4",
+  "Ottawa - Gatineau": "#BDEBFF",
+  "Edmonton": "#9FE3CF"
+ },
+ "plan": [
+  {
+   "kind": "run",
+   "to": 1.2,
+   "s": 3.0,
+   "ease": "linear"
+  },
+  {
+   "kind": "run",
+   "to": 12,
+   "s": 6.0,
+   "ease": "linear"
+  },
+  {
+   "kind": "run",
+   "to": 13,
+   "s": 1.2,
+   "ease": "inout"
+  },
+  {
+   "kind": "beat",
+   "s": 2.8,
+   "kicker": "2014",
+   "big": "Calgary",
+   "line": "passes <em>Ottawa–Gatineau</em> for #4",
+   "focus": [
+    "Calgary",
+    "Ottawa - Gatineau"
+   ],
+   "sfx": "hit",
+   "cardTop": 760
+  },
+  {
+   "kind": "run",
+   "to": 20,
+   "s": 4.4,
+   "ease": "inout"
+  },
+  {
+   "kind": "beat",
+   "s": 3.2,
+   "kicker": "2021 · Ottawa–Gatineau takes it back",
+   "big": "by 98",
+   "line": "people. Out of 1.5 million.",
+   "focus": [
+    "Calgary",
+    "Ottawa - Gatineau"
+   ],
+   "sfx": "hit",
+   "cardTop": 760
+  },
+  {
+   "kind": "run",
+   "to": 24,
+   "s": 3.8,
+   "ease": "inout"
+  },
+  {
+   "kind": "beat",
+   "s": 3.4,
+   "kicker": "2025 · Calgary #4. Now watch #5",
+   "big": "7,629",
+   "line": "people between <em>Ottawa–Gatineau</em> and <em>Edmonton</em>",
+   "focus": [
+    "Ottawa - Gatineau",
+    "Edmonton"
+   ],
+   "sfx": "hit",
+   "cardTop": 720
+  },
+  {
+   "kind": "summary",
+   "s": 4.0
+  },
+  {
+   "kind": "loop",
+   "s": 0.8
+  }
+ ],
+ "summary": {
+  "country": "Edmonton",
+  "chartCaption": "Edmonton metro, 2001–2025",
+  "kicker": "Next swap?",
+  "big": "7,629",
+  "line": "Does <em>Edmonton</em> pass Ottawa–Gatineau next year?",
+  "sub": "Comment your call 👇"
+ },
+ "between": "Between cards, the year counts up; the box shows which metro area is #4 that year and its published population.",
+ "note": "<b>Source:</b> Statistics Canada, table 17-10-0148-01, population estimates by census metropolitan area, July 1, 2001–2025 (2021 boundaries; 2025 preliminary). Bars glide between years as animation; every number shown is a published estimate.",
+ "sources": [
+  "statcan_17100148"
+ ],
+ "method": "Populations are Statistics Canada's July 1 estimates for census metropolitan areas on 2021 boundaries; the latest year is preliminary. Ranks use published values. Bars move between consecutive years as animation only.",
+ "figures": {
+  "fourth": {
+   "2001": "Ottawa - Gatineau",
+   "2002": "Ottawa - Gatineau",
+   "2003": "Ottawa - Gatineau",
+   "2004": "Ottawa - Gatineau",
+   "2005": "Ottawa - Gatineau",
+   "2006": "Ottawa - Gatineau",
+   "2007": "Ottawa - Gatineau",
+   "2008": "Ottawa - Gatineau",
+   "2009": "Ottawa - Gatineau",
+   "2010": "Ottawa - Gatineau",
+   "2011": "Ottawa - Gatineau",
+   "2012": "Ottawa - Gatineau",
+   "2013": "Ottawa - Gatineau",
+   "2014": "Calgary",
+   "2015": "Calgary",
+   "2016": "Calgary",
+   "2017": "Calgary",
+   "2018": "Calgary",
+   "2019": "Calgary",
+   "2020": "Calgary",
+   "2021": "Ottawa - Gatineau",
+   "2022": "Calgary",
+   "2023": "Calgary",
+   "2024": "Calgary",
+   "2025": "Calgary"
+  },
+  "swaps": [
+   2014,
+   2021,
+   2022
+  ],
+  "gap_2021": 98,
+  "gap_latest_og_ed": 7629,
+  "latest": {
+   "Calgary": 1836012,
+   "Ottawa - Gatineau": 1700014,
+   "Edmonton": 1692385
+  }
+ },
+ "post": {
+  "title": "Canada's 4th-biggest city keeps changing",
+  "caption": "Calgary passed Ottawa–Gatineau for #4 in 2014. Ottawa–Gatineau took it back in 2021 by 98 people. Now Edmonton is 7,629 behind Ottawa–Gatineau for #5. Your call? 👇\n\nFree explorer, link in bio.\n\n#calgary #edmonton #ottawa #canada #dataviz"
+ },
+ "data": {
+  "kind": "generic",
+  "file": "../data/shorts/race-fourth-city.json",
+  "field": "v",
+  "names": {
+   "C8": "Winnipeg",
+   "C6": "Toronto",
+   "C1": "Edmonton",
+   "C7": "Vancouver",
+   "C4": "Ottawa - Gatineau",
+   "C2": "Hamilton",
+   "C0": "Calgary",
+   "C5": "Québec",
+   "C3": "Montréal"
+  }
+ }
+}
