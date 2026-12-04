@@ -29,6 +29,11 @@ MODE = {
                        ink="#2E2014", ink2="#4E3B27", ink3="#6E5A44", accent="#2E2014", on_accent="#F3EAD6", spike="#2E2014", wire="#9E2B25",
                        glass=(243, 234, 214, 225), glass_line=(46, 32, 20, 40), less="#9E2B25", more="#2E2014",
                        vox=["#D6C39C", "#CDBB95", "#C4B28B", "#BBA982"], vox_side="#8F7B5E"),
+    # Terry Fox (2026-12-04, Tyson: "Canadian aesthetic colours to honour the hero"): flag red on white, no other colour
+    "canada": dict(name="Maple", bg="#FBF6F4", bg_top="#FBF6F4", bg_bottom="#F3E6E3", land="#FFFFFF", neighbour="#F1E4E1", border="#D52B1E",
+                   ink="#1C1214", ink2="#4E3236", ink3="#6E5458", accent="#D52B1E", on_accent="#FFFFFF", spike="#D52B1E", wire="#D52B1E",
+                   glass=(255, 255, 255, 222), glass_line=(213, 43, 30, 40), less="#D52B1E", more="#1C1214",
+                   vox=["#FFFFFF", "#F7ECEA", "#F0DEDB", "#E8CFCB"], vox_side="#D9B9B4"),
     "dark": dict(name="Blue hour", bg="#0B1A3D", bg_top="#071330", bg_bottom="#3E63A0", land="#2B4776", neighbour="#1C2638", border="#A9C3EA",
                  ink="#F2F7FF", ink2="#BFD0EA", ink3="#8EA6CC", accent="#BDEBFF", on_accent="#071330", spike="#F2F8FF", wire="#D7F1FF",
                  glass=(8, 19, 48, 158), glass_line=(234, 247, 255, 36), less="#F09AC4", more="#8FBDF2",
@@ -36,8 +41,16 @@ MODE = {
 }
 
 
+OLDMAP = False   # set by a renderer for the Expedition theme: every kind maps to IM FELL English (old-map lettering)
+
+
 def font(kind: str, size: int, weight: int | None = None) -> ImageFont.FreeTypeFont:
-    """kind: 'display' (Funnel Display), 'ui' (Funnel Sans), 'mono' (Martian Mono, figures)."""
+    """kind: 'display' (Funnel Display), 'ui' (Funnel Sans), 'mono' (Martian Mono, figures); 'sc' / 'italic' fall back to 'ui'.
+    With OLDMAP on: display/mono -> IM FELL English Roman, ui/italic -> Italic, sc -> small caps (OFL, Igino Marini)."""
+    if OLDMAP:
+        name = {"display": "IMFeENrm28P.ttf", "mono": "IMFeENrm28P.ttf", "sc": "IMFeENsc28P.ttf"}.get(kind, "IMFeENit28P.ttf")
+        return ImageFont.truetype(str(FONTS / name), int(round(size * 1.12)))
+    kind = "ui" if kind in ("sc", "italic") else kind
     name = {"display": "FunnelDisplay-Variable.ttf", "ui": "FunnelSans-Variable.ttf"}.get(kind, "MartianMono-Variable.ttf")
     f = ImageFont.truetype(str(FONTS / name), size)
     f.set_variation_by_axes([weight or {"display": 640, "ui": 500}.get(kind, 450)])

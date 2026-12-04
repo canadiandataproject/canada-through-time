@@ -21,6 +21,9 @@ W, H, FPS, SS, MAP_Y, MAP = MG.W, MG.H, MG.FPS, MG.SS, MG.MAP_Y, MG.MAP
 MON = MG.MON
 HOOK, RUN, CARD, END1, END2 = 3.0, 24.0, 2.4, 3.4, 3.0   # RUN grows with the number of cards (at least 9 s of movement)
 f_lab = font("mono", 22, 600)
+_R = [(0, 1.0), (0.12, 0.76), (0.24, 0.84), (0.19, 0.48), (0.38, 0.66), (0.43, 0.57), (0.62, 0.62), (0.55, 0.42), (0.64, 0.37),
+      (0.36, 0.15), (0.41, 0.05), (0.06, 0.10), (0.06, -0.22), (0.0, -0.22)]
+LEAF = [(x, y - 0.35) for x, y in _R] + [(-x, y - 0.35) for x, y in reversed(_R[1:-1])]   # simplified flag maple leaf, centred
 
 
 def day(d):
@@ -109,6 +112,7 @@ def make(sid, out):
 
 def setup(cues):
     cfg = CFG[cues["story"]]; MG.theme(cfg["mode"])
+    global f_lab; f_lab = font("sc" if cfg["mode"] == "expedition" else "mono", 22 if cfg["mode"] != "expedition" else 24, 600)
     st = json.loads((ROOT / f"web/data/journeys/{cues['story']}.json").read_text())
     ev, t_end = timeline(cfg, st)
     if cfg["odometer"] == "route": assert abs(odo(len(st["route"]) - 1, cfg, st) - cues["checks"]["total_km"]) < 1e-6   # numbers on cards = data
@@ -144,8 +148,13 @@ def frame(t, cues, cfg, st, ev, base, P, k):
     x0, y0 = R[i_now][0], R[i_now][1]
     if fr > 0 and i_now + 1 < len(R): x0 += (R[i_now + 1][0] - x0) * fr; y0 += (R[i_now + 1][1] - y0) * fr
     x, y = P(x0, y0); r = 12 * SS
-    dl.ellipse([x - r - 3 * SS, y - r - 3 * SS, x + r + 3 * SS, y + r + 3 * SS], fill=(*MG.HALO, 230))
-    dl.ellipse([x - r, y - r, x + r, y + r], fill=(*MG.PINK, 255))
+    if cfg["mode"] == "canada":   # a maple leaf for Terry
+        sc = 30 * SS; leaf = [(x + px * sc, y - py * sc) for px, py in LEAF]
+        dl.polygon([(x + px * sc * 1.18, y - py * sc * 1.18 + 0.05 * sc) for px, py in LEAF], fill=(*MG.HALO, 235))
+        dl.polygon(leaf, fill=(*MG.PINK, 255))
+    else:
+        dl.ellipse([x - r - 3 * SS, y - r - 3 * SS, x + r + 3 * SS, y + r + 3 * SS], fill=(*MG.HALO, 230))
+        dl.ellipse([x - r, y - r, x + r, y + r], fill=(*MG.PINK, 255))
     lay = lay.resize((MAP, MAP), Image.LANCZOS)
     mp = base.convert("RGBA"); mp.alpha_composite(lay)
     img = Image.new("RGB", (W, H), MG.BG); img.paste(mp.convert("RGB"), (0, MAP_Y)); d = ImageDraw.Draw(img, "RGBA")

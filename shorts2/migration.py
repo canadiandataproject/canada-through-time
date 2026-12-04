@@ -23,6 +23,7 @@ THEMES = {
     "dark": dict(land=(30, 52, 94), water=(8, 20, 50), hero="#F09AC4", dot_halo=(8, 20, 50)),
     "light": dict(land=(244, 247, 251), water=(150, 182, 222), hero="#D23C7E", dot_halo=(244, 247, 251)),
     "aurora": dict(land=(21, 64, 60), water=(3, 22, 26), hero="#C9A6FF", dot_halo=(3, 22, 26)),
+    "canada": dict(land=(255, 255, 255), water=(234, 221, 219), hero="#D52B1E", dot_halo=(255, 255, 255)),
     "expedition": dict(land=(214, 195, 156), water=(190, 201, 186), hero="#9E2B25", dot_halo=(243, 234, 214), coast=(90, 70, 48), dashed=True, graticule=True),
 }
 def theme(mode):
@@ -31,6 +32,10 @@ def theme(mode):
     BG, INK, INK2, INK3, ACC, GLASS = hx(M["bg"]), hx(M["ink"]), hx(M["ink2"]), hx(M["ink3"]), hx(M["accent"]), M["glass"]
     LAND, WATER, PINK, HALO = T["land"], T["water"], hx(T["hero"]), T["dot_halo"]
     global COAST, DASHED, GRAT; COAST, DASHED, GRAT = T.get("coast"), T.get("dashed", False), T.get("graticule", False)
+    import style; style.OLDMAP = mode == "expedition"   # old-map lettering goes with the old-map look
+    global f_big, f_mid, f_lab, f_sub, f_date, f_src
+    f_big, f_mid, f_lab, f_sub = font("display", 132, 700), font("display", 92, 700), font("sc" if style.OLDMAP else "ui", 44, 520), font("italic", 40, 480)
+    f_date, f_src = font("mono", 54, 600), font("italic" if style.OLDMAP else "mono", 18, 400)
 COAST = DASHED = GRAT = None
 theme("dark")
 f_big, f_mid, f_lab, f_sub = font("display", 132, 700), font("display", 92, 700), font("ui", 44, 520), font("ui", 40, 480)
@@ -243,7 +248,7 @@ def card(d, c, a):
     if c.get("sub"):
         fs = f_sub
         for sz in (40, 36, 32, 29):
-            fs = font("ui", sz, 480)
+            fs = font("italic", sz, 480)
             if d.textlength(c["sub"], font=fs) <= W - 150: break
         d.text((W // 2, y + 104 + extra), c["sub"], font=fs, fill=(*INK2, int(255 * a)), anchor="mm")
 
