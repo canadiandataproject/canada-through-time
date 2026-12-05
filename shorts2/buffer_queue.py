@@ -24,10 +24,23 @@ D = "mutation($i: DeletePostInput!){ deletePost(input:$i){ __typename ... on Del
 M = "mutation($i: CreatePostInput!){ createPost(input:$i){ __typename ... on PostActionSuccess { post { id dueAt status } } ... on MutationError { message } } }"
 
 
+class RateLimited(Exception):
+    pass
+
+
 def q(query, v):
-    r = urllib.request.Request("https://api.buffer.com", data=json.dumps({"query": query, "variables": v}).encode(),
-                               headers={"Authorization": "Bearer " + os.environ["BUFFER_KEY"], "Content-Type": "application/json"})
-    return json.load(urllib.request.urlopen(r, timeout=180))
+    """One GraphQL call. Buffer answers 429 when called too fast: wait (Retry-After, else 20/40/80 s) and try again,
+    then give up with RateLimited so the run still saves what it scheduled and the next run carries on."""
+    import time, urllib.error
+    for wait in (20, 40, 80, None):
+        r = urllib.request.Request("https://api.buffer.com", data=json.dumps({"query": query, "variables": v}).encode(),
+                                   headers={"Authorization": "Bearer " + os.environ["BUFFER_KEY"], "Content-Type": "application/json"})
+        try:
+            return json.load(urllib.request.urlopen(r, timeout=180))
+        except urllib.error.HTTPError as err:
+            if err.code != 429: raise
+            if wait is None: raise RateLimited()
+            ra = err.headers.get("Retry-After"); time.sleep(min(int(ra), 300) if ra and ra.isdigit() else wait)
 
 
 def media_ok(name):
@@ -87,18 +100,25 @@ def main():
         if not e.get("errors"): e.pop("errors", None)
     # earliest due post first on every channel, so Buffer's 10-queued-post cap always holds the next posts in date order
     todo = sorted(((w, e["num"], site, e) for e in qd["shorts"] for site, w in e["when"].items() if e.setdefault("status", {}).get(site, "pending") == "pending"), key=lambda x: x[0])
-    reach = {}
+    reach, full = {}, set()
     for w, _, site, e in todo:
         st = e["status"]
+        if site in full: continue   # Buffer said this channel is full: the rest wait for the next run (no calls, so no 429)
         if e["media"] not in reach: reach[e["media"]] = media_ok(e["media"])
         if not reach[e["media"]]: print(f'#{e["num"]} {site}: {BASE + e["media"]} not reachable, skipped'); continue
         if True:
             if any(p.startswith(f'#{e["num"]} {site}:') or p.startswith(f'#{e["num"]}:') for p in problems): print(f'#{e["num"]} {site}: skipped (see above)'); continue
-            r = q(M, {"i": inputs(e, copy.get(e["num"], {}), site)})
+            try:
+                r = q(M, {"i": inputs(e, copy.get(e["num"], {}), site)})
+            except RateLimited:
+                print("Buffer rate limit: stopping here; the next run carries on"); break
             res = (r.get("data") or {}).get("createPost") or {}
             if res.get("__typename") == "PostActionSuccess":
                 st[site] = "scheduled"; e.setdefault("buffer_ids", {})[site] = res["post"]["id"]; changed = True
                 print(f'#{e["num"]} {site}: scheduled {res["post"]["dueAt"]}')
+            elif "limit reached" in (res.get("message") or ""):
+                full.add(site); st[site] = "pending"; e.get("errors", {}).pop(site, None); changed = True
+                print(f'{site}: Buffer full (10 queued); #{e["num"]} and later {site} posts wait for the next run')
             else:
                 st[site] = "error"; e.setdefault("errors", {})[site] = (res.get("message") or json.dumps(r))[:300]; changed = True
                 print(f'#{e["num"]} {site}: ERROR {e["errors"][site]}')

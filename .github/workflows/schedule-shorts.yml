@@ -7,7 +7,7 @@ on:
   push:
     paths: ["shorts2/queue.json"]
   schedule:
-    - cron: "17 14,2 * * *"   # 8:17 AM and 8:17 PM Edmonton (UTC-6)
+    - cron: "17 14,21,2 * * *"   # 8:17 AM, 3:17 PM and 8:17 PM Edmonton (UTC-6): after each day's posts free Buffer slots
   workflow_dispatch:
 permissions:
   contents: write
