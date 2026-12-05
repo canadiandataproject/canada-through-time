@@ -317,9 +317,12 @@
     "caption": "You asked for Athens 🏛️ Land under buildings went 141 → 182 km² since 1975 (×1.29), slower than every Canadian city we've shown. In 1975 it already covered more than Calgary does today (135 km²). Which city next? 👇\n\nFree explorer, link in bio.\n\n#athens #greece #fromspace #urbanplanning #dataviz"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
-   "note": "TikTok-only, viewer request (Whiteout theme)"
+   "note": "TikTok-only, viewer request (Whiteout theme)",
+   "buffer_ids": {
+    "tiktok": "6b148aadb4760ec00e1df45b"
+   }
   },
   {
    "num": "35",
@@ -596,9 +599,13 @@
     "caption": "Montréal from space: land under buildings went 253 → 420 km² since 1975. ×1.66 since 1975, #9 of 14 Canadian cities. Montréal or Toronto: which spread faster? 🛰️\n\nFree explorer, link in bio.\n\n#montreal #quebec #canada #fromspace"
    },
    "status": {
-    "youtube": "pending",
-    "x": "pending",
+    "youtube": "scheduled",
+    "x": "scheduled",
     "tiktok": "pending"
+   },
+   "buffer_ids": {
+    "youtube": "6b148aaf1835e1e9e9ee8438",
+    "x": "6b148ab06f7991d6c5e8f666"
    }
   },
   {
