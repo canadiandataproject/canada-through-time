@@ -1798,3 +1798,82 @@ body.st-vert #st-proof { left: 40px; top: 236px; font-size: 19px; padding: 7px 1
 #cl .mv-g > span { flex-basis: 100%; font-size: 12px; color: var(--ink-3); }
 #cl .mv-g .chip { cursor: pointer; background: none; font: inherit; font-size: 12.5px; }
 #cl .mv-g .chip.on { color: var(--accent-ink, var(--ink-1)); border-color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, transparent); }
+
+/* ================================================================== CLEAN-UP (2026-12-05) — visual only
+ * 1 map is the hero: narrower reading column and place panel, view bar + map buttons share one row, so the country fills
+ *   the space between them (explore.js deskRegion measures these boxes). 2–3 labels and callout are in explore.js.
+ * 5 home: a typographic index instead of a wall of cards. 6 header fits at laptop and phone widths. 7 no stray "p". */
+@media (min-width: 1101px) {
+  .v-s:not(.studio) #reading { left: 36px; width: 340px; }
+  body.v-s.ty-route:not(.studio) #r-title { font-size: 56px; }
+  .v-s:not(.studio) #sheet { width: 372px; padding: 30px 30px 10px 40px; }
+  .v-s:not(.studio) #layers { right: 400px; }
+  body:not(.studio) #ctlrow { position: absolute; left: 394px; right: 338px; bottom: 122px; display: flex; flex-wrap: wrap-reverse; justify-content: center; align-items: center; gap: 8px 12px; z-index: 6; pointer-events: none; }
+  body:not(.studio) #ctlrow > * { pointer-events: auto; }
+  body:not(.studio) #ctlrow #viewbar, body:not(.studio) #ctlrow #mapctl { position: static; inset: auto; margin: 0; transform: none; }
+  body:not(.studio) #ctlrow #mapctl { gap: 6px; }
+  body:not(.studio) #ctlrow #mapctl button { width: 34px; height: 34px; }
+  body:not(.studio) #ctlrow #viewbar button { padding: 8px 10px; }
+}
+@media (min-width: 1101px) and (max-width: 1600px) { #mapctl [data-act=zin], #mapctl [data-act=zout] { display: none; } }   /* wheel, pinch and double-click still zoom */
+@media (max-width: 1100px) { #ctlrow { display: contents; } }
+
+/* 4 spikes: the cap stays bright; the shaded side comes from the column material (explore.js) */
+
+/* 6 header: short section names below 1500 px, so the help button is never cut off; phones drop the help button
+ * (the tour link sits at the foot of the home page) and tighten the section pills */
+@media (min-width: 901px) and (max-width: 1500px) { .id-route #shell .worlds .lg { display: none; } .id-route #shell .worlds .sm { display: inline; } .id-route #shell .worlds button { padding: 0 12px; } }
+@media (min-width: 901px) and (max-width: 1240px) { .id-route #shell .bt em { display: none; } }
+@media (max-width: 480px) {
+  .id-route #shell .qhelp { display: none; }
+  .id-route #shell .worlds button { padding: 0 4px; font-size: 11px; }
+  .id-route #shell { gap: 3px; }
+}
+/* phone: every view name fits on one line */
+@media (max-width: 480px) { #viewbar button { padding: 7px 7px !important; font-size: 12px !important; } }
+
+/* 7 the Preliminary chip already says it; drop the superscript p from the sentence */
+#reading:has(#r-meta .prelim) #finding sup.pm { display: none; }
+
+/* 5 home: an index to read down, not a dashboard. No boxes around the questions, worlds or gaps; space does the work. */
+.id-route #home { background: color-mix(in srgb, var(--page) 84%, transparent); }
+.id-route #home .hworlds { gap: 8px 28px; margin-bottom: 36px; }
+.id-route .hworld { background: none; box-shadow: none; min-height: 0; padding: 14px 10px 12px; border-radius: 18px; gap: 6px; }
+.id-route .hworld:hover { background: var(--glass); box-shadow: none; transform: none; }
+.id-route .hworld .wt { font-size: 30px; letter-spacing: -.03em; }
+.id-route #home .hgap:not(.small):not(.hrc), .id-route .hgap.small { background: none; box-shadow: none; border-radius: 18px; padding: 14px 10px; }
+.id-route #home .hgap:not(.small):not(.hrc):hover, .id-route .hgap.small:hover { background: var(--glass); box-shadow: none; }
+.id-route #home .hgap:not(.small):not(.hrc) .gt { font-size: 40px; }
+.id-route #home .hgaps { gap: 8px 28px; margin-bottom: 24px; }
+.id-route #home .hgaps .gt { font-size: 24px; }
+.id-route #home .hgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px 28px; }
+.id-route .hcard { display: grid; grid-template-columns: minmax(0, 1fr) 112px; grid-template-areas: "q q" "big sp" "sub sub"; align-items: end; column-gap: 14px; row-gap: 4px;
+  background: none; box-shadow: none; border-radius: 18px; padding: 14px 10px 12px; }
+.id-route .hcard:hover { background: var(--glass); box-shadow: none; }
+.id-route .hcard .hsec { display: none; }
+.id-route .hcard .hq { grid-area: q; min-height: 0; color: var(--ink-2); font-weight: 500; }
+.id-route .hcard .hbig { grid-area: big; margin: 0; font-size: 36px; overflow-wrap: anywhere; }
+.id-route .hcard .hsub { grid-area: sub; min-height: 0; color: var(--ink-3); }
+.id-route .hcard svg { grid-area: sp; width: 112px; height: 38px; margin: 0 0 4px; }
+.id-route #home .hfoot .linkish { white-space: nowrap; }
+@media (max-width: 1100px) { .id-route #home .hgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) {
+  .id-route #home .hgrid { grid-template-columns: 1fr; gap: 0; }
+  .id-route .hcard { grid-template-columns: minmax(0, 1fr) 96px; padding: 12px 6px; }
+  .id-route .hcard .hbig { font-size: 30px; } .id-route .hcard svg { width: 96px; }
+  .id-route #home .hgap:not(.small):not(.hrc) .gt { font-size: 30px; }
+  .id-route .hworld { padding: 12px 6px; } .id-route .hworld .wt { font-size: 24px; }
+}
+@media (min-width: 761px) and (max-width: 1100px) { .id-route #home .hgrid > .hcard:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+.id-route .hworld .wt { font-size: 26px; }
+.id-route .hjourney span span { color: color-mix(in srgb, var(--on-pill) 72%, transparent) !important; }
+/* answers get the full width (long province names wrap between words); the sparkline sits beside the caption */
+.id-route .hcard { grid-template-areas: "q q" "big big" "sub sp"; align-content: start; align-items: end; }
+.id-route .hcard .hbig { overflow-wrap: normal; font-size: 34px; }
+.id-route .hcard svg { height: 32px; margin: 0; }
+@media (max-width: 760px) { .id-route .hcard .hbig { font-size: 28px; } }
+@media (max-width: 760px) { .id-route #home .hgap.small { grid-template-areas: "k" "t" "d"; grid-template-rows: auto; margin: 0 !important; min-height: 0; height: auto; } .id-route #home .hgaps { gap: 0; } }
+/* long layer names ("Unemployment rate", "Canada Health Transfer per person") stay inside the narrower reading column */
+@media (min-width: 1101px) { body.v-s.ty-route:not(.studio) #r-title { font-size: clamp(38px, 3.3vw, 56px); overflow-wrap: break-word; hyphens: auto; } }
+/* phone: title and year on one line for most layers, which gives the map back about 35 px */
+@media (max-width: 1100px) { body.v-s.ty-route:not(.studio) #r-title { font-size: 26px; } body.v-s.ty-route:not(.studio) #yearhero { font-size: 20px; } }

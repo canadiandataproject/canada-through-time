@@ -431,13 +431,22 @@ const isPhone = () => innerWidth <= 1100;   // phones and tablets share the bott
 // ---------------------------------------------------------------- deck
 const PEEK = 168;
 const mapEl = document.getElementById('map');
+// Desktop: the country fills everything between the reading column and the place panel, from under the layer tabs down
+// to the control row (2026-12-05: was a fixed 420 px / 410 px inset that left Canada at about a third of the screen).
+// Measured from the page so it follows the CSS; fixed fallbacks before the controls exist.
+function deskRegion(w, h) {
+  const mb = mapEl.getBoundingClientRect(), rd = document.getElementById('reading')?.getBoundingClientRect(),
+    sh = document.getElementById('sheet')?.getBoundingClientRect(), cr = document.getElementById('ctlrow')?.getBoundingClientRect();
+  const x0 = rd && rd.width ? rd.right - mb.left + 18 : 400, x1 = sh && sh.width ? sh.left - mb.left + 34 : w - 350;
+  const y1 = cr && cr.height ? cr.top - mb.top - 12 : h - 176;
+  return [x0, x1, 196, y1]; }
 function fitView() {
   const w = mapEl.clientWidth || innerWidth, h = mapEl.clientHeight || innerHeight, phone = isPhone();
   // region of the map container the country should fill, per composition
   let r;
   const rb = phone ? (document.getElementById('reading')?.getBoundingClientRect().bottom || 290) + 6 : 0;
   if (VERT) r = [10, w - 104, 492, h - 408];
-  else if (V === 's') r = phone ? [0, w, Math.min(rb, h * 0.55), h - Math.min(window.__sheetH || PEEK, h * 0.5) - 100] : STUDIO ? [430, w - 44, 64, h - 118] : [420, w - 410, 230, h - 226];   // bottom: stop above the view bar and map buttons
+  else if (V === 's') r = phone ? [0, w, Math.min(rb, h * 0.55), h - Math.min(window.__sheetH || PEEK, h * 0.5) - 100] : STUDIO ? [430, w - 44, 64, h - 118] : deskRegion(w, h);   // bottom: stop above the view bar and map buttons
   else r = phone ? [6, w - 6, 10, h - 20] : [10, w - 300, 20, h - 10];
   const [x0, x1, y0, y1] = [r[0], Math.max(r[1], r[0] + 240), r[2], Math.max(r[3], r[2] + 200)];
   // phones open close to top-down (rotationX 90 = straight down here): at 390 px wide a tilted map loses half its height
@@ -806,6 +815,10 @@ function layers0() {
   if (sel) { const sp = (split ? OUT_SPLIT : OUT_COMB).filter(d => d.abbr === sel);
     L.push(new PathLayer({ id: 'sel-halo', data: sp, coordinateSystem: CART, getPath: d => d.path.map(p => [p[0], p[1], z + 0.8]), getColor: [...C('halo'), 230], widthUnits: 'pixels', getWidth: 6, jointRounded: true, parameters: { depthTest: false } }),
       new PathLayer({ id: 'sel', data: sp, coordinateSystem: CART, getPath: d => d.path.map(p => [p[0], p[1], z + 1]), getColor: C('select'), widthUnits: 'pixels', getWidth: 2.6, jointRounded: true, parameters: { depthTest: false } })); }
+  // the callout's province gets an accent edge, so the number reads as belonging to that shape (2026-12-05)
+  { const cgo = ROUTE && !sel && !STUDIO ? calloutTarget()?.g : null;
+    if (cgo) L.push(new PathLayer({ id: 'callout-edge', data: (split ? OUT_SPLIT : OUT_COMB).filter(d => d.abbr === cgo), coordinateSystem: CART, getPath: d => d.path.map(p => [p[0], p[1], z + 0.9]),
+      getColor: [...C('accent'), 235], widthUnits: 'pixels', getWidth: 2, jointRounded: true, parameters: { depthTest: false }, updateTriggers: { data: [cgo] } })); }
   const pts = geos.map(g => ({ k: g, p: anchor[g] }));
   if (m.kind === 'spike') {
     const h = g => ((m.height ? tweenOf(m.height, g, m.height(g, y)) : valG[g]) || 0) / 1e6 * KMPM;
@@ -816,7 +829,8 @@ function layers0() {
         getFillColor: [...C('spike'), 22], stroked: true, getLineColor: [...C('spike'), 150], lineWidthUnits: 'pixels', getLineWidth: 1, parameters: { depthTest: false } }),
       new ColumnLayer({ id: 'spikes', data: pts, coordinateSystem: CART, diskResolution: 32, radius: R0, extruded: true, pickable: true,
         getPosition: d => [d.p[0], d.p[1], z], getElevation: d => h(d.k), getFillColor: col,
-        material: V === 's' ? { ambient: 1.0, diffuse: 0.25, shininess: 80, specularColor: [255, 230, 190] } : { ambient: 0.75, diffuse: 0.4, shininess: 0, specularColor: [0, 0, 0] },
+        // Whiteout / Blue hour: a lit side and a shaded side so each column reads as a solid, not a flat pill (2026-12-05)
+        material: ROUTE ? { ambient: 0.84, diffuse: 0.8, shininess: 24, specularColor: [60, 60, 70] } : V === 's' ? { ambient: 1.0, diffuse: 0.25, shininess: 80, specularColor: [255, 230, 190] } : { ambient: 0.75, diffuse: 0.4, shininess: 0, specularColor: [0, 0, 0] },
         updateTriggers: { getElevation: [state.m, y, twKey], getFillColor: [state.m, y, twKey] }, transitions: { getElevation: 500, getFillColor: 400 } }));
     if (V === 's') L.push(new ColumnLayer({ id: 'cap', data: pts, coordinateSystem: CART, diskResolution: 32, radius: R0, extruded: false, getPosition: d => [d.p[0], d.p[1], z + h(d.k) + 0.5],
         getFillColor: [...lerpC(C('spike'), C('land'), 0.4), 255], /* lit top face so the top of each column is easy to find */ parameters: { depthTest: false }, updateTriggers: { getPosition: [state.m, y] }, transitions: { getPosition: 500 } }));
@@ -882,11 +896,15 @@ function labels(pts, pos, val, m, sel, abbrOnly = false) {
   // the value is dropped and the abbreviation stays (the value remains in the tooltip, panel and ranking).
   let vp = null; try { vp = theDeck.getViewports()[0]; } catch (e) { /* deck not initialised yet */ }
   const dy = {}, hideVal = new Set(), hit = (a, b) => !(a[2] < b[0] || a[0] > b[2] || a[3] < b[1] || a[1] > b[3]);
+  // the province carrying the leader-line callout is named there in full, so its map label steps aside (one label per place)
+  const cg = ROUTE && !abbrOnly ? calloutTarget()?.g : null;
+  if (cg) pts = pts.filter(d => d.k !== cg);
   if (vp && !abbrOnly) { const placed = [];
     for (const d of pts.filter(showVal).sort((a, b) => (b.k === sel) - (a.k === sel) || (a.p[0] - b.p[0]))) { const t = valText(d); if (!t) continue;
-      const [x, yy] = vp.project(at(d)), w = t.length * (d.k === sel ? 10 : 8.4) / 2 + 2, base = CALLOUT[d.k] ? 10 : (m.kind === 'spike' ? -10 : 0);
-      const box = o => [x - w, yy + base + o - 9, x + w, yy + base + o + 9];
-      const o = [0, 17, -17, 34].find(o => !placed.some(q => hit(box(o), q)));
+      // one box per place: the value and the abbreviation above it (2026-12-05: abbreviations were not counted, so BC sat on YT)
+      const [x, yy] = vp.project(at(d)), w = Math.max(t.length * (d.k === sel ? 10 : 8.4), d.k.length * 8) / 2 + 3, base = CALLOUT[d.k] ? 10 : (m.kind === 'spike' ? -10 : 0);
+      const box = o => [x - w, yy + base + o - 23, x + w, yy + base + o + 8];
+      const o = (m.kind === 'spike' ? [0, -20, 20] : [0, 20, -20]).find(o => !placed.some(q => hit(box(o), q)));
       if (o == null) { if (d.k !== sel) { hideVal.add(d.k); continue; } dy[d.k] = 0; } else dy[d.k] = o;
       placed.push(box(dy[d.k])); } }
   state.valHidden = hideVal.size;
@@ -895,7 +913,7 @@ function labels(pts, pos, val, m, sel, abbrOnly = false) {
   const off = (d, y) => CALLOUT[d.k] ? [0, y + 10 + (dy[d.k] || 0)] : [0, y - (m.kind === 'spike' ? 10 : 0) + (dy[d.k] || 0)];
   return [
     new LineLayer({ id: 'leaders', data: pts.filter(d => CALLOUT[d.k]), coordinateSystem: CART, parameters: { depthTest: false },
-      getSourcePosition: pos, getTargetPosition: d => [...CALLOUT[d.k], PLATE + 2], getColor: [...C('ink-3'), 200], getWidth: 1, widthUnits: 'pixels',
+      getSourcePosition: pos, getTargetPosition: d => [...CALLOUT[d.k], PLATE + 2], getColor: [...C(ROUTE ? 'ink-2' : 'ink-3'), ROUTE ? 235 : 200], getWidth: ROUTE ? 1.3 : 1, widthUnits: 'pixels',
       updateTriggers: { getSourcePosition: [state.m, state.y] } }),
     new TextLayer({ id: 'abbr', data: abbrOnly && state.hideAbbr ? pts.filter(d => !state.hideAbbr.has(d.k)) : pts, ...common, getText: d => (d.k === 'NT+NU' ? 'NT + NU' : d.k) + (!abbrOnly && m.kind === 'fill' && (!showVal(d) || hideVal.has(d.k)) ? OV[over(m, val[d.k])] : ''),
       getSize: d => d.k === sel ? 13 : tablet ? 13 : phone ? 10.5 : 11.5, fontWeight: 600, getColor: d => d.k === sel ? C('select') : [...C(abbrOnly ? 'ink-3' : 'ink-2'), 255],
@@ -1124,8 +1142,12 @@ function paintCallout() {
   const W = isPhone() ? mapEl.clientWidth : Math.min(mapEl.clientWidth, (document.getElementById('sheet')?.getBoundingClientRect().left || mapEl.clientWidth) - 12);
   callEl.hidden = false; const bw = box.offsetWidth, bh = box.offsetHeight;
   if (!(x > 0 && x < W && y > 0 && y < mapEl.clientHeight)) { callEl.hidden = true; return; }
-  let right = x + 70 + bw < W - 8, lx = right ? x + 70 : x - 70 - bw, ly = Math.max(70, y - 96);
-  if (lx < 8) { right = true; lx = Math.max(8, x + 40); }
+  // keep the label clear of the layer tabs and the reading column (desktop), so the line plainly ends at the column top
+  const mb = mapEl.getBoundingClientRect(), lb = isPhone() ? null : document.getElementById('layers')?.getBoundingClientRect(),
+    rb = isPhone() ? null : document.getElementById('reading')?.getBoundingClientRect();
+  const topMin = lb && lb.height ? lb.bottom - mb.top + 12 + bh : 70, leftMin = rb && rb.width ? rb.right - mb.left + 8 : 8;
+  let right = x + 70 + bw < W - 8, lx = right ? x + 70 : x - 70 - bw, ly = Math.max(topMin, y - 96);
+  if (lx < leftMin) { right = true; lx = Math.max(leftMin, x + 40); }
   box.style.left = lx + 'px'; box.style.top = (ly - bh) + 'px';
   const kx = right ? lx : lx + bw, ex = right ? lx + bw : lx;
   callEl.querySelector('path').setAttribute('d', `M${x},${y}L${kx},${ly}L${ex},${ly}`);
@@ -2006,7 +2028,7 @@ function openHome(focusSearch = false) {
       <div id="life-out" class="hlout"></div></section>
     <h2 class="hq2">${T("Questions to start with", "Des questions pour commencer")}</h2>
     <div class="hgrid">${cards}</div>
-    <div class="hfoot"><button class="hgo" data-close>${T("Explore the map freely →", "Explorer la carte librement →")}</button><button class="linkish" data-story="0">Or read the story: ${STORY.title}</button><button class="linkish" data-goworld="ab">${T("About and sources", "À propos et sources")}</button></div></div>`;
+    <div class="hfoot"><button class="hgo" data-close>${T("Explore the map freely →", "Explorer la carte librement →")}</button><button class="linkish" data-story="0">Or read the story: ${STORY.title}</button><button class="linkish" data-goworld="ab">${T("About and sources", "À propos et sources")}</button><button class="linkish" data-tour>${T("How to use this page", "Comment utiliser cette page")}</button></div></div>`;
   homeEl.hidden = false; document.body.classList.add('home-on');
   ['life-y', 'life-g'].forEach(id => document.getElementById(id)?.addEventListener('input', drawLife));
   document.getElementById('place-q')?.addEventListener('change', e => setPlace(e.target.value)); document.getElementById('place-q')?.addEventListener('input', e => { if (resolvePlace(e.target.value)?.cma || /^[A-Za-z]\d[A-Za-z]$/.test(e.target.value.trim())) setPlace(e.target.value); });
@@ -2018,6 +2040,7 @@ function closeHome() { const was = !homeEl.hidden; homeEl.hidden = true; documen
 homeEl.addEventListener('click', e => {
   if (e.target === homeEl || e.target.closest('[data-close]')) { closeHome(); return; }
   if (e.target.closest('[data-story]')) { closeHome(); openStory(0); return; }
+  if (e.target.closest('[data-tour]')) { closeHome(); window.TOUR?.start('map'); return; }
   const gw = e.target.closest('[data-goworld]'); if (gw) { closeHome(); window.SHELL?.go(gw.dataset.goworld); return; }
   if (e.target.closest('[data-nbhome]')) { closeHome(); window.CITIES?.open(); return; }
   if (e.target.closest('[data-clhome]')) { closeHome(); window.CLIMATE?.open(); return; }
@@ -2092,6 +2115,9 @@ const VIEWS = [['map', T('Map', 'Carte')], ['race', T('Ranking', 'Classement')],
 state.view = 'map'; state.y2m = 'gdppc'; state.cA = 'AB'; state.cB = 'ON'; state.y0 = null; state.trails = false;
 const numericM = m => ['fill', 'spike'].includes(m.kind) && typeof m.value === 'function';
 const vbar = document.createElement('div'); vbar.id = 'viewbar'; if (STUDIO) vbar.style.display = 'none'; vbar.setAttribute('role', 'tablist'); document.getElementById('app').appendChild(vbar);
+// desktop: the view bar and the map buttons share one row under the map (phones: display: contents, so nothing moves there)
+if (!STUDIO) { const row = document.createElement('div'); row.id = 'ctlrow'; document.getElementById('app').appendChild(row); row.append(vbar, document.getElementById('mapctl'));
+  requestAnimationFrame(() => { if (!userMoved && !FLY && !isPhone()) { view = { ...view, ...fitView() }; theDeck.setProps({ viewState: view }); update(); } }); }
 const tool = document.createElement('section'); tool.id = 'toolview'; tool.hidden = true; document.getElementById('app').appendChild(tool);
 const colorOfM = (m, v) => { try { const c = m.color?.(v); return Array.isArray(c) ? cssc(c) : 'var(--accent)'; } catch (e) { return 'var(--accent)'; } };
 const geoList = (m, y) => geosFor(m.split ? m.split(y) : true);
