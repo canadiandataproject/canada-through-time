@@ -1,5 +1,5 @@
 id,hypothesis,variable,matched_set,metric,decision_rule,status,result
-E1,Text in the safe band keeps more viewers,v2 vs v1 layout (safe zone),map-story Shorts,stayed %; avg watched,4 vs 4 at the 31.7 h read,ready (v2 copies made),
+E1,Text in the safe band keeps more viewers,v2 vs v1 layout (safe zone),map-story Shorts,stayed %; avg watched,4 vs 4 at the 31.7 h read,running: v2 = S-drought S-mines S-fires S-fiona (TikTok Jan 14-17); v1 control = S-so2 S-lead S-rent (TikTok Jan 18-20); add 1 more v1,
 E2,A quiet end card raises follows without hurting retention,end card on vs off,from-space series alternate days,follows per 1000 views; stayed %,5 vs 5,proposed,
 E3,A question hook beats a statement hook,hook form,from-space series,views at 31.7 h; stayed %,5 vs 5,proposed,
 E4,Shorter cuts help on TikTok and longer on YouTube,22 s vs 32 s cut,4 stories x 2 cuts,avg watched %; views,4 pairs,proposed,
