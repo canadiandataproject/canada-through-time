@@ -13,6 +13,13 @@ function current() {
   if (shown('cl')) { const mode = txt('#cl-modes .on'), yr = txt('#cl-y'), head = txt('#cl-side h2');
     return { title: head || `Climate: ${mode}`, sub: mode === 'Glaciers' ? 'Glacier-wide mass balance' : yr ? (yr.includes('–') ? `${yr} average` : yr) : '', source: mode === 'Glaciers' ? 'WGMS (2026), Fluctuations of Glaciers Database' : 'Environment and Climate Change Canada, AHCCD', deck: 'cl' }; }
   if (shown('mn')) { const tab = txt('#mn-tabs .on'), big = txt('#mn-body .bign'), lede = txt('#mn-body .mhero .lede'); return { title: `${tab}: ${big}`, sub: (lede.match(/^[^.]*\.(?!\d)/) || [lede])[0].replace(/\.$/, '').slice(0, 120), source: tab === 'Where it goes' ? 'Public Accounts of Canada' : 'Government of Canada proactive disclosure', deck: null }; }
+  // the everyday, transport and wildfire pages (2026-12-05): their own title, headline and map
+  if (shown('ev')) return { title: txt('#ev-h'), sub: txt('#ev-side h2'), source: 'AllThePlaces (CC0), from store finders; StatCan 17-10-0009-01', deck: 'ev' };
+  if (shown('mv')) return { title: window.T ? window.T('How Canada moves', 'Comment le Canada se déplace') : 'How Canada moves', sub: txt('#mv-side h2'), source: 'NRCan National Railway Network; Natural Earth', deck: 'mv' };
+  if (shown('fi')) return { title: txt('#fi .nbx-title h1'), sub: [txt('#fi-side h2'), txt('#fi-side .big b')].filter(Boolean).join(' · '), source: 'NRCan, Canadian Forest Service, National Fire Database', deck: 'fi' };
+  if (shown('hu')) return { title: txt('#hu .nbx-title h1'), sub: txt('#hu-side h2'), source: 'NOAA National Hurricane Center, HURDAT2', deck: 'hu' };
+  if (shown('wa')) return { title: txt('#wa .nbx-title h1'), sub: txt('#wa-side .big b'), source: 'Indigenous Services Canada', deck: 'wa' };
+  if (shown('rc')) return { title: txt('#rc h1') || 'Report card', sub: '', source: '', deck: null };
   const t = txt('#r-title'), y = txt('#yearhero') || '', meta = txt('#r-meta');
   const place = txt('#sheet .place');
   return { title: [t, place && place !== 'Canada' ? place : ''].filter(Boolean).join(' · ') || SITE, sub: y, source: (meta.match(/(StatCan|IRCC|CMHC|Elections Canada|Statistics Canada)[^·]*/) || [''])[0].trim(), deck: 'map' };
@@ -46,7 +53,7 @@ async function picture(info) {
   g.fillStyle = ink; g.font = route ? `640 54px ${disp}` : `500 50px ${disp}`; let title = info.title; while (g.measureText(title).width > W - 96 && title.length > 10) title = title.slice(0, -2); if (title !== info.title) title += '…'; g.fillText(title, 48, 112); if ('fontStretch' in g) g.fontStretch = 'normal';
   if (info.sub) { g.fillStyle = ink3; g.font = `400 24px ${ui}`; g.fillText(info.sub.slice(0, 110), 48, 142); }
   if (leg) drawLegend(g, leg, 48, H - foot - 92, ui, ink, ink3, page);
-  g.fillStyle = ink3; g.font = `400 20px ${ui}`; g.fillText(`Data: ${info.source || 'see the About page'}`, 48, H - 26);
+  g.fillStyle = ink3; g.font = `400 20px ${ui}`; g.fillText(`${T('Data: ', 'Données : ')}${info.source || T('see the About page', 'voir la page À propos')}`, 48, H - 26);
   g.textAlign = 'right'; g.fillText(window.SHARE_HOST || (location.host + location.pathname).replace(/\/(index\.html)?$/, '') || 'Canada Through Time', W - 48, H - 26);
   return c;
 }
@@ -63,7 +70,7 @@ async function crop(img) {
 }
 // the colour key, copied from the legend on screen: its title, its colours and its end labels
 function legendOf(which) {
-  const el = document.querySelector(which === 'map' ? '#legend' : which === 'nb' ? '#nb-legend' : '#cl-legend'); if (!el) return null;
+  const el = document.querySelector(which === 'map' ? '#legend' : which === 'nb' ? '#nb-legend' : which === 'cl' ? '#cl-legend' : `#${which}-legend`); if (!el) return null;
   const title = (el.querySelector('.cap, .lg-t, b')?.textContent || '').trim();
   let cols = [...el.querySelectorAll('.bar span')].map(s => s.style.background).filter(Boolean);
   if (!cols.length) { const bar = el.querySelector('.lg-bar'); cols = (bar?.style.background.match(/rgb\([^)]+\)/g)) || []; }
@@ -79,23 +86,24 @@ function drawLegend(g, L, x, y, ui, ink, ink3, page) {
 }
 
 // ---------------------------------------------------------------- UI
+const T = window.T || ((e) => e);
 const bar = document.getElementById('shell');
-const btn = document.createElement('button'); btn.className = 'sharebtn'; btn.setAttribute('aria-label', 'Share this view'); btn.title = 'Share this view';
-btn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3 M7 8l5-5 5 5 M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg><span>Share</span>';
+const btn = document.createElement('button'); btn.className = 'sharebtn'; btn.setAttribute('aria-label', T('Share this view', 'Partager cette vue')); btn.title = T('Share this view', 'Partager cette vue');
+btn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3 M7 8l5-5 5 5 M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg><span>' + T('Share', 'Partager') + '</span>';
 bar?.insertBefore(btn, bar.querySelector('[data-shell-about]'));
-const pop = document.createElement('div'); pop.id = 'sharepop'; pop.hidden = true; pop.setAttribute('role', 'dialog'); pop.setAttribute('aria-label', 'Share this view'); document.body.appendChild(pop);
+const pop = document.createElement('div'); pop.id = 'sharepop'; pop.hidden = true; pop.setAttribute('role', 'dialog'); pop.setAttribute('aria-label', T('Share this view', 'Partager cette vue')); document.body.appendChild(pop);
 function open() {
   window.CTX2?.closeHome?.();
   const info = current(), url = location.href, text = info.title + (info.sub ? ` (${info.sub})` : '');
-  pop.innerHTML = `<div class="sp-h"><b>Share this view</b><button data-spx aria-label="Close">×</button></div>
+  pop.innerHTML = `<div class="sp-h"><b>${T('Share this view', 'Partager cette vue')}</b><button data-spx aria-label="${T('Close', 'Fermer')}">×</button></div>
     <p class="sp-t">${esc(text)}</p>
-    <div class="sp-link"><input readonly value="${esc(url)}" aria-label="Link to this view"><button data-spcopy>Copy link</button></div>
+    <div class="sp-link"><input readonly value="${esc(url)}" aria-label="${T('Link to this view', 'Lien vers cette vue')}"><button data-spcopy>${T('Copy link', 'Copier le lien')}</button></div>
     <div class="sp-row">
-      <a class="sp-b" target="_blank" rel="noopener" href="https://x.com/intent/post?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}">Post on X</a>
+      <a class="sp-b" target="_blank" rel="noopener" href="https://x.com/intent/post?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}">${T('Post on X', 'Publier sur X')}</a>
       <a class="sp-b" target="_blank" rel="noopener" href="https://www.reddit.com/submit?url=${encodeURIComponent(url)}&title=${encodeURIComponent(text)}">Reddit</a>
-      ${navigator.share ? '<button class="sp-b" data-spnative>More…</button>' : ''}
-      ${info.deck ? '<button class="sp-b" data-sppic>Save picture</button>' : ''}</div>
-    <p class="sp-note">The link opens exactly this view: same section, measure, year and place.</p><div class="sp-msg" aria-live="polite"></div>`;
+      ${navigator.share ? `<button class="sp-b" data-spnative>${T('More…', 'Plus…')}</button>` : ''}
+      ${info.deck ? `<button class="sp-b" data-sppic>${T('Save picture', 'Enregistrer l’image')}</button>` : ''}</div>
+    <p class="sp-note">${T('The link opens exactly this view: same section, measure, year and place.', 'Le lien ouvre exactement cette vue : même section, mesure, année et lieu.')}</p><div class="sp-msg" aria-live="polite"></div>`;
   pop.hidden = false; pop._info = info;
   const r = btn.getBoundingClientRect(); pop.style.top = r.bottom + 8 + 'px'; pop.style.right = Math.max(8, innerWidth - r.right - 60) + 'px';
 }
@@ -107,13 +115,13 @@ addEventListener('hashchange', () => { pop.hidden = true; });
 pop.addEventListener('click', async e => {
   if (e.target.closest('[data-spx]')) { pop.hidden = true; return; }
   if (e.target.closest('[data-spcopy]')) { const inp = pop.querySelector('input');
-    try { await navigator.clipboard.writeText(inp.value); msg('Link copied.'); } catch { inp.select(); try { document.execCommand('copy'); msg('Link copied.'); } catch { msg('Select the link and copy it.'); } } return; }
+    try { await navigator.clipboard.writeText(inp.value); msg(T('Link copied.', 'Lien copié.')); } catch { inp.select(); try { document.execCommand('copy'); msg(T('Link copied.', 'Lien copié.')); } catch { msg(T('Select the link and copy it.', 'Sélectionnez le lien et copiez-le.')); } } return; }
   if (e.target.closest('[data-spnative]')) { try { await navigator.share({ title: pop._info.title, url: location.href }); } catch { } return; }
   if (e.target.closest('[data-sppic]')) {
-    msg('Drawing the picture…');
-    try { const c = await picture(pop._info); const a = document.createElement('a'); a.download = (pop._info.title.replace(/[^\w]+/g, '-').replace(/^-|-$/g, '').toLowerCase().slice(0, 60) || 'canada-through-time') + '.png';
-      a.href = c.toDataURL('image/png'); document.body.appendChild(a); a.click(); a.remove(); msg('Picture saved.'); }
-    catch (err) { console.warn(err); msg('Couldn’t draw the picture here. Copy the link instead.'); }
+    msg(T('Drawing the picture…', 'Création de l’image…'));
+    try { const c = await picture(pop._info); const a = document.createElement('a'); a.download = (pop._info.title.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^\w]+/g, '-').replace(/^-|-$/g, '').toLowerCase().slice(0, 60) || 'canada-through-time') + '.png';
+      a.href = c.toDataURL('image/png'); document.body.appendChild(a); a.click(); a.remove(); msg(T('Picture saved.', 'Image enregistrée.')); }
+    catch (err) { console.warn(err); msg(T('Couldn’t draw the picture here. Copy the link instead.', 'Impossible de créer l’image ici. Copiez plutôt le lien.')); }
   }
 });
 window.SHARE = { current, picture, open };

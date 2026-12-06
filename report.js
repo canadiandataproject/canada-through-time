@@ -24,7 +24,7 @@ const money = v => FR ? nf(v) + ' $' : '$' + nf(v);
 
 let D = null, el, ready, prevHash = '';
 let place = {}; try { place = JSON.parse(localStorage.getItem('ct.place') || '{}'); } catch (e) { place = {}; }
-const S = { tab: 'card', g: PROVS.includes(place.g) ? place.g : 'CAN', base: 1997, city: null, panel: 1200, pph: null, peer: 'USA' };
+const S = { tab: 'card', g: PROVS.includes(place.g) ? place.g : PROVS.includes(window.WHERE?.g) ? window.WHERE.g : 'CAN', base: 1997, city: null, panel: 1200, pph: null, peer: 'USA' };
 
 // ---------------------------------------------------------------- data accessors
 const pop = (g, y) => { const i = D.pop.dates.indexOf(`${y}-07-01`); return i < 0 ? null : D.pop.series[g]?.[i] ?? null; };
