@@ -1398,6 +1398,7 @@ sources:
     title: "GeoNames country dumps (populated places) and OpenStreetMap Nominatim (city centres, neighbourhood names)"
     publisher: "GeoNames; OpenStreetMap contributors"
     download_url: "https://download.geonames.org/export/dump/"
+    landing_url: "https://www.geonames.org/"
     raw_file: "data/raw/ghsl_world/manifest.json"
     retrieved: "2026-11-22"
     licence: "GeoNames CC BY 4.0; OpenStreetMap ODbL 1.0"
