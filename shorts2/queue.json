@@ -1571,6 +1571,82 @@
     "x": "pending",
     "tiktok": "pending"
    }
+  },
+  {
+   "num": "S-drought",
+   "media": "short-story-drought.mp4",
+   "when": {
+    "youtube": "2027-01-23T13:30",
+    "x": "2027-01-23T13:30",
+    "tiktok": "2027-01-14T19:00"
+   },
+   "tiktok": {
+    "title": "Every drought map in Canada since 2002",
+    "caption": "Every monthly drought map since 2002: in September 2025, 69% of the area monitored was in moderate drought or worse, the widest on record. 2002–2014 never passed 15%. Did it reach where you live? 👇\n\nData: Agriculture and Agri-Food Canada, Canadian Drought Monitor. Free explorer, link in bio.\n\n#drought #canada #climate #maps"
+   },
+   "note": "Map-story Short (shorts2/canada_story.py)",
+   "status": {
+    "youtube": "pending",
+    "x": "pending",
+    "tiktok": "pending"
+   }
+  },
+  {
+   "num": "S-mines",
+   "media": "short-story-mines.mp4",
+   "when": {
+    "youtube": "2027-01-24T13:30",
+    "x": "2027-01-24T13:30",
+    "tiktok": "2027-01-15T19:00"
+   },
+   "tiktok": {
+    "title": "Canada's 8,771 abandoned mines, mapped",
+    "caption": "8,771 orphaned and abandoned mine sites in the national list, 86 rated highest concern. Five provinces and territories send none: Alberta, Manitoba, New Brunswick, PEI and the N.W.T. Missing, not zero. Know an old mine near you? 👇\n\nData: Natural Resources Canada. Free explorer, link in bio.\n\n#mining #canada #maps #abandoned"
+   },
+   "note": "Map-story Short (shorts2/canada_story.py)",
+   "status": {
+    "youtube": "pending",
+    "x": "pending",
+    "tiktok": "pending"
+   }
+  },
+  {
+   "num": "S-fires",
+   "media": "short-story-fires.mp4",
+   "when": {
+    "youtube": "2027-01-25T13:30",
+    "x": "2027-01-25T13:30",
+    "tiktok": "2027-01-16T19:00"
+   },
+   "tiktok": {
+    "title": "Every big wildfire in Canada since 1959",
+    "caption": "Every wildfire of 200 ha or more since 1959. 2023 burned 17.6 million hectares, more than twice the next-worst year. Since 1990, 88% of the area burned came from lightning-started fires. Where were you in 2023? 👇\n\nData: NRCan National Fire Database. Free explorer, link in bio.\n\n#wildfire #canada #maps #2023"
+   },
+   "note": "Map-story Short (shorts2/canada_story.py)",
+   "status": {
+    "youtube": "pending",
+    "x": "pending",
+    "tiktok": "pending"
+   }
+  },
+  {
+   "num": "S-fiona",
+   "media": "short-story-fiona.mp4",
+   "when": {
+    "youtube": "2027-01-26T13:30",
+    "x": "2027-01-26T13:30",
+    "tiktok": "2027-01-17T19:00"
+   },
+   "tiktok": {
+    "title": "Fiona: the deepest storm to hit Canada",
+    "caption": "Fiona's track, Caribbean to Nova Scotia. Sept 24 2022: 931 mb, the lowest pressure on record near Canada in 279 storms since 1851. Next lowest: Ginny 1963, 948 mb. Where were you for Fiona? 👇\n\nData: NOAA HURDAT2. Free explorer, link in bio.\n\n#fiona #hurricane #novascotia #canada"
+   },
+   "note": "Map-story Short (shorts2/canada_story.py)",
+   "status": {
+    "youtube": "pending",
+    "x": "pending",
+    "tiktok": "pending"
+   }
   }
  ]
 }
