@@ -14,7 +14,8 @@ const P13 = ['NL', 'PE', 'NS', 'NB', 'QC', 'ON', 'MB', 'SK', 'AB', 'BC', 'YT', '
 
 let PA, G, C, POP, SHAPES, el, ready;
 const S = { tab: 'spend', y: null, gy: 'all', cy: 'all', dept: null, sort: 'total' };
-const TABS = [['spend', 'Where it goes'], ['grants', 'Grants and contributions'], ['contracts', 'Contracts']];
+const T = window.T || ((e) => e);
+const TABS = [['spend', T('Where it goes', 'Où il va')], ['grants', T('Grants and contributions', 'Subventions et contributions')], ['contracts', T('Contracts', 'Contrats')]];
 
 // population on July 1 inside a fiscal year (FY 2024–25 → July 1, 2024)
 function popAt(g, fy) { const i = POP.dates.indexOf(`${fy - 1}-07-01`); return i >= 0 ? POP.series[g]?.[i] ?? null : null; }
@@ -22,8 +23,8 @@ const sumYears = (ys, sel) => Object.entries(ys).reduce((a, [y, [t, n]]) => sel 
 
 // ---------------------------------------------------------------- shell
 function build() {
-  el = document.createElement('section'); el.id = 'mn'; el.className = 'world'; el.hidden = true; el.setAttribute('aria-label', 'Follow the dollar');
-  el.innerHTML = `<header class="w-head"><div class="w-title"><span class="kick">Follow the dollar · Public Accounts and proactive disclosure</span><h1>Where Ottawa’s money goes</h1></div>
+  el = document.createElement('section'); el.id = 'mn'; el.className = 'world'; el.hidden = true; el.setAttribute('aria-label', T('Follow the dollar', 'Suivre l’argent'));
+  el.innerHTML = `<header class="w-head"><div class="w-title"><span class="kick">${T('Follow the dollar · Public Accounts and proactive disclosure', 'Suivre l’argent · Comptes publics et divulgation proactive')}</span><h1>${T('Where Ottawa’s money goes', 'Où va l’argent d’Ottawa')}</h1></div>
     <nav class="w-tabs" role="tablist" id="mn-tabs"></nav></header><div class="w-body" id="mn-body"></div>`;
   document.body.appendChild(el);
   el.addEventListener('click', e => {
@@ -38,8 +39,8 @@ function build() {
 
 // ---------------------------------------------------------------- charts (SVG)
 // 12 standard objects folded into 7 groups for colour (categorical slots in fixed order); lists keep all 12 names
-const GROUPS = [['Transfer payments', [9]], ['Staff (personnel)', [0]], ['Interest on public debt', [10]], ['Professional and special services', [3]],
-  ['Other subsidies and payments', [11]], ['Equipment, buildings and land', [7, 8]], ['Day-to-day operations', [1, 2, 4, 5, 6]]];
+const GROUPS = [[T('Transfer payments', 'Paiements de transfert'), [9]], [T('Staff (personnel)', 'Personnel'), [0]], [T('Interest on public debt', 'Intérêts sur la dette publique'), [10]], [T('Professional and special services', 'Services professionnels et spéciaux'), [3]],
+  [T('Other subsidies and payments', 'Autres subventions et paiements'), [11]], [T('Equipment, buildings and land', 'Équipement, bâtiments et terrains'), [7, 8]], [T('Day-to-day operations', 'Fonctionnement courant'), [1, 2, 4, 5, 6]]];
 const GCOL = i => `var(--cat-${i + 1})`;
 const grouped = (vals12) => GROUPS.map(([n, ks], i) => [n, GCOL(i), ks.reduce((a, k) => a + (vals12[k] || 0), 0)]);
 function stackChart(years, rows, { h = 180, cur, fmt = $, labels } = {}) {   // rows: [[label, colour, values-by-year]]
@@ -55,7 +56,7 @@ function hbars(rows, { fmt = $, max, click, sel, note } = {}) {   // rows: [key,
   return `<div class="hb2">${rows.map(([k, lab, v, sub]) => `<button ${click ? `data-${click}="${esc(k)}"` : 'tabindex="-1"'} class="${sel === k ? 'on' : ''}"><span class="l">${esc(lab)}${sub ? `<i>${esc(sub)}</i>` : ''}</span><em style="--w:${Math.max(0.5, v / mx * 100)}%"></em><b>${fmt(v)}</b></button>`).join('')}</div>${note ? `<p class="note">${note}</p>` : ''}`;
 }
 function yearChips(years, cur, partial) {
-  return `<div class="chips" role="group" aria-label="Fiscal year"><button data-fy="all" class="${cur === 'all' ? 'on' : ''}">All years</button>${years.map(y => `<button data-fy="${y}" class="${+cur === y ? 'on' : ''}">${fyName(y)}${partial?.includes(y) ? '*' : ''}</button>`).join('')}</div>`;
+  return `<div class="chips" role="group" aria-label="${T('Fiscal year', 'Exercice')}"><button data-fy="all" class="${cur === 'all' ? 'on' : ''}">${T('All years', 'Toutes les années')}</button>${years.map(y => `<button data-fy="${y}" class="${+cur === y ? 'on' : ''}">${fyName(y)}${partial?.includes(y) ? '*' : ''}</button>`).join('')}</div>`;
 }
 // small province map (SVG, the explorer's Lambert projection)
 function provMap(values, fmt, title) {
@@ -68,22 +69,22 @@ function provMap(values, fmt, title) {
 
 // ---------------------------------------------------------------- tabs
 function spend() {
-  const ys = PA.years, y = S.y, i = ys.indexOf(y), T = PA.totals[y], tot = T.reduce((a, b) => a + b, 0) * 1e3, pop = popAt('CAN', y);
+  const ys = PA.years, y = S.y, i = ys.indexOf(y), TOT = PA.totals[y], tot = TOT.reduce((a, b) => a + b, 0) * 1e3, pop = popAt('CAN', y);
   const objRows = GROUPS.map(([n], gi) => [n, GCOL(gi), ys.map(yy => grouped(PA.totals[yy])[gi][2] * 1e3)]);
   const depts = PA.depts.map(d => [d.name, (d.v[y] || []).reduce((a, b) => a + b, 0) * 1e3, d]).filter(r => r[1] > 0).sort((a, b) => b[1] - a[1]);
   const D = S.dept && PA.depts.find(d => d.name === S.dept);
-  const objNow = grouped(T).map(([n, col, v], gi) => [gi, n, v * 1e3]);
+  const objNow = grouped(TOT).map(([n, col, v], gi) => [gi, n, v * 1e3]);
   return `<div class="w-grid">
     <section class="card mhero"><div class="yr"><b>${fyName(y)}</b><input id="mn-year" type="range" min="${ys[0]}" max="${ys[ys.length - 1]}" value="${y}" aria-label="Fiscal year"></div>
       <div class="bign">${$(tot)}</div><p class="lede">spent by federal ministries and agencies in fiscal ${fyName(y)}${pop ? `, about <b>${'$' + nf(tot / pop)}</b> for every person in Canada` : ''}.</p>
       <div class="objbar">${objNow.filter(r => r[2] > 0).map(([k, n, v]) => `<span style="flex:${v};background:${GCOL(k)}" title="${esc(n)}: ${$(v)}"></span>`).join('')}</div>
       <ul class="objleg">${objNow.filter(r => r[2] > 0).map(([k, n, v]) => `<li><i style="background:${GCOL(k)}"></i>${esc(n)} <b>${$(v)}</b> <em>${pc(v, tot)}</em></li>`).join('')}</ul></section>
-    <section class="card wide"><h3>Spending by type, every year <small>Public Accounts, fiscal 2002–03 to 2025–26, current dollars</small></h3>${stackChart(ys, objRows, { cur: y })}
+    <section class="card wide"><h3>${T('Spending by type, every year', 'Dépenses par type, chaque année')} <small>${T('Public Accounts, fiscal 2002–03 to 2025–26, current dollars', 'Comptes publics, exercices 2002-2003 à 2025-2026, dollars courants')}</small></h3>${stackChart(ys, objRows, { cur: y })}
       <p class="note">Transfer payments are money paid to provinces, people and organizations (health and social transfers, Old Age Security, Canada Child Benefit, grants and contributions). Amounts are not adjusted for inflation or population.</p></section>
-    <section class="card"><h3>Who spends it <small>${fyName(y)} · ${depts.length} ministries and agencies</small></h3>${hbars(depts.slice(0, 18).map(([n, v]) => [n, n, v]), { click: 'dept', sel: S.dept })}
+    <section class="card"><h3>${T('Who spends it', 'Qui le dépense')} <small>${fyName(y)} · ${depts.length} ${T('ministries and agencies', 'ministères et organismes')}</small></h3>${hbars(depts.slice(0, 18).map(([n, v]) => [n, n, v]), { click: 'dept', sel: S.dept })}
       <p class="note">Click one to see its 24 years. Departments that were renamed or reorganized appear under each name used.</p></section>
-    <section class="card">${D ? deptCard(D) : `<h3>Pick a department</h3><p class="note">Every department’s spending is split into the same 12 standard objects, so you can see whether it mostly pays staff, buys things, or sends money out as transfers.</p>
-      <h4>Largest changes since the previous year</h4>${hbars(depts.map(([n, v, d]) => [n, n, v - ((d.v[y - 1] || []).reduce((a, b) => a + b, 0) * 1e3)]).filter(r => isFinite(r[2])).sort((a, b) => Math.abs(b[2]) - Math.abs(a[2])).slice(0, 8).map(r => [r[0], r[1], Math.abs(r[2]), r[2] >= 0 ? '▲ more' : '▼ less']), { click: 'dept', fmt: v => $(v), sign: true })}`}</section>
+    <section class="card">${D ? deptCard(D) : `<h3>${T('Pick a department', 'Choisissez un ministère')}</h3><p class="note">Every department’s spending is split into the same 12 standard objects, so you can see whether it mostly pays staff, buys things, or sends money out as transfers.</p>
+      <h4>${T('Largest changes since the previous year', 'Plus grands changements depuis l’année précédente')}</h4>${hbars(depts.map(([n, v, d]) => [n, n, v - ((d.v[y - 1] || []).reduce((a, b) => a + b, 0) * 1e3)]).filter(r => isFinite(r[2])).sort((a, b) => Math.abs(b[2]) - Math.abs(a[2])).slice(0, 8).map(r => [r[0], r[1], Math.abs(r[2]), r[2] >= 0 ? '▲ more' : '▼ less']), { click: 'dept', fmt: v => $(v), sign: true })}`}</section>
     ${srcCard('Receiver General for Canada, Public Accounts of Canada: ministerial expenditures by standard object (open.canada.ca, PSPC). Population: Statistics Canada 17-10-0009.', PA.notes)}
   </div>`;
 }
@@ -117,10 +118,10 @@ function grants() {
       <p class="note">Reporting expanded a lot from 2018, so earlier years are far from complete; don’t read the rise before 2018 as a rise in spending. * 2026–27 has only the months disclosed so far.</p></section>
     <section class="card">${provMap(sel === 'all' ? prov : perRes, sel === 'all' ? $ : v => '$' + nf(v), sel === 'all' ? 'Agreement value by recipient province, all years' : `Per resident, agreements starting ${fyName(sel)}`)}
       <p class="note">Province of the recipient’s address. Also: ${other.map(([k, v]) => `${k.toLowerCase()} ${$(v)}`).join(' · ')}. A recipient’s address is not always where the money is used (head offices, provincial governments).</p></section>
-    <section class="card"><h3>Biggest recipients <small>${sel === 'all' ? 'all years' : fyName(sel)}</small></h3>${hbars(recips)}<p class="note">Names as disclosed; the same organization can appear under slightly different names. Excludes batch reports.</p></section>
-    <section class="card"><h3>Who receives it</h3>${hbars(types)}<h3 class="mt">Which departments</h3>${hbars(depts)}</section>
-    <section class="card"><h3>Recipient cities</h3>${hbars(cities)}</section>
-    <section class="card wide"><h3>Largest single agreements <small>${sel === 'all' ? 'all years' : fyName(sel)}</small></h3>${table(big, ['Recipient', 'Program', 'Department', 'Year', 'Value'], b => [esc(b.name), esc(b.prog), esc(b.dept), fyName(b.fy), $(b.v)])}</section>
+    <section class="card"><h3>${T('Biggest recipients', 'Principaux bénéficiaires')} <small>${sel === 'all' ? T('all years', 'toutes les années') : fyName(sel)}</small></h3>${hbars(recips)}<p class="note">Names as disclosed; the same organization can appear under slightly different names. Excludes batch reports.</p></section>
+    <section class="card"><h3>${T('Who receives it', 'Qui le reçoit')}</h3>${hbars(types)}<h3 class="mt">${T('Which departments', 'Quels ministères')}</h3>${hbars(depts)}</section>
+    <section class="card"><h3>${T('Recipient cities', 'Villes des bénéficiaires')}</h3>${hbars(cities)}</section>
+    <section class="card wide"><h3>${T('Largest single agreements', 'Plus grandes ententes')} <small>${sel === 'all' ? T('all years', 'toutes les années') : fyName(sel)}</small></h3>${table(big, [T('Recipient', 'Bénéficiaire'), T('Program', 'Programme'), T('Department', 'Ministère'), T('Year', 'Année'), T('Value', 'Valeur')], b => [esc(b.name), esc(b.prog), esc(b.dept), fyName(b.fy), $(b.v)])}</section>
     ${srcCard('Government of Canada, Proactive Disclosure of Grants and Contributions (open.canada.ca), retrieved November 13, 2026. Population: Statistics Canada 17-10-0009.', G.notes.concat([`${nf(G.agreements)} agreements; each counted once at its latest amendment.`]))}
   </div>`;
 }
@@ -144,16 +145,16 @@ function contracts() {
     <section class="card wide"><h3>Contract value by the year first awarded, by how it was awarded</h3>${stackChart(yrs, series, { cur: sel })}
       <ul class="objleg row">${series.map(([n, col]) => `<li><i style="background:${col}"></i>${esc(n)}</li>`).join('')}</ul>
       <p class="note">A few very large multi-year contracts (shipbuilding, aircraft, building management) make some years jump. * 2026–27 has only the months disclosed so far.</p></section>
-    <section class="card"><h3>Biggest vendors <small>${sel === 'all' ? 'all years' : fyName(sel)}</small></h3>${hbars(vendors)}<p class="note">Names as disclosed; one company can appear under several spellings.</p></section>
-    <section class="card"><h3>How contracts were awarded</h3>${hbars(procs)}<h3 class="mt">What was bought</h3>${hbars(objs)}</section>
+    <section class="card"><h3>${T('Biggest vendors', 'Principaux fournisseurs')} <small>${sel === 'all' ? T('all years', 'toutes les années') : fyName(sel)}</small></h3>${hbars(vendors)}<p class="note">Names as disclosed; one company can appear under several spellings.</p></section>
+    <section class="card"><h3>${T('How contracts were awarded', 'Comment les contrats ont été attribués')}</h3>${hbars(procs)}<h3 class="mt">${T('What was bought', 'Ce qui a été acheté')}</h3>${hbars(objs)}</section>
     <section class="card">${provMap(prov, $, 'Contract value by vendor province (from postal code)')}<p class="note">${nn ? `Postal codes starting with X (N.W.T. and Nunavut together): ${$(nn)}. ` : ''}Vendor address, not where the work happens.</p></section>
-    <section class="card"><h3>Which departments</h3>${hbars(depts)}</section>
-    <section class="card wide"><h3>Largest single contracts <small>${sel === 'all' ? 'all years' : fyName(sel)}</small></h3>${table(big, ['Vendor', 'What', 'Department', 'How', 'Year', 'Value'], b => [esc(b.name), esc(b.what), esc(b.dept), esc(C.procedures[b.proc] || b.proc), fyName(b.fy), $(b.v)])}</section>
+    <section class="card"><h3>${T('Which departments', 'Quels ministères')}</h3>${hbars(depts)}</section>
+    <section class="card wide"><h3>${T('Largest single contracts', 'Plus grands contrats')} <small>${sel === 'all' ? T('all years', 'toutes les années') : fyName(sel)}</small></h3>${table(big, [T('Vendor', 'Fournisseur'), T('What', 'Quoi'), T('Department', 'Ministère'), T('How', 'Comment'), T('Year', 'Année'), T('Value', 'Valeur')], b => [esc(b.name), esc(b.what), esc(b.dept), esc(C.procedures[b.proc] || b.proc), fyName(b.fy), $(b.v)])}</section>
     ${srcCard('Government of Canada, Proactive Publication of Contracts (open.canada.ca), retrieved November 13, 2026.', C.notes.concat([`${nf(C.contracts)} contracts; each counted once at its latest value.`]))}
   </div>`;
 }
 const table = (rows, head, f) => `<div class="tbl"><table><thead><tr>${head.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${f(r).map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
-const srcCard = (src, notes) => `<section class="card wide src"><h4>Sources and method</h4><p>${esc(src)}</p><ul>${notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul></section>`;
+const srcCard = (src, notes) => `<section class="card wide src"><h4>${T('Sources and method', 'Sources et méthode')}</h4><p>${esc(src)}</p><ul>${notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul></section>`;
 
 // ---------------------------------------------------------------- render
 function render(fast) {
