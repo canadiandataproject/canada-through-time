@@ -1,0 +1,9 @@
+id,hypothesis,variable,matched_set,metric,decision_rule,status,result
+E1,Text in the safe band keeps more viewers,v2 vs v1 layout (safe zone),map-story Shorts,stayed %; avg watched,4 vs 4 at the 31.7 h read,ready (v2 copies made),
+E2,A quiet end card raises follows without hurting retention,end card on vs off,from-space series alternate days,follows per 1000 views; stayed %,5 vs 5,proposed,
+E3,A question hook beats a statement hook,hook form,from-space series,views at 31.7 h; stayed %,5 vs 5,proposed,
+E4,Shorter cuts help on TikTok and longer on YouTube,22 s vs 32 s cut,4 stories x 2 cuts,avg watched %; views,4 pairs,proposed,
+E5,Narration earns follows,voice vs music only,from-space #34/#38/#40 voiced vs #35-#37/#39,follows; comments,3 vs 4,running,
+E6,Canadian place beats world city,place,density columns,views; stayed %,5 posts,closed,world-city columns 0 for 5 (stayed 16-29%); keep Canadian places
+E7,A series label raises return viewing,series label on frame 1,cost-of-living series,follows; returning viewers,4 vs 4,proposed,
+E8,A French audience exists,separate French account,6-10 Quebec-relevant Shorts,views; follows,after 10 posts,proposed (engine ready),
