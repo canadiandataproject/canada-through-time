@@ -2998,3 +2998,47 @@ sources:
       - "Locations moved to StatCan Lambert (EPSG:3347); sector groups are this project's, made from ECCC's key industrial sectors."
     limitations:
       - "One location per facility (its latest); facilities that moved are drawn where they last reported."
+  statcan_18100001:
+    title: "Monthly average retail prices for gasoline and fuel oil, by geography"
+    publisher: "Statistics Canada"
+    table_id: "18-10-0001-01"
+    doi: "https://doi.org/10.25318/1810000101-eng"
+    landing_url: "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000101"
+    download_url: "https://www150.statcan.gc.ca/n1/tbl/csv/18100001-eng.zip"
+    raw_file: "data/raw/statcan/18100001-eng.zip"
+    sha256: "c6cb8f7bb77e1ee73dc5ed76d05695deb262d0c23e0cbb6d331ad86dff0d9ff2"
+    retrieved: "2026-12-06"
+    release_in_file: "Covers January 1979 to October 2026"
+    reporting_period: "Monthly"
+    coverage: "18 cities and Canada"
+    units: "Cents per litre"
+    licence: "Statistics Canada Open Licence"
+    licence_url: "https://www.statcan.gc.ca/en/reference/licence"
+    attribution: "Source: Statistics Canada, Table 18-10-0001-01."
+    quality_class: official_statistics
+    methodology_notes:
+      - "Regular unleaded gasoline at self-service stations. A year's figure is the average of its twelve monthly prices; a year with any month missing is left out. The partial latest year is shown as its latest month only."
+    limitations:
+      - "Prices include taxes, which differ by province and city, so city gaps partly reflect tax differences."
+  statcan_98100258:
+    title: "Housing indicators by tenure: Canada, provinces and territories, census metropolitan areas and census agglomerations (2016 and 2021 censuses)"
+    publisher: "Statistics Canada"
+    table_id: "98-10-0258-01"
+    doi: "https://doi.org/10.25318/9810025801-eng"
+    landing_url: "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810025801"
+    download_url: "https://www150.statcan.gc.ca/n1/tbl/csv/98100258-eng.zip"
+    raw_file: "data/raw/statcan/98100258-eng.zip"
+    sha256: "99b059cf89959f6f11f1998e06c0a3775ca331db9aac41898bd7d86670cf120b"
+    retrieved: "2026-12-06"
+    release_in_file: "Census 2021 and 2016, 25% sample data"
+    reporting_period: "Census years 2016 and 2021 (incomes of the year before)"
+    coverage: "Canada, provinces and territories, CMAs and CAs"
+    units: "Percent of households"
+    licence: "Statistics Canada Open Licence"
+    licence_url: "https://www.statcan.gc.ca/en/reference/licence"
+    attribution: "Source: Statistics Canada, Table 98-10-0258-01."
+    quality_class: official_statistics
+    methodology_notes:
+      - "Unaffordable housing (Statistics Canada): a household spends 30% or more of its total before-tax income on shelter costs. Renter households shown, with all households beside them."
+    limitations:
+      - "The 2021 census uses 2020 incomes, which included temporary pandemic income supports; Statistics Canada notes housing-need rates fell at the same time as those transfers rose, so 2016 and 2021 are compared with care."
