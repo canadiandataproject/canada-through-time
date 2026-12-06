@@ -2891,3 +2891,47 @@ sources:
     limitations:
       - "Before weather satellites (about 1966) storms far from ships and coasts were often missed, so early counts are low."
       - "Wind and pressure are the storm's centre values, not what any one place felt; the 100 km rule is this project's, not an official Canadian count."
+  nrcan_900a_2018_2025:
+    title: "Map 900A: Principal mineral areas, producing mines, and oil and gas fields in Canada (editions 68 to 75, 2018–2025)"
+    publisher: "Natural Resources Canada, Lands and Minerals Sector"
+    landing_url: "https://ftp.maps.canada.ca/pub/nrcan_rncan/Mining-industry_Industrie-miniere/900A_and_top_100/"
+    download_url: "https://ftp.maps.canada.ca/pub/nrcan_rncan/Mining-industry_Industrie-miniere/900A_and_top_100/SHP/"
+    raw_file: "data/raw/nrcan/900a/manifest.json"
+    sha256: "5325b685e2910cdf6fcb22ed1a0de90fc7ce1846cf2539e29dce5ed5288cb374"
+    retrieved: "2026-12-06"
+    reporting_period: "One edition a year, 2018 (68th) to 2025 (75th); each shows the mines producing at the time it was compiled"
+    coverage: "All provinces and territories"
+    units: "Points: producing mines (with operator, owner, facility and product) and metal works (smelters, refineries, steel mills)"
+    licence: "Open Government Licence – Canada"
+    licence_url: "https://open.canada.ca/en/open-government-licence-canada"
+    attribution: "Contains information licensed under the Open Government Licence – Canada (Natural Resources Canada, Map 900A)."
+    quality_class: administrative_data
+    methodology_notes:
+      - "The manifest lists one zip per edition with its URL and SHA-256; the pipeline checks each."
+      - "Mines are put in four groups that every edition supports: metal, non-metal (industrial minerals and diamonds), coal, and oil sands. The 2018–2020 editions use the map's mine type; 2021–2023 the commodity group; 2024–2025 the operation type. In 2024, the first edition with both, the two agree."
+      - "Province from each point and StatCan boundaries."
+    limitations:
+      - "A map, not a census: an edition lists the operations NRCan shows as producing when it was compiled, and the same site can be drawn as two points (a mine and its mill). Changes between editions can reflect how the map was drawn as well as openings and closings."
+      - "Oil and gas fields and the 2025 helium layer are not used."
+  nrcan_oam_2024:
+    title: "National Inventory of Orphaned and Abandoned Mines (2024 update)"
+    publisher: "Natural Resources Canada, with the participating provinces and territories (National Orphaned/Abandoned Mines Initiative)"
+    landing_url: "https://ftp.maps.canada.ca/pub/nrcan_rncan/Mining-industry_Industrie-miniere/oam/"
+    download_url: "https://ftp.maps.canada.ca/pub/nrcan_rncan/Mining-industry_Industrie-miniere/oam/OAM%20Database_2024_EN_Updated.csv"
+    raw_file: "data/raw/nrcan/oam/OAM Database_2024_EN_Updated.csv"
+    sha256: "c60f37581d91cb6ba9a0159c32afa19785080f1bc8d7d7590fc44c869e90077d"
+    retrieved: "2026-12-06"
+    release_in_file: "8,771 sites; data dictionary last updated May 2024 (data/raw/nrcan/oam/, PDF kept with the raw file)"
+    reporting_period: "Records last updated between 2006 and 2024, as each jurisdiction sent them"
+    coverage: "Only participating jurisdictions: Ontario, British Columbia, Nova Scotia, Saskatchewan, Yukon, Quebec, Newfoundland and Labrador, Nunavut"
+    units: "Points: one orphaned or abandoned mine site each, with NOAMI feature class A (highest concern) to D (none expected), or O (not classified)"
+    licence: "Open Government Licence – Canada"
+    licence_url: "https://open.canada.ca/en/open-government-licence-canada"
+    attribution: "Contains information licensed under the Open Government Licence – Canada (Natural Resources Canada, National Inventory of Orphaned and Abandoned Mines)."
+    quality_class: administrative_data
+    methodology_notes:
+      - "Feature class as given. An asterisk (A*) means the national compilers estimated the class and a jurisdiction expert has not yet confirmed it; such sites are counted in their class and flagged."
+      - "Province from each point and StatCan boundaries; the file's own jurisdiction field is shown for reporting."
+    limitations:
+      - "Not a full count: each jurisdiction decides what it sends, and Alberta, Manitoba, New Brunswick, Prince Edward Island and the Northwest Territories have no sites in the file. A missing jurisdiction is missing data, not zero sites."
+      - "Sites range from a trench to a large mine with tailings; the status categories differ by jurisdiction and are being revised by NRCan for comparability."

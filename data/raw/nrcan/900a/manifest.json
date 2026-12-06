@@ -1,0 +1,46 @@
+{
+ "title": "Map 900A, Principal mineral areas, producing mines, and oil and gas fields in Canada: shapefiles, editions 68 (2018) to 75 (2025)",
+ "retrieved": "2026-12-06",
+ "files": [
+  {
+   "file": "data/raw/nrcan/900a/900A_68th_2018_shape.zip",
+   "url": "https://ftp.maps.canada.ca/pub/nrcan_rncan/Mining-industry_Industrie-miniere/900A_and_top_100/SHP/900A_68th_2018_shape.zip",
+   "sha256": "aac766f02afb7f02f3767bc33620409ccc8b88c67cf1f2c7013da9048b2be7ba"
+  },
+  {
+   "file": "data/raw/nrcan/900a/900A_69th_2019_shape.zip",
+   "url": "https://ftp.maps.canada.ca/pub/nrcan_rncan/Mining-industry_Industrie-miniere/900A_and_top_100/SHP/900A_69th_2019_shape.zip",
+   "sha256": "94aec190c4e8809bf92b1c4a1021c810dd171e4dcba28ecb0b26efe48ad6e7fb"
+  },
+  {
+   "file": "data/raw/nrcan/900a/900A_70th_2020_shape.zip",
+   "url": "https://ftp.maps.canada.ca/pub/nrcan_rncan/Mining-industry_Industrie-miniere/900A_and_top_100/SHP/900A_70th_2020_shape.zip",
+   "sha256": "01d251e39216c6c95053d515ee9ba58363cbd28782602f635205efcc7ac16746"
+  },
+  {
+   "file": "data/raw/nrcan/900a/900A_71st_2021_shape.zip",
+   "url": "https://ftp.maps.canada.ca/pub/nrcan_rncan/Mining-industry_Industrie-miniere/900A_and_top_100/SHP/900A_71st_2021_shape.zip",
+   "sha256": "58aa1e4ffdb2f8ee5b8b882dcd7a2d83b2fa89c0c7edf28c4465cc62b2065efc"
+  },
+  {
+   "file": "data/raw/nrcan/900a/900A_72nd_2022_shape.zip",
+   "url": "https://ftp.maps.canada.ca/pub/nrcan_rncan/Mining-industry_Industrie-miniere/900A_and_top_100/SHP/900A_72nd_2022_shape.zip",
+   "sha256": "a524de6b19d86a5997eb62213a74647e5aaea8fdb2c6551ce744d909c7689858"
+  },
+  {
+   "file": "data/raw/nrcan/900a/900A_73rd_2023_shape.zip",
+   "url": "https://ftp.maps.canada.ca/pub/nrcan_rncan/Mining-industry_Industrie-miniere/900A_and_top_100/SHP/900A_73rd_2023_shape.zip",
+   "sha256": "369a10227b523f80bc75610b021713782f127359c58c0e606a829972e00d959f"
+  },
+  {
+   "file": "data/raw/nrcan/900a/900A_74th_2024_shape.zip",
+   "url": "https://ftp.maps.canada.ca/pub/nrcan_rncan/Mining-industry_Industrie-miniere/900A_and_top_100/SHP/900A_74th_2024_shape.zip",
+   "sha256": "dd3c53f2df9618a95a1bca03889ad76dd818bd43fe911dcea260ebbdfc17ecf9"
+  },
+  {
+   "file": "data/raw/nrcan/900a/900A_75th_2025_shape.zip",
+   "url": "https://ftp.maps.canada.ca/pub/nrcan_rncan/Mining-industry_Industrie-miniere/900A_and_top_100/SHP/900A_75th_2025_shape.zip",
+   "sha256": "553180b5ed1038a09bb36fb78bbf06b7c48dc33d2c87ff3ee0a7b9b280b455c5"
+  }
+ ]
+}
