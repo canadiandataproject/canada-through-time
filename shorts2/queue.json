@@ -499,11 +499,14 @@
     "caption": "Arctic terns from the Baltic Sea to Antarctica and back, the longest known migration of any animal. One got 18,140 km from where it started and reached 69°S. Could you guess where it ends? 👇\n\nData: Alerstam et al. 2019 (CC0). Positions ±200 km.\n\n#arctictern #birdmigration #animalmigration #antarctica #dataviz"
    },
    "status": {
-    "tiktok": "pending",
+    "tiktok": "scheduled",
     "youtube": "pending",
     "x": "pending"
    },
-   "note": "TikTok-only migration (Blue hour theme); YouTube/X cross-post added 2026-12-04"
+   "note": "TikTok-only migration (Blue hour theme); YouTube/X cross-post added 2026-12-04",
+   "buffer_ids": {
+    "tiktok": "6b15b2761c3199c0f2c3ebc7"
+   }
   },
   {
    "num": "39",
