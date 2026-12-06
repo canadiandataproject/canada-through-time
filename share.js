@@ -19,6 +19,8 @@ function current() {
   if (shown('fi')) return { title: txt('#fi .nbx-title h1'), sub: [txt('#fi-side h2'), txt('#fi-side .big b')].filter(Boolean).join(' · '), source: 'NRCan, Canadian Forest Service, National Fire Database', deck: 'fi' };
   if (shown('mi')) return { title: txt('#mi .nbx-title h1'), sub: txt('#mi-side h2'), source: 'Natural Resources Canada, map 900A and the National Inventory of Orphaned and Abandoned Mines', deck: 'mi' };
   if (shown('dr')) return { title: txt('#dr .nbx-title h1'), sub: txt('#dr-side h2'), source: 'Agriculture and Agri-Food Canada, Canadian Drought Monitor', deck: 'dr' };
+  if (shown('po')) return { title: txt('#po .nbx-title h1'), sub: txt('#po-side h2'), source: 'Environment and Climate Change Canada, National Pollutant Release Inventory', deck: 'po' };
+  if (shown('co')) return { title: txt('#co .nbx-title h1'), sub: txt('#co-side h2'), source: 'CMHC and Statistics Canada (34-10-0133, 14-10-0064, 18-10-0001, 98-10-0258)', deck: 'co' };
   if (shown('hu')) return { title: txt('#hu .nbx-title h1'), sub: txt('#hu-side h2'), source: 'NOAA National Hurricane Center, HURDAT2', deck: 'hu' };
   if (shown('wa')) return { title: txt('#wa .nbx-title h1'), sub: txt('#wa-side .big b'), source: 'Indigenous Services Canada', deck: 'wa' };
   if (shown('rc')) return { title: txt('#rc h1') || 'Report card', sub: '', source: '', deck: null };
