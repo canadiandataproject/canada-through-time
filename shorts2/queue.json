@@ -407,11 +407,14 @@
     "caption": "25 white storks from Bavaria, Germany, followed by satellite for a year. The farthest flew 2,870 km from home in a straight line, and covered at least 11,820 km. Seen a stork nest? 👇\n\nData: Max Planck Institute of Animal Behavior (Movebank, CC0).\n\n#stork #birdmigration #animalmigration #germany #dataviz"
    },
    "status": {
-    "tiktok": "pending",
+    "tiktok": "scheduled",
     "youtube": "pending",
     "x": "pending"
    },
-   "note": "TikTok-only migration (Whiteout theme); YouTube/X cross-post added 2026-12-04"
+   "note": "TikTok-only migration (Whiteout theme); YouTube/X cross-post added 2026-12-04",
+   "buffer_ids": {
+    "tiktok": "6b14d2a16f7991d6c509abed"
+   }
   },
   {
    "num": "37",
