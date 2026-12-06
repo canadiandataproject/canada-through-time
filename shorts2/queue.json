@@ -638,13 +638,17 @@
     "tiktok": "2026-12-13T19:00"
    },
    "status": {
-    "youtube": "pending",
-    "x": "pending",
+    "youtube": "scheduled",
+    "x": "scheduled",
     "tiktok": "pending"
    },
    "tiktok": {
     "title": "Which province do Canadians leave? Every year since 1971",
     "caption": "Every year since 1971, one province loses the most people to the rest of Canada. 5 have been #1. Biggest ever: Quebec −46,429 in 1977–78. Second: Ontario −42,689 in 2023–24. Did you leave yours? 👇\n\nFree explorer, link in bio.\n\n#ontario #quebec #canada #moving #dataviz"
+   },
+   "buffer_ids": {
+    "youtube": "6b15cb5f083dff6f3f70e666",
+    "x": "6b15cb5f37b636f583f98839"
    }
   },
   {
