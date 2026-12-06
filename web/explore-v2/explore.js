@@ -2000,6 +2000,10 @@ function drawPlace() { const out = document.getElementById('place-out'); if (!ou
   out.innerHTML = `<div class="hplace-go"><button data-place-map>${T(`${NAMES[P.g]} on the map`, `${NAMES[P.g]} sur la carte`)} →</button>${P.cma ? `<button data-place-nb="${P.cma}">${T(`${P.label}: every neighbourhood`, `${P.label} : chaque quartier`)} →</button>` : ''}${P.xNote ? `<span class="hlq">${T('X postal codes cover both the Northwest Territories and Nunavut; showing the Northwest Territories.', 'Les codes postaux en X couvrent les Territoires du Nord-Ouest et le Nunavut; affichage des Territoires du Nord-Ouest.')}</span>` : ''}</div>`; }
 function setPlace(q) { const r = resolvePlace(q); if (!r) { const o = document.getElementById('place-out'); if (o && q.trim().length > 2) o.innerHTML = `<p class="hlq">${T('Try a city name or the first three characters of a postal code.', 'Essayez un nom de ville ou les trois premiers caractères d’un code postal.')}</p>`; return; }
   PLACE = r; try { localStorage.setItem('ct.place', JSON.stringify(r)); } catch (e) {} drawPlace(); }
+function whereNote() { const W = window.WHERE || {}, g = PLACE.g || W.g;
+  if (g) return `<p class="hwhere"><span class="pin" aria-hidden="true"></span>${PLACE.g ? T(`Starting with ${NAMES[g]}, the place you chose.`, `On commence par l’endroit que vous avez choisi : ${NAMES[g]}.`) : T(`Starting with ${NAMES[g]}, from your device’s time zone. Nothing is sent anywhere.`, `On commence par votre province, d’après le fuseau horaire de votre appareil : ${NAMES[g]}. Rien n’est envoyé nulle part.`)} <button class="linkish" data-where="pick">${T('Not here? Change', 'Pas ici? Changer')}</button> <button class="linkish" data-where="all">${T('All of Canada', 'Tout le Canada')}</button></p>`;
+  if (W.outside) return `<p class="hwhere"><span class="pin" aria-hidden="true"></span>${T('You’re outside Canada, so this starts with all of it. Other countries are on the way.', 'Vous êtes hors du Canada : on commence donc par tout le pays. D’autres pays suivront.')}</p>`;
+  return ''; }
 function openHome(focusSearch = false) {
   const cards = HOME_CARDS.filter(c => M[c.m]).map((c, i) => { let big = ['', ''], sp = ''; try { big = c.big(); sp = sparkSvg(c.spark()); } catch (e) { console.warn('home card', c.q, e); }
     return `<button class="hcard" data-card="${i}"><span class="hsec">${c.sec}</span><span class="hq">${c.q}</span><span class="hbig">${big[0]}</span><span class="hsub">${big[1]}</span>${sp}</button>`; }).join('');
@@ -2010,7 +2014,7 @@ function openHome(focusSearch = false) {
     ['mn', T('Follow the dollar', 'Suivre l’argent'), T('Where federal money goes, who gets grants and contributions, and who wins contracts.', 'Où va l’argent fédéral, qui reçoit des subventions et contributions, et qui obtient des contrats.'), T('Public Accounts · proactive disclosure', 'Comptes publics · divulgation proactive'), 'mn']];
   const ICON = { map: '<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z M9 4v14 M15 6v14"/>', nb: '<path d="M3 21V9l5-3 5 3v12 M13 21V5l4-2 4 2v16 M6 12h4 M6 16h4 M16 9h2 M16 13h2 M16 17h2"/>', cl: '<path d="M12 3a2 2 0 0 0-2 2v9.3a4 4 0 1 0 4 0V5a2 2 0 0 0-2-2z M12 10v7"/>', mn: '<path d="M12 2v20 M17 6.5c-1-1.5-2.8-2.5-5-2.5-2.8 0-5 1.6-5 3.8 0 5 10 2.6 10 7.8 0 2.2-2.2 3.9-5 3.9-2.4 0-4.4-1.1-5.3-2.8"/>' };
   homeEl.innerHTML = `<div class="hin"><div class="hhead"><div class="hkick">${T("Canada Through Time · Le Canada au fil du temps", "Le Canada au fil du temps · Canada Through Time")}</div><h1>${T("Canada, measured.", "Le Canada, en chiffres.")}</h1>
-    <p>${T(`People, places, money and climate from ${YMAX - 1971} years of official data. Every number links back to the table it came from.`, `Population, lieux, argent et climat : ${YMAX - 1971} ans de données officielles. Chaque chiffre renvoie au tableau d’où il vient.`)}</p>${LANG === "fr" ? '<p class="hnote">Certaines sections sont pour l’instant en anglais seulement; la traduction est en cours.</p>' : ""}</div>
+    <p>${T(`People, places, money and climate from ${YMAX - 1971} years of official data. Every number links back to the table it came from.`, `Population, lieux, argent et climat : ${YMAX - 1971} ans de données officielles. Chaque chiffre renvoie au tableau d’où il vient.`)}</p>${whereNote()}${LANG === "fr" ? '<p class="hnote">Certaines sections sont pour l’instant en anglais seulement; la traduction est en cours.</p>' : ""}</div>
     <div class="hsearch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q-search" type="search" placeholder="${isPhone() ? T("Search a place, topic or year", "Chercher un lieu, un sujet, une année") : T("Try “Alberta unemployment 2010”, “toronto rent”, “glaciers”", "Essayez « Alberta unemployment 2010 », « toronto rent », « glaciers »")}" autocomplete="off" aria-label="Search"><div id="q-results" role="listbox"></div></div>
     <div class="hworlds">${W.map(([k, t, d, f, ic]) => `<button class="hworld w-${k}" data-goworld="${k}"><svg viewBox="0 0 24 24" aria-hidden="true">${ICON[ic]}</svg><span class="wt">${t}</span><span class="wd">${d}</span><span class="wf">${f}</span><span class="wgo">${T("Open →", "Ouvrir →")}</span></button>`).join('')}</div>
     <button class="hgap" data-goworld="wa"><span class="gk">${T("Gaps worth fixing · 1", "Écarts à combler · 1")}</span><span class="gt">${T("Drinking water advisories still in place", "Les avis sur la qualité de l’eau potable toujours en vigueur")}</span><span class="gd">${T("Long-term advisories on First Nations public water systems: which remain, for how long, and what fixed the ones that were lifted.", "Avis à long terme sur les réseaux publics d’eau des Premières Nations : ceux qui restent, depuis combien de temps, et ce qui a réglé ceux qui ont été levés.")}</span><span class="wgo">${T("Open →", "Ouvrir →")}</span></button>
@@ -2026,7 +2030,7 @@ function openHome(focusSearch = false) {
       <div class="hlin hplace"><label>${T("Where you live", "Où vous vivez")} <input id="place-q" list="place-list" autocomplete="off" placeholder="${T("City or postal code", "Ville ou code postal")}" value="${esc(PLACE.label || '')}"></label><datalist id="place-list">${CITY_AL.map(c => `<option value="${esc(c[1])}">`).join('')}</datalist></div>
       <div id="place-out" class="hlout"></div>
       <div class="hlin"><label>${T("Born in", "Né·e en")} <input id="life-y" type="number" inputmode="numeric" min="1971" max="${YMAX - 1}" placeholder="1990"></label>
-      <label>${T("Living in", "Vivant en/au")} <select id="life-g">${PT13.map(g => `<option value="${g}" ${g === 'ON' ? 'selected' : ''}>${NAMES[g]}</option>`).join('')}</select></label></div>
+      <label>${T("Living in", "Vivant en/au")} <select id="life-g">${PT13.map(g => `<option value="${g}" ${g === (PLACE.g || window.WHERE?.g || 'ON') ? 'selected' : ''}>${NAMES[g]}</option>`).join('')}</select></label></div>
       <div id="life-out" class="hlout"></div></section>
     <h2 class="hq2">${T("Questions to start with", "Des questions pour commencer")}</h2>
     <div class="hgrid">${cards}</div>
@@ -2043,6 +2047,8 @@ homeEl.addEventListener('click', e => {
   if (e.target === homeEl || e.target.closest('[data-close]')) { closeHome(); return; }
   if (e.target.closest('[data-story]')) { closeHome(); openStory(0); return; }
   if (e.target.closest('[data-tour]')) { closeHome(); window.TOUR?.start('map'); return; }
+  const wh = e.target.closest('[data-where]'); if (wh) { if (wh.dataset.where === 'all') { state.p = null; PLACE = {}; try { localStorage.removeItem('ct.place'); } catch (er) { } if (window.WHERE) window.WHERE.g = null; closeHome(); update(); }
+    else { const q = document.getElementById('place-q'); q?.scrollIntoView({ block: 'center', behavior: 'smooth' }); setTimeout(() => q?.focus(), 250); } return; }
   const gw = e.target.closest('[data-goworld]'); if (gw) { closeHome(); window.SHELL?.go(gw.dataset.goworld); return; }
   if (e.target.closest('[data-nbhome]')) { closeHome(); window.CITIES?.open(); return; }
   if (e.target.closest('[data-clhome]')) { closeHome(); window.CLIMATE?.open(); return; }
@@ -2108,8 +2114,10 @@ function searchAll(raw) {
   return out.slice(0, 8);
 }
 function drawResults(v) { LAST_RESULTS = searchAll(v); document.getElementById('q-results').innerHTML = LAST_RESULTS.map((r, i) => `<button data-res="${i}" class="${i ? '' : 'first'}"><b>${r.t}</b><span>${r.s}</span></button>`).join('') || (v.trim() ? '<div class="none">No match. Try a province, a topic like “rent” or “jobs”, or a year.</div>' : ''); }
+// where to start (2026-12-05): a place the visitor chose > their province guessed from the time zone (where.js) > all of Canada
+const START_G = !STUDIO && !FIRST_HASH ? (PLACE.g || window.WHERE?.g || null) : null;
+if (START_G) { state.p = START_G; update(); }
 if (!STUDIO && !FIRST_HASH && (() => { try { return !localStorage.getItem('ctt-home-seen'); } catch (e) { return true; } })()) openHome();
-else if (!STUDIO && !FIRST_HASH && PLACE.g) { state.p = PLACE.g; update(); }   // a returning visitor's own province, chosen on the home page and kept on this device
 
 
 // ================================================================ v2 views: race · scatter · trends · compare · change

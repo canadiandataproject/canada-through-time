@@ -174,6 +174,7 @@ async function open(opts = {}) {
     PROV = km(p); LAKES = km(l); });
   await ready; readHash();
   if (opts.mode) S.mode = opts.mode;
+  if (!S.g && !location.hash.includes('/g')) { let pg = null; try { pg = JSON.parse(localStorage.getItem('ct.place') || '{}').g; } catch (e) { } S.g = pg || window.WHERE?.g || null; }   // your province's card first
   const first = !deckI;
   if (first) deckI = new Deck({ parent: el.querySelector('#ev-map'), views: new OrbitView({ orbitAxis: 'Z', fovy: 30 }), controller: { doubleClickZoom: true, dragRotate: true }, viewState: homeView(),
     onViewStateChange: ({ viewState }) => { view = { ...viewState, target: [Math.max(B[0], Math.min(B[2], viewState.target[0])), Math.max(B[1] - 400, Math.min(B[3], viewState.target[1])), 0] }; deckI.setProps({ viewState: view }); },
