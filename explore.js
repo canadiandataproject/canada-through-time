@@ -418,12 +418,12 @@ const whenOf = (m, y) => m.comp || m.kind === 'arcs' ? compWhen(y) : m.when(y);
 // ---------------------------------------------------------------- state
 const state = { m: 'pop', y: YMAX, p: null, cmp: null, cmpY: null, city: Q.get('city') || null, cmpCity: Q.get('vs') || null, hoverCity: null, q: null, playing: false, speed: 0.8 };
 const enc = g => g === 'NT+NU' ? 'ntnu' : g.toLowerCase(), dec = t => t === 'ntnu' ? 'NT+NU' : (t || '').toUpperCase();
-function applyHash() { if (/^#(nb|cl|mn|wa|rc)=|^#about/.test(location.hash)) return; const [h0, then] = location.hash.slice(1).split('@'); state.cmpY = +then || null; const [main, vs] = h0.split('-vs-'); const [m, y, p] = main.split('-'); if (M[m]) state.m = m; if (+y >= YMIN && +y <= YMAX) state.y = +y;
+function applyHash() { if (/^#(nb|cl|mn|wa|rc|ev)=|^#about/.test(location.hash)) return; const [h0, then] = location.hash.slice(1).split('@'); state.cmpY = +then || null; const [main, vs] = h0.split('-vs-'); const [m, y, p] = main.split('-'); if (M[m]) state.m = m; if (+y >= YMIN && +y <= YMAX) state.y = +y;
   state.p = NAMES[dec(p)] && dec(p) !== 'CAN' ? dec(p) : null; state.cmp = vs && NAMES[dec(vs)] ? dec(vs) : null; }
 applyHash();
-const writeHash = () => { if (/^#(nb|cl|mn|wa|rc)=|^#about/.test(location.hash) || document.body.classList.contains('nb-on')) return; const t = `#${state.m}-${state.y}${state.p ? '-' + enc(state.p) : ''}${state.p && state.cmp ? '-vs-' + enc(state.cmp) : ''}${state.cmpY ? '@' + state.cmpY : ''}`; if (location.hash !== t) history.replaceState(null, '', t); };
+const writeHash = () => { if (/^#(nb|cl|mn|wa|rc|ev)=|^#about/.test(location.hash) || document.body.classList.contains('nb-on')) return; const t = `#${state.m}-${state.y}${state.p ? '-' + enc(state.p) : ''}${state.p && state.cmp ? '-vs-' + enc(state.cmp) : ''}${state.cmpY ? '@' + state.cmpY : ''}`; if (location.hash !== t) history.replaceState(null, '', t); };
 // the sections' own addresses (#nb= #cl= #mn= #about) are routed by shell.js
-addEventListener('hashchange', () => { if (/^#(nb|cl|mn|wa|rc)=|^#about/.test(location.hash)) return; applyHash(); update(); });
+addEventListener('hashchange', () => { if (/^#(nb|cl|mn|wa|rc|ev)=|^#about/.test(location.hash)) return; applyHash(); update(); });
 addEventListener('nb-close', () => { writeHash(); });
 const clampYear = (m, y) => { y = Math.max(m.years[0], Math.min(m.years[1], y)); return m.only ? m.only.reduce((b, o) => Math.abs(o - y) < Math.abs(b - y) ? o : b) : y; };
 const isPhone = () => innerWidth <= 1100;   // phones and tablets share the bottom-sheet layout
@@ -431,13 +431,22 @@ const isPhone = () => innerWidth <= 1100;   // phones and tablets share the bott
 // ---------------------------------------------------------------- deck
 const PEEK = 168;
 const mapEl = document.getElementById('map');
+// Desktop: the country fills everything between the reading column and the place panel, from under the layer tabs down
+// to the control row (2026-12-05: was a fixed 420 px / 410 px inset that left Canada at about a third of the screen).
+// Measured from the page so it follows the CSS; fixed fallbacks before the controls exist.
+function deskRegion(w, h) {
+  const mb = mapEl.getBoundingClientRect(), rd = document.getElementById('reading')?.getBoundingClientRect(),
+    sh = document.getElementById('sheet')?.getBoundingClientRect(), cr = document.getElementById('ctlrow')?.getBoundingClientRect();
+  const x0 = rd && rd.width ? rd.right - mb.left + 18 : 400, x1 = sh && sh.width ? sh.left - mb.left + 34 : w - 350;
+  const y1 = cr && cr.height ? cr.top - mb.top - 12 : h - 176;
+  return [x0, x1, 196, y1]; }
 function fitView() {
   const w = mapEl.clientWidth || innerWidth, h = mapEl.clientHeight || innerHeight, phone = isPhone();
   // region of the map container the country should fill, per composition
   let r;
   const rb = phone ? (document.getElementById('reading')?.getBoundingClientRect().bottom || 290) + 6 : 0;
   if (VERT) r = [10, w - 104, 492, h - 408];
-  else if (V === 's') r = phone ? [0, w, Math.min(rb, h * 0.55), h - Math.min(window.__sheetH || PEEK, h * 0.5) - 100] : STUDIO ? [430, w - 44, 64, h - 118] : [420, w - 410, 230, h - 226];   // bottom: stop above the view bar and map buttons
+  else if (V === 's') r = phone ? [0, w, Math.min(rb, h * 0.55), h - Math.min(window.__sheetH || PEEK, h * 0.5) - 100] : STUDIO ? [430, w - 44, 64, h - 118] : deskRegion(w, h);   // bottom: stop above the view bar and map buttons
   else r = phone ? [6, w - 6, 10, h - 20] : [10, w - 300, 20, h - 10];
   const [x0, x1, y0, y1] = [r[0], Math.max(r[1], r[0] + 240), r[2], Math.max(r[3], r[2] + 200)];
   // phones open close to top-down (rotationX 90 = straight down here): at 390 px wide a tilted map loses half its height
@@ -652,7 +661,7 @@ if (AMB.on) {
     AMB.sea = { cv, nx: g.nx, ny: g.ny, b: [g.x0_km, g.y1_km - g.ny * g.cell_km, g.x0_km + g.nx * g.cell_km, g.y1_km] }; ambientRebuild(); }).catch(e => console.warn('sea', e));
   const im = new Image(); im.onload = () => { NB_RELIEF.img = im; ambientRebuild(); }; im.src = NB_RELIEF.src;
   if (!AMB.still && !STUDIO) { const t0 = performance.now();
-    setInterval(() => { if (document.hidden || !LAST_L || document.body.classList.contains('home-on') || ['nb', 'cl', 'mn', 'wa', 'rc', 'ab'].some(k => { const e = document.getElementById(k); return e && !e.hidden; })) return; AMB.t = (performance.now() - t0) / 1000; AMB.tick++; ambientRefresh(); }, 320); }
+    setInterval(() => { if (document.hidden || !LAST_L || document.body.classList.contains('home-on') || ['nb', 'cl', 'mn', 'wa', 'rc', 'ev', 'ab'].some(k => { const e = document.getElementById(k); return e && !e.hidden; })) return; AMB.t = (performance.now() - t0) / 1000; AMB.tick++; ambientRefresh(); }, 320); }
 }
 class SeaExtension extends deck.LayerExtension {
   getShaders() { return { modules: [{ name: 'sea', fs: 'layout(std140) uniform seaUniforms {\n  vec4 t;\n  vec4 dims;\n  vec4 c1;\n  vec4 c2;\n  vec4 c3;\n  vec4 c4;\n  vec4 side;\n} sea;\n',
@@ -806,6 +815,10 @@ function layers0() {
   if (sel) { const sp = (split ? OUT_SPLIT : OUT_COMB).filter(d => d.abbr === sel);
     L.push(new PathLayer({ id: 'sel-halo', data: sp, coordinateSystem: CART, getPath: d => d.path.map(p => [p[0], p[1], z + 0.8]), getColor: [...C('halo'), 230], widthUnits: 'pixels', getWidth: 6, jointRounded: true, parameters: { depthTest: false } }),
       new PathLayer({ id: 'sel', data: sp, coordinateSystem: CART, getPath: d => d.path.map(p => [p[0], p[1], z + 1]), getColor: C('select'), widthUnits: 'pixels', getWidth: 2.6, jointRounded: true, parameters: { depthTest: false } })); }
+  // the callout's province gets an accent edge, so the number reads as belonging to that shape (2026-12-05)
+  { const cgo = ROUTE && !sel && !STUDIO ? calloutTarget()?.g : null;
+    if (cgo) L.push(new PathLayer({ id: 'callout-edge', data: (split ? OUT_SPLIT : OUT_COMB).filter(d => d.abbr === cgo), coordinateSystem: CART, getPath: d => d.path.map(p => [p[0], p[1], z + 0.9]),
+      getColor: [...C('accent'), 235], widthUnits: 'pixels', getWidth: 2, jointRounded: true, parameters: { depthTest: false }, updateTriggers: { data: [cgo] } })); }
   const pts = geos.map(g => ({ k: g, p: anchor[g] }));
   if (m.kind === 'spike') {
     const h = g => ((m.height ? tweenOf(m.height, g, m.height(g, y)) : valG[g]) || 0) / 1e6 * KMPM;
@@ -816,7 +829,8 @@ function layers0() {
         getFillColor: [...C('spike'), 22], stroked: true, getLineColor: [...C('spike'), 150], lineWidthUnits: 'pixels', getLineWidth: 1, parameters: { depthTest: false } }),
       new ColumnLayer({ id: 'spikes', data: pts, coordinateSystem: CART, diskResolution: 32, radius: R0, extruded: true, pickable: true,
         getPosition: d => [d.p[0], d.p[1], z], getElevation: d => h(d.k), getFillColor: col,
-        material: V === 's' ? { ambient: 1.0, diffuse: 0.25, shininess: 80, specularColor: [255, 230, 190] } : { ambient: 0.75, diffuse: 0.4, shininess: 0, specularColor: [0, 0, 0] },
+        // Whiteout / Blue hour: a lit side and a shaded side so each column reads as a solid, not a flat pill (2026-12-05)
+        material: ROUTE ? { ambient: 0.84, diffuse: 0.8, shininess: 24, specularColor: [60, 60, 70] } : V === 's' ? { ambient: 1.0, diffuse: 0.25, shininess: 80, specularColor: [255, 230, 190] } : { ambient: 0.75, diffuse: 0.4, shininess: 0, specularColor: [0, 0, 0] },
         updateTriggers: { getElevation: [state.m, y, twKey], getFillColor: [state.m, y, twKey] }, transitions: { getElevation: 500, getFillColor: 400 } }));
     if (V === 's') L.push(new ColumnLayer({ id: 'cap', data: pts, coordinateSystem: CART, diskResolution: 32, radius: R0, extruded: false, getPosition: d => [d.p[0], d.p[1], z + h(d.k) + 0.5],
         getFillColor: [...lerpC(C('spike'), C('land'), 0.4), 255], /* lit top face so the top of each column is easy to find */ parameters: { depthTest: false }, updateTriggers: { getPosition: [state.m, y] }, transitions: { getPosition: 500 } }));
@@ -882,11 +896,15 @@ function labels(pts, pos, val, m, sel, abbrOnly = false) {
   // the value is dropped and the abbreviation stays (the value remains in the tooltip, panel and ranking).
   let vp = null; try { vp = theDeck.getViewports()[0]; } catch (e) { /* deck not initialised yet */ }
   const dy = {}, hideVal = new Set(), hit = (a, b) => !(a[2] < b[0] || a[0] > b[2] || a[3] < b[1] || a[1] > b[3]);
+  // the province carrying the leader-line callout is named there in full, so its map label steps aside (one label per place)
+  const cg = ROUTE && !abbrOnly ? calloutTarget()?.g : null;
+  if (cg) pts = pts.filter(d => d.k !== cg);
   if (vp && !abbrOnly) { const placed = [];
     for (const d of pts.filter(showVal).sort((a, b) => (b.k === sel) - (a.k === sel) || (a.p[0] - b.p[0]))) { const t = valText(d); if (!t) continue;
-      const [x, yy] = vp.project(at(d)), w = t.length * (d.k === sel ? 10 : 8.4) / 2 + 2, base = CALLOUT[d.k] ? 10 : (m.kind === 'spike' ? -10 : 0);
-      const box = o => [x - w, yy + base + o - 9, x + w, yy + base + o + 9];
-      const o = [0, 17, -17, 34].find(o => !placed.some(q => hit(box(o), q)));
+      // one box per place: the value and the abbreviation above it (2026-12-05: abbreviations were not counted, so BC sat on YT)
+      const [x, yy] = vp.project(at(d)), w = Math.max(t.length * (d.k === sel ? 10 : 8.4), d.k.length * 8) / 2 + 3, base = CALLOUT[d.k] ? 10 : (m.kind === 'spike' ? -10 : 0);
+      const box = o => [x - w, yy + base + o - 23, x + w, yy + base + o + 8];
+      const o = (m.kind === 'spike' ? [0, -20, 20] : [0, 20, -20]).find(o => !placed.some(q => hit(box(o), q)));
       if (o == null) { if (d.k !== sel) { hideVal.add(d.k); continue; } dy[d.k] = 0; } else dy[d.k] = o;
       placed.push(box(dy[d.k])); } }
   state.valHidden = hideVal.size;
@@ -895,7 +913,7 @@ function labels(pts, pos, val, m, sel, abbrOnly = false) {
   const off = (d, y) => CALLOUT[d.k] ? [0, y + 10 + (dy[d.k] || 0)] : [0, y - (m.kind === 'spike' ? 10 : 0) + (dy[d.k] || 0)];
   return [
     new LineLayer({ id: 'leaders', data: pts.filter(d => CALLOUT[d.k]), coordinateSystem: CART, parameters: { depthTest: false },
-      getSourcePosition: pos, getTargetPosition: d => [...CALLOUT[d.k], PLATE + 2], getColor: [...C('ink-3'), 200], getWidth: 1, widthUnits: 'pixels',
+      getSourcePosition: pos, getTargetPosition: d => [...CALLOUT[d.k], PLATE + 2], getColor: [...C(ROUTE ? 'ink-2' : 'ink-3'), ROUTE ? 235 : 200], getWidth: ROUTE ? 1.3 : 1, widthUnits: 'pixels',
       updateTriggers: { getSourcePosition: [state.m, state.y] } }),
     new TextLayer({ id: 'abbr', data: abbrOnly && state.hideAbbr ? pts.filter(d => !state.hideAbbr.has(d.k)) : pts, ...common, getText: d => (d.k === 'NT+NU' ? 'NT + NU' : d.k) + (!abbrOnly && m.kind === 'fill' && (!showVal(d) || hideVal.has(d.k)) ? OV[over(m, val[d.k])] : ''),
       getSize: d => d.k === sel ? 13 : tablet ? 13 : phone ? 10.5 : 11.5, fontWeight: 600, getColor: d => d.k === sel ? C('select') : [...C(abbrOnly ? 'ink-3' : 'ink-2'), 255],
@@ -1124,8 +1142,12 @@ function paintCallout() {
   const W = isPhone() ? mapEl.clientWidth : Math.min(mapEl.clientWidth, (document.getElementById('sheet')?.getBoundingClientRect().left || mapEl.clientWidth) - 12);
   callEl.hidden = false; const bw = box.offsetWidth, bh = box.offsetHeight;
   if (!(x > 0 && x < W && y > 0 && y < mapEl.clientHeight)) { callEl.hidden = true; return; }
-  let right = x + 70 + bw < W - 8, lx = right ? x + 70 : x - 70 - bw, ly = Math.max(70, y - 96);
-  if (lx < 8) { right = true; lx = Math.max(8, x + 40); }
+  // keep the label clear of the layer tabs and the reading column (desktop), so the line plainly ends at the column top
+  const mb = mapEl.getBoundingClientRect(), lb = isPhone() ? null : document.getElementById('layers')?.getBoundingClientRect(),
+    rb = isPhone() ? null : document.getElementById('reading')?.getBoundingClientRect();
+  const topMin = lb && lb.height ? lb.bottom - mb.top + 12 + bh : 70, leftMin = rb && rb.width ? rb.right - mb.left + 8 : 8;
+  let right = x + 70 + bw < W - 8, lx = right ? x + 70 : x - 70 - bw, ly = Math.max(topMin, y - 96);
+  if (lx < leftMin) { right = true; lx = Math.max(leftMin, x + 40); }
   box.style.left = lx + 'px'; box.style.top = (ly - bh) + 'px';
   const kx = right ? lx : lx + bw, ex = right ? lx + bw : lx;
   callEl.querySelector('path').setAttribute('d', `M${x},${y}L${kx},${ly}L${ex},${ly}`);
@@ -1863,10 +1885,16 @@ document.addEventListener('click', e => { if (!e.target.closest('[data-studio-op
   d.showModal(); });
 if (STUDIO) { const SC = b64d(STUDIO), m = M[SC.layer]; state.m = SC.layer; state.p = SC.place || null; state.story = null; state.q = null; state.city = null;
   const years = []; for (let y = SC.from; y <= SC.to; y++) if (!m.only || m.only.includes(y)) years.push(y);
-  const fps = SC.fps || 30, nI = Math.round(SC.intro * fps), per = Math.max(1, Math.round(SC.perYear * fps)), nO = Math.round(SC.outro * fps), nS = SC.summary ? Math.round((SC.summary.seconds || 6) * fps) : 0, nH = Math.round((SC.hold || 0) * fps), N = nI + years.length * per + nH + nS + nO, fS = N - nO - nS;   // hold: the last year stays on screen before the summary
+  const fps = SC.fps || 30, nHk = Math.round((SC.hookOver || 0) * fps), nI = SC.hookOver ? 0 : Math.round(SC.intro * fps),   // hookOver: the hook sits over a map that is already moving (no still intro)
+    per = Math.max(1, Math.round(SC.perYear * fps)), nO = Math.round(SC.outro * fps), nS = SC.summary ? Math.round((SC.summary.seconds || 6) * fps) : 0, nH = Math.round((SC.hold || 0) * fps),
+    // clock (optional): [[seconds, yearIndex], ...] sets the year playhead piecewise, so a narrated Short can reach a year exactly when it is spoken
+    CK = SC.clock ? SC.clock.map(([t, c]) => [t * fps, c]) : null, nRun = CK ? Math.round(CK.at(-1)[0]) : years.length * per,
+    cOf = f => { if (!CK) return (f - nI) / per; const g = f - nI; if (g <= CK[0][0]) return CK[0][1]; for (let k = 1; k < CK.length; k++) if (g <= CK[k][0]) return CK[k - 1][1] + (CK[k][1] - CK[k - 1][1]) * (g - CK[k - 1][0]) / (CK[k][0] - CK[k - 1][0]); return CK.at(-1)[1]; },
+    fOfC = c => { if (!CK) return nI + c * per; for (let k = 1; k < CK.length; k++) if (c <= CK[k][1]) return nI + CK[k - 1][0] + (CK[k][0] - CK[k - 1][0]) * (c - CK[k - 1][1]) / Math.max(1e-9, CK[k][1] - CK[k - 1][1]); return nI + CK.at(-1)[0]; },
+    N = nI + nRun + nH + nS + nO, fS = N - nO - nS;   // hold: the last year stays on screen before the summary
   const stage = document.createElement('div'); stage.id = 'stage';
   const srcLine = m.src.map(x => registry[x]).map(r => `${r.publisher}${r.table_id ? ', table ' + r.table_id : ''}`).filter((x, i, a) => a.indexOf(x) === i).join(' · ');
-  stage.innerHTML = `<div id="st-hook"></div><div id="st-sum"></div><div id="st-sub"></div><div id="st-ann"></div><div id="st-foot"><span>Source: ${srcLine}. ${SC.motion === 'stepped' ? 'Annual published values; nothing is interpolated.' : 'Every figure shown is a published annual value. Movement between years is animation.'}</span><b>${SC.credit || ''}</b></div>
+  stage.innerHTML = `<div id="st-proof">${SC.proof ? SC.proof.replace(/[&<>]/g, '') : ''}</div><div id="st-hook"></div><div id="st-sum"></div><div id="st-sub"></div><div id="st-ann"></div><div id="st-foot"><span>Source: ${srcLine}. ${SC.motion === 'stepped' ? 'Annual published values; nothing is interpolated.' : 'Every figure shown is a published annual value. Movement between years is animation.'}</span><b>${SC.credit || ''}</b></div>
     <div id="st-bar"><i></i>${years.filter(y => (y % 10 === 0 && years.at(-1) - y >= (VERT ? 8 : 4) && y - years[0] >= 4) || y === years[0] || y === years.at(-1)).map(y => `<span style="left:${(years.indexOf(y) + 0.5) / years.length * 100}%">${y}</span>`).join('')}</div>
     <div id="st-out"><h3>Sources and method</h3>${m.src.map(x => registry[x]).map(r => `<p><b>${r.publisher}</b>${r.table_id ? ' · table ' + r.table_id : ''} · ${r.title}<br><small>${r.licence} · retrieved ${r.retrieved}</small></p>`).join('')}<p class="cv">${m.q}${m.cover ? ' ' + m.cover + '.' : ''} Every figure is the published value for its year${isPrelim(m, years.at(-1)) ? `; ${years.at(-1)} is preliminary` : ''}.${SC.motion === 'stepped' ? '' : ' Columns and colours glide between years as animation; in-between positions are not estimates.'} ${SC.limit || 'This video describes the data; it does not explain causes.'}</p></div>`;
   document.getElementById('app').appendChild(stage); document.getElementById('st-sub').textContent = SC.hook ? '' : SC.subtitle || '';
@@ -1881,10 +1909,10 @@ if (STUDIO) { const SC = b64d(STUDIO), m = M[SC.layer]; state.m = SC.layer; stat
     else if (SC.camera === 'orbit') { v.rotationOrbit = -15 + 22 * e; }
     return v; };
   const smooth = SC.motion !== 'stepped', clamp01 = x => Math.max(0, Math.min(1, x)), FADE = 9;
-  const annWin = (SC.annotations || []).map(a => { const i = years.findIndex(y => y >= a.year); if (i < 0) return null; const hold = a.hold || Math.max(2, Math.round(2.4 / SC.perYear)); return { text: a.text, f0: nI + i * per, f1: Math.min(fS, nI + (i + hold) * per) }; }).filter(Boolean);
+  const annWin = (SC.annotations || []).map(a => { const i = years.findIndex(y => y >= a.year); if (i < 0) return null; const hold = a.hold || Math.max(2, Math.round(2.4 / SC.perYear)); return { text: a.text, f0: Math.round(fOfC(i)), f1: Math.min(fS, Math.round(fOfC(i + hold))) }; }).filter(Boolean);
   annWin.forEach((a, k) => { const nx = annWin[k + 1]; if (nx && a.f1 > nx.f0) a.f1 = nx.f0; });   // a note fades out before the next one starts
   const renderFrame = f => { f = Math.max(0, Math.min(N - 1, Math.round(f))); if (!base) base = fitView(); AMB.t = f / fps;   // the cube sea moves with the frame number, so renders repeat exactly
-    const c = (f - nI) / per, i = f < nI ? 0 : Math.min(years.length - 1, Math.floor(c)), y = years[i], out = f >= N - nO, intro = f < nI, sum = nS > 0 && f >= fS && !out;
+    const c = cOf(f), i = f < nI ? 0 : Math.min(years.length - 1, Math.floor(c)), y = years[i], out = f >= N - nO, intro = f < nI, sum = nS > 0 && f >= fS && !out;
     // playhead: each year's published value sits at the middle of that year's time slot; marks glide linearly between neighbours
     if (smooth) { const u = Math.max(0, Math.min(years.length - 1, c - 0.5)), j = Math.min(years.length - 2, Math.floor(u)); TW = years.length > 1 ? { ya: years[j], yb: years[j + 1], k: u - j } : null; }
     view = cam(N > 1 ? f / (N - 1) : 0); theDeck.setProps({ viewState: view, controller: false, useDevicePixels: +Q.get('ss') || Math.max(2, devicePixelRatio) });   // supersample the map for video
@@ -1894,12 +1922,12 @@ if (STUDIO) { const SC = b64d(STUDIO), m = M[SC.layer]; state.m = SC.layer; stat
     // text fades are tied to the frame number (never to a clock), so a frame always looks the same
     const A = annWin.filter(a => f >= a.f0 && f < a.f1).at(-1), aEl = document.getElementById('st-ann');
     if (A) aEl.textContent = A.text; aEl.style.opacity = A ? clamp01(Math.min(f - A.f0 + 1, A.f1 - f) / FADE) : 0;
-    const kin = clamp01((f - nI + 1) / FADE), kintro = clamp01((nI - f) / FADE), kout = clamp01((f - (N - nO) + 1) / (FADE * 1.5)), kend = clamp01((f - fS + 1) / (FADE * 1.5)), ksum = nS ? clamp01(Math.min(f - fS + 1, N - nO - f) / FADE) : 0;
-    document.getElementById('st-hook').style.opacity = kintro; document.getElementById('st-sum').style.opacity = ksum;
+    const kin = clamp01((f - Math.max(nI, nHk) + 1) / FADE), kintro = clamp01((Math.max(nI, nHk) - f) / FADE), kout = clamp01((f - (N - nO) + 1) / (FADE * 1.5)), kend = clamp01((f - fS + 1) / (FADE * 1.5)), ksum = nS ? clamp01(Math.min(f - fS + 1, N - nO - f) / FADE) : 0;
+    document.getElementById('st-hook').style.opacity = kintro; document.getElementById('st-proof').style.opacity = SC.proof ? clamp01((Math.max(nI, nHk) - f) / FADE) : 0; document.getElementById('st-sum').style.opacity = ksum;
     document.getElementById('st-sub').style.opacity = kintro; document.getElementById('st-out').style.opacity = kout;
     for (const id of ['finding', 'r-meta', 'legend']) { const el = document.getElementById(id); el.style.visibility = 'visible'; el.style.opacity = VERT ? Math.min(kin, 1 - kend) : (id === 'finding' || !VERT) ? kin : 1; }
     document.body.classList.toggle('st-intro', intro); document.body.classList.toggle('st-outro', out);
-    stage.querySelector('#st-bar i').style.width = (clamp01((f - nI + 1) / (years.length * per)) * 100) + '%';
+    stage.querySelector('#st-bar i').style.width = (clamp01(CK ? cOf(f) / years.length : (f - nI + 1) / (years.length * per)) * 100) + '%';
     return { frame: f, year: y, phase: intro ? 'intro' : out ? 'outro' : sum ? 'summary' : 'run', title: SC.title, finding: intro ? '' : document.getElementById('finding').innerText, annotation: A && aEl.style.opacity > 0.5 ? A.text : '', between: smooth && TW ? [TW.ya, TW.yb, +TW.k.toFixed(3)] : null }; };
   window.CTT = { get ready() { return window.READY === true && (TX !== 'relief' || !!RELIEF.img) && (!AMB.on || (!!AMB.sea && !!NB_RELIEF.img)); }, frameCount: N, fps, renderFrame, config: SC, years };
   if (Q.get('render') == null) { // preview: plays in real time, with a scrubber
@@ -1989,6 +2017,7 @@ function openHome(focusSearch = false) {
     <div class="hgaps">${[['nodoc', 2022, T('No family doctor', 'Sans médecin de famille'), T('1 in 7 people 12+ had no regular provider in 2022; in two provinces, more than 1 in 5.', 'En 2022, 1 personne de 12 ans et plus sur 7 n’avait pas de prestataire régulier; plus de 1 sur 5 dans deux provinces.')],
       ['hpr', 2025, T('Homes vs new residents', 'Logements et nouveaux résidents'), T('Homes started for each person added, five years at a time, since 1976.', 'Logements mis en chantier pour chaque personne ajoutée, par périodes de cinq ans, depuis 1976.')],
       ['foodh', 2025, T('Groceries in hours of work', 'L’épicerie en heures de travail'), T('The same groceries, priced in hours at the median wage, against 1997.', 'Le même panier, compté en heures au salaire médian, par rapport à 1997.')]].map(([m, y, t, d], i) => `<button class="hgap small" data-gapm="${m}" data-gapy="${y}"><span class="gk">${T('Gaps worth fixing', 'Écarts à combler')} · ${i + 2}</span><span class="gt">${t}</span><span class="gd">${d}</span></button>`).join('')}</div>
+    <button class="hgap hfun" data-goworld="ev"><span class="gk">${T("Everyday Canada · new", "Le Canada au quotidien · nouveau")}</span><span class="gt">${T("Where the Tims are", "Où sont les Tim")}</span><span class="gd">${T("Every Tim Hortons in the country on one map, as towers, and per person by province. Tap anywhere to see how far you are from a double-double.", "Tous les Tim Hortons du pays sur une carte, en tours et par habitant selon la province. Touchez n’importe où pour voir à quelle distance vous êtes d’un double-double.")}</span><span class="wgo">${T("Open →", "Ouvrir →")}</span></button>
     <button class="hgap hrc" data-goworld="rc"><span class="gk">${T("Report card · new", "Bulletin · nouveau")}</span><span class="gt">${T("How is your province doing? Grades, rent in hours of work, and who fixed what", "Comment s’en tire votre province? Notes, loyer en heures de travail, et qui a comblé quoi")}</span><span class="gd">${T("Family doctors, homes, rent, groceries, output per hour and more, graded against the other provinces, with what-if calculators and Canada against ten countries.", "Médecins de famille, logements, loyer, épicerie, production par heure et plus, notés par rapport aux autres provinces, avec des calculateurs et le Canada comparé à dix pays.")}</span><span class="wgo">${T("Open →", "Ouvrir →")}</span></button>
     <button class="hjourney" data-journey><span class="jpl">▶</span><span><b>${T("Watch: Canada, measured", "Regarder : Le Canada, en chiffres")}</b><span>${T("A guided journey, about two minutes. It drives the map for you; touch anything to take over.", "Un voyage guidé d’environ deux minutes. Il conduit la carte pour vous; touchez n’importe quoi pour prendre la main.")}</span></span></button>
     <section class="hlife" aria-labelledby="hlife-h"><h2 id="hlife-h" class="hq2">${T("Your life in Canada", "Votre vie au Canada")}</h2>
@@ -2000,7 +2029,7 @@ function openHome(focusSearch = false) {
       <div id="life-out" class="hlout"></div></section>
     <h2 class="hq2">${T("Questions to start with", "Des questions pour commencer")}</h2>
     <div class="hgrid">${cards}</div>
-    <div class="hfoot"><button class="hgo" data-close>${T("Explore the map freely →", "Explorer la carte librement →")}</button><button class="linkish" data-story="0">Or read the story: ${STORY.title}</button><button class="linkish" data-goworld="ab">${T("About and sources", "À propos et sources")}</button></div></div>`;
+    <div class="hfoot"><button class="hgo" data-close>${T("Explore the map freely →", "Explorer la carte librement →")}</button><button class="linkish" data-story="0">Or read the story: ${STORY.title}</button><button class="linkish" data-goworld="ab">${T("About and sources", "À propos et sources")}</button><button class="linkish" data-tour>${T("How to use this page", "Comment utiliser cette page")}</button></div></div>`;
   homeEl.hidden = false; document.body.classList.add('home-on');
   ['life-y', 'life-g'].forEach(id => document.getElementById(id)?.addEventListener('input', drawLife));
   document.getElementById('place-q')?.addEventListener('change', e => setPlace(e.target.value)); document.getElementById('place-q')?.addEventListener('input', e => { if (resolvePlace(e.target.value)?.cma || /^[A-Za-z]\d[A-Za-z]$/.test(e.target.value.trim())) setPlace(e.target.value); });
@@ -2012,6 +2041,7 @@ function closeHome() { const was = !homeEl.hidden; homeEl.hidden = true; documen
 homeEl.addEventListener('click', e => {
   if (e.target === homeEl || e.target.closest('[data-close]')) { closeHome(); return; }
   if (e.target.closest('[data-story]')) { closeHome(); openStory(0); return; }
+  if (e.target.closest('[data-tour]')) { closeHome(); window.TOUR?.start('map'); return; }
   const gw = e.target.closest('[data-goworld]'); if (gw) { closeHome(); window.SHELL?.go(gw.dataset.goworld); return; }
   if (e.target.closest('[data-nbhome]')) { closeHome(); window.CITIES?.open(); return; }
   if (e.target.closest('[data-clhome]')) { closeHome(); window.CLIMATE?.open(); return; }
@@ -2061,8 +2091,14 @@ function searchAll(raw) {
   for (const p of PATHS) if (words.some(w => norm(p.q).includes(w))) out.push({ t: p.q, s: 'Question', go: () => openPath(p.id) });
   if (nb.length) { const cityHit = !nb[0].t.endsWith('Neighbourhoods') && nb[0].t.includes(' in '); if (cityHit && !place) out.unshift(...nb); else out.push(...nb); }
   if (cl.length) out.unshift(...cl);
+  if (t.split(' ').some(w => /^(tim|tims|timmies|timmy|timmys|hortons|horton|coffee|café|cafe|donut|donuts|doughnut|timbits|double-double|roll|rrrroll)$/.test(w))) out.unshift({ t: T('Where the Tims are', 'Où sont les Tim'), s: T('Everyday Canada · every Tim Hortons on one map', 'Le Canada au quotidien · tous les Tim Hortons sur une carte'), go: () => window.SHELL ? window.SHELL.go('ev') : window.EVERYDAY?.open() });
   if (t.split(' ').some(w => /^(water|drinking|boil|advisory|advisories|reserve|reserves|neskantaga)$/.test(w))) out.unshift({ t: 'Drinking water advisories still in place', s: 'Gaps worth fixing · Indigenous Services Canada', go: () => window.SHELL ? window.SHELL.go('wa') : window.WATER?.open() });
   if (t.split(' ').some(w => /^(gull|gulls|mouette|wildlife|faune|animal|animals|migration|bird|birds|oiseaux|arctic|arctique)$/.test(w))) out.unshift({ t: T('Animals on the move: ivory gulls through the seasons', 'Faune en mouvement : la mouette blanche au fil des saisons'), s: T('Climate and land · satellite tracking, 2010–2013', 'Climat et territoire · suivi satellite, 2010–2013'), go: () => { location.hash = '#cl=move/2020'; } });
+  { const MV = [['elk_banff', /^(elk|wapiti|wapitis|banff)$/, 'Banff elk', 'Wapitis de Banff'], ['caribou_bc', /^(caribou|caribous)$/, 'Mountain caribou, BC', 'Caribous des montagnes (C.-B.)'], ['wolves_abbc', /^(wolf|wolves|loup|loups)$/, 'Rocky Mountain wolves', 'Loups des Rocheuses'],
+      ['golden_eagle', /^(eagle|eagles|aigle|aigles)$/, 'Golden eagles', 'Aigles royaux'], ['osprey', /^(osprey|ospreys|balbuzard|balbuzards)$/, 'Ospreys', 'Balbuzards'], ['blue_whale', /^(whale|whales|baleine|baleines|rorqual)$/, 'Blue whales', 'Rorquals bleus'],
+      ['hudsonian_godwit', /^(godwit|godwits|barge|barges)$/, 'Hudsonian godwits', 'Barges hudsoniennes'], ['zebra', /^(zebra|zebras|zèbre|zèbres|botswana)$/, 'Botswana zebras', 'Zèbres du Botswana'], ['wildebeest', /^(wildebeest|gnu|gnou|gnous|kenya)$/, 'Kenya wildebeest', 'Gnous du Kenya'],
+      ['white_stork', /^(stork|storks|cigogne|cigognes)$/, 'White storks', 'Cigognes blanches'], ['humpback_aus', /^(humpback|humpbacks|bosse)$/, 'Humpback whales', 'Baleines à bosse'], ['arctic_tern', /^(tern|terns|sterne|sternes)$/, 'Arctic terns', 'Sternes arctiques']];
+    for (const [id, re, en, fr] of MV) if (t.split(' ').some(w => re.test(w))) out.unshift({ t: T(`Animals on the move: ${en}`, `Faune en mouvement : ${fr}`), s: T('Climate and land · satellite tracking', 'Climat et territoire · suivi satellite'), go: () => { location.hash = `#cl=move/2020/a${id}/d0`; } }); }
   if (t.split(' ').some(w => /^(report|card|grade|grades|ranking|rank|bulletin|productivity|productivité|peers|oecd|ocde|calculator|afford|affordability|hours)$/.test(w))) out.unshift({ t: T('Report card: how your province ranks', 'Bulletin : le rang de votre province'), s: T('Gaps worth fixing · grades, hours of work, who fixed it, calculators, Canada vs peers', 'Écarts à combler · notes, heures de travail, calculateurs, le Canada et ses pairs'), go: () => window.SHELL ? window.SHELL.go('rc') : window.REPORT?.open() });
   const mw = t.split(' ').find(w => /^(grant|grants|contribution|contributions|contract|contracts|contractor|vendor|vendors|spending|spend|spent|budget|dollar|dollars|subsidy|subsidies|procurement|department|departments|ministry)$/.test(w));
   if (mw) { const tab = /^contract|vendor|procure/.test(mw) ? 'contracts' : /^grant|contrib|subsid/.test(mw) ? 'grants' : 'spend';
@@ -2081,6 +2117,9 @@ const VIEWS = [['map', T('Map', 'Carte')], ['race', T('Ranking', 'Classement')],
 state.view = 'map'; state.y2m = 'gdppc'; state.cA = 'AB'; state.cB = 'ON'; state.y0 = null; state.trails = false;
 const numericM = m => ['fill', 'spike'].includes(m.kind) && typeof m.value === 'function';
 const vbar = document.createElement('div'); vbar.id = 'viewbar'; if (STUDIO) vbar.style.display = 'none'; vbar.setAttribute('role', 'tablist'); document.getElementById('app').appendChild(vbar);
+// desktop: the view bar and the map buttons share one row under the map (phones: display: contents, so nothing moves there)
+if (!STUDIO) { const row = document.createElement('div'); row.id = 'ctlrow'; document.getElementById('app').appendChild(row); row.append(vbar, document.getElementById('mapctl'));
+  requestAnimationFrame(() => { if (!userMoved && !FLY && !isPhone()) { view = { ...view, ...fitView() }; theDeck.setProps({ viewState: view }); update(); } }); }
 const tool = document.createElement('section'); tool.id = 'toolview'; tool.hidden = true; document.getElementById('app').appendChild(tool);
 const colorOfM = (m, v) => { try { const c = m.color?.(v); return Array.isArray(c) ? cssc(c) : 'var(--accent)'; } catch (e) { return 'var(--accent)'; } };
 const geoList = (m, y) => geosFor(m.split ? m.split(y) : true);

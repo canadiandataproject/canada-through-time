@@ -145,3 +145,4 @@ async function open(opts = {}) {
 }
 function close() { S.playing = false; clearInterval(timer); el.hidden = true; document.body.classList.remove('nb-on'); history.replaceState(null, '', prevHash || location.pathname + location.search); dispatchEvent(new Event('nb-close')); }
 window.WATER = { open, close, get state() { return S; }, get data() { return W; } };
+if (location.hash.startsWith('#wa=')) open();   // a shared link opens straight to the map (2026-12-05)

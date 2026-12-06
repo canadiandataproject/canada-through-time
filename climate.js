@@ -61,6 +61,7 @@ function build() {
     if (e.target.closest('[data-clavg]')) { S.avg = e.target.closest('[data-clavg]').dataset.clavg === '1'; render(); return; }
     if (e.target.closest('[data-clplay]')) { togglePlay(); return; }
     const spc = e.target.closest('[data-spc]'); if (spc) { S.sc = spc.dataset.spc; render(); return; }
+    const ws = e.target.closest('[data-ws]'); if (ws) { S.playing = false; clearInterval(timer); S.wb = null; S.wd = null; setStory(ws.dataset.ws).then(() => { render(); fit(); }); return; }
     const wb = e.target.closest('[data-wb]'); if (wb) { S.wb = S.wb === wb.dataset.wb ? null : wb.dataset.wb; const b = WL.birds.find(x => x.id === S.wb); if (b && (S.wd < b.first || S.wd > b.last)) S.wd = b.first; render(); return; }
     const g = e.target.closest('[data-glac]'); if (g) { S.gl = g.dataset.glac; S.gy = null; render(); return; }
     if (e.target.closest('[data-clclear]')) { S.st = null; S.gl = null; render(); }
@@ -78,9 +79,9 @@ const range = () => S.mode === 'precip' ? [1900, A.p_years[1]] : S.mode === 'tem
 
 const clampTo = (v, b) => !b ? v : { ...v, target: [Math.max(b[0], Math.min(b[2], v.target[0])), Math.max(b[1], Math.min(b[3], v.target[1])), 0] };   // keep the view's centre over the mapped area
 let PANB = null;
-function fit() { if (!deckI) return; const box = el.querySelector('#cl-map').getBoundingClientRect(), b = S.mode === 'move' ? [4900, 2100, 9300, 5300] : [3700, 300, 9100, 4900];   // km, StatCan Lambert: all of Canada
+function fit() { if (!deckI) return; const box = el.querySelector('#cl-map').getBoundingClientRect(), b = S.mode === 'move' ? (WL && WL.bounds ? WL.bounds : [4900, 2100, 9300, 5300]) : [3700, 300, 9100, 4900];   // km: StatCan Lambert (all of Canada), or the animal story's own projection
   const z = Math.log2(Math.min(box.width / (b[2] - b[0]), box.height / (b[3] - b[1])) * 0.98); PANB = b;
-  deckI.setProps({ initialViewState: { target: [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2 - 150, 0], zoom: z, minZoom: z - 0.5, maxZoom: z + 5 } }); }
+  deckI.setProps({ initialViewState: { target: [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2 - (b[3] - b[1]) * 0.047, 0], zoom: z, minZoom: z - 0.5, maxZoom: z + 5 } }); }
 
 // ---------------------------------------------------------------- data views
 function stationRows() {
@@ -274,12 +275,12 @@ function drawMap() {
       getLineWidth: d => d.s.id === S.st ? 2.5 : d.v == null ? 0.8 : 0.6, getFillColor: d => d.v == null ? [0, 0, 0, 0] : [...col(S.mode, d.v), 255], getLineColor: d => d.s.id === S.st ? [...PAL.sel, 255] : d.v == null ? [...PAL.ink, 70] : [...PAL.halo, 160],
       updateTriggers: { getRadius: key, getLineWidth: key, getFillColor: key, getLineColor: key }, transitions: { getFillColor: 120 } })];
   }
-  deckI.setProps({ layers: [land, lakes, ...marks] });
+  deckI.setProps({ layers: S.mode === 'move' && WL && !WL.legacy ? marks : [land, lakes, ...marks] });
   el.querySelector('#cl-map').style.background = `rgb(${PAL.water})`;
 }
 function tip({ object, x, y }) {
   const t = el.querySelector('#cl-tip'); if (!object) { t.style.display = 'none'; return; }
-  if (object.wbird) { const b = object.wbird; t.innerHTML = `<b>${TT('Ivory gull', 'Mouette blanche')} ${b.id}</b><span>${wDate(object.d[0])} · ${nf(object.d[3], 1)}°N</span>`; t.style.display = 'block'; t.style.left = x + 14 + 'px'; t.style.top = y + 14 + 'px'; return; }
+  if (object.wbird) { const b = object.wbird; t.innerHTML = `<b>${esc(spName())} ${esc(b.id)}</b><span>${wDate(object.d[0])} · ${nf(Math.abs(object.d[3]), 1)}°${object.d[3] < 0 ? 'S' : 'N'}</span>`; t.style.display = 'block'; t.style.left = x + 14 + 'px'; t.style.top = y + 14 + 'px'; return; }
   if (object.b) { const l = lastC(cum(object)); t.innerHTML = `<b>${esc(object.name)}</b><span>${l ? `${sgn(l[1], 1, ' m')} running total, ${object.b[0]}–${l[0]}` : ''}</span>`; }
   else { const s = object.s; t.innerHTML = `<b>${esc(s.name)}, ${s.prov}</b><span>${object.v == null ? 'No value for this period' : fmtA(S.mode, object.v) + (S.mode === 'trend' ? ' per decade' : ' vs. 1961–1990')}</span>`; }
   t.style.display = 'block'; t.style.left = x + 14 + 'px'; t.style.top = y + 14 + 'px';
@@ -379,32 +380,72 @@ function sprawlDetail() { const rows = SP.cities.map(c => [c, c.km2.at(-1) / c.k
 // One position per bird per day (median of the day's best satellite fixes), rounded to ~15–25 km; days without a good fix are empty.
 let WL = null, wready;
 let CTRY = null;
-const loadWild = () => wready ||= Promise.all([J('../data/wildlife/ivory_gulls.json'), J('../data/context_countries.geojson').catch(() => null)]).then(([d, c]) => { if (c) { const km = x => typeof x[0] === 'number' ? [x[0] / 1e3, x[1] / 1e3] : x.map(km); CTRY = { ...c, features: c.features.map(f => ({ ...f, geometry: { ...f.geometry, coordinates: km(f.geometry.coordinates) } })) }; } WL = d; WL.byDay = WL.birds.map(b => new Map(b.days.map(x => [x[0], x]))); if (S.wd == null) S.wd = 64; });
+let STORIES = null; const wcache = {};
+const loadWild = () => wready ||= Promise.all([J('../data/wildlife/stories.json').catch(() => null), J('../data/context_countries.geojson').catch(() => null)]).then(([ix, c]) => { if (c) { const km = x => typeof x[0] === 'number' ? [x[0] / 1e3, x[1] / 1e3] : x.map(km); CTRY = { ...c, features: c.features.map(f => ({ ...f, geometry: { ...f.geometry, coordinates: km(f.geometry.coordinates) } })) }; }
+  STORIES = ix ? ix.stories : [{ id: 'ivory_gull', file: 'ivory_gulls.json', legacy: true }]; return setStory(S.ws || 'ivory_gull'); });
+// one story at a time: the ivory gulls (legacy file, drawn on the Canada map) or a newer story with its own projection and basemap
+const setStory = id => { const st = (STORIES || []).find(x => x.id === id) || STORIES[0]; S.ws = st.id;
+  return (wcache[st.id] ||= J('../data/wildlife/' + st.file)).then(d => { WL = d; if (!WL.birds) WL.birds = WL.animals; WL.legacy = !!st.legacy; WL.meta = st; WL.byDay = WL.birds.map(b => new Map(b.days.map(x => [x[0], x])));
+    if (S.wd == null || S.wd > WL.birds.reduce((m, b) => Math.max(m, b.last), 0)) S.wd = WL.legacy ? 64 : 0; }); };
+const spName = () => WL && WL.species ? (window.LANG === 'fr' ? WL.species.fr : WL.species.en) : TT('Ivory gull', 'Mouette blanche');
+const stTitle = st => window.LANG === 'fr' ? st.species.fr : st.species.en;
 const MONF = window.LANG === 'fr' ? ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juill.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'] : ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const wDay = i => { const d = new Date(WL.start + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + i); return d; };
-const wDate = i => { if (!WL) return ''; const d = wDay(i); return window.LANG === 'fr' ? `${d.getUTCDate()} ${MONF[d.getUTCMonth()]} ${d.getUTCFullYear()}` : `${MONF[d.getUTCMonth()]} ${d.getUTCDate()}, ${d.getUTCFullYear()}`; };
-const TRAIL = 45;
-const wMon = i => { const d = wDay(i); return `${MONF[d.getUTCMonth()]} ${d.getUTCFullYear()}`; };
+const wDate = i => { if (!WL) return ''; if (WL.relative) return TT(`Day ${i + 1} of the journey`, `Jour ${i + 1} du voyage`); const d = wDay(i); return window.LANG === 'fr' ? `${d.getUTCDate()} ${MONF[d.getUTCMonth()]} ${d.getUTCFullYear()}` : `${MONF[d.getUTCMonth()]} ${d.getUTCDate()}, ${d.getUTCFullYear()}`; };
+const TRAIL0 = 45; const trailN = () => WL && WL.days && WL.days < 200 ? 12 : TRAIL0;
+const wMon = i => { if (WL.relative) return TT(`day ${i + 1}`, `jour ${i + 1}`); const d = wDay(i); return `${MONF[d.getUTCMonth()]} ${d.getUTCFullYear()}`; };
 const wNow = (bi, day, back = 4) => { for (let k = 0; k <= back; k++) { const x = WL.byDay[bi].get(day - k); if (x) return x; } return null; };
 const wSeason = m => [11, 0, 1, 2].includes(m) ? TT('winter at the edge of the sea ice', 'l’hiver en bordure de la banquise') : [3, 4].includes(m) ? TT('spring migration north', 'migration printanière vers le nord') : [5, 6, 7].includes(m) ? TT('breeding season at the colony', 'saison de nidification à la colonie') : TT('fall migration south', 'migration automnale vers le sud');
 function moveMarks() {
   const birdCol = b => S.wb && b.id !== S.wb ? [...PAL.ink, 50] : [...hex(css('--accent')), 235];
-  const trails = WL.birds.map((b, bi) => { const pts = b.days.filter(x => x[0] <= S.wd && x[0] > S.wd - TRAIL); return { b, path: pts.map(x => [x[1], x[2]]) }; }).filter(t => t.path.length > 1);
+  const trails = WL.birds.map((b, bi) => { const pts = b.days.filter(x => x[0] <= S.wd && x[0] > S.wd - trailN()); return { b, path: pts.map(x => [x[1], x[2]]) }; }).filter(t => t.path.length > 1);
   const full = S.wb ? WL.birds.filter(b => b.id === S.wb).map(b => ({ b, path: b.days.filter(x => x[0] <= S.wd).map(x => [x[1], x[2]]) })).filter(t => t.path.length > 1) : [];
   const now = WL.birds.map((b, bi) => ({ wbird: b, d: wNow(bi, S.wd) })).filter(o => o.d);
   const k = [S.wd, S.wb, PAL.page].join('|');
   return [
-    ...(CTRY ? [new GeoJsonLayer({ id: 'w-ctry', data: CTRY, filled: true, stroked: true, getFillColor: [...PAL.land, 200], getLineColor: [...PAL.line, 90], lineWidthUnits: 'pixels', getLineWidth: 0.6, updateTriggers: { getFillColor: k, getLineColor: k } })] : []),
+    ...(!WL.legacy ? [new GeoJsonLayer({ id: 'w-land', data: WL.land, filled: true, stroked: true, getFillColor: [...PAL.land, 255], getLineColor: [...PAL.line, 110], lineWidthUnits: 'pixels', getLineWidth: 0.6, updateTriggers: { getFillColor: k, getLineColor: k } }),
+      new GeoJsonLayer({ id: 'w-lakes', data: WL.lakes, filled: true, stroked: false, getFillColor: [...PAL.water, 255], updateTriggers: { getFillColor: k } }),
+      new GeoJsonLayer({ id: 'w-rivers', data: WL.rivers || { type: 'FeatureCollection', features: [] }, stroked: true, filled: false, getLineColor: [...PAL.water, 255], lineWidthUnits: 'pixels', getLineWidth: 1.4, updateTriggers: { getLineColor: k } })] : []),
+    ...(CTRY && WL.legacy ? [new GeoJsonLayer({ id: 'w-ctry', data: CTRY, filled: true, stroked: true, getFillColor: [...PAL.land, 200], getLineColor: [...PAL.line, 90], lineWidthUnits: 'pixels', getLineWidth: 0.6, updateTriggers: { getFillColor: k, getLineColor: k } })] : []),
     new PathLayer({ id: 'w-full', data: full, getPath: t => t.path, getColor: [...PAL.ink, 120], widthUnits: 'pixels', getWidth: 1.2, updateTriggers: { getColor: k } }),
     new PathLayer({ id: 'w-trail', data: trails, getPath: t => t.path, getColor: t => { const c = birdCol(t.b); return [c[0], c[1], c[2], Math.min(c[3], 150)]; }, widthUnits: 'pixels', getWidth: 2, jointRounded: true, capRounded: true, updateTriggers: { getColor: k } }),
-    new ScatterplotLayer({ id: 'w-colony', data: [WL.colony], getPosition: d => d, radiusUnits: 'pixels', getRadius: 6, stroked: true, filled: false, lineWidthUnits: 'pixels', getLineWidth: 1.5, getLineColor: [...PAL.ink, 200], updateTriggers: { getLineColor: k } }),
+    new ScatterplotLayer({ id: 'w-colony', data: WL.colony ? [WL.colony] : [], getPosition: d => d, radiusUnits: 'pixels', getRadius: 6, stroked: true, filled: false, lineWidthUnits: 'pixels', getLineWidth: 1.5, getLineColor: [...PAL.ink, 200], updateTriggers: { getLineColor: k } }),
     new ScatterplotLayer({ id: 'w-now', data: now, pickable: true, getPosition: o => [o.d[1], o.d[2]], radiusUnits: 'pixels', getRadius: o => o.wbird.id === S.wb ? 7 : 5, stroked: true, lineWidthUnits: 'pixels', getLineWidth: 1.5,
       getFillColor: o => birdCol(o.wbird), getLineColor: [...PAL.halo, 230], updateTriggers: { getFillColor: k, getRadius: k, getLineColor: k } }),
-    new TextLayer({ id: 'w-lab', data: [{ p: WL.colony, t: TT('Seymour Island colony', 'Colonie de l’île Seymour') }], getPosition: d => d.p, getText: d => d.t, getSize: 12, getColor: [...PAL.ink, 255], getPixelOffset: [10, 0], getTextAnchor: 'start', getAlignmentBaseline: 'center',
+    new TextLayer({ id: 'w-lab', data: WL.colony ? [{ p: WL.colony, t: TT('Seymour Island colony', 'Colonie de l’île Seymour') }] : [], getPosition: d => d.p, getText: d => d.t, getSize: 12, getColor: [...PAL.ink, 255], getPixelOffset: [10, 0], getTextAnchor: 'start', getAlignmentBaseline: 'center',
       fontFamily: (getComputedStyle(document.body).getPropertyValue('--font-ui').split(',')[0].replace(/"/g, '').trim() || 'serif'), fontWeight: 600, outlineWidth: 4, outlineColor: [...PAL.halo, 230], fontSettings: { sdf: true }, characterSet: 'auto', updateTriggers: { getColor: k } }),
   ];
 }
+function storyPicker() {
+  if (!STORIES || STORIES.length < 2) return '';
+  const grp = [['canada', TT('In Canada', 'Au Canada')], ['americas', TT('Across the Americas', 'À travers les Amériques')], ['world', TT('Around the world', 'Ailleurs dans le monde')]];
+  return `<div class="mv-pick">${grp.map(([g, lab]) => { const xs = STORIES.filter(x => (x.region || 'world') === g); return xs.length ? `<div class="mv-g"><span>${lab}</span>${xs.map(x => `<button class="chip ${x.id === S.ws ? 'on' : ''}" data-ws="${x.id}">${esc(stTitle(x))}</button>`).join('')}</div>` : ''; }).join('')}</div>`;
+}
 function moveSide() {
+  if (!WL.legacy) return storyPicker() + storySide();
+  return storyPicker() + gullSide();
+}
+const kmBetween = (a, b) => { const R = 6371, r = Math.PI / 180, dl = (b[1] - a[1]) * r, dn = (b[0] - a[0]) * r; const h = Math.sin(dl / 2) ** 2 + Math.cos(a[1] * r) * Math.cos(b[1] * r) * Math.sin(dn / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(h)); };
+function storySide() {
+  const live = WL.birds.map((b, bi) => ({ b, x: wNow(bi, S.wd) })).filter(o => o.x);
+  // farthest any animal has been from its own first position so far (straight line), from the published positions
+  let far = null; for (const b of WL.birds) { const f = b.days[0]; for (const x of b.days) { if (x[0] > S.wd) break; const k = kmBetween([f[4], f[3]], [x[4], x[3]]); if (!far || k > far.k) far = { k, b }; } }
+  const name = spName(), title = window.LANG === 'fr' ? WL.title.fr : WL.title.en;
+  return `<h2>${TT('Animals on the move', 'Faune en mouvement')}: ${esc(name)}</h2>
+    <p class="q">${esc(title)}. ${TT(`${WL.birds.length} tagged animals; press ▶ to follow them.`, `${WL.birds.length} animaux marqués; appuyez sur ▶ pour les suivre.`)}</p>
+    <div class="big"><b>${wDate(S.wd)}</b><span>${TT(`${live.length} of ${WL.birds.length} sending a position`, `${live.length} sur ${WL.birds.length} transmettent une position`)}${far ? TT(`. Farthest from its starting point so far: ${nf(Math.round(far.k))} km in a straight line`, `. Le plus loin de son point de départ jusqu’ici : ${nf(Math.round(far.k))} km à vol d’oiseau`) : ''}</span></div>
+    ${WL.at_risk ? `<p class="def">${TT('This population is listed as at risk; positions are rounded to protect it.', 'Cette population est en péril; les positions sont arrondies pour la protéger.')}</p>` : ''}
+    <p class="def">${WL.notes.map(esc).join(' ')}</p>
+    <p class="src">${TT('Source', 'Source')}: ${esc(srcLine())}</p>`;
+}
+const SRCS = { movebank_elk_yahatinda: 'Hebblewhite, Merrill et al., Ya Ha Tinda elk project (Movebank Data Repository, doi:10.5441/001/1.5g4h5t6c, CC0)', movebank_caribou_southpeace: 'BC Ministry of Environment, South Peace northern caribou (Movebank Data Repository, doi:10.5441/001/1.p5bn656k, CC0)',
+  movebank_wolves_abbc: 'Hebblewhite (2025), Alberta–BC wolves (Movebank Data Repository, doi:10.5441/001/1.662, CC BY 4.0)', movebank_golden_eagles_hawkwatch: 'HawkWatch International golden eagles (Movebank Data Repository, doi:10.5441/001/1.95r77m9k, CC0)',
+  movebank_osprey_martell: 'Martell & Douglas (2019), ospreys 1995–2002 (Movebank Data Repository, doi:10.5441/001/1.sv6335t3, CC0)', movebank_blue_whales_enp: 'Bailey, Mate et al., blue whales of the eastern North Pacific (Movebank Data Repository, doi:10.5441/001/1.5ph88fk2, CC0)',
+  movebank_hudsonian_godwits: 'Linscott, Senner et al., Hudsonian godwits (Movebank Data Repository, doi:10.5441/001/1.t81488n5, CC0)', movebank_zebra_botswana: 'Bartlam-Brooks & Harris (2013), Botswana zebra (Movebank Data Repository, doi:10.5441/001/1.f3550b4f, CC0)',
+  movebank_wildebeest_kenya: 'Stabach et al. (2020), Kenya wildebeest (Movebank Data Repository, doi:10.5441/001/1.h0t27719, CC0)', movebank_white_stork_bavaria: 'Max Planck Institute of Animal Behavior, LifeTrack White Stork Bavaria (Movebank Data Repository, doi:10.5441/001/1.v1cs4nn0_2, CC0)',
+  movebank_humpbacks_eastaus: 'Andrews-Goff et al. (2023), east Australian humpback whales (Movebank Data Repository, doi:10.5441/001/1.294, CC0)', zenodo_arctic_tern_alerstam: 'Alerstam et al. (2019), Ecology and Evolution 9: 9511–9531; data doi:10.5281/zenodo.4987461 (CC0)' };
+const srcLine = () => SRCS[WL.source] || WL.source;
+function gullSide() {
   const d = wDay(S.wd), live = WL.birds.filter((b, bi) => wNow(bi, S.wd)), south = live.length ? Math.min(...live.map(b => wNow(WL.birds.indexOf(b), S.wd)[3])) : null;
   const lowAll = Math.min(...WL.birds.flatMap(b => b.days.map(x => x[3])));
   return `<h2>${TT('Animals on the move: ivory gulls', 'Faune en mouvement : la mouette blanche')}</h2>
@@ -415,17 +456,19 @@ function moveSide() {
     <p class="def">${WL.notes.map(esc).join(' ')}</p>
     <p class="src">${TT('Source: Spencer, Gilchrist and Mallory (2014), PLoS ONE 9(12): e115231; data CC0 via Dryad/Zenodo (doi:10.5281/zenodo.4952182).', 'Source : Spencer, Gilchrist et Mallory (2014), PLoS ONE 9(12) : e115231; données CC0 via Dryad/Zenodo (doi:10.5281/zenodo.4952182).')}</p>`;
 }
-function moveLegend() { return `<div class="lg-t">${TT('Ivory gulls, one dot per bird per day', 'Mouettes blanches, un point par oiseau par jour')}</div><div class="lg2"><span><i style="background:var(--accent)"></i>${TT(`Today, with the last ${TRAIL} days as a trail`, `Aujourd’hui, avec les ${TRAIL} derniers jours en traîne`)}</span></div><div class="lg-miss"><i class="ring"></i>${TT('Nesting colony', 'Colonie de nidification')}</div><div class="lg-miss">${TT('Press ▶ to play the seasons. Positions rounded to about 20 km.', 'Appuyez sur ▶ pour faire défiler les saisons. Positions arrondies à environ 20 km.')}</div>`; }
+function moveLegend() { if (!WL.legacy) return `<div class="lg-t">${esc(spName())}, ${TT('one dot per animal per day', 'un point par animal par jour')}</div><div class="lg2"><span><i style="background:var(--accent)"></i>${TT(`Today, with the last ${trailN()} days as a trail`, `Aujourd’hui, avec les ${trailN()} derniers jours en traîne`)}</span></div><div class="lg-miss">${TT(`Press ▶ to play. Positions rounded to ${WL.round_km} km.`, `Appuyez sur ▶ pour lancer. Positions arrondies à ${WL.round_km} km.`)}</div>`;
+  return `<div class="lg-t">${TT('Ivory gulls, one dot per bird per day', 'Mouettes blanches, un point par oiseau par jour')}</div><div class="lg2"><span><i style="background:var(--accent)"></i>${TT(`Today, with the last ${trailN()} days as a trail`, `Aujourd’hui, avec les ${trailN()} derniers jours en traîne`)}</span></div><div class="lg-miss"><i class="ring"></i>${TT('Nesting colony', 'Colonie de nidification')}</div><div class="lg-miss">${TT('Press ▶ to play the seasons. Positions rounded to about 20 km.', 'Appuyez sur ▶ pour faire défiler les saisons. Positions arrondies à environ 20 km.')}</div>`; }
 function moveDetail() {
-  return `<h3>${TT('Each bird', 'Chaque oiseau')}</h3><p class="hint">${TT('Tap a bird to draw its whole route so far. Transmitters stopped at different times.', 'Touchez un oiseau pour tracer tout son parcours jusqu’ici. Les émetteurs se sont arrêtés à des moments différents.')}</p>
-    <div class="nb-list">${WL.birds.map((b, bi) => `<button class="fo-row sp-row ${b.id === S.wb ? 'on' : ''}" data-wb="${b.id}"><b>${TT('Gull', 'Mouette')} ${b.id}</b><span>${wMon(b.first)} → ${wMon(b.last)}</span><span>${TT(`${b.n} days`, `${b.n} jours`)}${wNow(bi, S.wd) ? ' ●' : ''}</span></button>`).join('')}</div>`;
+  return `<h3>${WL.legacy ? TT('Each bird', 'Chaque oiseau') : TT('Each animal', 'Chaque animal')}</h3><p class="hint">${TT('Tap one to draw its whole route so far. Transmitters stopped at different times.', 'Touchez-en un pour tracer tout son parcours jusqu’ici. Les émetteurs se sont arrêtés à des moments différents.')}</p>
+    <div class="nb-list">${WL.birds.map((b, bi) => `<button class="fo-row sp-row ${b.id === S.wb ? 'on' : ''}" data-wb="${esc(b.id)}"><b>${WL.legacy ? TT('Gull', 'Mouette') : ''} ${esc(b.id)}</b><span>${wMon(b.first)} → ${wMon(b.last)}</span><span>${TT(`${b.n} days`, `${b.n} jours`)}${wNow(bi, S.wd) ? ' ●' : ''}</span></button>`).join('')}</div>`;
 }
 // ---------------------------------------------------------------- open / close / hash
-function writeHash() { const h = `#cl=${S.mode}/${S.y}${S.avg ? '' : '/y'}${S.st ? '/s' + S.st : ''}${S.gl ? '/g' + S.gl : ''}${S.mode === 'sprawl' && S.sc ? '/c' + S.sc : ''}${S.mode === 'move' ? '/d' + S.wd + (S.wb ? '/b' + S.wb : '') : ''}`; if (location.hash !== h) history.replaceState(null, '', h); }
+function writeHash() { const h = `#cl=${S.mode}/${S.y}${S.avg ? '' : '/y'}${S.st ? '/s' + S.st : ''}${S.gl ? '/g' + S.gl : ''}${S.mode === 'sprawl' && S.sc ? '/c' + S.sc : ''}${S.mode === 'move' ? (S.ws && S.ws !== 'ivory_gull' ? '/a' + S.ws : '') + '/d' + S.wd + (S.wb ? (WL && !WL.legacy ? '/i' + WL.birds.findIndex(b => b.id === S.wb) : '/b' + S.wb) : '') : ''}`; if (location.hash !== h) history.replaceState(null, '', h); }
 async function readHash() { const h = decodeURIComponent(location.hash); if (!h.startsWith('#cl=')) return; const [m, y, ...rest] = h.slice(4).split('/');
   if (MODES.some(x => x[0] === m)) S.mode = m; if (+y >= 1900 && +y <= 2025) S.y = +y; if (S.mode === 'forest') { await loadForest(); S.y = Math.max(F.years[0], Math.min(F.years[1], S.y)); } if (S.mode === 'sprawl') { await loadSprawl(); S.y = Math.max(1975, Math.min(2020, S.y)); }
-  if (S.mode === 'move') await loadWild();
-  for (const r of rest) { if (r === 'y') S.avg = false; else if (r[0] === 's') S.st = r.slice(1); else if (r[0] === 'g') S.gl = r.slice(1); else if (r[0] === 'c') S.sc = r.slice(1); else if (r[0] === 'd' && /^\d+$/.test(r.slice(1))) S.wd = +r.slice(1); else if (r[0] === 'b') S.wb = r.slice(1); } }
+  const aw = rest.find(r => r[0] === 'a'); if (aw) S.ws = aw.slice(1);
+  if (S.mode === 'move') { await loadWild(); if (aw && S.ws !== WL.meta.id) await setStory(S.ws); }
+  for (const r of rest) { if (r === 'y') S.avg = false; else if (r[0] === 's') S.st = r.slice(1); else if (r[0] === 'g') S.gl = r.slice(1); else if (r[0] === 'c') S.sc = r.slice(1); else if (r[0] === 'd' && /^\d+$/.test(r.slice(1))) S.wd = +r.slice(1); else if (r[0] === 'b') S.wb = r.slice(1); else if (r[0] === 'i' && WL && WL.birds[+r.slice(1)]) S.wb = WL.birds[+r.slice(1)].id; } }
 let prevHash = '';
 async function open(opts = {}) {
   if (!el) build();
