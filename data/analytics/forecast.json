@@ -1,0 +1,9 @@
+{
+ "_note": "Inputs for tools/forecast.py. Sources: TikTok account figures Tyson gave on 2026-12-06 (28 videos, average 1,364, 738 without the two best); lifetime total from the Dec 5 night tracker read (30,884 across 27 posts); posts to Dec 31 counted in shorts2/queue.json. Update weekly.",
+ "tiktok": {"as_of": "2026-12-06", "target_date": "2026-12-31", "target": 100000, "lifetime_now": 30884,
+            "videos_posted": 28, "breakouts_known": 2, "breakout_line": 5000, "typical_mean": 738,
+            "posts_to_target": 46, "days_to_half": 2.0, "catalogue_per_day": [200, 600]},
+ "youtube": {"as_of": "2026-12-06", "target_date": "2026-12-31", "target": 50000, "lifetime_now": 16117,
+             "videos_posted": 28, "breakouts_known": 0, "breakout_line": 5000, "typical_mean": 590,
+             "posts_to_target": 25, "days_to_half": 1.5, "catalogue_per_day": [20, 120]}
+}

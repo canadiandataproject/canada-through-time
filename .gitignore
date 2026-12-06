@@ -49,3 +49,5 @@ data/raw/noaa/hurdat2-1851-2025-092326.txt
 data/raw/aafc/cdm/*.zip
 # NPRI bulk files (ECCC, 425 MB + 14 MB). Re-download from the URLs in registry/sources.yaml (eccc_npri_*); the pipeline checks the SHA-256.
 data/raw/eccc/npri/*.csv
+# QC duplicate-hash index and per-run QC results are local working files
+exports/qc/

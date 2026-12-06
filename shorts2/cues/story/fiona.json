@@ -67,5 +67,14 @@
   "text": "Where were you for Fiona?"
  },
  "credit": "NOAA National Hurricane Center, HURDAT2 (1851-2025). Near Canada = centre within 100 km of land (dashed). Pressure is on file for 105 of the 279 storms.",
- "voice": "/nonexistent/none.wav"
+ "voice": "/nonexistent/none.wav",
+ "hook_spec": {
+  "kind": "record",
+  "place": "Canada",
+  "thing": "storm",
+  "superlative": "deepest",
+  "record": true,
+  "adj": "strong",
+  "y0": 1851
+ }
 }

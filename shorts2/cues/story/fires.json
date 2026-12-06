@@ -67,5 +67,19 @@
   "text": "Where were you in 2023?"
  },
  "credit": "Canadian Wildland Fire Information System, National Fire Database (NRCan). Map: fires of 200 ha and up, each a circle of its burned area. Totals include all fires.",
- "voice": "/nonexistent/none.wav"
+ "voice": "/nonexistent/none.wav",
+ "hook_spec": {
+  "kind": "map_time",
+  "place": "Canada",
+  "thing": "big wildfire",
+  "measure": "wildfire",
+  "verb_past": "burned",
+  "verb_present": "burn",
+  "y0": 1959,
+  "y1": 2025,
+  "extra": [
+   "Every big wildfire in {place} since {y0}"
+  ],
+  "no_spread": true
+ }
 }

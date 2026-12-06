@@ -90,7 +90,11 @@ class Map:
 
 
 # ---------------------------------------------------------------- shared overlays
-def text_c(d, y, s, f, fill): d.text((W // 2, y), s, font=f, fill=fill, anchor="mm")
+BOXES, TS = [], 0   # BOXES: text drawn this frame (for the safe-zone check); TS: v2 layout moves the top block down by TS px
+def text_c(d, y, s, f, fill, role="text"):
+    d.text((W // 2, y), s, font=f, fill=fill, anchor="mm")
+    if (fill[3] if len(fill) == 4 else 255) > 40: BOXES.append([role, s, *[round(v) for v in d.textbbox((W // 2, y), s, font=f, anchor="mm")]])
+def YT(v): return v + TS
 
 def wrap(d, s, f, width):
     out, cur = [], ""
@@ -99,13 +103,14 @@ def wrap(d, s, f, width):
         else: cur = (cur + " " + w_).strip()
     return out + [cur]
 
+M0, M1 = 50, W - 50   # card and glass margins; the v2 layout narrows them to 120..960, clear of TikTok's button column
 def card(d, th, c, a, y):
     fb = font("display", 128, 700); fk = font("ui", 46, 560); fs = font("ui", 44, 520)
-    big = c["big"]
-    while d.textlength(big, font=fb) > W - 170 and fb.size > 60: fb = font("display", fb.size - 8, 700)
-    subs = wrap(d, c.get("sub", ""), fs, W - 190) if c.get("sub") else []
+    big = c["big"]; inner = M1 - M0 - 120
+    while d.textlength(big, font=fb) > inner and fb.size > 60: fb = font("display", fb.size - 8, 700)
+    subs = wrap(d, c.get("sub", ""), fs, inner - 20) if c.get("sub") else []
     top = y - (150 if c.get("kick") else 95); bot = y + 80 + 56 * len(subs) + (14 if subs else 0)
-    g = th.glass; d.rounded_rectangle([50, top, W - 50, bot], 30, fill=(g[0], g[1], g[2], int(min(255, g[3] * 1.35) * a)))
+    g = th.glass; d.rounded_rectangle([M0, top, M1, bot], 30, fill=(g[0], g[1], g[2], int(min(255, g[3] * 1.35) * a)))
     if c.get("kick"): text_c(d, y - 96, c["kick"], fk, (*th.acc, int(255 * a)))
     text_c(d, y, big, fb, (*th.ink, int(255 * a)))
     for j, ln in enumerate(subs): text_c(d, y + 104 + 56 * j, ln, fs, (*th.ink2, int(255 * a)))
@@ -114,17 +119,29 @@ def chrome(img, d, th, cues, t):
     """Hook (first seconds), cards, the question ending and the credit; cards fade 0.25 s."""
     hk = cues["hook"]
     if t < hk["t1"]:
-        a = 1 if t < hk["t1"] - 0.3 else (hk["t1"] - t) / 0.3; f = font("display", 96, 700); lines = wrap(d, hk["text"], f, W - 140)
-        for j, ln in enumerate(lines): text_c(d, 200 + 110 * j - 55 * (len(lines) - 1), ln, f, (*th.ink, int(255 * a)))
+        a = 1 if t < hk["t1"] - 0.3 else (hk["t1"] - t) / 0.3; f = font("display", 84 if M0 > 50 else 96, 700); lines = wrap(d, hk["text"], f, (M1 - M0) if M0 > 50 else W - 140)
+        for j, ln in enumerate(lines): text_c(d, YT(200) + 110 * j - 55 * (len(lines) - 1), ln, f, (*th.ink, int(255 * a)), "hook")
+    if cues.get("stamp") and t >= hk["t1"] - 0.2:   # short source stamp in the safe area (v2); the full credit stays at the bottom
+        text_c(d, cues.get("stamp_y", 1400), cues["stamp"], font("mono", 26, 520), (*th.ink2, 235), "stamp")
     for c in cues["cards"]:
         if c["t0"] <= t < c["t1"]:
             a = min(1, (t - c["t0"]) / 0.25, (c["t1"] - t) / 0.25); card(d, th, c, a, c.get("y", 1420))
+            if a > 0.5: BOXES.append(["card", c["big"], M0, c.get("y", 1420) - (150 if c.get("kick") else 95), M1, c.get("y", 1420) + 80 + 56 * len(wrap(d, c.get("sub", ""), font("ui", 44, 520), M1 - M0 - 140) if c.get("sub") else [])])
     q = cues["question"]
     if t >= q["t0"]:
-        a = min(1, (t - q["t0"]) / 0.3); f = font("display", 84, 700); lines = wrap(d, q["text"], f, W - 160)
-        for j, ln in enumerate(lines): text_c(d, q.get("y", 1430) + 100 * j, ln, f, (*th.ink, int(255 * a)))
+        a = min(1, (t - q["t0"]) / 0.3); f = font("display", 84, 700); lines = wrap(d, q["text"], f, (M1 - M0) - 80 if M0 > 50 else W - 160)
+        if cues.get("layout") == "v2":   # over the map, the question sits on glass like the cards
+            g = th.glass; y0 = q.get("y", 1430); d.rounded_rectangle([M0, y0 - 75, M1, y0 + 100 * (len(lines) - 1) + 75], 30, fill=(g[0], g[1], g[2], int(min(255, g[3] * 1.35) * a)))
+        for j, ln in enumerate(lines): text_c(d, q.get("y", 1430) + 100 * j, ln, f, (*th.ink, int(255 * a)), "question")
+    cta = cues.get("cta")
+    if cta and t >= cta["t0"]:   # end card: one quiet line inviting a follow, and where to explore (v2)
+        a = min(1, (t - cta["t0"]) / 0.3); f1 = font("ui", 40, 600); f2 = font("ui", 32, 500); y0 = cta.get("y", 1330)
+        tw = d.textlength(cta["text"], font=f1); g = th.glass
+        d.rounded_rectangle([W / 2 - tw / 2 - 34, y0 - 40, W / 2 + tw / 2 + 34, y0 + 40], 40, fill=(*th.acc, int(255 * a)))
+        text_c(d, y0, cta["text"], f1, (*hexrgb(MODE[th.mode]["on_accent"]), int(255 * a)), "cta")
+        if cta.get("sub"): text_c(d, y0 + 78, cta["sub"], f2, (*th.ink2, int(255 * a)), "cta")
     fc = font("mono", 24, 500)
-    for j, ln in enumerate(wrap(d, cues["credit"], fc, W - 120)): text_c(d, H - 150 + 34 * j, ln, fc, (*th.ink3, 255))
+    for j, ln in enumerate(wrap(d, cues["credit"], fc, W - 120)): text_c(d, H - 150 + 34 * j, ln, fc, (*th.ink3, 255), "credit")
 
 def strip(d, th, vals, upto, x0, y0, w, h, hi=None, col=None, label_years=None, cols=None):
     """A bar per period up to index `upto`; bar height = value / max(vals). Bars after `upto` are ghosts."""
@@ -141,6 +158,13 @@ def strip(d, th, vals, upto, x0, y0, w, h, hi=None, col=None, label_years=None, 
 
 # ---------------------------------------------------------------- stories
 MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+MON_FR = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
+LANG = "en"   # set from cues["lang"]; "fr" switches every engine string and the number format (2026-12-06)
+def L(en, fr): return fr if LANG == "fr" else en
+def num(v, d=0):
+    s = f"{v:,.{d}f}"
+    return s.replace(",", "\u202f").replace(".", ",") if LANG == "fr" else s   # French: narrow space for thousands, comma for decimals
+def pct(v): return f"{v}\u202f%" if LANG == "fr" else f"{v}%"
 
 class Drought:
     def __init__(self, cues):
@@ -149,6 +173,7 @@ class Drought:
         f = cues["facts"]; self.end = D["months"].index(f["peak_month"])
         assert max(range(len(self.sh)), key=self.sh.__getitem__) == self.end and round(self.sh[self.end] * 100) == f["peak_pct"]
         pre = [self.sh[i] for i, m in enumerate(D["months"]) if m < f["pre_before"]]; assert round(max(pre) * 100) == f["pre_max_pct"]
+        if "peak_d0_pct" in f: assert round(D["areas"][self.end][0] / self.A * 100) == f["peak_d0_pct"]
         self.m = Map(th, cues["box"], cues["map_y"])
         hot = th.less if th.mode != "light" else (205, 60, 125); deep = (110, 14, 66) if th.mode == "light" else (255, 220, 236)
         self.cols = [mix(th.land, hot, 0.25), mix(th.land, hot, 0.5), mix(th.land, hot, 0.78), hot, mix(hot, deep, 0.55)]
@@ -174,13 +199,13 @@ class Drought:
         img = Image.new("RGB", (W, H), th.bg); img.paste(self.layer(i), (0, m.top)); d = ImageDraw.Draw(img, "RGBA")
         y, mo = self.D["months"][i].split("-")
         if t >= self.c["hook"]["t1"] - 0.2:   # counter: month and the share in moderate drought or worse
-            text_c(d, 150, f"{MON[int(mo) - 1]} {y}", font("mono", 60, 600), th.ink2)
-            text_c(d, 290, f"{round(self.sh[i] * 100)}%", font("display", 200, 700), th.ink)
-            text_c(d, 420, "of the area monitored in drought", font("ui", 42, 520), th.ink2)
+            text_c(d, YT(150), f"{(MON_FR if LANG == 'fr' else MON)[int(mo) - 1]} {y}", font("mono", 60, 600), th.ink2)
+            text_c(d, YT(290), pct(round(self.sh[i] * 100)), font("display", 200, 700), th.ink)
+            text_c(d, YT(420), L("of the area monitored in drought", "de la zone surveillée en sécheresse"), font("ui", 42, 520), th.ink2)
         ky = m.top + m.h + 28; f = font("mono", 28, 560); x = 130
         for k in range(5):
             d.rounded_rectangle([x, ky, x + 34, ky + 24], 6, fill=self.cols[k]); d.text((x + 44, ky + 12), f"D{k}", font=f, fill=th.ink2, anchor="lm"); x += 170
-        d.text((W // 2, ky + 62), "abnormally dry  →  exceptional drought", font=font("ui", 30, 500), fill=th.ink3, anchor="mm")
+        d.text((W // 2, ky + 62), L("abnormally dry  →  exceptional drought", "anormalement sec  →  sécheresse exceptionnelle"), font=font("ui", 30, 500), fill=th.ink3, anchor="mm")
         sy = ky + 110; yrs = [(j, mm[:4]) for j, mm in enumerate(self.D["months"]) if mm.endswith("-01") and int(mm[:4]) % 5 == 0]
         strip(d, th, self.sh, i, 60, sy, W - 120, 130, hi=i, col=self.cols[3], label_years=yrs)
         chrome(img, d, th, self.c, t); return img
@@ -191,6 +216,7 @@ class Mines:
     def __init__(self, cues):
         self.c = cues; self.th = th = Theme(cues["mode"]); O = json.loads((DATA / "mines/oam.json").read_text()); self.O = O
         f = cues["facts"]; assert O["total"] == f["total"] and O["by_class"]["A"] == f["class_a"] and sorted(O["not_reporting"]) == sorted(f["none"])
+        if "by_class" in f: assert O["by_class"] == f["by_class"]
         self.m = Map(th, cues["box"], cues["map_y"]); rng = np.random.default_rng(7)
         self.order = rng.permutation(len(O["sites"]))       # reveal order: random, so no province looks first
         self.rank = np.empty(len(O["sites"]), int); self.rank[self.order] = np.arange(len(O["sites"]))
@@ -216,10 +242,10 @@ class Mines:
         img.paste(mp, (0, m.top)); d = ImageDraw.Draw(img, "RGBA")
         if t >= self.c["hook"]["t1"] - 0.2:
             shown = O["by_class"]["A"] if only_a else n
-            text_c(d, 200, f"{shown:,}", font("display", 200, 700), th.ink)
-            text_c(d, 330, "sites rated highest concern (class A)" if only_a else "orphaned and abandoned mine sites", font("ui", 44, 520), th.ink2)
+            text_c(d, YT(200), num(shown), font("display", 200, 700), th.ink)
+            text_c(d, YT(330), L("sites rated highest concern (class A)", "sites de préoccupation la plus élevée (classe A)") if only_a else L("orphaned and abandoned mine sites", "sites miniers orphelins et abandonnés"), font("ui", 44, 520), th.ink2)
         ky = m.top + m.h + 40; f = font("ui", 32, 520); x = 70
-        for k, lab in enumerate(["A highest", "B", "C", "D lowest", "no class"]):
+        for k, lab in enumerate([L("A highest", "A élevée"), "B", "C", L("D lowest", "D faible"), L("no class", "sans classe")]):
             d.ellipse([x, ky - 11, x + 22, ky + 11], fill=self.cols[k]); d.text((x + 32, ky), lab, font=f, fill=th.ink2, anchor="lm"); x += 70 + d.textlength(lab, font=f) + 20
         chrome(img, d, th, self.c, t); return img
 
@@ -261,9 +287,9 @@ class Fires:
         mp = self.cumulative(yr).copy(); self.dots(mp, yr, self.hot, 225)
         img = Image.new("RGB", (W, H), th.bg); img.paste(mp, (0, self.m.top)); d = ImageDraw.Draw(img, "RGBA")
         if t >= self.c["hook"]["t1"] - 0.2:
-            text_c(d, 150, str(yr), font("mono", 72, 600), th.ink2)
-            text_c(d, 290, f"{F['area_ha'][Y.index(yr)] / 1e6:.1f} million ha", font("display", 128, 700), th.ink)
-            text_c(d, 400, "burned that year", font("ui", 44, 520), th.ink2)
+            text_c(d, YT(150), str(yr), font("mono", 72, 600), th.ink2)
+            text_c(d, YT(290), L(f"{F['area_ha'][Y.index(yr)] / 1e6:.1f} million ha", f"{num(F['area_ha'][Y.index(yr)] / 1e6, 1)} millions d’ha"), font("display", 128, 700), th.ink)
+            text_c(d, YT(400), L("burned that year", "brûlés cette année-là"), font("ui", 44, 520), th.ink2)
         sy = self.m.top + self.m.h + 50; yrs = [(k, str(y)) for k, y in enumerate(Y) if y % 10 == 0]
         strip(d, th, F["area_ha"], Y.index(yr), 60, sy, W - 120, 170, hi=Y.index(yr), col=self.hot, label_years=yrs)
         chrome(img, d, th, self.c, t); return img
@@ -300,19 +326,30 @@ class Storm:
         img = Image.new("RGB", (W, H), th.bg); img.paste(mp, (0, self.m.top)); dd = ImageDraw.Draw(img, "RGBA")
         if t >= self.c["hook"]["t1"] - 0.2:
             kt = self.kt[min(n - 1, int(round(pos)))]
-            text_c(dd, 160, f"{round(kt * self.KMH, -1):.0f} km/h", font("display", 150, 700), th.ink)
-            text_c(dd, 280, "winds at the centre", font("ui", 42, 520), th.ink2)
+            text_c(dd, YT(160), f"{round(kt * self.KMH, -1):.0f}\u00a0km/h", font("display", 150, 700), th.ink)
+            text_c(dd, YT(280), L("winds at the centre", "vents au centre"), font("ui", 42, 520), th.ink2)
         chrome(img, dd, th, self.c, t); return img
 
 
 STORIES = {"drought": Drought, "mines": Mines, "fires": Fires, "storm": Storm}
 
 def render(cues, out):
+    global LANG
+    LANG = cues.get("lang", "en")
+    if LANG != "en": cues = {**cues, **cues[LANG]}   # a cue file carries its own translation block: hook, cards, question, credit
+    global TS, M0, M1
+    TS = cues.get("top_shift", 0)
+    if cues.get("layout") == "v2": M0, M1 = 120, 960
     S = STORIES[cues["story"]](cues); dur = cues["duration"]
     def fr(t):
         img = S.frame(t)
         if cues.get("loop") and t > dur - 0.4: img = Image.blend(img, S.frame(0.0), ease((t - (dur - 0.4)) / 0.4))
         return img
+    if "--layout" in sys.argv:   # text boxes every 0.5 s, for tools/qc_short.py
+        log = []
+        for k in range(int(dur * 2)):
+            BOXES.clear(); fr(k / 2); log.append({"t": k / 2, "boxes": list(BOXES)})
+        Path(out + ".layout.json").write_text(json.dumps(log, ensure_ascii=False)); print("layout", out + ".layout.json"); return
     if "--stills" in sys.argv:
         for t in [float(x) for x in sys.argv[sys.argv.index("--stills") + 1].split(",")]: fr(t).save(f"{out}_{t:05.1f}.png")
         return

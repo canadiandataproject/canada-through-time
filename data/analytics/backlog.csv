@@ -1,0 +1,23 @@
+idea,series,category,dataset,engine,relevance,curiosity,significance,visual,data_quality,efficiency,notes,score,status
+Interprovincial migration 1971-2025 flows,Where Canadians Are Moving,Population,StatCan (registered),flow,5,4,4,5,5,3,New flow engine needed,89.0,backlog
+Federal spending by department over time,Where Your Tax Dollars Go,Government,Public Accounts (registered),receipt/race,5,4,5,3,5,3,Nominal vs real must be labelled,86.0,backlog
+Rent in hours of work: every city,The Cost of Being Canadian,Cost of living,CMHC + LFS (registered),canada_story,5,4,4,3,5,4,Hours at provincial median wage; say so on screen,85.0,backlog
+Housing starts per person added by province,Your Province Compared,Housing,StatCan 34-10-0126 (registered),race,5,4,5,3,4,4,Per-capita definitions on screen,85.0,backlog
+Temporary residents by province,Where Canadians Are Moving,Population,StatCan 17-10-0121 (registered),race,5,4,4,3,5,4,Definitions of permit holders on screen,85.0,backlog
+Opioid deaths by province,Your Province Compared,Health,PHAC (not yet registered),race,5,4,5,3,4,3,Needs source registration and a careful tone; no stigma,83.0,backlog
+Median household income by city,The Cost of Being Canadian,Cost of living,Census 98-10-0058 (not yet registered),canada_story,5,4,4,3,5,3,Pairs with rent for rent-to-income,83.0,backlog
+Renters stretched past 30%: 44 cities,The Cost of Being Canadian,Cost of living,Census 98-10-0258 (registered),canada_story,5,4,4,3,4,4,2021 census caveat (pandemic supports),82.0,backlog
+SO2 down 76% since 2002,Canada Through Time,Environment,NPRI (registered),canada_story,4,4,4,4,4,4,Facility counts rose 656 to 1009 at the same time; say reporting changed,80.0,backlog
+Crime severity by province over time,Your Province Compared,Social,StatCan 35-10-0026 (registered),race,4,4,4,3,5,4,Police-reported; not all crime,80.0,backlog
+One smelter releases most of Canada's industrial lead,Canada by the Numbers,Environment,NPRI (registered),canada_story,3,5,4,4,4,4,Name the facility as the data names it; no health claims,79.0,backlog
+Water advisories lifted since 2015,Canada Through Time,Social,ISC (registered),map,4,3,5,4,4,4,Lifted vs new advisories both shown,79.0,backlog
+Gas price by city since 1990,The Cost of Being Canadian,Cost of living,StatCan 18-10-0001 (registered),canada_story,5,3,3,3,5,4,Nominal cents; taxes differ by province,78.0,backlog
+Most isolated Tim Hortons,Canada by the Numbers,Everyday,AllThePlaces (registered),canada_story,4,5,2,4,3,4,Third-party data; check against company totals (done for Tims),75.0,backlog
+Who owns Canada's railways,Canada's Economy Explained,Infrastructure,NRCan NRWN 2016 (registered),canada_story,3,4,3,4,4,4,Track ownership as of the 2016 file; say the year,72.0,backlog
+Productivity: Canada vs peers,Canada vs the World,Economy,StatCan + World Bank (registered),race,4,3,5,2,4,3,Explain PPP if used,71.0,backlog
+Wildfires 1959-2025 (made),Canada Through Time,Climate,NFDB (registered),canada_story,5,4,5,5,5,5,Queued Jan 16/25,96.0,made
+Which province do Canadians leave? (made),Where Canadians Are Moving,Population,StatCan (registered),race,5,5,4,4,5,5,Queued Dec 13,94.0,made
+Drought 2002-2025 (made),Canada Through Time,Climate,AAFC CDM (registered),canada_story,4,4,4,5,5,5,Queued Jan 14/23,88.0,made
+City from space series (made),Canada's Changing Cities,Cities,GHSL (registered),sprawl,5,4,3,5,4,5,Best YouTube look so far; queued Dec 12-30,87.0,made
+Fiona 931 mb (made),Canada by the Numbers,Climate,HURDAT2 (registered),canada_story,4,4,4,4,4,5,Queued Jan 17/26,82.0,made
+Abandoned mines (made),Canada by the Numbers,Environment,NRCan OAM (registered),canada_story,3,4,4,4,3,5,Queued Jan 15/24; incomplete coverage on screen,74.0,made

@@ -23,7 +23,9 @@
   "peak_month": "2025-09",
   "peak_pct": 69,
   "pre_before": "2015-01",
-  "pre_max_pct": 15
+  "pre_max_pct": 15,
+  "peak_d0_pct": 86,
+  "classes": "D0 3-5 years, D4 50 years (AAFC definitions)"
  },
  "cards": [
   {
@@ -49,5 +51,45 @@
   "text": "Did it reach where you live?"
  },
  "credit": "Agriculture and Agri-Food Canada, Canadian Drought Monitor (monthly maps, Nov 2002 to Oct 2026). Share of the area it covers: Canada except Nunavut and the Arctic islands.",
- "voice": "/nonexistent/none.wav"
+ "voice": "/nonexistent/none.wav",
+ "fr": {
+  "hook": {
+   "t1": 2.4,
+   "text": "Quelle part du Canada s’est asséchée?"
+  },
+  "cards": [
+   {
+    "t0": 13.2,
+    "t1": 18.4,
+    "y": 1530,
+    "kick": "Septembre 2025",
+    "big": "69 %",
+    "sub": "en sécheresse : le mois le plus étendu depuis le début de la surveillance en 2002"
+   },
+   {
+    "t0": 18.6,
+    "t1": 23.6,
+    "y": 1530,
+    "kick": "De 2002 à 2014",
+    "big": "15 %",
+    "sub": "c’est le plus haut qu’un mois ait atteint"
+   }
+  ],
+  "question": {
+   "t0": 24.0,
+   "y": 1540,
+   "text": "Est-ce que ça a touché chez vous?"
+  },
+  "credit": "Agriculture et Agroalimentaire Canada, Outil de surveillance des sécheresses au Canada (cartes mensuelles, nov. 2002 à oct. 2026). Part de la zone couverte : le Canada sauf le Nunavut et les îles de l’Arctique."
+ },
+ "hook_spec": {
+  "kind": "map_time",
+  "place": "Canada",
+  "measure": "drought",
+  "thing": "dry month",
+  "verb_past": "dried out",
+  "verb_present": "dry out",
+  "y0": 2002,
+  "y1": 2025
+ }
 }

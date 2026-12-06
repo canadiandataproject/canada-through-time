@@ -1,0 +1,108 @@
+{
+ "story": "storm",
+ "short": "story-fiona-v2",
+ "storm": "AL072022",
+ "mode": "aurora",
+ "duration": 30.0,
+ "loop": true,
+ "map_y": 440,
+ "box": [
+  6600,
+  -1700,
+  9800,
+  2500
+ ],
+ "hook": {
+  "t1": 2.4,
+  "text": "The deepest storm to hit Canada"
+ },
+ "anim": [
+  [
+   2.0,
+   9.4,
+   0,
+   19
+  ],
+  [
+   9.4,
+   15.0,
+   19,
+   19
+  ],
+  [
+   15.0,
+   17.5,
+   19,
+   23
+  ]
+ ],
+ "facts": {
+  "mb": 931,
+  "next_mb": 948,
+  "with_pressure": 105,
+  "storms": 279,
+  "kmh_here": 160
+ },
+ "cards": [
+  {
+   "t0": 9.6,
+   "t1": 14.8,
+   "y": 1180,
+   "kick": "Sept 24, 2022, Nova Scotia",
+   "big": "931 mb",
+   "sub": "the lowest pressure on record near Canada, of 279 storms since 1851"
+  },
+  {
+   "t0": 15.2,
+   "t1": 20.6,
+   "y": 1180,
+   "kick": "The next lowest",
+   "big": "948 mb",
+   "sub": "Ginny, 1963. Lower pressure means a stronger storm"
+  }
+ ],
+ "question": {
+  "t0": 21.0,
+  "y": 1150,
+  "text": "Where were you for Fiona?"
+ },
+ "credit": "NOAA National Hurricane Center, HURDAT2 (1851-2025). Near Canada = centre within 100 km of land (dashed). Pressure is on file for 105 of the 279 storms.",
+ "voice": "/nonexistent/none.wav",
+ "layout": "v2",
+ "top_shift": 80,
+ "stamp": "Source: NOAA HURDAT2",
+ "stamp_y": 405,
+ "cta": {
+  "t0": 26.4,
+  "y": 1390,
+  "text": "Follow for Canada, one dataset at a time"
+ },
+ "hook_spec": {
+  "kind": "record",
+  "place": "Canada",
+  "thing": "storm",
+  "superlative": "deepest",
+  "record": true,
+  "adj": "strong",
+  "y0": 1851
+ },
+ "post": {
+  "title": "Fiona: the deepest storm on record to hit Canada",
+  "tiktok_title": "Fiona: the deepest storm to hit Canada",
+  "view": "#hu=AL072022",
+  "topics": [
+   "storm"
+  ],
+  "lede": "Fiona's track from the Caribbean to Nova Scotia, from NOAA's best-track file.",
+  "points": [
+   "Sept 24, 2022: 931 mb near Nova Scotia, the lowest pressure on record near Canada",
+   "Of 279 storms since 1851; pressure is on file for 105 of them",
+   "Next lowest: Ginny, 1963, 948 mb"
+  ],
+  "question": "Where were you for Fiona?",
+  "source_short": "NOAA HURDAT2",
+  "source_full": "NOAA National Hurricane Center, HURDAT2 Atlantic best track, 1851-2025.",
+  "method": "Near Canada = the storm centre within 100 km of Canadian land (this project's rule). Lower pressure means a stronger storm.",
+  "x_lead": "Fiona, Sept 24 2022: the lowest pressure on record near Canada."
+ }
+}

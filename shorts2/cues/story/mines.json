@@ -36,7 +36,14 @@
    "NB",
    "PE",
    "NT"
-  ]
+  ],
+  "by_class": {
+   "A": 86,
+   "B": 325,
+   "C": 2420,
+   "D": 2450,
+   "O": 3490
+  }
  },
  "cards": [
   {
@@ -62,5 +69,13 @@
   "text": "Know an old mine near you?"
  },
  "credit": "Natural Resources Canada and the participating provinces and territories, National Inventory of Orphaned and Abandoned Mines (2024 update).",
- "voice": "/nonexistent/none.wav"
+ "voice": "/nonexistent/none.wav",
+ "hook_spec": {
+  "kind": "inventory",
+  "place": "Canada",
+  "thing": "abandoned mine",
+  "things": "abandoned mines",
+  "y0": 2024,
+  "complete": false
+ }
 }

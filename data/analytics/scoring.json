@@ -1,0 +1,3 @@
+{"_note": "Initial weights from the growth plan (2026-12-06). Hypotheses: re-fit them against stayed %, views and follows once 60+ videos are tagged. Data quality below 3 blocks an idea whatever its score.",
+ "weights": {"relevance": 0.25, "curiosity": 0.20, "significance": 0.15, "visual": 0.15, "data_quality": 0.15, "efficiency": 0.10},
+ "min_data_quality": 3}
