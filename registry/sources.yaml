@@ -2649,3 +2649,223 @@ sources:
       - "A fire's point is where it was reported or started, not its full shape; large fires spread far from it."
       - "Recent years can still be revised by the agencies."
       - "209 records with coordinates outside Canada's range are left off the map (their area still counts in totals)."
+  atp_mcdonalds_20261128:
+    title: "AllThePlaces: McDonald's locations (spider mcdonalds), run 2026-11-28"
+    publisher: "AllThePlaces (alltheplaces.xyz), collected from the company's public store finder"
+    landing_url: "https://www.alltheplaces.xyz/"
+    download_url: "https://alltheplaces-data.openaddresses.io/runs/2026-11-28-13-32-35/output/mcdonalds.geojson"
+    raw_file: "data/raw/atp/mcdonalds_2026-11-28.geojson"
+    sha256: "b6cec2f7fe35a75aef619be0864817a739160697942e96d05a3fae72e86f61d0"
+    retrieved: "2026-12-05"
+    retrieved_run: "2026-11-28"
+    reporting_period: "Locations listed by the store finder when the run collected them"
+    coverage: "Canada used (addr:country = CA)"
+    units: "Locations (one point each)"
+    licence: "AllThePlaces output: CC0 1.0 (public domain dedication)"
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    attribution: "Locations: AllThePlaces, from the McDonald's store finder (CC0). McDonald's is a trademark of its owner; this project is not affiliated with it."
+    quality_class: administrative_data
+    methodology_notes:
+      - "Each point is the location the store finder gives; province from the point and StatCan boundaries. Exact duplicate points are counted once."
+    limitations:
+      - "One snapshot, not a history. Counts what the store finder lists, which can include small counters inside other stores, and can lag closures."
+  atp_subway_20261128:
+    title: "AllThePlaces: Subway locations (spider subway), run 2026-11-28"
+    publisher: "AllThePlaces (alltheplaces.xyz), collected from the company's public store finder"
+    landing_url: "https://www.alltheplaces.xyz/"
+    download_url: "https://alltheplaces-data.openaddresses.io/runs/2026-11-28-13-32-35/output/subway.geojson"
+    raw_file: "data/raw/atp/subway_2026-11-28.geojson"
+    sha256: "e95a9d2f0bcfaaab6a96d0ddb143125f07f077137171823193e781eccb445ae2"
+    retrieved: "2026-12-05"
+    retrieved_run: "2026-11-28"
+    reporting_period: "Locations listed by the store finder when the run collected them"
+    coverage: "Canada used (addr:country = CA)"
+    units: "Locations (one point each)"
+    licence: "AllThePlaces output: CC0 1.0 (public domain dedication)"
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    attribution: "Locations: AllThePlaces, from the Subway store finder (CC0). Subway is a trademark of its owner; this project is not affiliated with it."
+    quality_class: administrative_data
+    methodology_notes:
+      - "Each point is the location the store finder gives; province from the point and StatCan boundaries. Exact duplicate points are counted once."
+    limitations:
+      - "One snapshot, not a history. Counts what the store finder lists, which can include small counters inside other stores, and can lag closures."
+  atp_dairy_queen_20261128:
+    title: "AllThePlaces: Dairy Queen locations (spider dairy_queen), run 2026-11-28"
+    publisher: "AllThePlaces (alltheplaces.xyz), collected from the company's public store finder"
+    landing_url: "https://www.alltheplaces.xyz/"
+    download_url: "https://alltheplaces-data.openaddresses.io/runs/2026-11-28-13-32-35/output/dairy_queen.geojson"
+    raw_file: "data/raw/atp/dairy_queen_2026-11-28.geojson"
+    sha256: "9cbd17e0d3a9f39ec1200bfc00b49410c6b6f46782e0c9c56058e53e2aec2bf6"
+    retrieved: "2026-12-05"
+    retrieved_run: "2026-11-28"
+    reporting_period: "Locations listed by the store finder when the run collected them"
+    coverage: "Canada used (addr:country = CA)"
+    units: "Locations (one point each)"
+    licence: "AllThePlaces output: CC0 1.0 (public domain dedication)"
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    attribution: "Locations: AllThePlaces, from the Dairy Queen store finder (CC0). Dairy Queen is a trademark of its owner; this project is not affiliated with it."
+    quality_class: administrative_data
+    methodology_notes:
+      - "Each point is the location the store finder gives; province from the point and StatCan boundaries. Exact duplicate points are counted once."
+    limitations:
+      - "One snapshot, not a history. Counts what the store finder lists, which can include small counters inside other stores, and can lag closures."
+  atp_dollarama_20261128:
+    title: "AllThePlaces: Dollarama locations (spider dollarama), run 2026-11-28"
+    publisher: "AllThePlaces (alltheplaces.xyz), collected from the company's public store finder"
+    landing_url: "https://www.alltheplaces.xyz/"
+    download_url: "https://alltheplaces-data.openaddresses.io/runs/2026-11-28-13-32-35/output/dollarama.geojson"
+    raw_file: "data/raw/atp/dollarama_2026-11-28.geojson"
+    sha256: "a08b3961cb8c2759cdc080a0315adac9d64223ddf64b36db4a4adaa3cc1fd5e6"
+    retrieved: "2026-12-05"
+    retrieved_run: "2026-11-28"
+    reporting_period: "Locations listed by the store finder when the run collected them"
+    coverage: "Canada used (addr:country = CA)"
+    units: "Locations (one point each)"
+    licence: "AllThePlaces output: CC0 1.0 (public domain dedication)"
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    attribution: "Locations: AllThePlaces, from the Dollarama store finder (CC0). Dollarama is a trademark of its owner; this project is not affiliated with it."
+    quality_class: administrative_data
+    methodology_notes:
+      - "Each point is the location the store finder gives; province from the point and StatCan boundaries. Exact duplicate points are counted once."
+    limitations:
+      - "One snapshot, not a history. Counts what the store finder lists, which can include small counters inside other stores, and can lag closures."
+  atp_shoppers_20261128:
+    title: "AllThePlaces: Shoppers Drug Mart / Pharmaprix locations (spider shoppers_drug_mart_ca), run 2026-11-28"
+    publisher: "AllThePlaces (alltheplaces.xyz), collected from the company's public store finder"
+    landing_url: "https://www.alltheplaces.xyz/"
+    download_url: "https://alltheplaces-data.openaddresses.io/runs/2026-11-28-13-32-35/output/shoppers_drug_mart_ca.geojson"
+    raw_file: "data/raw/atp/shoppers_drug_mart_ca_2026-11-28.geojson"
+    sha256: "2546a90ff80ade6512de9cbd55489d705ee0e953bc6f367f2ae597bba8706ec5"
+    retrieved: "2026-12-05"
+    retrieved_run: "2026-11-28"
+    reporting_period: "Locations listed by the store finder when the run collected them"
+    coverage: "Canada used (addr:country = CA)"
+    units: "Locations (one point each)"
+    licence: "AllThePlaces output: CC0 1.0 (public domain dedication)"
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    attribution: "Locations: AllThePlaces, from the Shoppers Drug Mart / Pharmaprix store finder (CC0). Shoppers Drug Mart / Pharmaprix is a trademark of its owner; this project is not affiliated with it."
+    quality_class: administrative_data
+    methodology_notes:
+      - "Each point is the location the store finder gives; province from the point and StatCan boundaries. Exact duplicate points are counted once."
+    limitations:
+      - "One snapshot, not a history. Counts what the store finder lists, which can include small counters inside other stores, and can lag closures."
+  atp_costco_20261128:
+    title: "AllThePlaces: Costco locations (spider costco_ca_gb_us), run 2026-11-28"
+    publisher: "AllThePlaces (alltheplaces.xyz), collected from the company's public store finder"
+    landing_url: "https://www.alltheplaces.xyz/"
+    download_url: "https://alltheplaces-data.openaddresses.io/runs/2026-11-28-13-32-35/output/costco_ca_gb_us.geojson"
+    raw_file: "data/raw/atp/costco_ca_gb_us_2026-11-28.geojson"
+    sha256: "f967810cff3ec8070bde72aaa9252e69f0bc2b58384b53ba9229e61f6d51b118"
+    retrieved: "2026-12-05"
+    retrieved_run: "2026-11-28"
+    reporting_period: "Locations listed by the store finder when the run collected them"
+    coverage: "Canada used (addr:country = CA)"
+    units: "Locations (one point each)"
+    licence: "AllThePlaces output: CC0 1.0 (public domain dedication)"
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    attribution: "Locations: AllThePlaces, from the Costco store finder (CC0). Costco is a trademark of its owner; this project is not affiliated with it."
+    quality_class: administrative_data
+    methodology_notes:
+      - "Each point is the location the store finder gives; province from the point and StatCan boundaries. Exact duplicate points are counted once."
+    limitations:
+      - "One snapshot, not a history. Counts what the store finder lists, which can include small counters inside other stores, and can lag closures."
+  atp_walmart_20261128:
+    title: "AllThePlaces: Walmart locations (spider walmart_ca), run 2026-11-28"
+    publisher: "AllThePlaces (alltheplaces.xyz), collected from the company's public store finder"
+    landing_url: "https://www.alltheplaces.xyz/"
+    download_url: "https://alltheplaces-data.openaddresses.io/runs/2026-11-28-13-32-35/output/walmart_ca.geojson"
+    raw_file: "data/raw/atp/walmart_ca_2026-11-28.geojson"
+    sha256: "52844b01eb137fa870f835108b0430e3980918824c8d878613a0bee8fcf8ae59"
+    retrieved: "2026-12-05"
+    retrieved_run: "2026-11-28"
+    reporting_period: "Locations listed by the store finder when the run collected them"
+    coverage: "Canada used (addr:country = CA)"
+    units: "Locations (one point each)"
+    licence: "AllThePlaces output: CC0 1.0 (public domain dedication)"
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    attribution: "Locations: AllThePlaces, from the Walmart store finder (CC0). Walmart is a trademark of its owner; this project is not affiliated with it."
+    quality_class: administrative_data
+    methodology_notes:
+      - "Each point is the location the store finder gives; province from the point and StatCan boundaries. Exact duplicate points are counted once."
+    limitations:
+      - "One snapshot, not a history. Counts what the store finder lists, which can include small counters inside other stores, and can lag closures."
+  atp_canada_post_20261128:
+    title: "AllThePlaces: Canada Post locations (spider canada_post_ca), run 2026-11-28"
+    publisher: "AllThePlaces (alltheplaces.xyz), collected from the company's public store finder"
+    landing_url: "https://www.alltheplaces.xyz/"
+    download_url: "https://alltheplaces-data.openaddresses.io/runs/2026-11-28-13-32-35/output/canada_post_ca.geojson"
+    raw_file: "data/raw/atp/canada_post_ca_2026-11-28.geojson"
+    sha256: "970a5bc5e2f1a0713932e41a9bc70cd54b70be6b1ccf8d7e502d24721699ffb0"
+    retrieved: "2026-12-05"
+    retrieved_run: "2026-11-28"
+    reporting_period: "Locations listed by the store finder when the run collected them"
+    coverage: "Canada used (addr:country = CA)"
+    units: "Locations (one point each)"
+    licence: "AllThePlaces output: CC0 1.0 (public domain dedication)"
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    attribution: "Locations: AllThePlaces, from the Canada Post store finder (CC0). Canada Post is a trademark of its owner; this project is not affiliated with it."
+    quality_class: administrative_data
+    methodology_notes:
+      - "Each point is the location the store finder gives; province from the point and StatCan boundaries. Exact duplicate points are counted once."
+    limitations:
+      - "One snapshot, not a history. Counts what the store finder lists, which can include small counters inside other stores, and can lag closures."
+  atp_mary_browns_20261128:
+    title: "AllThePlaces: Mary Brown's locations (spider mary_browns_ca), run 2026-11-28"
+    publisher: "AllThePlaces (alltheplaces.xyz), collected from the company's public store finder"
+    landing_url: "https://www.alltheplaces.xyz/"
+    download_url: "https://alltheplaces-data.openaddresses.io/runs/2026-11-28-13-32-35/output/mary_browns_ca.geojson"
+    raw_file: "data/raw/atp/mary_browns_ca_2026-11-28.geojson"
+    sha256: "2468f80d421a37e18f6f6e105103c0c3e5cd11eaa5c61661d091072a769d5785"
+    retrieved: "2026-12-05"
+    retrieved_run: "2026-11-28"
+    reporting_period: "Locations listed by the store finder when the run collected them"
+    coverage: "Canada used (addr:country = CA)"
+    units: "Locations (one point each)"
+    licence: "AllThePlaces output: CC0 1.0 (public domain dedication)"
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    attribution: "Locations: AllThePlaces, from the Mary Brown's store finder (CC0). Mary Brown's is a trademark of its owner; this project is not affiliated with it."
+    quality_class: administrative_data
+    methodology_notes:
+      - "Each point is the location the store finder gives; province from the point and StatCan boundaries. Exact duplicate points are counted once."
+    limitations:
+      - "One snapshot, not a history. Counts what the store finder lists, which can include small counters inside other stores, and can lag closures."
+  atp_ikea_20261128:
+    title: "AllThePlaces: IKEA locations (spider ikea), run 2026-11-28"
+    publisher: "AllThePlaces (alltheplaces.xyz), collected from the company's public store finder"
+    landing_url: "https://www.alltheplaces.xyz/"
+    download_url: "https://alltheplaces-data.openaddresses.io/runs/2026-11-28-13-32-35/output/ikea.geojson"
+    raw_file: "data/raw/atp/ikea_2026-11-28.geojson"
+    sha256: "f77aaecc96aeaf7670888f55b0bc4cec2aaa50b62a9ef1813f34ef0659ecafb9"
+    retrieved: "2026-12-05"
+    retrieved_run: "2026-11-28"
+    reporting_period: "Locations listed by the store finder when the run collected them"
+    coverage: "Canada used (addr:country = CA)"
+    units: "Locations (one point each)"
+    licence: "AllThePlaces output: CC0 1.0 (public domain dedication)"
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    attribution: "Locations: AllThePlaces, from the IKEA store finder (CC0). IKEA is a trademark of its owner; this project is not affiliated with it."
+    quality_class: administrative_data
+    methodology_notes:
+      - "Each point is the location the store finder gives; province from the point and StatCan boundaries. Exact duplicate points are counted once."
+    limitations:
+      - "One snapshot, not a history. Counts what the store finder lists, which can include small counters inside other stores, and can lag closures."
+  atp_home_depot_20261128:
+    title: "AllThePlaces: The Home Depot locations (spider home_depot_ca), run 2026-11-28"
+    publisher: "AllThePlaces (alltheplaces.xyz), collected from the company's public store finder"
+    landing_url: "https://www.alltheplaces.xyz/"
+    download_url: "https://alltheplaces-data.openaddresses.io/runs/2026-11-28-13-32-35/output/home_depot_ca.geojson"
+    raw_file: "data/raw/atp/home_depot_ca_2026-11-28.geojson"
+    sha256: "f42dbf8e36fd6654cac8e7334a21269bef516ab41a1ecb1282e8fdd31051c8f2"
+    retrieved: "2026-12-05"
+    retrieved_run: "2026-11-28"
+    reporting_period: "Locations listed by the store finder when the run collected them"
+    coverage: "Canada used (addr:country = CA)"
+    units: "Locations (one point each)"
+    licence: "AllThePlaces output: CC0 1.0 (public domain dedication)"
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    attribution: "Locations: AllThePlaces, from the The Home Depot store finder (CC0). The Home Depot is a trademark of its owner; this project is not affiliated with it."
+    quality_class: administrative_data
+    methodology_notes:
+      - "Each point is the location the store finder gives; province from the point and StatCan boundaries. Exact duplicate points are counted once."
+    limitations:
+      - "One snapshot, not a history. Counts what the store finder lists, which can include small counters inside other stores, and can lag closures."

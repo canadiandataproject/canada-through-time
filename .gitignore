@@ -38,3 +38,8 @@ data/raw/nrwn/*.zip
 data/raw/naturalearth/ne_10m_roads.geojson
 # NFDB fire points (25 MB zip). Re-download from the registry URL; the pipeline checks its SHA-256.
 data/raw/cwfis/NFDB_point_txt_20260811.zip
+# Large AllThePlaces snapshots (worldwide spiders). Re-download from the registry URLs; the pipeline checks SHA-256.
+data/raw/atp/mcdonalds_2026-11-28.geojson
+data/raw/atp/subway_2026-11-28.geojson
+data/raw/atp/canada_post_ca_2026-11-28.geojson
+data/raw/atp/dairy_queen_2026-11-28.geojson

@@ -29,9 +29,25 @@ from common import ROOT, load_registry, verify_raw  # noqa: E402
 
 LCC = Transformer.from_crs("EPSG:4326", "EPSG:3347", always_xy=True)
 PT = ["NL", "PE", "NS", "NB", "QC", "ON", "MB", "SK", "AB", "BC", "YT", "NT", "NU"]
+FULL = {"newfoundland and labrador": "NL", "prince edward island": "PE", "nova scotia": "NS", "new brunswick": "NB", "quebec": "QC", "québec": "QC", "ontario": "ON",
+        "manitoba": "MB", "saskatchewan": "SK", "alberta": "AB", "british columbia": "BC", "yukon": "YT", "northwest territories": "NT", "nunavut": "NU", "nl": "NL", "pei": "PE"}
 HEX_KM = 25.0   # distance across flats
-BRANDS = {
-    "tim_hortons": {"source": "atp_tim_hortons_20261128", "country": "CA", "name": "Tim Hortons", "wikidata": "Q175106"},
+# Left out after checking against the companies' own totals (2026-12-05): Starbucks (snapshot missed most of Toronto:
+# 34 there vs 88 in Calgary) and Canadian Tire (741 distinct addresses vs about 500 stores reported). Add them back
+# when a snapshot passes the same check.
+BRANDS = {   # keep: only features whose property matches (e.g. McDonald's restaurants, not the McCafé counters listed separately)
+    "tim_hortons": {"source": "atp_tim_hortons_20261128", "country": "CA", "name": "Tim Hortons", "wikidata": "Q175106", "group": "coffee"},
+    "mcdonalds": {"source": "atp_mcdonalds_20261128", "country": "CA", "name": "McDonald's", "wikidata": "Q38076", "group": "food", "dedupe": True, "keep": ("amenity", "fast_food")},
+    "subway": {"source": "atp_subway_20261128", "country": "CA", "name": "Subway", "wikidata": "Q244457", "group": "food", "dedupe": True},
+    "dairy_queen": {"source": "atp_dairy_queen_20261128", "country": "CA", "name": "Dairy Queen", "wikidata": "Q1141226", "group": "food", "dedupe": True},
+    "mary_browns": {"source": "atp_mary_browns_20261128", "country": "CA", "name": "Mary Brown's", "wikidata": "Q6779125", "group": "food", "dedupe": True},
+    "dollarama": {"source": "atp_dollarama_20261128", "country": "CA", "name": "Dollarama", "wikidata": "Q3033947", "group": "shops", "dedupe": True},
+    "shoppers": {"source": "atp_shoppers_20261128", "country": "CA", "name": "Shoppers Drug Mart", "wikidata": "Q7501183", "group": "shops", "dedupe": True},
+    "walmart": {"source": "atp_walmart_20261128", "country": "CA", "name": "Walmart", "wikidata": "Q483551", "group": "shops", "dedupe": True},
+    "costco": {"source": "atp_costco_20261128", "country": "CA", "name": "Costco", "wikidata": "Q715583", "group": "shops", "dedupe": True},
+    "home_depot": {"source": "atp_home_depot_20261128", "country": "CA", "name": "The Home Depot", "wikidata": "Q864407", "group": "shops", "dedupe": True},
+    "ikea": {"source": "atp_ikea_20261128", "country": "CA", "name": "IKEA", "wikidata": "Q54078", "group": "shops", "dedupe": True, "keep": ("shop", "furniture")},
+    "canada_post": {"source": "atp_canada_post_20261128", "country": "CA", "name": "Canada Post", "wikidata": "Q1032001", "group": "services", "dedupe": True},
 }
 
 
@@ -73,13 +89,22 @@ def build(brand):
     src = load_registry()["sources"][cfg["source"]]
     raw = json.loads(verify_raw(src["raw_file"], src["sha256"]).read_text())
     feats = [f for f in raw["features"] if f["properties"].get("addr:country") == cfg["country"] and f.get("geometry")]
-    seen, rows = set(), []
+    if cfg.get("keep"):
+        k, v = cfg["keep"]
+        feats = [f for f in feats if f["properties"].get(k) == v]
+    seen, spots, rows, dupes = set(), set(), [], 0
     for f in feats:
         ref = f["properties"].get("ref") or f["id"]
         if ref in seen:
             continue
         seen.add(ref)
         lon, lat = f["geometry"]["coordinates"][:2]
+        if cfg.get("dedupe"):   # the same point listed twice (two services at one store) counts once
+            spot = (round(lon, 4), round(lat, 4))
+            if spot in spots:
+                dupes += 1
+                continue
+            spots.add(spot)
         x, y = LCC.transform(lon, lat)
         rows.append({"x": x, "y": y, "state": f["properties"].get("addr:state"), "city": f["properties"].get("addr:city") or "",
                      "dt": f["properties"].get("drive_through") == "yes"})
@@ -88,7 +113,7 @@ def build(brand):
     polys = [shape(p["geometry"]) for p in prov]
     abbr = [p["properties"]["abbr"] for p in prov]
     tree = STRtree(polys)
-    moved, offshore = 0, 0
+    moved, offshore, far = 0, 0, 0
     for r in rows:
         pt = Point(r["x"], r["y"])
         hit = [abbr[i] for i in tree.query(pt, predicate="intersects")]
@@ -99,12 +124,13 @@ def build(brand):
             if polys[i].distance(pt) <= 5000:
                 r["g"] = abbr[i]
                 offshore += 1
-            else:
-                r["g"] = r["state"]
-                print("  outside every boundary by >5 km, kept store-finder province:", r["city"], r["state"])
+            else:   # islands left out of the simplified boundary (Laval, the West Island…): the store finder's province stands
+                st = FULL.get((r["state"] or "").strip().lower(), (r["state"] or "").strip().upper())
+                r["g"] = st if st in PT else abbr[i]
+                far += 1
         if r["state"] and r["g"] != r["state"]:
             moved += 1
-            print(f"  store finder says {r['state']}, coordinates fall in {r['g']}: {r['city']}")
+            pass   # counted in checks.province_disagreements
 
     xy = np.array([[r["x"] / 1e3, r["y"] / 1e3] for r in rows])
     d2 = ((xy[:, None, :] - xy[None, :, :]) ** 2).sum(-1)
@@ -134,19 +160,24 @@ def build(brand):
         "busiest": {"i": busy, "n": int(within1[busy]), "city": rows[busy]["city"], "g": rows[busy]["g"]},
         "nn_median_km": round(float(np.median(nn)), 2),
         "drive_through": sum(r["dt"] for r in rows),
-        "checks": {"province_disagreements": moved, "snapped_from_coast": offshore},
+        "checks": {"province_disagreements": moved, "snapped_from_coast": offshore, **({"duplicate_points": dupes} if cfg.get("dedupe") else {})},
+        "group": cfg.get("group", ""),
     }
     return out
 
 
 def main():
+    index = {}
     for b in BRANDS:
         d = build(b)
         p = ROOT / f"web/data/everyday/{b}.json"
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")))
+        index[b] = {"name": d["brand"], "group": d["group"], "n": d["n"], "per": d["canada"]["per"], "prov": {g: v["n"] for g, v in d["prov"].items()}, "snapshot": d["snapshot"], "file": f"{b}.json"}
         print(f"{p.relative_to(ROOT)}: {d['n']} locations, {len(d['hex']['cells'])} hex cells, Canada {d['canada']['per']:,} people per location; "
               f"busiest {d['busiest']}; most isolated {d['isolated'][0]}; checks {d['checks']}")
+
+    (ROOT / "web/data/everyday/index.json").write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")))
 
 
 if __name__ == "__main__":
