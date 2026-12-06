@@ -19,7 +19,7 @@ from pathlib import Path
 SITE = "https://canadiandataproject.github.io/canada-through-time/"
 TAGS = {"climate": ["#Canada", "#Climate", "#Maps"], "drought": ["#Drought"], "fire": ["#Wildfire"], "storm": ["#Hurricane"], "mining": ["#Mining", "#Environment"],
         "cost": ["#CostOfLiving", "#Rent"], "cities": ["#Cities", "#FromSpace"], "people": ["#Population", "#Immigration"], "money": ["#Taxes", "#Budget"],
-        "jobs": ["#Jobs", "#Economy"], "history": ["#History"]}
+        "jobs": ["#Jobs", "#Economy"], "history": ["#History"], "pollution": ["#Canada", "#Pollution", "#Environment"], "rent": ["#Canada", "#Rent", "#CostOfLiving", "#Housing"]}
 
 
 def build(c):

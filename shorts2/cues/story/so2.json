@@ -1,0 +1,92 @@
+{
+ "story": "pollution",
+ "short": "story-so2",
+ "mode": "dark",
+ "duration": 30.0,
+ "loop": true,
+ "map_y": 500,
+ "box": [
+  3650,
+  650,
+  9100,
+  3700
+ ],
+ "anim": {
+  "t0": 2.2,
+  "t1": 13.0
+ },
+ "voice": "/nonexistent/none.wav",
+ "substance": "so2",
+ "rmax": 64,
+ "years": [
+  [
+   2.2,
+   13.4,
+   2002,
+   2025
+  ]
+ ],
+ "hook": {
+  "t1": 2.4,
+  "text": "What happened to Canada's sulphur dioxide?"
+ },
+ "counter_sub": "of sulphur dioxide released to air",
+ "facts": {
+  "total_first": 1977532,
+  "total_last": 467503,
+  "cut_pct": 76,
+  "top_first": [
+   "Copper Cliff Smelter",
+   235907
+  ],
+  "top_last": [
+   "Poplar River Power Station",
+   31009
+  ],
+  "top_first_vs_total_last_pct": 50
+ },
+ "cards": [
+  {
+   "t0": 13.8,
+   "t1": 19.2,
+   "y": 1530,
+   "kick": "2002 → 2025",
+   "big": "−76%",
+   "sub": "sulphur dioxide reported to air, from 1,977,532 t to 467,503 t"
+  },
+  {
+   "t0": 19.4,
+   "t1": 24.2,
+   "y": 1530,
+   "kick": "One smelter in 2002",
+   "big": "235,907 t",
+   "sub": "Copper Cliff, Ont.: about half of all of Canada's total in 2025"
+  }
+ ],
+ "question": {
+  "t0": 24.4,
+  "y": 1540,
+  "text": "Is there a big source near you?"
+ },
+ "credit": "Environment and Climate Change Canada, National Pollutant Release Inventory (releases to air, 2002 to 2025). Reporting facilities only; thresholds and the number reporting change over time.",
+ "post": {
+  "title": "Canada's sulphur dioxide fell 76% since 2002, mapped",
+  "tiktok_title": "Canada's sulphur dioxide since 2002, mapped",
+  "view": "#po=so2/2025",
+  "topics": [
+   "pollution"
+  ],
+  "lede": "Every facility that reported sulphur dioxide releases to air, 2002 to 2025, sized by how much it released.",
+  "points": [
+   "2002: 1,977,532 t released to air by reporting facilities",
+   "2025: 467,503 t, down 76%",
+   "Biggest single source in 2002: Copper Cliff Smelter, 235,907 t, about half of Canada's 2025 total",
+   "Biggest in 2025: Poplar River Power Station, Coronach, Sask., 31,009 t"
+  ],
+  "question": "Is there a big source near you?",
+  "source_short": "ECCC National Pollutant Release Inventory",
+  "source_full": "Environment and Climate Change Canada, National Pollutant Release Inventory: releases to air, 2002 to 2025 (Open Government Licence – Canada).",
+  "method": "Facilities report when they pass NPRI thresholds, and the rules and the number of reporting facilities change over time, so the totals cover reporting facilities, not every source (vehicles, homes and small sources are not in it). Dots are sized by each facility's reported release that year.",
+  "x_lead": "Sulphur dioxide released to air in Canada fell 76% from 2002 to 2025."
+ }
+}

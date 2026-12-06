@@ -1,0 +1,99 @@
+{
+ "story": "pollution",
+ "short": "story-lead-v2",
+ "mode": "light",
+ "duration": 30.0,
+ "loop": true,
+ "map_y": 570,
+ "box": [
+  3650,
+  650,
+  9100,
+  3700
+ ],
+ "anim": {
+  "t0": 2.2,
+  "t1": 13.0
+ },
+ "voice": "/nonexistent/none.wav",
+ "substance": "pb",
+ "rmax": 58,
+ "years": [
+  [
+   2.2,
+   11.6,
+   2002,
+   2025
+  ]
+ ],
+ "hook": {
+  "t1": 2.4,
+  "text": "Where does Canada's airborne lead come from?"
+ },
+ "counter_sub": "of lead released to air",
+ "spot": {
+  "t0": 12.2,
+  "name": "Glencore Canada Corporation - Fonderie Horne",
+  "label": "Fonderie Horne, Rouyn-Noranda",
+  "dx": -48
+ },
+ "facts": {
+  "total_first": 423422,
+  "total_last": 69005,
+  "cut_pct": 84,
+  "spot_amount": 45386,
+  "spot_pct": 66
+ },
+ "cards": [
+  {
+   "t0": 13.4,
+   "t1": 18.8,
+   "y": 1215,
+   "kick": "2025",
+   "big": "66%",
+   "sub": "of the lead reported to air came from one smelter"
+  },
+  {
+   "t0": 19.0,
+   "t1": 24.2,
+   "y": 1215,
+   "kick": "Fonderie Horne, Rouyn-Noranda, Que.",
+   "big": "45,386 kg",
+   "sub": "Canada's total: 69,005 kg, down 84% since 2002"
+  }
+ ],
+ "question": {
+  "t0": 24.4,
+  "y": 1150,
+  "text": "Had you heard of this smelter?"
+ },
+ "credit": "Environment and Climate Change Canada, National Pollutant Release Inventory (releases to air, 2002 to 2025). Reporting facilities only; thresholds and the number reporting change over time.",
+ "post": {
+  "title": "Two-thirds of Canada's airborne lead came from one smelter in 2025",
+  "tiktok_title": "One smelter, two-thirds of Canada's airborne lead",
+  "view": "#po=pb/2025",
+  "topics": [
+   "pollution"
+  ],
+  "lede": "Every facility that reported lead releases to air, 2002 to 2025, then the biggest one in 2025.",
+  "points": [
+   "2025: Fonderie Horne in Rouyn-Noranda, Que., reported 45,386 kg of lead to air",
+   "That is 66% of the 69,005 kg reported by all facilities in Canada",
+   "Canada's reported total is down 84% since 2002 (423,422 kg)"
+  ],
+  "question": "Had you heard of this smelter?",
+  "source_short": "ECCC National Pollutant Release Inventory",
+  "source_full": "Environment and Climate Change Canada, National Pollutant Release Inventory: releases to air, 2002 to 2025 (Open Government Licence – Canada).",
+  "method": "Facilities report when they pass NPRI thresholds, and the rules and the number of reporting facilities change over time, so the totals cover reporting facilities, not every source (vehicles, homes and small sources are not in it). Dots are sized by each facility's reported release that year.",
+  "x_lead": "In 2025, one smelter (Fonderie Horne, Rouyn-Noranda) reported 66% of all the lead released to air in Canada."
+ },
+ "layout": "v2",
+ "top_shift": 80,
+ "stamp": "Source: Environment and Climate Change Canada",
+ "stamp_y": 535,
+ "cta": {
+  "t0": 26.4,
+  "y": 1390,
+  "text": "Follow for Canada, one dataset at a time"
+ }
+}

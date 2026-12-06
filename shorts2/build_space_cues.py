@@ -42,13 +42,13 @@ def cues(slug):
     place = f"Fastest of {N}" if rk == 1 else f"Slowest of {N}" if rk == N else f"#{rk} of {N}"
     t2000 = round(year_t(2000), 2)
     cards = [
-        dict(t0=0.0, t1=3.0, y=250, kick=f"{name} from space, 1975", big="How far did it spread?"),
-        dict(t0=3.0, t1=t2000 - 0.1, y=250, kick="Land covered by buildings", big="Watch it spread", sub="brighter = newer"),
-        dict(t0=t2000, t1=TICK[1] + 0.1, y=250, kick="By 2000", big=f"{k00:.0f} km²", sub=f"from {k0:.0f} km² in 1975"),
-        dict(t0=14.4, t1=19.2, y=250, kick="Since 2000", big=f"+{after:.0f} km²", sub=f"{share}% of all its growth since 1975"),
-        dict(t0=19.4, t1=24.0, y=250, kick="1975 to 2020", big=f"{k0:.0f} to {k1:.0f} km²", sub=f"×{r:.2f}"),
-        dict(t0=24.2, t1=28.4, y=250, kick=f"Of {N} Canadian cities", big=place, sub="by how much it multiplied"),
-        dict(t0=28.6, t1=32.0, y=250, kick=ENDING.get(slug, "Was your street here in 1975?"), big="Comment below"),
+        dict(t0=0.0, t1=3.0, y=330, kick=f"{name} from space, 1975", big="How far did it spread?"),
+        dict(t0=3.0, t1=t2000 - 0.1, y=330, kick="Land covered by buildings", big="Watch it spread", sub="brighter = newer"),
+        dict(t0=t2000, t1=TICK[1] + 0.1, y=330, kick="By 2000", big=f"{k00:.0f} km²", sub=f"from {k0:.0f} km² in 1975"),
+        dict(t0=14.4, t1=19.2, y=330, kick="Since 2000", big=f"+{after:.0f} km²", sub=f"{share}% of all its growth since 1975"),
+        dict(t0=19.4, t1=24.0, y=330, kick="1975 to 2020", big=f"{k0:.0f} to {k1:.0f} km²", sub=f"×{r:.2f}"),
+        dict(t0=24.2, t1=28.4, y=330, kick=f"Of {N} Canadian cities", big=place, sub="by how much it multiplied"),
+        dict(t0=28.6, t1=32.0, y=330, kick=ENDING.get(slug, "Was your street here in 1975?"), big="Comment below"),
     ]
     return dict(short=f"space-{slug}", city=slug, duration=32.0, map_y=470, mode="dark", bed="steady", loop=True,
                 open_zoom={"from": 1.3, "t1": 2.6}, tick={"t0": TICK[0], "t1": TICK[1]},
@@ -78,7 +78,7 @@ def world_cues(slug, ending="You asked for it. Which city next?"):
         above = sum(ratio(x) > r for x in can); place, sub = f"#{above + 1} of {N + 1}", f"against {N} Canadian cities, by how much it multiplied"
     CITIES = {**CITIES, slug: c}; base = cues(slug); CITIES = {k_: v for k_, v in CITIES.items() if k_ != slug}
     base["set"] = "world"; base["mode"] = "light"; base["cards"][1]["sub"] = "deeper blue = newer"   # Whiteout: newer squares are a deeper blue
-    base["cards"][5] = dict(t0=24.2, t1=28.4, y=250, kick=f"{c['name']} ×{r:.2f}", big=place, sub=sub)
-    base["cards"][6] = dict(t0=28.6, t1=32.0, y=250, kick=ending, big="Comment below")
+    base["cards"][5] = dict(t0=24.2, t1=28.4, y=330, kick=f"{c['name']} ×{r:.2f}", big=place, sub=sub)
+    base["cards"][6] = dict(t0=28.6, t1=32.0, y=330, kick=ending, big="Comment below")
     base["facts"].update(rank=None, of=None, canadian_min=[lo["name"], round(ratio(lo), 4)], canadian_max=[hi["name"], round(ratio(hi), 4)])
     return base

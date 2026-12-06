@@ -1,0 +1,121 @@
+{
+ "story": "rent",
+ "short": "story-rent-v2",
+ "mode": "dark",
+ "duration": 30.0,
+ "loop": true,
+ "map_y": 570,
+ "box": [
+  3650,
+  650,
+  9100,
+  3700
+ ],
+ "anim": {
+  "t0": 2.2,
+  "t1": 13.0
+ },
+ "voice": "/nonexistent/none.wav",
+ "years": [
+  [
+   2.2,
+   13.6,
+   1997,
+   2025
+  ]
+ ],
+ "hook": {
+  "t1": 2.4,
+  "text": "How many work hours is rent in Canada?"
+ },
+ "counter_sub": "of work for a month's rent (median of 30 cities)",
+ "labels": {
+  "Vancouver": [
+   40,
+   -40
+  ],
+  "Kelowna": [
+   44,
+   46
+  ],
+  "Toronto": [
+   48,
+   4
+  ],
+  "Montréal": [
+   46,
+   -26
+  ]
+ },
+ "facts": {
+  "cities": 30,
+  "median_first": 42.9,
+  "median_last": 52.9,
+  "top_last": [
+   "Vancouver",
+   72.8
+  ],
+  "jump": [
+   "Kelowna",
+   39.8,
+   64.6
+  ],
+  "low_last": [
+   "Saguenay",
+   32.9
+  ]
+ },
+ "cards": [
+  {
+   "t0": 14.0,
+   "t1": 19.2,
+   "y": 1215,
+   "kick": "Vancouver, October 2025",
+   "big": "72.8 h",
+   "sub": "of work at B.C.'s median wage for one month of two-bedroom rent"
+  },
+  {
+   "t0": 19.4,
+   "t1": 24.2,
+   "y": 1215,
+   "kick": "Kelowna, 1997 → 2025",
+   "big": "39.8 → 64.6 h",
+   "sub": "the biggest jump of the 30 cities"
+  }
+ ],
+ "question": {
+  "t0": 24.4,
+  "y": 1150,
+  "text": "How many hours is your rent?"
+ },
+ "credit": "CMHC Rental Market Survey via Statistics Canada 34-10-0133 (average two-bedroom rent, purpose-built rentals, October), divided by the province's median hourly wage (Statistics Canada 14-10-0064).",
+ "post": {
+  "title": "How many hours of work is a month's rent? 30 Canadian cities since 1997",
+  "tiktok_title": "Rent in hours of work, 30 Canadian cities",
+  "view": "#co=renth/2025",
+  "topics": [
+   "rent"
+  ],
+  "lede": "Hours of work at the province's median hourly wage to pay one month of the average two-bedroom rent, every October from 1997 to 2025, in 30 cities.",
+  "points": [
+   "Median of the 30 cities: 42.9 hours in 1997, 52.9 hours in 2025",
+   "Most in 2025: Vancouver, 72.8 hours",
+   "Biggest jump: Kelowna, from 39.8 to 64.6 hours",
+   "Fewest in 2025: Saguenay, 32.9 hours"
+  ],
+  "question": "How many hours is your rent?",
+  "source_short": "CMHC and Statistics Canada",
+  "source_full": "CMHC Rental Market Survey, via Statistics Canada Table 34-10-0133 (average rents); Statistics Canada Table 14-10-0064 (median hourly wage of all employees).",
+  "method": "Average rent of existing purpose-built rental apartments, sitting tenants included, so new leases are often higher. Divided by the median hourly wage of all employees in the province, before tax. Condos and secondary suites are not in the survey.",
+  "x_lead": "A month of two-bedroom rent took 42.9 hours of work in the median Canadian city in 1997, and 52.9 hours in 2025."
+ },
+ "layout": "v2",
+ "top_shift": 80,
+ "stamp": "Source: CMHC and Statistics Canada",
+ "stamp_y": 535,
+ "cta": {
+  "t0": 26.4,
+  "y": 1390,
+  "text": "Follow for Canada, one dataset at a time"
+ }
+}

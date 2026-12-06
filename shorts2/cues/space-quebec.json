@@ -65,14 +65,14 @@
   {
    "t0": 0.0,
    "t1": 3.0,
-   "y": 250,
+   "y": 330,
    "kick": "Québec from space, 1975",
    "big": "How far did it spread?"
   },
   {
    "t0": 3.0,
    "t1": 9.01,
-   "y": 250,
+   "y": 330,
    "kick": "Land covered by buildings",
    "big": "Watch it spread",
    "sub": "brighter = newer"
@@ -80,7 +80,7 @@
   {
    "t0": 9.11,
    "t1": 14.1,
-   "y": 250,
+   "y": 330,
    "kick": "By 2000",
    "big": "77 km²",
    "sub": "from 53 km² in 1975"
@@ -88,7 +88,7 @@
   {
    "t0": 14.4,
    "t1": 19.2,
-   "y": 250,
+   "y": 330,
    "kick": "Since 2000",
    "big": "+19 km²",
    "sub": "45% of all its growth since 1975"
@@ -96,7 +96,7 @@
   {
    "t0": 19.4,
    "t1": 24.0,
-   "y": 250,
+   "y": 330,
    "kick": "1975 to 2020",
    "big": "53 to 96 km²",
    "sub": "×1.82"
@@ -104,7 +104,7 @@
   {
    "t0": 24.2,
    "t1": 28.4,
-   "y": 250,
+   "y": 330,
    "kick": "Of 14 Canadian cities",
    "big": "#5 of 14",
    "sub": "by how much it multiplied"
@@ -112,7 +112,7 @@
   {
    "t0": 28.6,
    "t1": 32.0,
-   "y": 250,
+   "y": 330,
    "kick": "Was your street here in 1975?",
    "big": "Comment below"
   }

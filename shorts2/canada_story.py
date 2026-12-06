@@ -120,7 +120,9 @@ def chrome(img, d, th, cues, t):
     hk = cues["hook"]
     if t < hk["t1"]:
         a = 1 if t < hk["t1"] - 0.3 else (hk["t1"] - t) / 0.3; f = font("display", 84 if M0 > 50 else 96, 700); lines = wrap(d, hk["text"], f, (M1 - M0) if M0 > 50 else W - 140)
-        for j, ln in enumerate(lines): text_c(d, YT(200) + 110 * j - 55 * (len(lines) - 1), ln, f, (*th.ink, int(255 * a)), "hook")
+        y0 = YT(200) - 55 * (len(lines) - 1)
+        if M0 > 50: y0 = max(y0, YT(145))   # v2: a three-line hook starts lower, so its first line stays below the top band
+        for j, ln in enumerate(lines): text_c(d, y0 + 110 * j, ln, f, (*th.ink, int(255 * a)), "hook")
     if cues.get("stamp") and t >= hk["t1"] - 0.2:   # short source stamp in the safe area (v2); the full credit stays at the bottom
         text_c(d, cues.get("stamp_y", 1400), cues["stamp"], font("mono", 26, 520), (*th.ink2, 235), "stamp")
     for c in cues["cards"]:
@@ -331,7 +333,105 @@ class Storm:
         chrome(img, dd, th, self.c, t); return img
 
 
-STORIES = {"drought": Drought, "mines": Mines, "fires": Fires, "storm": Storm}
+def year_seg(segs, t):
+    """[[t0, t1, y0, y1], ...]: years advance linearly inside each segment, hold between."""
+    for t0, t1, y0, y1 in segs:
+        if t < t0: return y0
+        if t <= t1: return int(math.floor(y0 + (y1 - y0) * (t - t0) / (t1 - t0) + 1e-6))
+    return segs[-1][3]
+
+
+class Pollution:
+    """NPRI releases to air, one substance: every reporting facility as a dot sized by its release, year by year,
+    with the national total counting down; optionally one facility singled out at the end (cue "spot")."""
+    def __init__(self, cues):
+        self.c = cues; self.th = th = Theme(cues["mode"]); I = json.loads((DATA / "pollution/index.json").read_text())
+        S = json.loads((DATA / f"pollution/{cues['substance']}.json").read_text()); self.I, self.S = I, S
+        sub = next(s for s in I["substances"] if s["key"] == cues["substance"]); self.sub = sub; self.Y = S["years"]; T = sub["total"]
+        f = cues["facts"]
+        assert round(T[0]) == f["total_first"] and round(T[-1]) == f["total_last"] and round((1 - T[-1] / T[0]) * 100) == f["cut_pct"]
+        if "top_first" in f:   # the biggest single source in the first and last years
+            r0, r1 = S["rows"][0][0], S["rows"][-1][0]
+            assert I["facilities"][r0[0]][2] == f["top_first"][0] and round(r0[1]) == f["top_first"][1]
+            assert I["facilities"][r1[0]][2] == f["top_last"][0] and round(r1[1]) == f["top_last"][1]
+            if "top_first_vs_total_last_pct" in f: assert round(r0[1] / T[-1] * 100) == f["top_first_vs_total_last_pct"]
+        if cues.get("spot"):
+            k, a = S["rows"][-1][0]; sp = cues["spot"]
+            assert I["facilities"][k][2] == sp["name"] and round(a) == f["spot_amount"] and round(a / T[-1] * 100) == f["spot_pct"]
+            self.spot = k
+        self.m = Map(th, cues["box"], cues["map_y"]); base = self.m.base.copy(); self.m.borders(base); self.base = self.m.finish(base)
+        self.amax = max(r[1] for rows in S["rows"] for r in rows); self.hot = th.less
+
+    def frame(self, t):
+        th, m, I = self.th, self.m, self.I; yr = year_seg(self.c["years"], t); yi = self.Y.index(yr)
+        sp = self.c.get("spot"); on = sp and t >= sp["t0"]; sa = min(1, (t - sp["t0"]) / 0.5) if on else 0
+        mp = self.base.copy(); d = ImageDraw.Draw(mp, "RGBA")
+        for k, a in reversed(self.S["rows"][yi]):   # biggest last, so they sit on top
+            if I["facilities"][k][0] is None: continue   # the few without a location (counted in the total, not drawn)
+            x, y = m.px(*I["facilities"][k][:2]); r = max(1.6, math.sqrt(a / self.amax) * self.c.get("rmax", 60))
+            al = int(200 * (1 - 0.75 * sa)) if (on and k != self.spot) else 210
+            d.ellipse([x - r, y - r, x + r, y + r], fill=(*self.hot, al), outline=(*th.ink, min(al, 120)) if r > 6 else None)
+        if on:
+            x, y = m.px(*I["facilities"][self.spot][:2]); rr = 26 + 50 * (1 - sa)
+            d.ellipse([x - rr, y - rr, x + rr, y + rr], outline=(*th.ink, int(255 * sa)), width=5)
+            fl = font("ui", 36, 600); lab = sp["label"]; tx = x + sp.get("dx", 46)
+            d.text((tx, y - 10), lab, font=fl, fill=(*th.ink, int(255 * sa)), anchor="lm" if sp.get("dx", 46) > 0 else "rm")
+        img = Image.new("RGB", (W, H), th.bg); img.paste(mp, (0, m.top)); d = ImageDraw.Draw(img, "RGBA")
+        if t >= self.c["hook"]["t1"] - 0.2:
+            v = self.sub["total"][yi]; u = self.sub["unit"]
+            text_c(d, YT(150), str(yr), font("mono", 64, 600), th.ink2)
+            text_c(d, YT(285), f"{num(v)} {u}", font("display", 132, 700), th.ink)
+            text_c(d, YT(400), self.c["counter_sub"], font("ui", 42, 520), th.ink2)
+        sy = m.top + m.h + 60; yrs = [(k, str(y)) for k, y in enumerate(self.Y) if y % 5 == 0]
+        strip(d, th, self.sub["total"], yi, 60, sy, W - 120, 150, hi=yi, col=self.hot, label_years=yrs)
+        chrome(img, d, th, self.c, t); return img
+
+
+class Rent:
+    """Hours of work at the province's median hourly wage to pay a month of average two-bedroom rent, every measured
+    city as a dot sized by those hours, October 1997 to 2025; the counter is the median city."""
+    def __init__(self, cues):
+        self.c = cues; self.th = th = Theme(cues["mode"]); D = json.loads((DATA / "costliving/cities.json").read_text())
+        self.C = [c for c in D["cities"] if c.get("xy") and c.get("renth")]; self.Y = D["rent_years"]; f = cues["facts"]
+        R = lambda c, y: c["renth"].get(str(y))  # noqa: E731
+        self.med = []
+        for y in self.Y:
+            v = sorted(R(c, y) for c in self.C if R(c, y) is not None); n = len(v)
+            self.med.append(round((v[n // 2] + v[(n - 1) // 2]) / 2, 2))
+        assert len([c for c in self.C if R(c, self.Y[-1]) is not None]) == f["cities"]
+        assert round(self.med[0], 1) == f["median_first"] and round(self.med[-1], 1) == f["median_last"]
+        top = max((R(c, self.Y[-1]), c["name"]) for c in self.C if R(c, self.Y[-1]) is not None); assert list(top) == [f["top_last"][1], f["top_last"][0]]
+        jump = max((R(c, self.Y[-1]) - R(c, self.Y[0]), c["name"], R(c, self.Y[0]), R(c, self.Y[-1])) for c in self.C if R(c, self.Y[0]) and R(c, self.Y[-1]))
+        assert jump[1] == f["jump"][0] and [jump[2], jump[3]] == f["jump"][1:]
+        lo = min((R(c, self.Y[-1]), c["name"]) for c in self.C if R(c, self.Y[-1]) is not None); assert list(lo) == [f["low_last"][1], f["low_last"][0]]
+        self.R = R; self.m = Map(th, cues["box"], cues["map_y"]); base = self.m.base.copy(); self.m.borders(base); self.base = self.m.finish(base)
+
+    def col(self, h):
+        th = self.th; u = min(1, max(0, (h - 30) / 45)); return mix(mix(th.land, th.more, 0.85), th.less, u)
+
+    def frame(self, t):
+        th, m = self.th, self.m; yr = year_seg(self.c["years"], t); yi = self.Y.index(yr)
+        mp = self.base.copy(); d = ImageDraw.Draw(mp, "RGBA"); lab = self.c.get("labels", {})
+        pts = sorted(((self.R(c, yr), c) for c in self.C if self.R(c, yr) is not None), key=lambda p: p[0])
+        for h, c in pts:
+            x, y = m.px(*c["xy"]); r = 6 + max(0, h - 25) * 0.95
+            d.ellipse([x - r, y - r, x + r, y + r], fill=(*self.col(h), 225), outline=(*th.ink, 150), width=2)
+        fl = font("ui", 28, 600)
+        for name, (dx, dy) in lab.items():   # a few city names, small, beside their dots
+            c = next(c for c in self.C if c["name"] == name); h = self.R(c, yr)
+            if h is None: continue
+            x, y = m.px(*c["xy"]); d.text((x + dx, y + dy), f"{name.split('-')[0]} {num(h, 0)} h", font=fl, fill=th.ink, anchor="lm" if dx > 0 else "rm")
+        img = Image.new("RGB", (W, H), th.bg); img.paste(mp, (0, m.top)); d = ImageDraw.Draw(img, "RGBA")
+        if t >= self.c["hook"]["t1"] - 0.2:
+            text_c(d, YT(150), L(f"October {yr}", f"Octobre {yr}"), font("mono", 60, 600), th.ink2)
+            text_c(d, YT(290), f"{num(self.med[yi], 1)} h", font("display", 190, 700), th.ink)
+            text_c(d, YT(420), self.c["counter_sub"], font("ui", 40, 520), th.ink2)
+        sy = m.top + m.h + 60; yrs = [(k, str(y)) for k, y in enumerate(self.Y) if y % 5 == 0]
+        strip(d, th, self.med, yi, 60, sy, W - 120, 150, hi=yi, col=th.less, label_years=yrs)
+        chrome(img, d, th, self.c, t); return img
+
+
+STORIES = {"drought": Drought, "mines": Mines, "fires": Fires, "storm": Storm, "pollution": Pollution, "rent": Rent}
 
 def render(cues, out):
     global LANG

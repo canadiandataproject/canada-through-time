@@ -19,7 +19,7 @@ import metadata  # noqa: E402
 from qc_short import numbers, SAFE, CRITICAL  # noqa: E402
 
 CUES = ROOT / "shorts2/cues/story"
-V2 = ["drought", "mines", "fires", "fiona"]
+V2 = ["drought", "mines", "fires", "fiona", "so2", "lead", "rent"]
 
 
 def test_hooks_reject_what_the_data_cannot_say():
