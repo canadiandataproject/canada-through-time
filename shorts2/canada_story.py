@@ -441,9 +441,41 @@ def render(cues, out):
     TS = cues.get("top_shift", 0)
     if cues.get("layout") == "v2": M0, M1 = 120, 960
     S = STORIES[cues["story"]](cues); dur = cues["duration"]
+    full = (S.m, getattr(S, "base", None)); fb = S.m.b
+    def remap(box):   # point the story at another map extent (vector redraw, so a zoomed map stays crisp)
+        S.m = Map(S.th, box, cues["map_y"])
+        if full[1] is not None:
+            b = S.m.base.copy(); S.m.borders(b); S.base = S.m.finish(b)
+        if hasattr(S, "cum"): S.cum = {}
+        if hasattr(S, "none_polys"): S.none_polys = [p for pr, p in S.m.prov if pr["abbr"] in S.O["not_reporting"]]
+        if hasattr(S, "layer"): S.layer.cache_clear()
+    def restore():
+        S.m = full[0]
+        if full[1] is not None: S.base = full[1]
+        if hasattr(S, "cum"): S.cum = {}
+        if hasattr(S, "none_polys"): S.none_polys = [p for pr, p in S.m.prov if pr["abbr"] in S.O["not_reporting"]]
+        if hasattr(S, "layer"): S.layer.cache_clear()
+    op = cues.get("open")   # {"at": [x_km, y_km], "zoom": 4, "t1": 3.2, "label": "Vancouver"}: start close on a real place, pull out to Canada
+    def raw(t):
+        if op and t < op["t1"]:
+            u = ease(t / op["t1"]); z = op["zoom"] ** (1 - u)
+            cx0, cy0 = op["at"]; cx1, cy1 = (fb[0] + fb[2]) / 2, (fb[1] + fb[3]) / 2
+            w, h = (fb[2] - fb[0]) / z, (fb[3] - fb[1]) / z; k = (1 - 1 / z) / (1 - 1 / op["zoom"]) if op["zoom"] > 1 else 0   # centre slides as the view widens
+            cx, cy = cx1 + (cx0 - cx1) * k, cy1 + (cy0 - cy1) * k
+            remap([cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2]); img = S.frame(t); restore()
+            if op.get("label"):   # the place, named beside its spot while the camera is close
+                a = max(0, min(1, (op["t1"] - 0.6 - t) / 0.5)); m = Map.__new__(Map); m.b, m.s, m.pad = [cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2], (W - 60) / w, 30
+                x, y = m.px(*op["at"]); y += cues["map_y"]; d = ImageDraw.Draw(img, "RGBA"); th = S.th
+                d.ellipse([x - 9, y - 9, x + 9, y + 9], outline=(*th.ink, int(255 * a)), width=4)
+                fl = font("display", 52, 700); left = x + 22 + d.textlength(op["label"], font=fl) > 930   # flip left rather than run under the button column
+                d.text((x - 22, y) if left else (x + 22, y), op["label"], font=fl, fill=(*th.ink, int(255 * a)), anchor="rm" if left else "lm", stroke_width=5, stroke_fill=(*th.bg, int(200 * a)))
+                BOXES.append(["label", op["label"], *[round(v) for v in d.textbbox((x - 22, y) if left else (x + 22, y), op["label"], font=fl, anchor="rm" if left else "lm")]])
+        else:
+            img = S.frame(t)
+        return img
     def fr(t):
-        img = S.frame(t)
-        if cues.get("loop") and t > dur - 0.4: img = Image.blend(img, S.frame(0.0), ease((t - (dur - 0.4)) / 0.4))
+        img = raw(t)
+        if cues.get("loop") and t > dur - 0.4: img = Image.blend(img, raw(0.0), ease((t - (dur - 0.4)) / 0.4))
         return img
     if "--layout" in sys.argv:   # text boxes every 0.5 s, for tools/qc_short.py
         log = []

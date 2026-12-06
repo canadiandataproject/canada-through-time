@@ -90,5 +90,14 @@
   "source_full": "Agriculture and Agri-Food Canada, Canadian Drought Monitor, monthly areas of drought (Open Government Licence – Canada).",
   "method": "The monitor covers Canada except Nunavut and the Arctic islands; shares are of that area. Each month's map is drawn by specialists from many indicators. Map outlines are simplified.",
   "x_lead": "Every Canadian drought map since 2002: September 2025 was the widest month on record."
+ },
+ "open": {
+  "at": [
+   5305.8,
+   1679.7
+  ],
+  "zoom": 3.5,
+  "t1": 3.4,
+  "label": "Regina"
  }
 }

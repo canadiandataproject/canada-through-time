@@ -97,5 +97,14 @@
   "t0": 26.4,
   "y": 1390,
   "text": "Follow for Canada, one dataset at a time"
+ },
+ "open": {
+  "at": [
+   7034.9,
+   1218.3
+  ],
+  "zoom": 4.0,
+  "t1": 3.4,
+  "label": "Sudbury"
  }
 }

@@ -110,5 +110,14 @@
   "source_full": "Natural Resources Canada, Canadian Wildland Fire Information System, National Fire Database (Open Government Licence – Canada).",
   "method": "The map draws fires of 200 ha and up, each a circle of its burned area; yearly totals include all fires.",
   "x_lead": "Every big wildfire in Canada since 1959: 2023 burned more than twice any other year."
+ },
+ "open": {
+  "at": [
+   5051.0,
+   2456.0
+  ],
+  "zoom": 3.5,
+  "t1": 3.4,
+  "label": "Fort McMurray"
  }
 }

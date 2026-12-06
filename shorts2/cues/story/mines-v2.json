@@ -105,5 +105,14 @@
   "source_full": "Natural Resources Canada, National Inventory of Orphaned and Abandoned Mines, 2024 update (Open Government Licence – Canada).",
   "method": "The inventory holds what each province and territory sends; counts are what was reported, not a count of what is on the ground.",
   "x_lead": "Canada's national list of orphaned and abandoned mines: 8,771 sites, and five provinces and territories that send none."
+ },
+ "open": {
+  "at": [
+   5096.6,
+   3095.6
+  ],
+  "zoom": 4.0,
+  "t1": 3.4,
+  "label": "Yellowknife"
  }
 }
