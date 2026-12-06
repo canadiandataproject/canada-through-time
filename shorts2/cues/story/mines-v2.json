@@ -16,7 +16,7 @@
   "text": "Canada's abandoned mines, mapped"
  },
  "anim": {
-  "t0": 2.0,
+  "t0": 0.4,
   "t1": 10.0
  },
  "gap": [
@@ -108,11 +108,11 @@
  },
  "open": {
   "at": [
-   5096.6,
-   3095.6
+   7078.6,
+   1416.3
   ],
   "zoom": 4.0,
   "t1": 3.4,
-  "label": "Yellowknife"
+  "label": "Kirkland Lake"
  }
 }

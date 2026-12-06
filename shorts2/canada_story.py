@@ -123,7 +123,7 @@ def chrome(img, d, th, cues, t):
         y0 = YT(200) - 55 * (len(lines) - 1)
         if M0 > 50: y0 = max(y0, YT(145))   # v2: a three-line hook starts lower, so its first line stays below the top band
         for j, ln in enumerate(lines): text_c(d, y0 + 110 * j, ln, f, (*th.ink, int(255 * a)), "hook")
-    if cues.get("stamp") and t >= hk["t1"] - 0.2:   # short source stamp in the safe area (v2); the full credit stays at the bottom
+    if cues.get("stamp") and t >= hk["t1"]:   # short source stamp in the safe area (v2); the full credit stays at the bottom
         text_c(d, cues.get("stamp_y", 1400), cues["stamp"], font("mono", 26, 520), (*th.ink2, 235), "stamp")
     for c in cues["cards"]:
         if c["t0"] <= t < c["t1"]:
@@ -200,7 +200,7 @@ class Drought:
         th, m = self.th, self.m; i = self.idx(t)
         img = Image.new("RGB", (W, H), th.bg); img.paste(self.layer(i), (0, m.top)); d = ImageDraw.Draw(img, "RGBA")
         y, mo = self.D["months"][i].split("-")
-        if t >= self.c["hook"]["t1"] - 0.2:   # counter: month and the share in moderate drought or worse
+        if t >= self.c["hook"]["t1"]:   # counter: month and the share in moderate drought or worse
             text_c(d, YT(150), f"{(MON_FR if LANG == 'fr' else MON)[int(mo) - 1]} {y}", font("mono", 60, 600), th.ink2)
             text_c(d, YT(290), pct(round(self.sh[i] * 100)), font("display", 200, 700), th.ink)
             text_c(d, YT(420), L("of the area monitored in drought", "de la zone surveillée en sécheresse"), font("ui", 42, 520), th.ink2)
@@ -242,7 +242,7 @@ class Mines:
             x, y = m.px(s[0], s[1]); r = (6 if only_a else 2.6 if s[2] <= 1 else 1.8)
             d.ellipse([x - r, y - r, x + r, y + r], fill=(*self.cols[s[2]], 235 if s[2] <= 1 or only_a else 190))
         img.paste(mp, (0, m.top)); d = ImageDraw.Draw(img, "RGBA")
-        if t >= self.c["hook"]["t1"] - 0.2:
+        if t >= self.c["hook"]["t1"]:
             shown = O["by_class"]["A"] if only_a else n
             text_c(d, YT(200), num(shown), font("display", 200, 700), th.ink)
             text_c(d, YT(330), L("sites rated highest concern (class A)", "sites de préoccupation la plus élevée (classe A)") if only_a else L("orphaned and abandoned mine sites", "sites miniers orphelins et abandonnés"), font("ui", 44, 520), th.ink2)
@@ -288,7 +288,7 @@ class Fires:
         th, F = self.th, self.F; yr = self.year_at(t); Y = F["years"]
         mp = self.cumulative(yr).copy(); self.dots(mp, yr, self.hot, 225)
         img = Image.new("RGB", (W, H), th.bg); img.paste(mp, (0, self.m.top)); d = ImageDraw.Draw(img, "RGBA")
-        if t >= self.c["hook"]["t1"] - 0.2:
+        if t >= self.c["hook"]["t1"]:
             text_c(d, YT(150), str(yr), font("mono", 72, 600), th.ink2)
             text_c(d, YT(290), L(f"{F['area_ha'][Y.index(yr)] / 1e6:.1f} million ha", f"{num(F['area_ha'][Y.index(yr)] / 1e6, 1)} millions d’ha"), font("display", 128, 700), th.ink)
             text_c(d, YT(400), L("burned that year", "brûlés cette année-là"), font("ui", 44, 520), th.ink2)
@@ -326,7 +326,7 @@ class Storm:
         else: x, y = self.pts[-1]
         d.ellipse([x - 14, y - 14, x + 14, y + 14], fill=(*th.ink, 255)); d.ellipse([x - 7, y - 7, x + 7, y + 7], fill=(*th.less, 255))
         img = Image.new("RGB", (W, H), th.bg); img.paste(mp, (0, self.m.top)); dd = ImageDraw.Draw(img, "RGBA")
-        if t >= self.c["hook"]["t1"] - 0.2:
+        if t >= self.c["hook"]["t1"]:
             kt = self.kt[min(n - 1, int(round(pos)))]
             text_c(dd, YT(160), f"{round(kt * self.KMH, -1):.0f}\u00a0km/h", font("display", 150, 700), th.ink)
             text_c(dd, YT(280), L("winds at the centre", "vents au centre"), font("ui", 42, 520), th.ink2)
@@ -377,7 +377,7 @@ class Pollution:
             fl = font("ui", 36, 600); lab = sp["label"]; tx = x + sp.get("dx", 46)
             d.text((tx, y - 10), lab, font=fl, fill=(*th.ink, int(255 * sa)), anchor="lm" if sp.get("dx", 46) > 0 else "rm")
         img = Image.new("RGB", (W, H), th.bg); img.paste(mp, (0, m.top)); d = ImageDraw.Draw(img, "RGBA")
-        if t >= self.c["hook"]["t1"] - 0.2:
+        if t >= self.c["hook"]["t1"]:
             v = self.sub["total"][yi]; u = self.sub["unit"]
             text_c(d, YT(150), str(yr), font("mono", 64, 600), th.ink2)
             text_c(d, YT(285), f"{num(v)} {u}", font("display", 132, 700), th.ink)
@@ -422,7 +422,7 @@ class Rent:
             if h is None: continue
             x, y = m.px(*c["xy"]); d.text((x + dx, y + dy), f"{name.split('-')[0]} {num(h, 0)} h", font=fl, fill=th.ink, anchor="lm" if dx > 0 else "rm")
         img = Image.new("RGB", (W, H), th.bg); img.paste(mp, (0, m.top)); d = ImageDraw.Draw(img, "RGBA")
-        if t >= self.c["hook"]["t1"] - 0.2:
+        if t >= self.c["hook"]["t1"]:
             text_c(d, YT(150), L(f"October {yr}", f"Octobre {yr}"), font("mono", 60, 600), th.ink2)
             text_c(d, YT(290), f"{num(self.med[yi], 1)} h", font("display", 190, 700), th.ink)
             text_c(d, YT(420), self.c["counter_sub"], font("ui", 40, 520), th.ink2)
