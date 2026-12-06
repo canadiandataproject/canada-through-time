@@ -1,3 +1,6 @@
+// type trial (2026-12-05): ?type=slab (Arvo, Rockwell-like) or ?type=humanist (Hind, Frutiger-like); kept on this device
+{ const q = new URLSearchParams(location.search).get('type'); let t = q; try { if (q) localStorage.setItem('ctt-type', q); else t = localStorage.getItem('ctt-type'); } catch (e) { /* storage unavailable */ }
+  if (t === 'slab' || t === 'humanist') document.documentElement.classList.add('type-' + t); }
 // App shell: one top bar for every part of the explorer, so moving between the map, neighbourhoods, climate and money is
 // a single click and the current place is always clear.
 const WORLDS = [

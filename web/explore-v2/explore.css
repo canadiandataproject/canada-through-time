@@ -1900,3 +1900,19 @@ body.st-vert #st-proof { left: 40px; top: 236px; font-size: 19px; padding: 7px 1
 #ev #ev-pin button { background: none; border: 0; color: var(--ink-2); font-size: 22px; cursor: pointer; }
 .id-route #home .hfun { order: 6; }
 @media (max-width: 900px) { #ev .nbx-top { flex-wrap: wrap; } #ev-modes { order: 3; width: 100%; justify-content: space-between; } #ev-modes button { padding: 7px 10px; font-size: 12.5px; } #ev .ev-bars button { grid-template-columns: 120px 1fr 52px; } #ev .ev-can { left: calc(132px + (100% - 196px) * var(--p)); } }
+
+/* ================================================================== TYPE TRIAL (2026-12-05): one face for everything
+ * Tyson wants Rockwell (1934) or Frutiger (1976). Both are paid Monotype/Linotype faces, so the free stand-ins are
+ * trialled first: Arvo (geometric slab, Rockwell-like) and Hind (humanist sans, Frutiger-like), both SIL OFL.
+ * ?type=slab or ?type=humanist on any address; the choice is kept on this device. */
+@font-face { font-family: "Arvo"; font-weight: 400; font-display: swap; src: url(../fonts/arvo-regular.woff2) format("woff2"); }
+@font-face { font-family: "Arvo"; font-weight: 700; font-display: swap; src: url(../fonts/arvo-bold.woff2) format("woff2"); }
+@font-face { font-family: "Hind"; font-weight: 400; font-display: swap; src: url(../fonts/hind-regular.woff2) format("woff2"); }
+@font-face { font-family: "Hind"; font-weight: 500; font-display: swap; src: url(../fonts/hind-medium.woff2) format("woff2"); }
+@font-face { font-family: "Hind"; font-weight: 600; font-display: swap; src: url(../fonts/hind-semibold.woff2) format("woff2"); }
+@font-face { font-family: "Hind"; font-weight: 700; font-display: swap; src: url(../fonts/hind-bold.woff2) format("woff2"); }
+html.type-slab body.v-s.ty-route { --font-display: "Arvo", Rockwell, serif; --font-ui: "Arvo", Rockwell, serif; --font-year: "Arvo", Rockwell, serif; --font-value: "Arvo", Rockwell, serif; --font-mono: "Arvo", Rockwell, serif; --w-title: 700; --w-year: 700; --w-place: 700; }
+html.type-humanist body.v-s.ty-route { --font-display: "Hind", Frutiger, sans-serif; --font-ui: "Hind", Frutiger, sans-serif; --font-year: "Hind", Frutiger, sans-serif; --font-value: "Hind", Frutiger, sans-serif; --font-mono: "Hind", Frutiger, sans-serif; --w-title: 700; --w-year: 600; --w-place: 700; }
+html.type-slab .id-route :is(h1, h2, #r-title, .place, .hero .v, #home h1, .world h1, .world h2, #journey .jcard h1, .hworld .wt, .hgap .gt, #shell .bt, #callout b, #ev .ev-facts b) { letter-spacing: -.01em; font-weight: 700; }
+html.type-humanist .id-route :is(h1, h2, #r-title, .place, .hero .v, #home h1, .world h1, .world h2, #journey .jcard h1, .hworld .wt, .hgap .gt, #shell .bt, #callout b, #ev .ev-facts b) { letter-spacing: -.015em; font-weight: 700; }
+html.type-humanist .id-route body, html.type-humanist body.id-route { font-size: 15.5px; }   /* Hind runs small; nudge the body up */
