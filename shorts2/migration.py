@@ -233,8 +233,9 @@ def frame(t, cues, st, an, base, P, k):
     return img
 
 
+CARD_Y = 330   # card centre; 250 until 2026-12-06, when the kicker line sat under TikTok's top tabs (tools/ocr_safezone.py)
 def card(d, c, a):
-    y = 250; big = c["big"]; fb = f_big
+    y = c.get("y", CARD_Y); big = c["big"]; fb = f_big
     if d.textlength(big, font=fb) > W - 180: fb = f_mid
     lines = [big]
     if d.textlength(big, font=fb) > W - 180:   # two lines, split at the space nearest the middle
