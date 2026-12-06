@@ -54,12 +54,13 @@ def inputs(e, copy, site):
     due = datetime.datetime.fromisoformat(e["when"][site]).replace(tzinfo=TZ).isoformat()
     base = dict(channelId=CH[site], schedulingType="automatic", mode="customScheduled", dueAt=due)
     vid = lambda meta: [{"video": {"url": BASE + e["media"], "metadata": meta}}]
+    cover = int(e.get("cover_ms", 0))   # cover frame (ms into the video; Buffer applies it on TikTok). tools/pick_cover.py picks it
     if site == "youtube":
-        return dict(base, text=copy["desc"], assets=vid({"thumbnailOffset": 0, "title": copy["title"]}),
+        return dict(base, text=copy["desc"], assets=vid({"thumbnailOffset": cover, "title": copy["title"]}),
                     metadata={"youtube": {"title": copy["title"], "categoryId": "27", "privacy": "public", "madeForKids": False, "notifySubscribers": True, "embeddable": True}})
     if site == "x":
         return dict(base, text=copy["x"], assets=vid({"thumbnailOffset": 0}))
-    return dict(base, text=e["tiktok"]["caption"], assets=vid({"thumbnailOffset": 0}),
+    return dict(base, text=e["tiktok"]["caption"], assets=vid({"thumbnailOffset": cover}),
                 metadata={"tiktok": {"title": e["tiktok"]["title"], "isAiGenerated": bool(e.get("ai"))}})
 
 
