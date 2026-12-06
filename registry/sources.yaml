@@ -2543,3 +2543,26 @@ sources:
     - Only class 80 (permanent water) is used, to draw rivers and lakes as a backdrop.
     limitations:
     - 2021 water extent drawn under every year; rivers barely move at this scale.
+  atp_tim_hortons_20261128:
+    title: "AllThePlaces: Tim Hortons locations (spider tim_hortons), run 2026-11-28"
+    publisher: "AllThePlaces (alltheplaces.xyz), collected from Tim Hortons' public store finder"
+    landing_url: "https://www.alltheplaces.xyz/"
+    download_url: "https://alltheplaces-data.openaddresses.io/runs/2026-11-28-13-32-35/output/tim_hortons.geojson"
+    raw_file: "data/raw/atp/tim_hortons_2026-11-28.geojson"
+    sha256: "b162460946e1546c977bdccd2dd10584a8cbc8aa682b3b16ea473aa5d1b08a3a"
+    retrieved: "2026-12-05"
+    retrieved_run: "2026-11-28"
+    reporting_period: "Locations listed by the store finder when the run collected them (run started November 28, 2026)"
+    coverage: "Canada (3,942 locations) and the United States (697); only Canada is used"
+    units: "Locations (one point each)"
+    licence: "AllThePlaces output: CC0 1.0 (public domain dedication)"
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    attribution: "Locations: AllThePlaces, from the Tim Hortons store finder (CC0). Tim Hortons is a trademark of its owner; this project is not affiliated with it."
+    quality_class: administrative_data
+    methodology_notes:
+      - "Each point is the location the store finder gives. Province is taken from the point and StatCan's boundaries; the store finder's own province field is used only as a check."
+      - "People per location uses StatCan's July 1, 2026 population estimate (17-10-0009-01, preliminary)."
+    limitations:
+      - "One snapshot, not a history: openings and closings over time are not in this file."
+      - "Counts what the store finder lists, which can include kiosks and self-serve sites inside other businesses, and can lag closures."
+      - "Opening-hours fields in this run skip Thursdays (a collection quirk), so hours are not used."
