@@ -1,0 +1,61 @@
+{
+ "title": "GeoBase National Railway Network (NRWN) 2.0, shapefiles (English), one zip per province/territory",
+ "retrieved": "2026-12-05",
+ "files": [
+  {
+   "file": "data/raw/nrwn/nrwn_ab.zip",
+   "url": "https://ftp.maps.canada.ca/pub/nrcan_rncan/vector/geobase_nrwn_rfn/ab/nrwn_rfn_ab_shp_en.zip",
+   "sha256": "ab1233f88fbae8cb021b5d81fb2aa69af5d28c2c944a5a02326caf997c65f86a"
+  },
+  {
+   "file": "data/raw/nrwn/nrwn_bc.zip",
+   "url": "https://ftp.maps.canada.ca/pub/nrcan_rncan/vector/geobase_nrwn_rfn/bc/nrwn_rfn_bc_shp_en.zip",
+   "sha256": "2ed031b9bc319ef085356e2124e16c736e225db4466dacd1c5b5ca1b9b36097a"
+  },
+  {
+   "file": "data/raw/nrwn/nrwn_mb.zip",
+   "url": "https://ftp.maps.canada.ca/pub/nrcan_rncan/vector/geobase_nrwn_rfn/mb/nrwn_rfn_mb_shp_en.zip",
+   "sha256": "6ac70bf6f76c601f34e0dedf3feb7c12c283a4de019de4b0f636c8aa95e28359"
+  },
+  {
+   "file": "data/raw/nrwn/nrwn_nb.zip",
+   "url": "https://ftp.maps.canada.ca/pub/nrcan_rncan/vector/geobase_nrwn_rfn/nb/nrwn_rfn_nb_shp_en.zip",
+   "sha256": "5a1a411c1a76ad9fa5a28f69930f04a1ac6cfdaed54d3cb699bbd701c24a4803"
+  },
+  {
+   "file": "data/raw/nrwn/nrwn_nl.zip",
+   "url": "https://ftp.maps.canada.ca/pub/nrcan_rncan/vector/geobase_nrwn_rfn/nl/nrwn_rfn_nl_shp_en.zip",
+   "sha256": "63131a63b63fdea1691c28b824bf35637de2d12768cbe20051df644b2a06c1c7"
+  },
+  {
+   "file": "data/raw/nrwn/nrwn_ns.zip",
+   "url": "https://ftp.maps.canada.ca/pub/nrcan_rncan/vector/geobase_nrwn_rfn/ns/nrwn_rfn_ns_shp_en.zip",
+   "sha256": "f5049fe10241ca51e2f8b0aee7ac1d5b8bb3c2e39eeebbb8ca057bd8f0921f6a"
+  },
+  {
+   "file": "data/raw/nrwn/nrwn_nt.zip",
+   "url": "https://ftp.maps.canada.ca/pub/nrcan_rncan/vector/geobase_nrwn_rfn/nt/nrwn_rfn_nt_shp_en.zip",
+   "sha256": "34c5d672c3215e9705e18cd4ec2eb724362c4d2b358ad1954ec4968ab073211d"
+  },
+  {
+   "file": "data/raw/nrwn/nrwn_on.zip",
+   "url": "https://ftp.maps.canada.ca/pub/nrcan_rncan/vector/geobase_nrwn_rfn/on/nrwn_rfn_on_shp_en.zip",
+   "sha256": "fda17afffeaa9051edaccc22ecb68a0a7a2537a4e067a7445c1771731811d936"
+  },
+  {
+   "file": "data/raw/nrwn/nrwn_qc.zip",
+   "url": "https://ftp.maps.canada.ca/pub/nrcan_rncan/vector/geobase_nrwn_rfn/qc/nrwn_rfn_qc_shp_en.zip",
+   "sha256": "15c2a925fe8d601eac3007e16c1a025d63dddfae4f75f8c5249fad575491bb56"
+  },
+  {
+   "file": "data/raw/nrwn/nrwn_sk.zip",
+   "url": "https://ftp.maps.canada.ca/pub/nrcan_rncan/vector/geobase_nrwn_rfn/sk/nrwn_rfn_sk_shp_en.zip",
+   "sha256": "f25a91d230619b9f73093955c69f02e9ed7f93e425214c940e328c359f1a796a"
+  },
+  {
+   "file": "data/raw/nrwn/nrwn_yt.zip",
+   "url": "https://ftp.maps.canada.ca/pub/nrcan_rncan/vector/geobase_nrwn_rfn/yt/nrwn_rfn_yt_shp_en.zip",
+   "sha256": "f506e9b9a12536a7f9dd069eab494044991c60ef7a9356e0e96735d2281f6c2e"
+  }
+ ]
+}

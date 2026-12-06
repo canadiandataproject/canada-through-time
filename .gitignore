@@ -32,3 +32,7 @@ data/raw/statcan/36100480-eng.zip
 data/raw/movebank/*/*.csv
 data/raw/movebank/*/*.zip
 data/raw/ghsl_athens/*.zip
+# NRCan National Railway Network zips (about 30 MB) and Natural Earth roads (50 MB). Re-download from the URLs in
+# data/raw/nrwn/manifest.json and the registry; the pipeline checks every SHA-256.
+data/raw/nrwn/*.zip
+data/raw/naturalearth/ne_10m_roads.geojson

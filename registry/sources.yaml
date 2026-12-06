@@ -2566,3 +2566,61 @@ sources:
       - "One snapshot, not a history: openings and closings over time are not in this file."
       - "Counts what the store finder lists, which can include kiosks and self-serve sites inside other businesses, and can lag closures."
       - "Opening-hours fields in this run skip Thursdays (a collection quirk), so hours are not used."
+  nrcan_nrwn_2016:
+    title: "GeoBase National Railway Network (NRWN) 2.0"
+    publisher: "Natural Resources Canada"
+    landing_url: "https://open.canada.ca/data/en/dataset/ac26807e-a1e8-49fa-87bf-451175a859b8"
+    download_url: "https://ftp.maps.canada.ca/pub/nrcan_rncan/vector/geobase_nrwn_rfn/"
+    raw_file: "data/raw/nrwn/manifest.json"
+    sha256: "50566792ca60ce73951377b116e52f729a54016d07033e5b5de22b6e2c05cdd0"
+    retrieved: "2026-12-05"
+    reporting_period: "Track geometry and attributes as last revised in the files (2016)"
+    coverage: "Railway track in the provinces, Yukon and the Northwest Territories (Nunavut has none)"
+    units: "Track segments (lines), with class, operator, owner, track users and subdivision"
+    licence: "Open Government Licence – Canada"
+    licence_url: "https://open.canada.ca/en/open-government-licence-canada"
+    attribution: "Contains information licensed under the Open Government Licence – Canada (Natural Resources Canada, National Railway Network)."
+    quality_class: administrative_data
+    methodology_notes:
+      - "The manifest lists one zip per province or territory with its URL and SHA-256; the pipeline checks each."
+      - "Shown: main and connecting track that is operational. Yards, sidings, spurs and wyes are counted in the notes but not drawn."
+      - "Lengths are measured on the Lambert conformal conic projection (EPSG:3347) from the full-resolution lines."
+    limitations:
+      - "Operators and owners are as recorded in 2016: Canadian Pacific has since become CPKC (2023), and some short lines have changed hands."
+      - "Double track is mapped as separate lines in places, so main-track length is longer than route length."
+  naturalearth_roads_10m:
+    title: "Natural Earth 1:10m Cultural Vectors: Roads (includes ferry routes)"
+    publisher: "Natural Earth"
+    landing_url: "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/roads/"
+    download_url: "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_roads.geojson"
+    raw_file: "data/raw/naturalearth/ne_10m_roads.geojson"
+    sha256: "66a0c7b438e92fd124822cc5921cfa11042f48c294ade5e0f03f2c6640fd0248"
+    retrieved: "2026-12-05"
+    coverage: "World; Canada used (sov_a3 = CAN)"
+    units: "Road and ferry lines at 1:10 million"
+    licence: "Public domain (Natural Earth terms of use)"
+    licence_url: "https://www.naturalearthdata.com/about/terms-of-use/"
+    attribution: "Made with Natural Earth. Free vector and raster map data @ naturalearthdata.com."
+    quality_class: modelled_estimate
+    methodology_notes:
+      - "Major highways, secondary highways and ferry routes as classified by Natural Earth; the route number is Natural Earth's."
+    limitations:
+      - "A small-scale map: main highways only, simplified lines, not a full road network and not an official classification."
+  naturalearth_ports_10m:
+    title: "Natural Earth 1:10m Cultural Vectors: Ports"
+    publisher: "Natural Earth"
+    landing_url: "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/ports/"
+    download_url: "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_ports.geojson"
+    raw_file: "data/raw/naturalearth/ne_10m_ports.geojson"
+    sha256: "c5a5028f5187a5e1b9fe7f0fab99804a8be7482099a2365d404fb7e9dd6b5457"
+    retrieved: "2026-12-05"
+    coverage: "World; ports within 15 km of Canada's land used"
+    units: "Ports (points), with a map scale rank"
+    licence: "Public domain (Natural Earth terms of use)"
+    licence_url: "https://www.naturalearthdata.com/about/terms-of-use/"
+    attribution: "Made with Natural Earth. Free vector and raster map data @ naturalearthdata.com."
+    quality_class: modelled_estimate
+    methodology_notes:
+      - "Points and names as given; the scale rank (natlscale) decides which names show first, not how busy a port is."
+    limitations:
+      - "No cargo tonnage: these are locations only."
