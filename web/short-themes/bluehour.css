@@ -1,14 +1,15 @@
 /* BLUE HOUR — the channel's dark look (shorts2/style.py MODE['dark']): deep night-blue sky, icy accent, glass panels,
-   Funnel Display for titles and big figures, Funnel Sans for text, Martian Mono for numbers. No orange, no paper, no serif,
+   Hind (Frutiger-style, 2026-12-05) for everything; Hind Tabular for numbers. No orange, no paper, no serif,
    no tiny letter-spaced capitals, no chart cards. */
-@font-face { font-family: "Funnel Display"; font-weight: 300 800; src: url(../fonts/funnel-display-latin-wght-normal.woff2) format("woff2"); }
-@font-face { font-family: "Funnel Sans"; font-weight: 300 800; src: url(../fonts/funnel-sans-latin-wght-normal.woff2) format("woff2"); }
-@font-face { font-family: "Martian Mono"; font-weight: 100 800; src: url(../fonts/martian-mono-latin-wght-normal.woff2) format("woff2"); }
+@font-face { font-family: "Hind"; font-weight: 500; src: url(../fonts/hind-medium.woff2) format("woff2"); }
+@font-face { font-family: "Hind"; font-weight: 600; src: url(../fonts/hind-semibold.woff2) format("woff2"); }
+@font-face { font-family: "Hind"; font-weight: 700; src: url(../fonts/hind-bold.woff2) format("woff2"); }
+@font-face { font-family: "Hind Tabular"; font-weight: 600; unicode-range: U+0030-0039; src: url(../fonts/hind-tabular-semibold.woff2) format("woff2"); }
 :root { --page: #0B1A3D; --ink-1: #F2F7FF; --ink-2: #BFD0EA; --ink-3: #8EA6CC; --accent: #BDEBFF; --accent-deep: #8FBDF2;
-  --serif: "Funnel Display", sans-serif; --sans: "Funnel Sans", sans-serif; --mono: "Martian Mono", monospace;
+  --serif: "Hind", sans-serif; --sans: "Hind", sans-serif; --mono: "Hind Tabular", "Hind", sans-serif;
   --t-page: #0B1A3D; --t-ink1: #F2F7FF; --t-ink2: #BFD0EA; --t-ink3: #8EA6CC; --t-accent: #BDEBFF; --t-land: #2B4776; --t-land-stroke: #A9C3EA;
-  --t-grid: #1D3A6E; --t-zero: #8EA6CC; --t-other: #2C5190; --t-bar-ink: #F2F7FF; --t-halo: #0B1A3D; --t-sans: "Funnel Sans"; --t-num: "Martian Mono";
-  --t-fonts: 640 20px "Funnel Display" | 500 20px "Funnel Sans" | 600 20px "Funnel Sans" | 450 20px "Martian Mono"; }
+  --t-grid: #1D3A6E; --t-zero: #8EA6CC; --t-other: #2C5190; --t-bar-ink: #F2F7FF; --t-halo: #0B1A3D; --t-sans: "Hind"; --t-num: "Hind Tabular";
+  --t-fonts: 700 20px "Hind" | 500 20px "Hind" | 600 20px "Hind" | 600 20px "Hind Tabular"; }
 html, body { background: #0B1A3D; }
 #sky { background: linear-gradient(180deg, #071330 0%, #0B1A3D 45%, #1A3366 82%, #3E63A0 100%); }
 /* small stepped cubes along the bottom edge, the explorer's sea */

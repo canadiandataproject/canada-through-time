@@ -41,17 +41,23 @@ MODE = {
 }
 
 
+FUNNEL = False   # True: render with Funnel Display/Sans + Martian Mono (Shorts made before 2026-12-05)
 OLDMAP = False   # set by a renderer for the Expedition theme: every kind maps to IM FELL English (old-map lettering)
 
 
 def font(kind: str, size: int, weight: int | None = None) -> ImageFont.FreeTypeFont:
-    """kind: 'display' (Funnel Display), 'ui' (Funnel Sans), 'mono' (Martian Mono, figures); 'sc' / 'italic' fall back to 'ui'.
+    """kind: 'display' (Hind Bold), 'ui' (Hind Medium), 'mono' (Hind, equal-width digits, figures); 'sc' / 'italic' fall back to 'ui'.
     With OLDMAP on: display/mono -> IM FELL English Roman, ui/italic -> Italic, sc -> small caps (OFL, Igino Marini)."""
     if OLDMAP:
         name = {"display": "IMFeENrm28P.ttf", "mono": "IMFeENrm28P.ttf", "sc": "IMFeENsc28P.ttf"}.get(kind, "IMFeENit28P.ttf")
         return ImageFont.truetype(str(FONTS / name), int(round(size * 1.12)))
     kind = "ui" if kind in ("sc", "italic") else kind
-    name = {"display": "FunnelDisplay-Variable.ttf", "ui": "FunnelSans-Variable.ttf"}.get(kind, "MartianMono-Variable.ttf")
-    f = ImageFont.truetype(str(FONTS / name), size)
-    f.set_variation_by_axes([weight or {"display": 640, "ui": 500}.get(kind, 450)])
-    return f
+    if FUNNEL:   # the 2026-11-17 type, kept for re-rendering older Shorts exactly
+        name = {"display": "FunnelDisplay-Variable.ttf", "ui": "FunnelSans-Variable.ttf"}.get(kind, "MartianMono-Variable.ttf")
+        f = ImageFont.truetype(str(FONTS / name), size)
+        f.set_variation_by_axes([weight or {"display": 640, "ui": 500}.get(kind, 450)])
+        return f
+    # Frutiger-style (Tyson, 2026-12-05): Hind for everything; figures use Hind with equal-width digits so counters don't shift
+    w = weight or {"display": 700, "ui": 500}.get(kind, 600)
+    cut = "Bold" if w >= 650 else "SemiBold" if w >= 560 else "Medium" if w >= 470 else "Regular"
+    return ImageFont.truetype(str(FONTS / (("HindTabular-" if kind == "mono" else "Hind-") + cut + ".ttf")), size)

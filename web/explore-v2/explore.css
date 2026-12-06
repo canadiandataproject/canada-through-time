@@ -1912,7 +1912,14 @@ body.st-vert #st-proof { left: 40px; top: 236px; font-size: 19px; padding: 7px 1
 @font-face { font-family: "Hind"; font-weight: 600; font-display: swap; src: url(../fonts/hind-semibold.woff2) format("woff2"); }
 @font-face { font-family: "Hind"; font-weight: 700; font-display: swap; src: url(../fonts/hind-bold.woff2) format("woff2"); }
 html.type-slab body.v-s.ty-route { --font-display: "Arvo", Rockwell, serif; --font-ui: "Arvo", Rockwell, serif; --font-year: "Arvo", Rockwell, serif; --font-value: "Arvo", Rockwell, serif; --font-mono: "Arvo", Rockwell, serif; --w-title: 700; --w-year: 700; --w-place: 700; }
-html.type-humanist body.v-s.ty-route { --font-display: "Hind", Frutiger, sans-serif; --font-ui: "Hind", Frutiger, sans-serif; --font-year: "Hind", Frutiger, sans-serif; --font-value: "Hind", Frutiger, sans-serif; --font-mono: "Hind", Frutiger, sans-serif; --w-title: 700; --w-year: 600; --w-place: 700; }
+body.v-s.ty-route { --font-display: "Hind", Frutiger, sans-serif; --font-ui: "Hind", Frutiger, sans-serif; --font-year: "Hind Tabular", "Hind", Frutiger, sans-serif; --font-value: "Hind", Frutiger, sans-serif; --font-mono: "Hind Tabular", "Hind", Frutiger, sans-serif; --w-title: 700; --w-year: 600; --w-place: 700; }
 html.type-slab .id-route :is(h1, h2, #r-title, .place, .hero .v, #home h1, .world h1, .world h2, #journey .jcard h1, .hworld .wt, .hgap .gt, #shell .bt, #callout b, #ev .ev-facts b) { letter-spacing: -.01em; font-weight: 700; }
-html.type-humanist .id-route :is(h1, h2, #r-title, .place, .hero .v, #home h1, .world h1, .world h2, #journey .jcard h1, .hworld .wt, .hgap .gt, #shell .bt, #callout b, #ev .ev-facts b) { letter-spacing: -.015em; font-weight: 700; }
-html.type-humanist .id-route body, html.type-humanist body.id-route { font-size: 15.5px; }   /* Hind runs small; nudge the body up */
+html:not(.type-slab) .id-route :is(h1, h2, #r-title, .place, .hero .v, #home h1, .world h1, .world h2, #journey .jcard h1, .hworld .wt, .hgap .gt, #shell .bt, #callout b, #ev .ev-facts b) { letter-spacing: -.015em; font-weight: 700; }
+html:not(.type-slab) body.id-route { font-size: 15.5px; }   /* Hind runs small; nudge the body up */
+
+/* Frutiger-style is the face (Tyson, 2026-12-05): Hind everywhere; "Hind Tabular" is Hind's own digits re-spaced to one
+ * width (built in this repo from the OFL font), so years and counters don't shift while they tick. ?type=slab still trials Arvo. */
+@font-face { font-family: "Hind Tabular"; font-weight: 400; font-display: swap; unicode-range: U+0030-0039; src: url(../fonts/hind-tabular-regular.woff2) format("woff2"); }
+@font-face { font-family: "Hind Tabular"; font-weight: 500; font-display: swap; unicode-range: U+0030-0039; src: url(../fonts/hind-tabular-medium.woff2) format("woff2"); }
+@font-face { font-family: "Hind Tabular"; font-weight: 600; font-display: swap; unicode-range: U+0030-0039; src: url(../fonts/hind-tabular-semibold.woff2) format("woff2"); }
+@font-face { font-family: "Hind Tabular"; font-weight: 700; font-display: swap; unicode-range: U+0030-0039; src: url(../fonts/hind-tabular-bold.woff2) format("woff2"); }
