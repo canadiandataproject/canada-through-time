@@ -17,6 +17,7 @@ function current() {
   if (shown('ev')) return { title: txt('#ev-h'), sub: txt('#ev-side h2'), source: 'AllThePlaces (CC0), from store finders; StatCan 17-10-0009-01', deck: 'ev' };
   if (shown('mv')) return { title: window.T ? window.T('How Canada moves', 'Comment le Canada se déplace') : 'How Canada moves', sub: txt('#mv-side h2'), source: 'NRCan National Railway Network; Natural Earth', deck: 'mv' };
   if (shown('fi')) return { title: txt('#fi .nbx-title h1'), sub: [txt('#fi-side h2'), txt('#fi-side .big b')].filter(Boolean).join(' · '), source: 'NRCan, Canadian Forest Service, National Fire Database', deck: 'fi' };
+  if (shown('hu')) return { title: txt('#hu .nbx-title h1'), sub: txt('#hu-side h2'), source: 'NOAA National Hurricane Center, HURDAT2', deck: 'hu' };
   if (shown('wa')) return { title: txt('#wa .nbx-title h1'), sub: txt('#wa-side .big b'), source: 'Indigenous Services Canada', deck: 'wa' };
   if (shown('rc')) return { title: txt('#rc h1') || 'Report card', sub: '', source: '', deck: null };
   const t = txt('#r-title'), y = txt('#yearhero') || '', meta = txt('#r-meta');

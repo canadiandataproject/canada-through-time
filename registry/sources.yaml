@@ -2869,3 +2869,25 @@ sources:
       - "Each point is the location the store finder gives; province from the point and StatCan boundaries. Exact duplicate points are counted once."
     limitations:
       - "One snapshot, not a history. Counts what the store finder lists, which can include small counters inside other stores, and can lag closures."
+  noaa_hurdat2_atl_20260923:
+    title: "Atlantic hurricane database (HURDAT2), 1851–2025"
+    publisher: "NOAA National Hurricane Center"
+    landing_url: "https://www.nhc.noaa.gov/data/#hurdat"
+    download_url: "https://www.nhc.noaa.gov/data/hurdat/hurdat2-1851-2025-092326.txt"
+    raw_file: "data/raw/noaa/hurdat2-1851-2025-092326.txt"
+    sha256: "75202780ce56c8458f16fbef5fb8a026b99b00878dbb95c458211b3e6ef125b4"
+    retrieved: "2026-12-05"
+    release_in_file: "hurdat2-1851-2025-092326 (through the 2025 season)"
+    reporting_period: "Every Atlantic tropical and subtropical cyclone, 1851–2025, positions every six hours"
+    coverage: "North Atlantic basin; storms whose centre came within 100 km of Canada's land are used"
+    units: "Track points: latitude, longitude, status, maximum sustained wind (knots), central pressure (mb)"
+    licence: "U.S. Government work, public domain"
+    licence_url: "https://www.weather.gov/disclaimer"
+    attribution: "Landsea, C. W. and J. L. Franklin, 2013: Atlantic Hurricane Database Uncertainty and Presentation of a New Database Format. Mon. Wea. Rev., 141, 3576–3592. Data: NOAA National Hurricane Center, HURDAT2."
+    quality_class: administrative_data
+    methodology_notes:
+      - "A storm is counted for Canada when any six-hourly centre position is within 100 km of Canada's land (StatCan boundaries); status and strength are read at that closest position."
+      - "Post-tropical (EX) means the storm had lost its tropical structure; many storms reach Canada that way and can still bring hurricane-force winds."
+    limitations:
+      - "Before weather satellites (about 1966) storms far from ships and coasts were often missed, so early counts are low."
+      - "Wind and pressure are the storm's centre values, not what any one place felt; the 100 km rule is this project's, not an official Canadian count."

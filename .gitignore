@@ -43,3 +43,5 @@ data/raw/atp/mcdonalds_2026-11-28.geojson
 data/raw/atp/subway_2026-11-28.geojson
 data/raw/atp/canada_post_ca_2026-11-28.geojson
 data/raw/atp/dairy_queen_2026-11-28.geojson
+# NOAA HURDAT2 Atlantic (7 MB). Re-download from the registry URL; the pipeline checks its SHA-256.
+data/raw/noaa/hurdat2-1851-2025-092326.txt
