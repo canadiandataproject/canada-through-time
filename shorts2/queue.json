@@ -1650,7 +1650,7 @@
     "title": "Every drought map in Canada since 2002",
     "caption": "Every monthly drought map since 2002: in September 2025, 69% of the area monitored was in moderate drought or worse, the widest on record. 2002–2014 never passed 15%. Did it reach where you live? 👇\n\nData: Agriculture and Agri-Food Canada, Canadian Drought Monitor. Free explorer, link in bio.\n\n#drought #canada #climate #maps"
    },
-   "note": "Map-story Short (shorts2/canada_story.py)",
+   "note": "Map-story Short (shorts2/canada_story.py), v2 layout. change: opens close on Regina, pulls out to Canada (playbook v1, Dec 6)",
    "status": {
     "youtube": "pending",
     "x": "pending",
@@ -1670,7 +1670,7 @@
     "title": "Canada's 8,771 abandoned mines, mapped",
     "caption": "8,771 orphaned and abandoned mine sites in the national list, 86 rated highest concern. Five provinces and territories send none: Alberta, Manitoba, New Brunswick, PEI and the N.W.T. Missing, not zero. Know an old mine near you? 👇\n\nData: Natural Resources Canada. Free explorer, link in bio.\n\n#mining #canada #maps #abandoned"
    },
-   "note": "Map-story Short (shorts2/canada_story.py)",
+   "note": "Map-story Short (shorts2/canada_story.py), v2 layout. change: opens close on Yellowknife, pulls out to Canada (playbook v1, Dec 6)",
    "status": {
     "youtube": "pending",
     "x": "pending",
@@ -1690,7 +1690,7 @@
     "title": "Every big wildfire in Canada since 1959",
     "caption": "Every wildfire of 200 ha or more since 1959. 2023 burned 17.6 million hectares, more than twice the next-worst year. Since 1990, 88% of the area burned came from lightning-started fires. Where were you in 2023? 👇\n\nData: NRCan National Fire Database. Free explorer, link in bio.\n\n#wildfire #canada #maps #2023"
    },
-   "note": "Map-story Short (shorts2/canada_story.py)",
+   "note": "Map-story Short (shorts2/canada_story.py), v2 layout. change: opens close on Fort McMurray, pulls out to Canada (playbook v1, Dec 6)",
    "status": {
     "youtube": "pending",
     "x": "pending",
@@ -1730,7 +1730,7 @@
     "title": "Canada's sulphur dioxide since 2002, mapped",
     "caption": "Sulphur dioxide released to air in Canada fell 76% from 2002 to 2025. Is there a big source near you? 👇\n\nData: ECCC National Pollutant Release Inventory. Free explorer, link in bio.\n\n#canada #pollution #environment"
    },
-   "note": "Map-story Short (shorts2/canada_story.py), v1 layout: E1 control arm (v2 copy hosted as short-story-so2-v2.mp4)",
+   "note": "Map-story Short (shorts2/canada_story.py), v2 layout. change: opens close on Sudbury, pulls out to Canada (playbook v1, Dec 6)",
    "status": {
     "youtube": "pending",
     "x": "pending",
@@ -1750,13 +1750,13 @@
     "title": "One smelter, two-thirds of Canada's airborne lead",
     "caption": "In 2025, one smelter (Fonderie Horne, Rouyn-Noranda) reported 66% of all the lead released to air in Canada. Had you heard of this smelter? 👇\n\nData: ECCC National Pollutant Release Inventory. Free explorer, link in bio.\n\n#canada #pollution #environment"
    },
-   "note": "Map-story Short (shorts2/canada_story.py), v1 layout: E1 control arm (v2 copy hosted as short-story-lead-v2.mp4)",
+   "note": "Map-story Short (shorts2/canada_story.py), v2 layout. change: opens close on Rouyn-Noranda, pulls out to Canada (playbook v1, Dec 6)",
    "status": {
     "youtube": "pending",
     "x": "pending",
     "tiktok": "pending"
    },
-   "cover_ms": 20000
+   "cover_ms": 24000
   },
   {
    "num": "S-rent",
@@ -1770,13 +1770,13 @@
     "title": "Rent in hours of work, 30 Canadian cities",
     "caption": "A month of two-bedroom rent took 42.9 hours of work in the median Canadian city in 1997, and 52.9 hours in 2025. How many hours is your rent? 👇\n\nData: CMHC and Statistics Canada. Free explorer, link in bio.\n\n#canada #rent #costofliving #housing"
    },
-   "note": "Map-story Short (shorts2/canada_story.py), v1 layout: E1 control arm (v2 copy hosted as short-story-rent-v2.mp4)",
+   "note": "Map-story Short (shorts2/canada_story.py), v2 layout. change: opens close on Vancouver, pulls out to Canada (playbook v1, Dec 6)",
    "status": {
     "youtube": "pending",
     "x": "pending",
     "tiktok": "pending"
    },
-   "cover_ms": 20000
+   "cover_ms": 16500
   }
  ]
 }
