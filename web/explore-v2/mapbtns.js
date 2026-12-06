@@ -9,7 +9,9 @@ window.MAPBTNS = (box, getDeck, fit) => {
   d.addEventListener('pointerdown', e => e.stopPropagation());
   d.addEventListener('click', e => { const b = e.target.closest('[data-z]'); if (!b) return; e.stopPropagation(); const dk = getDeck(); if (!dk) return;
     if (b.dataset.z === '0') { fit(); return; }
-    const vs = dk.viewState || {}, cur = vs.target ? vs : Object.values(vs).find(v => v && v.target); if (!cur) return;
+    const ctl = dk.props.viewState, vs = ctl || dk.viewState || {}, cur = vs.target ? vs : Object.values(vs).find(v => v && v.target); if (!cur) return;
     const z = Math.max(cur.minZoom ?? -Infinity, Math.min(cur.maxZoom ?? Infinity, cur.zoom + (+b.dataset.z) * 0.7));
-    dk.setProps({ initialViewState: { ...cur, zoom: z, transitionDuration: 300 } }); });
+    // controlled maps (Tims, transport, fires) take a new viewState and hear about it through their own handler
+    if (ctl) { const next = { ...cur, zoom: z, transitionDuration: 300 }; dk.setProps({ viewState: next }); dk.props.onViewStateChange?.({ viewState: next, interactionState: {} }); }
+    else dk.setProps({ initialViewState: { ...cur, zoom: z, transitionDuration: 300 } }); });
 };

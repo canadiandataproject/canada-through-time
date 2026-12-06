@@ -36,3 +36,5 @@ data/raw/ghsl_athens/*.zip
 # data/raw/nrwn/manifest.json and the registry; the pipeline checks every SHA-256.
 data/raw/nrwn/*.zip
 data/raw/naturalearth/ne_10m_roads.geojson
+# NFDB fire points (25 MB zip). Re-download from the registry URL; the pipeline checks its SHA-256.
+data/raw/cwfis/NFDB_point_txt_20260811.zip

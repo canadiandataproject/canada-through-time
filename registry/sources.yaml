@@ -2624,3 +2624,28 @@ sources:
       - "Points and names as given; the scale rank (natlscale) decides which names show first, not how busy a port is."
     limitations:
       - "No cargo tonnage: these are locations only."
+  cwfis_nfdb_point_20260811:
+    title: "Canadian National Fire Database (NFDB): fire points"
+    publisher: "Natural Resources Canada, Canadian Forest Service (Canadian Wildland Fire Information System), from provincial, territorial and Parks Canada fire agencies"
+    landing_url: "https://cwfis.cfs.nrcan.gc.ca/ha/nfdb"
+    download_url: "https://cwfis.cfs.nrcan.gc.ca/downloads/nfdb/fire_pnt/current_version/NFDB_point_txt.zip"
+    raw_file: "data/raw/cwfis/NFDB_point_txt_20260811.zip"
+    sha256: "9eb4773dfc60cfcfe7d76efa0f2470cdd341f4967fbec8084041f3fab87f8be3"
+    retrieved: "2026-12-05"
+    release_in_file: "NFDB_point_20260811.txt (448,618 records)"
+    reporting_period: "Fires reported by agencies, 1946 to 2025; most complete from the late 1950s and 1970s depending on the agency"
+    coverage: "All provinces and territories, and national parks"
+    units: "Fires (one point each) with size in hectares, start date, cause (lightning, human, unknown)"
+    licence: "Open Government Licence – Canada"
+    licence_url: "https://open.canada.ca/en/open-government-licence-canada"
+    attribution: "Source: Canadian Forest Service. 2026. National Fire Database – Agency Fire Data. Natural Resources Canada, Canadian Forest Service, Northern Forestry Centre, Edmonton, Alberta."
+    quality_class: administrative_data
+    methodology_notes:
+      - "Prescribed burns (PRESCRIBED = PB or 1) are left out. Size is each agency's final reported area."
+      - "Province is taken from each point and StatCan boundaries (Parks Canada fires fall in the province they burned in)."
+      - "Shown on the map: fires of 200 ha or more from 1959 on (the usual 'large fire' threshold, which accounts for almost all area burned). Yearly totals use every fire."
+    limitations:
+      - "Reporting got more complete over time, especially for small and remote northern fires, so early years undercount and long-term trends need care."
+      - "A fire's point is where it was reported or started, not its full shape; large fires spread far from it."
+      - "Recent years can still be revised by the agencies."
+      - "209 records with coordinates outside Canada's range are left off the map (their area still counts in totals)."
