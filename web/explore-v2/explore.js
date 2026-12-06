@@ -1965,7 +1965,15 @@ const HOME_CARDS = [
 const homeEl = document.createElement('div'); homeEl.id = 'home'; homeEl.hidden = true; document.getElementById('app').appendChild(homeEl);
 
 // "Your life in Canada": the same published values as the map, read at the year someone was born and now. Kept in memory only.
-const LIFE = ['pop', 'age', 'o65', 'u15', 'ur', 'inc', 'foodh', 'starts', 'hpr', 'nodoc', 'imm', 'csi', 'fr'];
+const LIFE = ['pop', 'age', 'o65', 'u15', 'ur', 'inc', 'foodh', 'gash', 'homeh', 'starts', 'hpr', 'nodoc', 'imm', 'csi', 'fr'];
+// your rent in hours of work (2026-12-05): the city you chose, if CMHC measures it; from your birth year or 1997, whichever is later
+const rentKey = label => { if (!label) return null; const k = x => norm(x).replace(/[–-]/g, ' ').replace(/\s+/g, ' ').trim(), t = k(label); return Object.keys(EHRS.rent).find(n => k(n) === t || k(n).startsWith(t + ' ') || t.startsWith(k(n) + ' ')) || null; };
+function lifeHours(by) { const key = rentKey(PLACE.label), r = key && EHRS.rent[key]; if (!r) return '';
+  const ys = Object.keys(r.y).map(Number).filter(y => r.y[y]?.[1] != null).sort((a, b) => a - b), y1 = ys.at(-1), y0 = ys.find(y => y >= by) ?? null; if (y0 == null || y0 === y1) return '';
+  const [p0, h0] = r.y[y0], [p1, h1] = r.y[y1], loc = window.LANG === 'fr' ? 'fr-CA' : 'en-CA', $ = v => window.LANG === 'fr' ? `${Math.round(v).toLocaleString(loc)} $` : `$${Math.round(v).toLocaleString(loc)}`;
+  return `<div class="hlhours"><span class="hk">${T(`A month of two-bedroom rent in ${key}, in hours of work at the median wage`, `Un mois de loyer d’un deux-chambres à ${key}, en heures de travail au salaire médian`)}</span>
+    <div class="hh"><span><i>${y0}${y0 !== by ? '*' : ''}</i><b>${h0.toFixed(0)} h</b><small>${$(p0)}</small></span><span class="ar">→</span><span><i>${y1}</i><b>${h1.toFixed(0)} h</b><small>${$(p1)}</small></span><span class="dl ${h1 > h0 ? 'up' : 'dn'}">${h1 > h0 ? '+' : '−'}${Math.abs(h1 - h0).toFixed(0)} h</span></div>
+    <button class="linkish" data-life-m="renth" data-life-y="${y1}">${T('See every city →', 'Voir toutes les villes →')}</button></div>`; }
 function lifeRows(by, g) {
   const out = [];
   for (const id of LIFE) { const m = M[id]; if (!m) continue;
@@ -1981,7 +1989,7 @@ function drawLife() {
   const by = +yEl.value, g = gEl.value;
   if (!(by >= 1971 && by < YMAX)) { box.innerHTML = by ? `<p class="hlq">${T('Choose a year from 1971: most series start then.', 'Choisissez une année à partir de 1971 : la plupart des séries commencent alors.')}</p>` : ''; return; }
   const rows = lifeRows(by, g);
-  box.innerHTML = `<div class="hlrows">${rows.map(r => { const up = r.v1 > r.v0;
+  box.innerHTML = lifeHours(by) + `<div class="hlrows">${rows.map(r => { const up = r.v1 > r.v0;
     return `<button class="hlrow" data-life-m="${r.m.id}" data-life-y="${r.y0}"><span class="hll">${r.m.label}</span><span class="hlv"><i>${r.y0}${r.late ? '*' : ''}</i>${r.m.fmt(r.v0)}</span><span class="hla">${up ? '↗' : r.v1 < r.v0 ? '↘' : '→'}</span><span class="hlv"><i>${r.y1}</i><b>${r.m.fmt(r.v1)}</b></span></button>`; }).join('')}</div>
     <p class="hlq">${T(`${NAMES[g]}. * the series starts after ${by}, so its first year is shown. Tap a row to see it on the map. Income is in 2024 dollars; the rest are as published.`, `${NAMES[g]}. * la série commence après ${by}; sa première année est affichée. Touchez une ligne pour la voir sur la carte. Le revenu est en dollars de 2024; le reste tel que publié.`)}</p>`;
 }
@@ -2057,7 +2065,7 @@ homeEl.addEventListener('click', e => {
   if (e.target.closest('[data-place-map]')) { state.navQ = false; state.story = null; state.q = null; state.p = PLACE.g; state.city = null; state.cmp = null; closeHome(); update(); return; }
   const pn = e.target.closest('[data-place-nb]'); if (pn) { closeHome(); location.hash = `#nb=${String(pn.dataset.placeNb).padStart(3, '0').slice(-3)}/inc`; return; }
   const gm = e.target.closest('[data-gapm]'); if (gm) { state.navQ = false; state.story = null; state.q = null; state.m = gm.dataset.gapm; state.y = clampYear(M[state.m], +gm.dataset.gapy); state.p = null; state.city = null; state.cmp = null; closeHome(); update(); return; }
-  const lf = e.target.closest('[data-life-m]'); if (lf) { state.navQ = false; state.story = null; state.q = null; state.m = lf.dataset.lifeM; state.y = clampYear(M[state.m], +lf.dataset.lifeY); state.p = document.getElementById('life-g')?.value || null; state.city = null; state.cmp = null; closeHome(); update(); return; }
+  const lf = e.target.closest('[data-life-m]'); if (lf) { state.navQ = false; state.story = null; state.q = null; state.m = lf.dataset.lifeM; state.y = clampYear(M[state.m], +lf.dataset.lifeY); state.p = document.getElementById('life-g')?.value || null; state.city = lf.dataset.lifeM === 'renth' ? rentKey(PLACE.label) : null; state.cmp = null; closeHome(); update(); return; }
   const c = e.target.closest('[data-card]'); if (c) { const d = HOME_CARDS[+c.dataset.card]; state.navQ = false; state.story = null; state.q = null; state.m = d.m; state.y = clampYear(M[d.m], lastYear(M[d.m])); state.p = d.place && d.place !== 'CAN' ? d.place : null; state.city = null; state.cmp = null; closeHome(); update();
     if (d.open) setTimeout(() => { const det = [...document.querySelectorAll('details.path')].find(x => x.querySelector('summary').textContent.includes(d.open)); if (det) { det.open = true; } }, 50); return; }
   const r = e.target.closest('[data-res]'); if (r) { LAST_RESULTS[+r.dataset.res].go(); closeHome(); } });
