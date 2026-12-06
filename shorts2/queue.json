@@ -1650,6 +1650,63 @@
     "x": "pending",
     "tiktok": "pending"
    }
+  },
+  {
+   "num": "S-so2",
+   "media": "short-story-so2.mp4",
+   "when": {
+    "youtube": "2027-01-27T13:30",
+    "x": "2027-01-27T13:30",
+    "tiktok": "2027-01-18T19:00"
+   },
+   "tiktok": {
+    "title": "Canada's sulphur dioxide since 2002, mapped",
+    "caption": "Sulphur dioxide released to air in Canada fell 76% from 2002 to 2025. Is there a big source near you? 👇\n\nData: ECCC National Pollutant Release Inventory. Free explorer, link in bio.\n\n#canada #pollution #environment"
+   },
+   "note": "Map-story Short (shorts2/canada_story.py), v1 layout: E1 control arm (v2 copy hosted as short-story-so2-v2.mp4)",
+   "status": {
+    "youtube": "pending",
+    "x": "pending",
+    "tiktok": "pending"
+   }
+  },
+  {
+   "num": "S-lead",
+   "media": "short-story-lead.mp4",
+   "when": {
+    "youtube": "2027-01-28T13:30",
+    "x": "2027-01-28T13:30",
+    "tiktok": "2027-01-19T19:00"
+   },
+   "tiktok": {
+    "title": "One smelter, two-thirds of Canada's airborne lead",
+    "caption": "In 2025, one smelter (Fonderie Horne, Rouyn-Noranda) reported 66% of all the lead released to air in Canada. Had you heard of this smelter? 👇\n\nData: ECCC National Pollutant Release Inventory. Free explorer, link in bio.\n\n#canada #pollution #environment"
+   },
+   "note": "Map-story Short (shorts2/canada_story.py), v1 layout: E1 control arm (v2 copy hosted as short-story-lead-v2.mp4)",
+   "status": {
+    "youtube": "pending",
+    "x": "pending",
+    "tiktok": "pending"
+   }
+  },
+  {
+   "num": "S-rent",
+   "media": "short-story-rent.mp4",
+   "when": {
+    "youtube": "2027-01-29T13:30",
+    "x": "2027-01-29T13:30",
+    "tiktok": "2027-01-20T19:00"
+   },
+   "tiktok": {
+    "title": "Rent in hours of work, 30 Canadian cities",
+    "caption": "A month of two-bedroom rent took 42.9 hours of work in the median Canadian city in 1997, and 52.9 hours in 2025. How many hours is your rent? 👇\n\nData: CMHC and Statistics Canada. Free explorer, link in bio.\n\n#canada #rent #costofliving #housing"
+   },
+   "note": "Map-story Short (shorts2/canada_story.py), v1 layout: E1 control arm (v2 copy hosted as short-story-rent-v2.mp4)",
+   "status": {
+    "youtube": "pending",
+    "x": "pending",
+    "tiktok": "pending"
+   }
   }
  ]
 }
