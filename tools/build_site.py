@@ -41,7 +41,7 @@ def main():
         for n in re.findall(r"'([a-z_]+)'", m.group(1)):
             refs.add(f"{m.group(2)}{n}.json")
     # folders whose files are named at run time (one picture per city): copy the whole folder
-    for d in ("sprawl",):
+    for d in ("sprawl", "drought/m"):
         refs |= {f"../data/{d}/{p.name}" for p in (WEB / "data" / d).glob("*") if p.suffix in (".json", ".png")}
     missing = [r for r in refs if not (WEB / r[3:]).exists()]
     assert not missing, missing

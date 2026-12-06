@@ -2935,3 +2935,26 @@ sources:
     limitations:
       - "Not a full count: each jurisdiction decides what it sends, and Alberta, Manitoba, New Brunswick, Prince Edward Island and the Northwest Territories have no sites in the file. A missing jurisdiction is missing data, not zero sites."
       - "Sites range from a trench to a large mine with tailings; the status categories differ by jurisdiction and are being revised by NRCan for comparability."
+  aafc_cdm_areas_200211_202610:
+    title: "Canadian Drought Monitor: monthly areas of drought, November 2002 to October 2026"
+    publisher: "Agriculture and Agri-Food Canada, National Agroclimate Information Service"
+    landing_url: "https://open.canada.ca/data/en/dataset/292646cd-619f-4200-afb1-8b2c52f984a2"
+    download_url: "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/"
+    raw_file: "data/raw/aafc/cdm/manifest.json"
+    sha256: "e8d4d52253bc3f2923cf78ad3994865ddf38b644658422edbf0ba98f1b7061b8"
+    retrieved: "2026-12-06"
+    reporting_period: "One assessment a month, conditions at the end of the month, November 2002 to October 2026"
+    coverage: "Canada except Nunavut and the Arctic Archipelago"
+    units: "Polygons for D0 (abnormally dry) to D4 (exceptional drought); the categories are nested (each includes the worse ones)"
+    licence: "Open Government Licence – Canada"
+    licence_url: "https://open.canada.ca/en/open-government-licence-canada"
+    attribution: "Contains information licensed under the Open Government Licence – Canada (Agriculture and Agri-Food Canada, Canadian Drought Monitor)."
+    quality_class: expert_assessment
+    methodology_notes:
+      - "The manifest lists one zip per month with its URL and SHA-256; the pipeline checks each."
+      - "AAFC's classes: D0 an event expected once every 3–5 years, D1 every 5–10, D2 every 10–20, D3 every 20–25, D4 about once in 50 years."
+      - "Polygons are moved from each layer's own projection (Web Mercator for most months; an Albers projection or plain latitude-longitude for a few) to StatCan Lambert (EPSG:3347), simplified by 0.5 km, cut by the StatCan province and territory boundaries and measured there. Map outlines are simplified to about 4 km."
+      - "The monitor covers Canada except Nunavut and the Arctic Archipelago (AAFC data product specification, ISO 19131). Shares are of that area: the provinces, Yukon and the mainland of the Northwest Territories, 7.43 million km² inside the StatCan boundaries (land and inland water). Checked against AAFC's monthly reports: July, September and December 2025 come out at 72%, 86% and 79% abnormally dry or worse, against AAFC's 71%, 85% and 77%."
+    limitations:
+      - "A monthly consensus map drawn by specialists from many indicators and reports, not a single measurement."
+      - "A month with no file on the server is left out, not shown as no drought."

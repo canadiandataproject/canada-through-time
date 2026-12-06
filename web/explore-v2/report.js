@@ -11,8 +11,10 @@ const J = u => window.__DATA?.[u] ? Promise.resolve(window.__DATA[u]) : fetch(u.
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const T = window.T || ((e) => e), FR = window.LANG === 'fr';
 const PROVS = ['NL', 'PE', 'NS', 'NB', 'QC', 'ON', 'MB', 'SK', 'AB', 'BC'];
+const TERR = ['YT', 'NT', 'NU'];   // shown with their own values and Canada's, never graded against the provinces
 const NAMES = FR ? { CAN: 'Canada', NL: 'Terre-Neuve-et-Labrador', PE: 'Île-du-Prince-Édouard', NS: 'Nouvelle-Écosse', NB: 'Nouveau-Brunswick', QC: 'Québec', ON: 'Ontario', MB: 'Manitoba', SK: 'Saskatchewan', AB: 'Alberta', BC: 'Colombie-Britannique', YT: 'Yukon', NT: 'Territoires du Nord-Ouest', NU: 'Nunavut' }
   : { CAN: 'Canada', NL: 'Newfoundland and Labrador', PE: 'Prince Edward Island', NS: 'Nova Scotia', NB: 'New Brunswick', QC: 'Quebec', ON: 'Ontario', MB: 'Manitoba', SK: 'Saskatchewan', AB: 'Alberta', BC: 'British Columbia', YT: 'Yukon', NT: 'Northwest Territories', NU: 'Nunavut' };
+const SHORTT = { YT: FR ? 'Yn' : 'Y.T.', NT: FR ? 'T.N.-O.' : 'N.W.T.', NU: 'Nt' };
 const SHORT = { NL: 'N.L.', PE: 'P.E.I.', NS: 'N.S.', NB: 'N.B.', QC: FR ? 'Qc' : 'Que.', ON: 'Ont.', MB: 'Man.', SK: 'Sask.', AB: 'Alta.', BC: FR ? 'C.-B.' : 'B.C.', CAN: 'Canada' };
 const COUNTRY = { CAN: T('Canada', 'Canada'), USA: T('United States', 'États-Unis'), AUS: T('Australia', 'Australie'), GBR: T('United Kingdom', 'Royaume-Uni'), DEU: T('Germany', 'Allemagne'), FRA: T('France', 'France'), JPN: T('Japan', 'Japon'),
   NOR: T('Norway', 'Norvège'), NLD: T('Netherlands', 'Pays-Bas'), SWE: T('Sweden', 'Suède'), NZL: T('New Zealand', 'Nouvelle-Zélande'), OED: T('OECD members (average)', 'Membres de l’OCDE (moyenne)') };
@@ -24,7 +26,8 @@ const money = v => FR ? nf(v) + ' $' : '$' + nf(v);
 
 let D = null, el, ready, prevHash = '';
 let place = {}; try { place = JSON.parse(localStorage.getItem('ct.place') || '{}'); } catch (e) { place = {}; }
-const S = { tab: 'card', g: PROVS.includes(place.g) ? place.g : PROVS.includes(window.WHERE?.g) ? window.WHERE.g : 'CAN', base: 1997, city: null, panel: 1200, pph: null, peer: 'USA' };
+const OK = g => g === 'CAN' || PROVS.includes(g) || TERR.includes(g);
+const S = { tab: 'card', g: OK(place.g) ? place.g : OK(window.WHERE?.g) ? window.WHERE.g : 'CAN', base: 1997, city: null, panel: 1200, pph: null, peer: 'USA' };
 
 // ---------------------------------------------------------------- data accessors
 const pop = (g, y) => { const i = D.pop.dates.indexOf(`${y}-07-01`); return i < 0 ? null : D.pop.series[g]?.[i] ?? null; };
@@ -82,25 +85,26 @@ const yrs = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
 
 // ---------------------------------------------------------------- tabs
 const TABS = [['card', T('Report card', 'Bulletin')], ['hours', T('Hours of work', 'Heures de travail')], ['fixed', T('Who fixed it', 'Qui a comblé l’écart')], ['take', T('What would it take', 'Ce qu’il faudrait')], ['peers', T('Canada vs peers', 'Le Canada et ses pairs')]];
-const provSel = id => `<label class="rc-sel">${T('Province', 'Province')} <select id="${id}" data-rcg>${['CAN', ...PROVS].map(g => `<option value="${g}" ${g === S.g ? 'selected' : ''}>${NAMES[g]}</option>`).join('')}</select></label>`;
+const provSel = id => `<label class="rc-sel">${T('Province or territory', 'Province ou territoire')} <select id="${id}" data-rcg>${['CAN', ...PROVS].map(g => `<option value="${g}" ${g === S.g ? 'selected' : ''}>${NAMES[g]}</option>`).join('')}<optgroup label="${T('Territories (not graded)', 'Territoires (sans note)')}">${TERR.map(g => `<option value="${g}" ${g === S.g ? 'selected' : ''}>${NAMES[g]}</option>`).join('')}</optgroup></select></label>`;
 const mapLink = (m, y, g) => `<a class="rc-map" href="#${m}-${y}${g && g !== 'CAN' ? '-' + g : ''}" data-rcmap>${T('On the map →', 'Sur la carte →')}</a>`;
 
 function cardTab() {
-  const g = S.g, rows = GAPS();
+  const g = S.g, terr = TERR.includes(g), rows = terr ? GAPS().sort((x, y) => (x.v(g, x.y) == null) - (y.v(g, y.y) == null)) : GAPS();   // territories: published measures first
   const body = rows.map(gp => {
-    const v = gp.v(g, gp.y), v0 = gp.v(g, gp.y0), gr = g === 'CAN' ? null : gradeOf(gp, g), r = ranked(gp, gp.y), best = r[0], b = better(gp, v, v0);
+    const v = gp.v(g, gp.y), v0 = gp.v(g, gp.y0), gr = g === 'CAN' || terr ? null : gradeOf(gp, g), vc = terr ? gp.v('CAN', gp.y) : null, r = ranked(gp, gp.y), best = r[0], b = better(gp, v, v0);
     const unit = typeof gp.u === 'function' ? gp.u(g) : gp.u;
     const trend = b == null ? '' : b > 0 ? `<span class="tr up">▲ ${T('better than', 'mieux qu’en')} ${gp.y0}</span>` : b < 0 ? `<span class="tr dn">▼ ${T('worse than', 'moins bien qu’en')} ${gp.y0}</span>` : `<span class="tr">= ${gp.y0}</span>`;
-    const strip = `<div class="rc-strip" aria-hidden="true">${r.map(([k], i) => `<i class="${k === g ? 'me' : ''}" title="${NAMES[k]}: ${gp.f(r[i][1])}">${SHORT[k]}</i>`).join('')}</div>`;
-    return `<article class="rc-row"><div class="rc-grade ${gr ? 'g' + gr.grade : 'gn'}">${gr ? gr.grade : g === 'CAN' ? 'CA' : '—'}</div>
+    const strip = terr && v == null ? '' : `<div class="rc-strip" aria-hidden="true">${r.map(([k], i) => `<i class="${k === g ? 'me' : ''}" title="${NAMES[k]}: ${gp.f(r[i][1])}">${SHORT[k]}</i>`).join('')}</div>`;
+    return `<article class="rc-row"><div class="rc-grade ${gr ? 'g' + gr.grade : 'gn'}">${gr ? gr.grade : g === 'CAN' ? 'CA' : terr ? SHORTT[g] : '—'}</div>
       <div class="rc-main"><h3>${gp.t}</h3>
-        <p class="rc-v"><b>${v == null ? T('no value', 'aucune valeur') : gp.f(v)}</b> <span>${unit} · ${gp.y}</span> ${v0 != null && v != null ? `<span class="was">(${gp.f(v0)} ${T('in', 'en')} ${gp.y0})</span>` : ''} ${trend}</p>
-        <p class="rc-rank">${gr ? T(`${gr.rank === 1 ? 'Best' : 'Ranked ' + gr.rank + ' of ' + gr.n} among the provinces.`, `${gr.rank === 1 ? 'Au 1er rang' : 'Au ' + gr.rank + 'e rang sur ' + gr.n} parmi les provinces.`) : ''} ${best ? T(`Best: ${NAMES[best[0]]}, ${gp.f(best[1])}.`, `Meilleur : ${NAMES[best[0]]}, ${gp.f(best[1])}.`) : ''}</p>
+        <p class="rc-v"><b>${v == null ? (terr ? T('not published', 'non publié') : T('no value', 'aucune valeur')) : gp.f(v)}</b> <span>${unit} · ${gp.y}</span> ${v0 != null && v != null ? `<span class="was">(${gp.f(v0)} ${T('in', 'en')} ${gp.y0})</span>` : ''} ${trend}</p>
+        <p class="rc-rank">${terr ? (v == null ? T(`The source tables behind this measure do not cover ${g === 'NT' ? 'the ' : ''}${NAMES[g]}. Missing, not zero.`, `Les tableaux sources de cette mesure ne couvrent pas ${NAMES[g] === 'Nunavut' || NAMES[g] === 'Yukon' ? 'le ' + NAMES[g] : 'les ' + NAMES[g]}. Manquant, pas zéro.`)
+        : vc != null ? T(`Canada: ${gp.f(vc)}. ${better(gp, v, vc) > 0 ? 'Better than' : better(gp, v, vc) < 0 ? 'Worse than' : 'Same as'} the national value; not ranked with the provinces.`, `Canada : ${gp.f(vc)}. ${better(gp, v, vc) > 0 ? 'Mieux que' : better(gp, v, vc) < 0 ? 'Moins bien que' : 'Égal à'} la valeur nationale; pas classé avec les provinces.`) : '') : ''}${gr ? T(`${gr.rank === 1 ? 'Best' : 'Ranked ' + gr.rank + ' of ' + gr.n} among the provinces.`, `${gr.rank === 1 ? 'Au 1er rang' : 'Au ' + gr.rank + 'e rang sur ' + gr.n} parmi les provinces.`) : ''} ${best ? T(`Best${terr ? ' province' : ''}: ${NAMES[best[0]]}, ${gp.f(best[1])}.`, `${terr ? 'Meilleure province' : 'Meilleur'} : ${NAMES[best[0]]}, ${gp.f(best[1])}.`) : ''}</p>
         ${strip}<p class="rc-src">${esc(gp.src)} ${mapLink(gp.map, gp.y, g)}</p></div></article>`;
   }).join('');
-  const W = D.water, gradeCount = g === 'CAN' ? null : GRADES.map(x => rows.filter(gp => gradeOf(gp, g)?.grade === x).length);
+  const W = D.water, gradeCount = g === 'CAN' || terr ? null : GRADES.map(x => rows.filter(gp => gradeOf(gp, g)?.grade === x).length);
   return `<div class="rc-top">${provSel('rc-g')}<p class="rc-how">${T('Grades are a rank among the ten provinces on the latest year: top two A, next two B, then C, D, F. Lower is better for doctors, rent, groceries, homes, unemployment and crime; higher is better for homes built and output per hour. Territories are missing from most of these tables.', 'Les notes correspondent au rang parmi les dix provinces pour la dernière année : les deux premières A, les deux suivantes B, puis C, D, F. Plus bas est mieux pour les médecins, le loyer, l’épicerie, les maisons, le chômage et la criminalité; plus haut est mieux pour les logements construits et la production par heure. Les territoires manquent dans la plupart de ces tableaux.')}</p></div>
-    ${gradeCount ? `<div class="rc-sum"><b>${NAMES[g]}</b>: ${GRADES.map((x, i) => gradeCount[i] ? `${gradeCount[i]} × ${x}` : '').filter(Boolean).join(' · ')}</div>` : `<div class="rc-sum">${T('Canada as a whole: national values with the best province on each. Choose a province to see its grades.', 'Le Canada dans son ensemble : valeurs nationales et meilleure province pour chacune. Choisissez une province pour voir ses notes.')}</div>`}
+    ${gradeCount ? `<div class="rc-sum"><b>${NAMES[g]}</b>: ${GRADES.map((x, i) => gradeCount[i] ? `${gradeCount[i]} × ${x}` : '').filter(Boolean).join(' · ')}</div>` : terr ? `<div class="rc-sum"><b>${NAMES[g]}</b>: ${T(`${rows.filter(gp => gp.v(g, gp.y) != null).length} of ${rows.length} measures published. Territories are not graded against the provinces, whose grades are a rank among the ten; each value is set beside Canada’s instead.`, `${rows.filter(gp => gp.v(g, gp.y) != null).length} mesures publiées sur ${rows.length}. Les territoires ne sont pas notés par rapport aux provinces, dont les notes sont un rang parmi les dix; chaque valeur est plutôt mise à côté de celle du Canada.`)}</div>` : `<div class="rc-sum">${T('Canada as a whole: national values with the best province on each. Choose a province to see its grades.', 'Le Canada dans son ensemble : valeurs nationales et meilleure province pour chacune. Choisissez une province pour voir ses notes.')}</div>`}
     <article class="rc-row"><div class="rc-grade gn">💧</div><div class="rc-main"><h3>${T('Long-term drinking water advisories on First Nations public systems', 'Avis à long terme sur l’eau potable des réseaux publics des Premières Nations')}</h3>
       <p class="rc-v"><b>${W.active}</b> <span>${T('still in place', 'toujours en vigueur')}</span> <span class="was">(${W.in_effect[0][1]} ${T('in', 'en')} ${W.in_effect[0][0].slice(0, 4)})</span> <span class="tr up">▲ ${W.lifted} ${T('lifted', 'levés')}</span></p>
       <p class="rc-rank">${g !== 'CAN' ? T(`${W.advisories.filter(a => a.active && a.prov === g).length} of them in ${NAMES[g]}.`, `Dont ${W.advisories.filter(a => a.active && a.prov === g).length} : ${NAMES[g]}.`) : T('Not graded: a count of advisories does not compare provinces fairly.', 'Non noté : un nombre d’avis ne compare pas équitablement les provinces.')}</p>
@@ -260,7 +264,7 @@ function render(keepFocus) {
 }
 function writeHash() { const h = `#rc=${S.tab}/${S.g}${S.tab === 'hours' || S.tab === 'take' ? '/' + S.base : ''}`; if (location.hash !== h) history.replaceState(null, '', h); }
 function readHash() { const h = decodeURIComponent(location.hash); if (!h.startsWith('#rc=')) return; const [t, g, b] = h.slice(4).split('/');
-  if (TABS.some(x => x[0] === t)) S.tab = t; if (g === 'CAN' || PROVS.includes(g)) S.g = g; if (+b >= 1997 && +b <= 2024) S.base = +b; }
+  if (TABS.some(x => x[0] === t)) S.tab = t; if (OK(g)) S.g = g; if (+b >= 1997 && +b <= 2024) S.base = +b; }
 async function open(opts = {}) {
   if (!el) build();
   if (!location.hash.startsWith('#rc=')) prevHash = location.hash;

@@ -1,0 +1,1436 @@
+{
+ "title": "Canadian Drought Monitor: monthly areas of drought (shapefiles, D0\u2013D4), one zip per month",
+ "retrieved": "2026-12-06",
+ "files": [
+  {
+   "file": "data/raw/aafc/cdm/cdm_0211_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2002/cdm_0211_drought_areas_shp.zip",
+   "sha256": "423f6a1ba923766f131efb3660d72c8fc2cff1d005ffc29ad0d6104a058fa379"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0212_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2002/cdm_0212_drought_areas_shp.zip",
+   "sha256": "e820a4e4ad857baf21be6a796a5414b510beae12afd04aae5c1f0311dd792df2"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0301_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2003/cdm_0301_drought_areas_shp.zip",
+   "sha256": "6320c05c2f558abfc132b388e7693a6afa0c1a6b8cb63d049ad32d9d5998bbe8"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0302_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2003/cdm_0302_drought_areas_shp.zip",
+   "sha256": "412fe3fd3f43b384124c55aaeb95f868f21ae39f511d4a4721592bfc2f6b9199"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0303_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2003/cdm_0303_drought_areas_shp.zip",
+   "sha256": "560f0532ae7f675fe3ac1a2ddaaff6c0d9ccf690fd7b0f214ee07a47dfbeceaa"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0304_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2003/cdm_0304_drought_areas_shp.zip",
+   "sha256": "4a7fe71ff37f7900625541b40a768e8b12223b3975126a28fb2e3457642fa657"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0305_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2003/cdm_0305_drought_areas_shp.zip",
+   "sha256": "7b48720c2b9b5c90aeeb114e0a5ba972b894bcdb075fafe736545b8e11a0e3ef"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0306_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2003/cdm_0306_drought_areas_shp.zip",
+   "sha256": "9724836e44441efdc30a5b7ba70c58137e45b607820876db20e27be0b6b27587"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0307_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2003/cdm_0307_drought_areas_shp.zip",
+   "sha256": "70d5e75d3fd82ce4b35c2c1f8e40d1a3c89e05c19a132b5613ac9885af84cec3"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0309_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2003/cdm_0309_drought_areas_shp.zip",
+   "sha256": "cf1c43088baa00ac7f9db3cd05553e02d2e147ba94cdf55c7cd85fd56f8b9401"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0310_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2003/cdm_0310_drought_areas_shp.zip",
+   "sha256": "0e8ec9915ae027a30b6902500b09a0081550e730d3fa0388644019411c2a4c60"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0311_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2003/cdm_0311_drought_areas_shp.zip",
+   "sha256": "27c61d9bf871ab0a0ea77ca40c0de7ba03d7075ae3dec5bdf452c6655df3cdb3"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0312_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2003/cdm_0312_drought_areas_shp.zip",
+   "sha256": "00c8240f5cc7f0a24f068194bbb06efb02d83a2f88b8b2bfd9d28c88537d4cb4"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0401_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2004/cdm_0401_drought_areas_shp.zip",
+   "sha256": "d224d43ae08649454f96b6907fd9e340253fbc540794a0e78d0f622ab477f7d3"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0403_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2004/cdm_0403_drought_areas_shp.zip",
+   "sha256": "9f8262f08711d3a683624f48a2df59aa6efa1442dfbfcb3618e5b3ca49a8c29d"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0404_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2004/cdm_0404_drought_areas_shp.zip",
+   "sha256": "3509e1622be4de2a6f368160db8e6ef836f476c875951e7aa1b8200ac5ee8fef"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0405_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2004/cdm_0405_drought_areas_shp.zip",
+   "sha256": "fbf3e85d21a94025820bf48990b404b3acd5ebb27fcfc0fc62820eeeb92f1e27"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0406_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2004/cdm_0406_drought_areas_shp.zip",
+   "sha256": "cabbea2f1c3cc1b85611c3458277156de5a958369ff771451483f1ec8a2e54ae"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0407_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2004/cdm_0407_drought_areas_shp.zip",
+   "sha256": "c554709489ba5654a4ab3a7a362a280489a012c63d921f8d5c727dcd46dd7073"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0408_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2004/cdm_0408_drought_areas_shp.zip",
+   "sha256": "f8564c0eca3948baa36c501f38d31caddbd523d2020b442b77e31cc61a3a8557"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0409_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2004/cdm_0409_drought_areas_shp.zip",
+   "sha256": "eda9c3b1783b8e16dabf7a09affedd5046bbef163d1df17b5c8d3707dd88a78a"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0410_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2004/cdm_0410_drought_areas_shp.zip",
+   "sha256": "ea77669bc6d99bd1e4b885135bb24c5a18693c5d00b8ce606faf8ba340203de2"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0411_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2004/cdm_0411_drought_areas_shp.zip",
+   "sha256": "a4abbaf6035f3cf89e395545a452999a4a58e667a43ef750712cb38b0869deaf"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0412_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2004/cdm_0412_drought_areas_shp.zip",
+   "sha256": "eb9bf4d854abdc0661466b25baea1f0585e3240a2915396b78a2bc3c7aa91075"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0501_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2005/cdm_0501_drought_areas_shp.zip",
+   "sha256": "40e2a14e08352ea41fbcc0d49850a555300df867a82919c9794cc1d14e36b46b"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0502_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2005/cdm_0502_drought_areas_shp.zip",
+   "sha256": "5d86f8ae8a80d9e96dc8e41215c8b8acd1e59c08f96b08980c971c40151ac4e9"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0503_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2005/cdm_0503_drought_areas_shp.zip",
+   "sha256": "70b9be9007b517003ad46c7278dfa36d000d4a24ad23a875136151de9c956061"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0504_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2005/cdm_0504_drought_areas_shp.zip",
+   "sha256": "2628408e238a33784de5076cd35a0e75e323e882adc622035bf1b63919e48e19"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0505_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2005/cdm_0505_drought_areas_shp.zip",
+   "sha256": "c6437fec25f9944cd718e564b4276c9d6bda8d63735c1c94a96031c2bcc73a3b"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0506_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2005/cdm_0506_drought_areas_shp.zip",
+   "sha256": "7ca12a1851d6a97e50858c71901a885ed1dec2cb9ca84f4199515caf94c11021"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0507_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2005/cdm_0507_drought_areas_shp.zip",
+   "sha256": "ea5e7b615f592049d00c69378d460d0b7a92ca3d6ab7d47bb538d94ad12b82e0"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0508_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2005/cdm_0508_drought_areas_shp.zip",
+   "sha256": "0f01a3edf4548f7bb6b56d57f1bb2e1d9005e7c548b09b81e2aed7e8f8122765"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0509_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2005/cdm_0509_drought_areas_shp.zip",
+   "sha256": "ec2763dac628adee3aec15a8542bc53fbc55186335c403fcdcb8f18b97c66770"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0510_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2005/cdm_0510_drought_areas_shp.zip",
+   "sha256": "0e221376401cb1dbd0ef0bd5df66f4f529b8119a15475f261813882631f1b064"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0511_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2005/cdm_0511_drought_areas_shp.zip",
+   "sha256": "58351ca138cb99dd968fbb0835b0520c82bb7ad919d3d0d5668b5ce2c9989a49"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0512_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2005/cdm_0512_drought_areas_shp.zip",
+   "sha256": "4f6c070ebeb377e358614d1873c14162d6ae2013d6994a21ac506fe25cd2182b"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0601_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2006/cdm_0601_drought_areas_shp.zip",
+   "sha256": "c42a96a6ff5cb5457a72e3a1d5040b9166144261d461593252821b9a20f50d75"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0602_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2006/cdm_0602_drought_areas_shp.zip",
+   "sha256": "f5dedfb5415ce8cc897d76c8a52643b1d8088bd02d75ae0600ccb020ba978e60"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0603_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2006/cdm_0603_drought_areas_shp.zip",
+   "sha256": "17249ec300a44429cd83e5a9e402629369fb5b4cedbe75a281d059cfc04f1dfc"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0604_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2006/cdm_0604_drought_areas_shp.zip",
+   "sha256": "dc20c7db5d93425bac9804dd7bc83b325a91f2c1ec04db6ae3b205134b55ca42"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0605_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2006/cdm_0605_drought_areas_shp.zip",
+   "sha256": "21ac32d7558c843f7293814a6e6004b5a0d7c242776777885d8e208eda075a7f"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0606_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2006/cdm_0606_drought_areas_shp.zip",
+   "sha256": "fda823191dc643290a5d142b35d275be0ba25e9eb330418abe522b834c43cb8f"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0607_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2006/cdm_0607_drought_areas_shp.zip",
+   "sha256": "fa3e66b49a734d0cb6aad05859b0b27c04e4bb3367ee350a31e61007d0bbdef9"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0608_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2006/cdm_0608_drought_areas_shp.zip",
+   "sha256": "ef04655121aeb8a69761a9e5eff8f730f5d0658c816d553e602a9c78be57957b"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0609_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2006/cdm_0609_drought_areas_shp.zip",
+   "sha256": "268b73a23b5e13b0aefd150c2c811eff08b1725b49e620b455647a07a3e0bcd6"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0610_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2006/cdm_0610_drought_areas_shp.zip",
+   "sha256": "76376091053911e15ed5851a604ab592b41cece18cf41a6c06642503f7ab415b"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0611_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2006/cdm_0611_drought_areas_shp.zip",
+   "sha256": "e0545d2d3d5e64c50f905dfb509fdab9ea347d232a49af6fec915ab17def248c"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0612_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2006/cdm_0612_drought_areas_shp.zip",
+   "sha256": "35c195308ef0e93697b5a0a8bbaf5c37a82ea2cea10960d5ab4b5534e01cebff"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0701_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2007/cdm_0701_drought_areas_shp.zip",
+   "sha256": "7ed0ee6f5a9d8537f4d90bb77067507aa800c39217d2f78bd620039683887068"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0702_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2007/cdm_0702_drought_areas_shp.zip",
+   "sha256": "b5e0f17b7f239ad3202ecce84c18bf62d6b0a176f6b69f33dbf8eba04888fe4e"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0703_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2007/cdm_0703_drought_areas_shp.zip",
+   "sha256": "9175cb8e418690a01bc2b92b5f9659130348cb86ae054442fdbdd94538f5e5ed"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0704_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2007/cdm_0704_drought_areas_shp.zip",
+   "sha256": "c3efe767682ff5fad8a48bbc1b9e15923632636b8bd5dcf73a558fb71b66a31c"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0705_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2007/cdm_0705_drought_areas_shp.zip",
+   "sha256": "81fb9dfe1aaa85de3aa7877bc0ed2039633daf2ccdb7faae725efdebeef642a7"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0706_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2007/cdm_0706_drought_areas_shp.zip",
+   "sha256": "f9db49f3ed4ba38010c8a319c069de57be64ee283d16b8662fad1d0ab68701e0"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0707_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2007/cdm_0707_drought_areas_shp.zip",
+   "sha256": "0d8c39164fd5ea142eb74695dce37545773512dd8f20bb37f6c2411a98708fb5"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0708_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2007/cdm_0708_drought_areas_shp.zip",
+   "sha256": "fad390c9401400351d3d29093de647f880f323613f2164efd203582d5a747154"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0709_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2007/cdm_0709_drought_areas_shp.zip",
+   "sha256": "a334a41ced9a7a29523557ad7b3d6b3c1425632df665d83fb963b176146b6c45"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0710_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2007/cdm_0710_drought_areas_shp.zip",
+   "sha256": "67e609812341d44ff3172598b9edb7df79d0e6f494c0520f4288bea31b4846bc"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0711_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2007/cdm_0711_drought_areas_shp.zip",
+   "sha256": "4313bea3c2801daa406e0844d9c51873573229fe9ad69a183cc520ccd841dc54"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0712_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2007/cdm_0712_drought_areas_shp.zip",
+   "sha256": "f80e51dd84651774d6488c8115db271191781f2456d825bc90460b7b92b3eafe"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0801_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2008/cdm_0801_drought_areas_shp.zip",
+   "sha256": "94ac07bed5fdabb0ff3fdcf4d029f1a986b5480deb741e4db10a881930392c5a"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0802_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2008/cdm_0802_drought_areas_shp.zip",
+   "sha256": "fa33ebefd38696149e28a2aedeec310ee4120af77ac4828c627834d38460b595"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0803_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2008/cdm_0803_drought_areas_shp.zip",
+   "sha256": "d45cd83426c049d4cb7d3b37e6a208cfa721b592d815a9f14cd5881e3ebd40a2"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0804_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2008/cdm_0804_drought_areas_shp.zip",
+   "sha256": "a9de19314f57ae63a29a39b02b34c74c0cdce5c92aba1414c5eeb70a6e40fc58"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0805_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2008/cdm_0805_drought_areas_shp.zip",
+   "sha256": "7a2aa186bcccfd814be62bd1ad8fe4c799e2bda64df9908a3a2933cd01256305"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0806_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2008/cdm_0806_drought_areas_shp.zip",
+   "sha256": "63b56b025c36a79ec5f7282608493a1581b08a769800b5a5dcd4d8e773dd9f5f"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0807_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2008/cdm_0807_drought_areas_shp.zip",
+   "sha256": "d0020fefd96f46f29815467ba6e153e08b082d3a1d62191ab225e38036d3997d"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0808_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2008/cdm_0808_drought_areas_shp.zip",
+   "sha256": "ba4e73eaf0e43277ae2cb8706660417f45751b2abbe249791da06ab3a937e163"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0809_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2008/cdm_0809_drought_areas_shp.zip",
+   "sha256": "d086421c3cedb8ddf9777542fdbbc0415d2bf97fbed6112656f55c826a10514b"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0810_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2008/cdm_0810_drought_areas_shp.zip",
+   "sha256": "8459a7b9a96f321ab4eea4b207a1dc12da12987f4fec5960e7e4df37fe127b8f"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0811_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2008/cdm_0811_drought_areas_shp.zip",
+   "sha256": "051fefc156a13a79407cb8a8eab26bcd9a25b33ec4ffab041e43e5e2f0e2da2a"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0812_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2008/cdm_0812_drought_areas_shp.zip",
+   "sha256": "aa7a6961d794dd626520ea1729a767f29e55a1e4e00e15749023eb1e1b3720b5"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0901_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2009/cdm_0901_drought_areas_shp.zip",
+   "sha256": "0b0d48b331177780961d5abdea0af9e70db52b975b06dc0cac497570426b3838"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0902_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2009/cdm_0902_drought_areas_shp.zip",
+   "sha256": "1b9e238a28a1846f36d92b31b6d2755250ee248d1900c39b16b0f418c914a507"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0903_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2009/cdm_0903_drought_areas_shp.zip",
+   "sha256": "4432af8fa4ef2ecf288b762517c2f01fc6e83d8b5367bfe0790b894d9e79b1a8"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0904_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2009/cdm_0904_drought_areas_shp.zip",
+   "sha256": "a38125d2f7312e59769dfd3a336a41ae22b1ae4f13cccd6b476567b7680c6b7f"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0905_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2009/cdm_0905_drought_areas_shp.zip",
+   "sha256": "8d4e11c93da19afda8d77c194855876f49b90e81e2b402f5183751b04159ea6e"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0906_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2009/cdm_0906_drought_areas_shp.zip",
+   "sha256": "246b83e9375b6d11db7725d883675cdd771a800515b0c9cc3d0e9e7201dc37f5"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0907_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2009/cdm_0907_drought_areas_shp.zip",
+   "sha256": "ece0394f04ff58613cbd686a8a1f10d5fca622ce4f3c7b50429f33a8a80de912"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0908_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2009/cdm_0908_drought_areas_shp.zip",
+   "sha256": "26784aee2e1f0ff420ecd132ed50a8b26637306a28b4819e543afa6121be3caa"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0909_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2009/cdm_0909_drought_areas_shp.zip",
+   "sha256": "7509a4283975a319ab10233ec0f099448dce0d1ac37cdf3cfc346f6dcb5a8456"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0910_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2009/cdm_0910_drought_areas_shp.zip",
+   "sha256": "9a7faaa1392bc1e2305f17ee4ae2f2af8e796ee8129dbf4134b6e72455e684bd"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0911_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2009/cdm_0911_drought_areas_shp.zip",
+   "sha256": "569a3f2962feb4ecbbf2a07fd4221ce4a958962156e1560856321e1baf29780b"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_0912_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2009/cdm_0912_drought_areas_shp.zip",
+   "sha256": "7901bd4f62e40d25545b23318eab41ab3d233833e0c3c095bab0d08058e8b82d"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1001_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2010/cdm_1001_drought_areas_shp.zip",
+   "sha256": "4a133b96fc509cc1c5d98b41b0a1d6b8e4ed732ed954e20d9da51a2815688de9"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1002_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2010/cdm_1002_drought_areas_shp.zip",
+   "sha256": "cde00c8d7fc25d26b8344bd7c04b571fa314c3cd22971f3f18865a2004031521"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1003_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2010/cdm_1003_drought_areas_shp.zip",
+   "sha256": "f2a0ccc81ae4a7c0d211c087ceac8ae120a3cae7c55a45e5fdf713a1dedb5737"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1004_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2010/cdm_1004_drought_areas_shp.zip",
+   "sha256": "a119e004f2a967de8430682bb8df945a8bd7ee882dcfb5853cc2f9bb20168e8e"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1005_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2010/cdm_1005_drought_areas_shp.zip",
+   "sha256": "999ff38ef35254ee72e8c5c24e788854a72de7b48b744328bc28123585b55388"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1006_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2010/cdm_1006_drought_areas_shp.zip",
+   "sha256": "f3d93a7fc4c99a9ff70b22db6cb618876107c08ebdfac89e24598de494fa6860"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1007_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2010/cdm_1007_drought_areas_shp.zip",
+   "sha256": "30dc5d8ea4a8af858450ab3a58c84959e1afa76c16cc512bda1dc4bb456339f2"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1008_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2010/cdm_1008_drought_areas_shp.zip",
+   "sha256": "52f54d30f67bd7f4ac75e69f63c324baaff7d27e843af6036674956259917791"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1009_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2010/cdm_1009_drought_areas_shp.zip",
+   "sha256": "f82580616fe6c1e22021858f4f7dea8c69470ffe9331e9aeab98fcca50a25d63"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1010_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2010/cdm_1010_drought_areas_shp.zip",
+   "sha256": "f4b469127fc757c964af4d68145bb52e27cc12c07c39d0072d3251626497c1bb"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1011_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2010/cdm_1011_drought_areas_shp.zip",
+   "sha256": "9d28dee08e7c304d174aa1ae6200aacbe4b2ab9c4e19a3d8b61308fb84ec0d54"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1012_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2010/cdm_1012_drought_areas_shp.zip",
+   "sha256": "33672b5be54dbf1adfa83a1779b7943f05f7ca3461bd0f157c7a1155efbcc3c8"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1101_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2011/cdm_1101_drought_areas_shp.zip",
+   "sha256": "f8bec4363a905e78f195fd2b98b2fda9bfda100a8651ea52e32b1b0fef107bfe"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1102_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2011/cdm_1102_drought_areas_shp.zip",
+   "sha256": "4057bc1e997b989f0ea4335739757a2a3c76a1a5670ac2d84fb8ef546748b5b1"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1103_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2011/cdm_1103_drought_areas_shp.zip",
+   "sha256": "61eb3b81efe2c98b1bf5b4b358258924bb3d913860a1003bad32fc7867566922"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1104_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2011/cdm_1104_drought_areas_shp.zip",
+   "sha256": "0566509bf591a7c2b7683f30c9a357d427aaf48643cecb62ce572b8223f7454f"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1105_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2011/cdm_1105_drought_areas_shp.zip",
+   "sha256": "2302c80d5fda767ea757297fdd66a0f7e1a1552e0c8159be771a884546f9bcbb"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1106_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2011/cdm_1106_drought_areas_shp.zip",
+   "sha256": "62949d03e5ecd6879007c09d9eb0e29cafbed96d4fe3690756f0e33aff8a5c78"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1107_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2011/cdm_1107_drought_areas_shp.zip",
+   "sha256": "7f00ea5ecd22f5a91a2942bc63aa3d753bf25a60627cedb445374048c3bc4f25"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1108_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2011/cdm_1108_drought_areas_shp.zip",
+   "sha256": "cee41ad7d0a93c43b7a6b1292a0d1f6c09a1cd986b35982989781f1f00c50933"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1109_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2011/cdm_1109_drought_areas_shp.zip",
+   "sha256": "4ad80d78bc8dc88936039056efe5dae3ae76b5425d16f150087f45a33d241cc3"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1110_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2011/cdm_1110_drought_areas_shp.zip",
+   "sha256": "384fb66cf4d5b18b7e258f80414f1c16d0d4ed6bc55aaf4e2f1c6f392d81ef1d"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1111_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2011/cdm_1111_drought_areas_shp.zip",
+   "sha256": "f2efe2f4b5f9bd50a4c08c43000e94f0b63c2fb3e3f53ff46aec0a8cdf6f5d2a"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1112_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2011/cdm_1112_drought_areas_shp.zip",
+   "sha256": "691972449658b9526b1bf0c1832e3f1ddb6e7d3d21fdd64cc56fbffb78dd200a"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1201_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2012/cdm_1201_drought_areas_shp.zip",
+   "sha256": "169b69190f520362a3cca16e680dfb08505f65a0f98f98f16b4fedfac6c4c2db"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1202_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2012/cdm_1202_drought_areas_shp.zip",
+   "sha256": "75bcf7bacfa1b2ea8d00358d110a9062303c8c737ab7d30afda9f08e76ede98c"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1203_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2012/cdm_1203_drought_areas_shp.zip",
+   "sha256": "46adf2f4168acd03eb9d30deca1be3ddeb3e9771096984b3b962f4c0d089a318"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1204_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2012/cdm_1204_drought_areas_shp.zip",
+   "sha256": "ac9102865d4396eb9bcaa005b28811dcdeab24a661e299867b01267ce8d7c2d2"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1205_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2012/cdm_1205_drought_areas_shp.zip",
+   "sha256": "dc8884d290258009c28ca70e15769d2b700a17d3f9ecbb89c9fdabf684a257e1"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1206_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2012/cdm_1206_drought_areas_shp.zip",
+   "sha256": "3fe35fefa13f7b938909639af4812f5fd2992cfb86fb30d30ec24c953c0cd029"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1207_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2012/cdm_1207_drought_areas_shp.zip",
+   "sha256": "778e3fce277dfe7d7cc8e2286ea272954518f579ae2ec8643a7a344ddd3a926f"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1208_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2012/cdm_1208_drought_areas_shp.zip",
+   "sha256": "a30cdc8f2cb0c4ace26f5a1b8472014120c34a27ae86ad83ba0705636e83d6e0"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1209_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2012/cdm_1209_drought_areas_shp.zip",
+   "sha256": "694a75c3341b9863b1c5d95574d193337c36294ea6c52fc10275b49e2d262b00"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1210_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2012/cdm_1210_drought_areas_shp.zip",
+   "sha256": "ffff1d9182f5ace9b1a31387d27d23671cafaea57e07dae979f4ded83545e281"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1211_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2012/cdm_1211_drought_areas_shp.zip",
+   "sha256": "201ec3b2ba840c00273b7c17281404f7388a2ec6f4db36ed3a4b91dd90711761"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1212_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2012/cdm_1212_drought_areas_shp.zip",
+   "sha256": "c33921274c896907d1ca30db1f26f19845748e6435974e2acc21af4bd648b31a"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1301_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2013/cdm_1301_drought_areas_shp.zip",
+   "sha256": "7d1b831e0ff56c9820deff99ffe6dc3e16162adc6f0c9c954b49f9ac4ecd1042"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1302_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2013/cdm_1302_drought_areas_shp.zip",
+   "sha256": "40cd95147af40dd30b26784645940446d84e4d2b2153519c51ed80afcbc8ee4e"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1303_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2013/cdm_1303_drought_areas_shp.zip",
+   "sha256": "a0342388dcdddad3706f357d98d2dbb585a835a12e3a90c028e810d7cb7c6ada"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1304_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2013/cdm_1304_drought_areas_shp.zip",
+   "sha256": "1d17d462e957182821768b6052bbaca4683fd08537d13ee1f4383fec04bf26f7"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1305_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2013/cdm_1305_drought_areas_shp.zip",
+   "sha256": "3f36800b7410de58d5d57b16a23931a4ceeab46d20f515f4fa51faf40e30f9e6"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1306_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2013/cdm_1306_drought_areas_shp.zip",
+   "sha256": "0fd5c43e7d867a126b319dc595d9106653661acf824590addabb8978fe85bf3e"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1307_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2013/cdm_1307_drought_areas_shp.zip",
+   "sha256": "59a407d632a566e63f1af8d99d2d5f60998ba7b6fe5fb4d7b5fe224bd25309ae"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1308_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2013/cdm_1308_drought_areas_shp.zip",
+   "sha256": "fa0343f9c6d55076d4002b662304bbff888fe8f80a85b867b69a09f95cf1fe70"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1309_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2013/cdm_1309_drought_areas_shp.zip",
+   "sha256": "7e5dd5ea5669e4750318bd5e89f882692df1f7b1eb22d21122b56fdbc93fabf9"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1310_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2013/cdm_1310_drought_areas_shp.zip",
+   "sha256": "b8dc40109e7b9edfd5aef00f11276afa33730115c84b5736397e3ced7d67addb"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1311_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2013/cdm_1311_drought_areas_shp.zip",
+   "sha256": "b641a95cb1260b96786742cbd9f6a7674251db9984d4556be70149af02782917"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1312_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2013/cdm_1312_drought_areas_shp.zip",
+   "sha256": "4d1c6e1f740c9a0a0aeda08f27da9c16bc59fedf7868b63acb85660759ec6904"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1401_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2014/cdm_1401_drought_areas_shp.zip",
+   "sha256": "37fff8af3ccc53d8d3b670d63df16430b20b947f3f78a5744e51a24a80577ad7"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1402_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2014/cdm_1402_drought_areas_shp.zip",
+   "sha256": "02a60e46a9b4f2afee4a0fdfe84b5cf36d69c15b93472d03d868c9a1b4c1e203"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1403_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2014/cdm_1403_drought_areas_shp.zip",
+   "sha256": "4bb266bdd3e7d3993805e01693806ad17a891aad3d88dc2178d1ce8e8ec4701b"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1404_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2014/cdm_1404_drought_areas_shp.zip",
+   "sha256": "36eaf0b8d72802b88f558faf1d0fed3167b36f3c19763e9af424b8df7073de1a"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1405_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2014/cdm_1405_drought_areas_shp.zip",
+   "sha256": "90c0536b5622c054632b9a9ca6e084c4fb05259f8443ab54390c223ff5cf8e67"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1406_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2014/cdm_1406_drought_areas_shp.zip",
+   "sha256": "10ebea57f23a03104fedfb12a7fcd4783f03c12b4f74f40e6998c125cc1b6fe8"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1407_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2014/cdm_1407_drought_areas_shp.zip",
+   "sha256": "6c190dc8480711deacda113424d5cfdc83d3621093adeb31c16e8f5f927e5ad5"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1408_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2014/cdm_1408_drought_areas_shp.zip",
+   "sha256": "70bc20c8c55a9c2b47f1f9813bff8c2d895d608c4c3f7601698531f50776b71c"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1409_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2014/cdm_1409_drought_areas_shp.zip",
+   "sha256": "5249536c55f6a8fd2124f63a00f8ec7b5c46ca12f89c2bd5aa55f33a78386f11"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1410_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2014/cdm_1410_drought_areas_shp.zip",
+   "sha256": "c2d513b1ee0f217569e7e4dc7f02bf94b9de6da6966abd197833106f0c7e3936"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1411_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2014/cdm_1411_drought_areas_shp.zip",
+   "sha256": "b2c29f8bee68220a37d5a72c83bc67aca1e3cfdf16642492a4a926003a6feb57"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1412_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2014/cdm_1412_drought_areas_shp.zip",
+   "sha256": "b974a19487a411cf0fdfa81879c899e07bb96b104747d29741faaa79cc6af04d"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1501_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2015/cdm_1501_drought_areas_shp.zip",
+   "sha256": "34868575cc0fd0803fd2790ca3d2403284c139bd65eadda213736d41b7509e5c"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1502_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2015/cdm_1502_drought_areas_shp.zip",
+   "sha256": "b5d400e44512ff0fb3cdac96aaacdc0a726bba326ce90bccd00450436487d8ed"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1503_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2015/cdm_1503_drought_areas_shp.zip",
+   "sha256": "33f60d0391a7d29b16fe1c7de4bffc1c226fea3b88935ee3fab390dc1eef8512"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1504_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2015/cdm_1504_drought_areas_shp.zip",
+   "sha256": "2f3d7497aab6d374dfbad945d777e51bd82e4c74c942d34dddac351296dbb71c"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1505_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2015/cdm_1505_drought_areas_shp.zip",
+   "sha256": "6d2a6a09018828e56a2b47bbf66234f2e1057522b64f483708bfd819fa7f5575"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1506_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2015/cdm_1506_drought_areas_shp.zip",
+   "sha256": "67c0370b69396fd39a9dc4321af662586c5f9082a66461f890dc3f5711f2925c"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1507_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2015/cdm_1507_drought_areas_shp.zip",
+   "sha256": "0b91427e3dc18c1224a4c4a894659ef2c7777e42da29a5819ddbfd35066a0466"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1508_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2015/cdm_1508_drought_areas_shp.zip",
+   "sha256": "1505340dcc5273686c397dc61b039afb55a25f0fc14ece11ccb4dc1b86783ab4"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1509_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2015/cdm_1509_drought_areas_shp.zip",
+   "sha256": "e2198e747d9c5d0e788a8afdf1684337d9e25e70c7cb06f472bcbb75a4d3f2d9"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1510_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2015/cdm_1510_drought_areas_shp.zip",
+   "sha256": "cf4d5416eeb6ea92e466895f090208b5f60507fe954921b067b8e37bc87cf90c"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1511_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2015/cdm_1511_drought_areas_shp.zip",
+   "sha256": "9eeee5b1ea5ab3e5e0436da6b48e52da2ec7699b39a84e2979af0a85ba1da72e"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1512_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2015/cdm_1512_drought_areas_shp.zip",
+   "sha256": "12bac822bb2f4183652e23bbc4b3b52d032434eda05ad1edf74d5394f7997b93"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1601_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2016/cdm_1601_drought_areas_shp.zip",
+   "sha256": "5119bec533c841a465941f0a426183dad131e2c360d0974914265f75ded8ce04"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1602_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2016/cdm_1602_drought_areas_shp.zip",
+   "sha256": "dbaa0dd56508dac11d4f62f622b56cad4038ffce1162afe8cc6ec172d9ac0c85"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1603_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2016/cdm_1603_drought_areas_shp.zip",
+   "sha256": "54a56db4cac849c71d8b54a230b84f748e83a7b4ca8c9a8675b02d6d9ef62863"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1604_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2016/cdm_1604_drought_areas_shp.zip",
+   "sha256": "a2894621af306d422ea4810546d5496704b781e7effa92bdc26babe8c628a840"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1605_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2016/cdm_1605_drought_areas_shp.zip",
+   "sha256": "6572a01dedec215c93db6626189f75c510e024c8bbd3dbac81e456a520f1f193"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1606_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2016/cdm_1606_drought_areas_shp.zip",
+   "sha256": "0ddc3d76e20465f75f61357c4fc242748b3d07e5a344b9b44c2dff3c00f00d86"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1607_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2016/cdm_1607_drought_areas_shp.zip",
+   "sha256": "1172cfbb084f1f050f3749c79d8b24752f8bb6f2face79315fbc7adb4dc764c6"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1608_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2016/cdm_1608_drought_areas_shp.zip",
+   "sha256": "d153d57d24c66b992b7eba871aa144160f0d27967c4f7d4733bf6c94c5762609"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1609_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2016/cdm_1609_drought_areas_shp.zip",
+   "sha256": "baffcd58aa6bbde50372027b36fa8e2a6b1122f33537f5d76b98e2117e99851a"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1610_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2016/cdm_1610_drought_areas_shp.zip",
+   "sha256": "b3fc7aa0fef4394a3aa46e4e51e862d02a66860c40d70e992968f09ef8fb6ba2"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1611_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2016/cdm_1611_drought_areas_shp.zip",
+   "sha256": "3c07ccf2e81c9167814216d49cf30df73f50018bec797e5aea8cf06fb94701ec"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1612_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2016/cdm_1612_drought_areas_shp.zip",
+   "sha256": "0c255cd8a4066fe80474eb194c621f949e16cf6d6b4ae84952ba54b706dea5a6"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1701_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2017/cdm_1701_drought_areas_shp.zip",
+   "sha256": "c171db4461465b29ecb3a5dabe8958d65271cf91a5c034db056d22414435d11f"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1702_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2017/cdm_1702_drought_areas_shp.zip",
+   "sha256": "d76d366c8c8bfcba5292e723791d14402cd28da6de54aae242a92b47b1583b8b"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1703_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2017/cdm_1703_drought_areas_shp.zip",
+   "sha256": "b76d60ca457e1fcc5b048a3adb228ccd763032dca061807169255ad1af15869e"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1704_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2017/cdm_1704_drought_areas_shp.zip",
+   "sha256": "0a98fcc76de52621200f632aaba1a99ef8d69807556d12185edd8e144f9e0146"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1705_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2017/cdm_1705_drought_areas_shp.zip",
+   "sha256": "8abf7fa489d90997b2e3e2dbe2607a45b246bdc422d0b897299a7f54babbd6f3"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1706_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2017/cdm_1706_drought_areas_shp.zip",
+   "sha256": "db2bf969b449b807ba19c0c192c35ec09fc4c2c00a3c042452d788e8d1186cbe"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1707_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2017/cdm_1707_drought_areas_shp.zip",
+   "sha256": "7a174b6a79df69d1495da7c048d7821346594fa0054a3582be5a15bebc2c4bb6"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1708_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2017/cdm_1708_drought_areas_shp.zip",
+   "sha256": "beb12a83adabc2f5ff230af10bc466cc222a91399fec6eb56a2006863c6b40c3"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1709_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2017/cdm_1709_drought_areas_shp.zip",
+   "sha256": "d198f5eb02ce66e7e551c89b39c1bee4c2b8dd4367457e3654800f569668fcb5"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1710_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2017/cdm_1710_drought_areas_shp.zip",
+   "sha256": "e87e63907f745ddb68ce17363f070efdb15699307c429830e3c09d7db97ad6fb"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1711_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2017/cdm_1711_drought_areas_shp.zip",
+   "sha256": "37836e7546c3b0a528c73bf9036a5d916404ac9440d512dd7e504e04c6ad820e"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1712_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2017/cdm_1712_drought_areas_shp.zip",
+   "sha256": "96cc38b9bca24c8483f99fdcf6e73e290ae24c2a254b751a2e6049b5c2f6546e"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1801_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2018/cdm_1801_drought_areas_shp.zip",
+   "sha256": "ee144418f46a45f5caca92b975c7ca17e1222b6299e8d3611975e3b0bc4cc269"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1802_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2018/cdm_1802_drought_areas_shp.zip",
+   "sha256": "da61cd5a8f881f12627324c633a76d8b408184fe239098b68f792aacdb9ae99e"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1803_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2018/cdm_1803_drought_areas_shp.zip",
+   "sha256": "66e56c9e1b23743811b169e723ce720585d8c9c8ec61d57292712e78bc41f599"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1804_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2018/cdm_1804_drought_areas_shp.zip",
+   "sha256": "824485c190eca787c457161fff3c459854e90c04b6f7e1556182a32913c4fe4f"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1805_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2018/cdm_1805_drought_areas_shp.zip",
+   "sha256": "c7d6e1580ce0ac7839322632bd6be268ac182fad9333e4b168ea596990588d10"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1806_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2018/cdm_1806_drought_areas_shp.zip",
+   "sha256": "bcd8e0d9658319d708ba70e247f118e23e013be4421b13d4acfcf6278772130c"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1807_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2018/cdm_1807_drought_areas_shp.zip",
+   "sha256": "5bb19130808cbc69f2e24b006794f3a2c61c7ebd38cb74cdaa16ee2275493947"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1808_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2018/cdm_1808_drought_areas_shp.zip",
+   "sha256": "e6a1913c4bc206c1fc0bb9f0d59a882ac3b2c1d8713889d02270c6912b3b9905"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1809_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2018/cdm_1809_drought_areas_shp.zip",
+   "sha256": "bfa2e42cd6734056e9558225c4fa1fbbb96ee53edec4b90d6998c8db659ff89c"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1810_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2018/cdm_1810_drought_areas_shp.zip",
+   "sha256": "86c209bc32766bfb0b93f49926f73958ec9bec813386cb3e655bfa06096f939d"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1811_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2018/cdm_1811_drought_areas_shp.zip",
+   "sha256": "c3aa07647cb41863638b930814a3f32864e53bba80b5273fa69d8289c51d6d2f"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1812_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2018/cdm_1812_drought_areas_shp.zip",
+   "sha256": "6aeb0fd65481f5828f547e9d5c611ffbbdc8d04ce83a9b67e563ba08845690b0"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1901_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2019/cdm_1901_drought_areas_shp.zip",
+   "sha256": "9465496d66ab005f36c194d07cc1a386b723a805a4fca922209ce58cee1712a4"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1902_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2019/cdm_1902_drought_areas_shp.zip",
+   "sha256": "b31d764c63b18d1aa87ff2affb1b93ffd998f883c07f14749f80d4ba20e05f24"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1903_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2019/cdm_1903_drought_areas_shp.zip",
+   "sha256": "feb57920364800b6ce70ee95e2562ca9aa02d5fcaada6ea5f3299f2c69e948fa"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1904_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2019/cdm_1904_drought_areas_shp.zip",
+   "sha256": "3d03599c8b2246ab7d47ca92f17db740b38d9414322b38179e0fb9bea4b76e35"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1905_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2019/cdm_1905_drought_areas_shp.zip",
+   "sha256": "49168fefa876e6f73563ffa118aa2a5cb283df005c96f0c4cab13e09792a2aba"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1906_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2019/cdm_1906_drought_areas_shp.zip",
+   "sha256": "3523ee5d78eec70a3b441abe3a02418f577e99784953dad037bca1a61db7036e"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1907_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2019/cdm_1907_drought_areas_shp.zip",
+   "sha256": "ed84cf0c1be103016922a889b59b46ac1a0b2ccc62651acd15a719d77b5a82f2"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1908_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2019/cdm_1908_drought_areas_shp.zip",
+   "sha256": "a813dcc31d880546bdc8f7a055e2c38196122c2e01ce42486538378ab1746fa0"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1909_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2019/cdm_1909_drought_areas_shp.zip",
+   "sha256": "4556d7da7b7f30024bc214e134b65f556372a153e782d5a4f88d6794a43e09b7"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1910_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2019/cdm_1910_drought_areas_shp.zip",
+   "sha256": "5d5ddba3eac1599df60a93a20b3abd71d2f648626606128ebc9f093bb7197586"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1911_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2019/cdm_1911_drought_areas_shp.zip",
+   "sha256": "64ebca9ccbd3ebf2be4d6bf7193ab495fcb4344b2dd32d26fb4beb7084415842"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_1912_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2019/cdm_1912_drought_areas_shp.zip",
+   "sha256": "95dcc63ee08a8a4d6a2de047ec854531dd097daa7d19697f77ca57be70fefc09"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2001_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2020/cdm_2001_drought_areas_shp.zip",
+   "sha256": "1299f1b835c565f1331bd36c85326e97a0ba07d5da69089131bd01d883c26c51"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2002_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2020/cdm_2002_drought_areas_shp.zip",
+   "sha256": "2df0b35968b033fe288be20a016496a7dec2ca7758c2b2501e8641cd1d684d95"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2003_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2020/cdm_2003_drought_areas_shp.zip",
+   "sha256": "f62522bce138bc8e2937cb5bead816d1b4b5fe43e6ce686c736080ed44a89fd9"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2004_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2020/cdm_2004_drought_areas_shp.zip",
+   "sha256": "9bcd31f14a397812fb65efbe45bf7c70228d0dfa95fda9f6e23f65f44e58bfd1"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2005_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2020/cdm_2005_drought_areas_shp.zip",
+   "sha256": "3bbcc9686e993e7d9762d144b2fc9c3f263634defd23cb106b8ead2fc20495c5"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2006_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2020/cdm_2006_drought_areas_shp.zip",
+   "sha256": "d694725743dd90f865df5d1dee2bbad13d0a814ef09e6dae26eefa19728d3925"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2007_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2020/cdm_2007_drought_areas_shp.zip",
+   "sha256": "2f1f65ec5d8c5d66a4ef1e680c06c031e922b03adcf6d5354bb2ec7833521a09"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2008_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2020/cdm_2008_drought_areas_shp.zip",
+   "sha256": "8b6d635ea51afe7bc18e5689f0fda0a6850d19a4b91d4cec4696bb193c670b9e"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2009_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2020/cdm_2009_drought_areas_shp.zip",
+   "sha256": "6cd25cbedcc4ba1e1a26d37b191057f5bd288794c933c050c863d77c643246b9"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2010_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2020/cdm_2010_drought_areas_shp.zip",
+   "sha256": "2cce2ff3b183ecf4fc60a8b887524e37ca21435cc081f51f1e1da0597aaacd62"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2011_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2020/cdm_2011_drought_areas_shp.zip",
+   "sha256": "b06407d21fcc68b5174fb5eb57036a34821171e1dc0d19be1f1f9f2bf46868f8"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2012_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2020/cdm_2012_drought_areas_shp.zip",
+   "sha256": "e47cb744f213df36bef1ed6c0b89a75faf84a4d3564c464d25b8dc470ce6804a"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2101_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2021/cdm_2101_drought_areas_shp.zip",
+   "sha256": "ec72bad4f2366a8d0e8622a333a2f1d6510f35cabac36291fe6f2577d2918920"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2102_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2021/cdm_2102_drought_areas_shp.zip",
+   "sha256": "fb60b8a6b5f9af5728abc8e67c380c2d17b832236818ccf4b58b360622229a63"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2103_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2021/cdm_2103_drought_areas_shp.zip",
+   "sha256": "9fc6e74e893d3acf1bf7f4dc478f84049f89b31fd38343907797c7d50a4b8abe"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2104_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2021/cdm_2104_drought_areas_shp.zip",
+   "sha256": "a7b8fe4891b01c2dfca7252014a44727d803cdb2dbdf891ed4c57a4edccee0f2"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2105_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2021/cdm_2105_drought_areas_shp.zip",
+   "sha256": "9d5ab22dfdcecd03d333aa9de79854a4c9a94842bc54963a2a3d18ff2e16ebf9"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2106_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2021/cdm_2106_drought_areas_shp.zip",
+   "sha256": "fc6a1fa3eee36407df6f2e0d6819d9ae8a1ebb7df16ff3f31cec5d9f3f211b24"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2107_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2021/cdm_2107_drought_areas_shp.zip",
+   "sha256": "507c6532316720107b1ec8759a09a2016aef17c376cce9b137a5f68ab17d127f"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2108_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2021/cdm_2108_drought_areas_shp.zip",
+   "sha256": "141c4410e1cb103c41b55941d2c9a907a4ce48f6c5cf076a5b18945c561920eb"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2109_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2021/cdm_2109_drought_areas_shp.zip",
+   "sha256": "ecbdb70224e3af74440fcfd01b4c567ced4cbf83101440ad80082575ac65d198"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2110_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2021/cdm_2110_drought_areas_shp.zip",
+   "sha256": "81025d7e61f1f0b94cae8ddd8005fdda1d95da6e0abf5fd9559d9e5106ea0dbf"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2111_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2021/cdm_2111_drought_areas_shp.zip",
+   "sha256": "16e1d5c86d7d885c083dd440e0e733ca58ba43404f391d06cc6c73dbf4483428"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2112_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2021/cdm_2112_drought_areas_shp.zip",
+   "sha256": "7c4afc3b69ba9e0dd0389e7364466b8603371305a2c9a3d74cfc52a95be3817e"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2201_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2022/cdm_2201_drought_areas_shp.zip",
+   "sha256": "68989f0bd686e12ea73496be1ad4341f5b4dc3d92aec412866d4c34aae9af35d"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2202_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2022/cdm_2202_drought_areas_shp.zip",
+   "sha256": "30de3ef8112ae9411010bdbfe237eba203c21d671b52dcc04a2a29f6ec12e97a"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2203_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2022/cdm_2203_drought_areas_shp.zip",
+   "sha256": "35b8f0d7f9d93d5ccf9234be6b76898ebd70eeee87d8ead61a8109c13fe5e450"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2204_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2022/cdm_2204_drought_areas_shp.zip",
+   "sha256": "8d96a1abab39a36392516400ba32f2229f95688687ff825cdfe9f80d7d737343"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2205_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2022/cdm_2205_drought_areas_shp.zip",
+   "sha256": "624cefed5abe4f1567e9210526ace0b918913542873b224c4cdcfa7c162c820d"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2206_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2022/cdm_2206_drought_areas_shp.zip",
+   "sha256": "9f5dbeaf04c0a1374f27908fe2fcaa24e63fa53642d9a38b6bb03bf098ee2db8"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2207_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2022/cdm_2207_drought_areas_shp.zip",
+   "sha256": "a8fccd9959644337f7252cc15752cee3fde2c264d403c48d4e088f43a8bc3c25"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2208_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2022/cdm_2208_drought_areas_shp.zip",
+   "sha256": "10f7a41bd0e779195c81c40a68097c1c121b910058e85b3ab9afd5ebd5a088cc"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2209_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2022/cdm_2209_drought_areas_shp.zip",
+   "sha256": "3181186d2cc37a997afe28ede04fecfc73fd788aac0b4de1566f1d432e118d81"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2210_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2022/cdm_2210_drought_areas_shp.zip",
+   "sha256": "eca0cf25059ddaa47c34201589fee6465e32d56e08ccb92aac1a19a6c221e36e"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2211_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2022/cdm_2211_drought_areas_shp.zip",
+   "sha256": "3f377da21e5e5d7b899f74ad03525de3f7e2291bd305d931ae7ad8b383f679ef"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2212_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2022/cdm_2212_drought_areas_shp.zip",
+   "sha256": "8ed6968cef9f9a6c74c6f6b6c2275cce2813ca0085fe50b1abdadd038fef8d51"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2301_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2023/cdm_2301_drought_areas_shp.zip",
+   "sha256": "03a36e7620beef880e23fb57235eac9404db8f434a606e6e70444c4ca6b10021"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2302_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2023/cdm_2302_drought_areas_shp.zip",
+   "sha256": "5537f1bd3796ebdc4cd293142d026c827caadb0d5e82ec641469e6f5a436a74c"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2303_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2023/cdm_2303_drought_areas_shp.zip",
+   "sha256": "da237c02cb2966f688c15e9474635ac4b35609d1ad780a6c253f2f88b42f871b"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2304_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2023/cdm_2304_drought_areas_shp.zip",
+   "sha256": "a23ff030b5278dde4ece04af6a17e656189cdd94bf7040f5cd9f44883976426c"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2305_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2023/cdm_2305_drought_areas_shp.zip",
+   "sha256": "a759daff3f4ad9cf1a2f14a92c279854a24320ac48616c9f99b185bca79a53de"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2306_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2023/cdm_2306_drought_areas_shp.zip",
+   "sha256": "e724e2185798933c64d6258033a4c748a2f076801f9ccd4f5c20e12819476ae9"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2307_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2023/cdm_2307_drought_areas_shp.zip",
+   "sha256": "6be70dfd32ee737df275d38e5dcc84a1e169d51186a2fce534bdfb486d46f05b"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2308_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2023/cdm_2308_drought_areas_shp.zip",
+   "sha256": "7bf4c25ddd2703ed40fd509d4ccd6b338a06d502e23c5f15c4b43c3de82b9f23"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2309_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2023/cdm_2309_drought_areas_shp.zip",
+   "sha256": "8dcb62c0857a45ffdb3a7cc55e8bde8eaec0a4b06ddaa698889d389efcc68172"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2310_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2023/cdm_2310_drought_areas_shp.zip",
+   "sha256": "8c34589cd911126526d05811bc2595f027845ef55a69ede08ce37ef1e80d30de"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2311_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2023/cdm_2311_drought_areas_shp.zip",
+   "sha256": "92e0779789297cf4841bf9aef1fcdba6c17a035e51c4c1caac5d2e0f9dd0c096"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2312_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2023/cdm_2312_drought_areas_shp.zip",
+   "sha256": "2e8d572a9b17d6a06c264b7ef4b9fe63db92e387dd012da20cfdb4cb98251415"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2401_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2024/cdm_2401_drought_areas_shp.zip",
+   "sha256": "09bf13d3532377d512c89f0f261d692a88965c820bd7735f5960ae6dbbc96bf2"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2402_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2024/cdm_2402_drought_areas_shp.zip",
+   "sha256": "565987cea4c49d1f2119171de6b30fd6bf71c305fbabe23a7aa0f2dd47c71a99"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2403_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2024/cdm_2403_drought_areas_shp.zip",
+   "sha256": "a4d77a5486fd1f56de4de6d345c8e1f8c1c1be6da8d64517fba590d7c6c9f4ce"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2404_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2024/cdm_2404_drought_areas_shp.zip",
+   "sha256": "9656b24e072691f12e260d7c08ac3878b16fb34065b75dac047079a4ac25bab1"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2405_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2024/cdm_2405_drought_areas_shp.zip",
+   "sha256": "7c06d8ae4639d5bdd1c932385df5b24fd5cfa7c8a76fb1cb6e1df57d080e8ad5"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2406_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2024/cdm_2406_drought_areas_shp.zip",
+   "sha256": "a7bf6eb584b323444a9f8fd6ab3df2135b1817fe084258129c0d83467c5f1e02"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2407_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2024/cdm_2407_drought_areas_shp.zip",
+   "sha256": "6b4c9cfb1243b7aa224526066e081b354f988e7c0bd5216c71da642f3e269f71"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2408_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2024/cdm_2408_drought_areas_shp.zip",
+   "sha256": "ebe54c5932fcea755ccfe6d5126a94d9492d6f092768ff8522feee851421c312"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2409_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2024/cdm_2409_drought_areas_shp.zip",
+   "sha256": "3bc78611d7dbfd8c961850ec4a83befc665c700891d798543d81142935e46d52"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2410_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2024/cdm_2410_drought_areas_shp.zip",
+   "sha256": "2e81db9fb97aa8b7ff461dbffa6d82a8963f42d3eec6de60256a3da990b4b474"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2411_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2024/cdm_2411_drought_areas_shp.zip",
+   "sha256": "7f557c9d8adfd81008bd291e82186d517bbeaee8a15ab3c1032ea82365f43c70"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2412_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2024/cdm_2412_drought_areas_shp.zip",
+   "sha256": "e3c8061089b00d8adb2dc3fd6b394134f890e56860dccdcac2113980daa79b61"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2501_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2025/cdm_2501_drought_areas_shp.zip",
+   "sha256": "7e636d2ff748eed2d2d7edb9be1f8a52bcadba316273c56020379a326a217af3"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2502_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2025/cdm_2502_drought_areas_shp.zip",
+   "sha256": "438eca721acf37509dea97b7f669fb5071aebf9e10de619d852e4a1e172121d5"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2503_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2025/cdm_2503_drought_areas_shp.zip",
+   "sha256": "7c3625fa6a34b7246c374629d989843879b652c4808a96bcfc33106a55eedabc"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2504_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2025/cdm_2504_drought_areas_shp.zip",
+   "sha256": "2947030747d46ad6acb9921e372b55ebaca334f000897f909db22be66e6a61fa"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2505_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2025/cdm_2505_drought_areas_shp.zip",
+   "sha256": "b59be7c463444e1984de90670d5579f9c383258899dbf72d36226d2556127a1a"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2506_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2025/cdm_2506_drought_areas_shp.zip",
+   "sha256": "715b77044e9a93eaf2b2edecd68737332add493af1eae874cf3d296208096bd3"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2507_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2025/cdm_2507_drought_areas_shp.zip",
+   "sha256": "4148f4f64249537773d934347aecfd070c589b61fc31609fcb3137babd653aa0"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2508_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2025/cdm_2508_drought_areas_shp.zip",
+   "sha256": "f4842b2e12a503b0a7fef8ca68f4f5dcf3416391f199bb2bd06d17fdd2ef2038"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2509_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2025/cdm_2509_drought_areas_shp.zip",
+   "sha256": "f82348b04c82855899fcd6337e72dd95bb7d1a50e1e5b0831e8196afc1e291ec"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2510_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2025/cdm_2510_drought_areas_shp.zip",
+   "sha256": "ce47d82e5bf53dab0d623b1fbfd836d8df09a0307f40289c677189c30b370f14"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2511_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2025/cdm_2511_drought_areas_shp.zip",
+   "sha256": "0fc0bd03fb66ac29a300d2138c2809ec0c1191b17c277b5b1decb8ad95867e8a"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2512_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2025/cdm_2512_drought_areas_shp.zip",
+   "sha256": "2793e57027c28e5ae2db4fb729413e79529269e6ca2859d036edc9e08c044590"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2601_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2026/cdm_2601_drought_areas_shp.zip",
+   "sha256": "cd070c50a764fd75247158b44b3c2a1806effc3eba9ac5d94b4b31a9ccd5473e"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2602_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2026/cdm_2602_drought_areas_shp.zip",
+   "sha256": "e39088cbdb691c1bf8d92ae12f1a61350cf5c6f2246c267f64fa9b9a638a721a"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2603_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2026/cdm_2603_drought_areas_shp.zip",
+   "sha256": "e2fbc436d352d39b1c65a8f84811b20d12a03d425f9a2c672412e3d4dd8b4526"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2604_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2026/cdm_2604_drought_areas_shp.zip",
+   "sha256": "a166d2083c914cf7e9f847072058a28ead5b5734010e81f91cfd96e9e30a7ae8"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2605_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2026/cdm_2605_drought_areas_shp.zip",
+   "sha256": "333f7242add0a70106a7a1be205138aab740a3946df7a874583875d6d9869b41"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2606_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2026/cdm_2606_drought_areas_shp.zip",
+   "sha256": "5cb98400c1763514b46dac1a5bb62b86e6faedf65f8bb68c342ff28587b085a7"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2607_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2026/cdm_2607_drought_areas_shp.zip",
+   "sha256": "a95930da092e008fa9ac060ccf4d986a5eb11347ca18bac33af7e834f6e97ac0"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2608_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2026/cdm_2608_drought_areas_shp.zip",
+   "sha256": "eaf766a06e10a2fd7fa8fbf6ee6c263498800c4e9a6f5f121836de0299b346e7"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2609_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2026/cdm_2609_drought_areas_shp.zip",
+   "sha256": "b45bf6d816704e650378557c94a41269c7871be2469a03c1512359cd2d316181"
+  },
+  {
+   "file": "data/raw/aafc/cdm/cdm_2610_drought_areas_shp.zip",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/shp/areasOfDrought/2026/cdm_2610_drought_areas_shp.zip",
+   "sha256": "ad9c91cdbabef1d10ed19de72776528c9dd35a11b1a44a32a469954da6fd279a"
+  }
+ ]
+}
