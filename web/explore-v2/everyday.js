@@ -96,8 +96,8 @@ function side() {
     <p class="def">${T('Territories', 'Territoires')}: ${terr.map(([g, v]) => `${NAME[g]} ${NUM(v.n)}`).join(' · ')}. ${T('Too few people for a fair per-person comparison.', 'Trop peu d’habitants pour une comparaison juste par personne.')}</p>
     <h4>${T('Odd corners', 'Coins insolites')}</h4>
     <div class="ev-facts">
-      <button data-evgo="${iso.i}"><b>${fmtKm(iso.km)}</b><span>${T(`from the most isolated one (${esc(iso.city)}, ${NAME[iso.g]}) to the next`, `entre le plus isolé (${esc(iso.city)}, ${NAME[iso.g]}) et le suivant`)}</span></button>
-      <button data-evgo="${busy.i}"><b>${NUM(busy.n)}</b><span>${T(`within 1 km of one spot in ${esc(busy.city)}: the busiest corner`, `dans un rayon de 1 km d’un même point à ${esc(busy.city)} : le coin le plus achalandé`)}</span></button>
+      <button data-evgo="${iso.i}"><b>${fmtKm(iso.km)}</b><span>${T(`from the most isolated one (${[esc(iso.city), NAME[iso.g]].filter(Boolean).join(', ')}) to the next`, `entre le plus isolé (${[esc(iso.city), NAME[iso.g]].filter(Boolean).join(', ')}) et le suivant`)}</span></button>
+      <button data-evgo="${busy.i}"><b>${NUM(busy.n)}</b><span>${T(`within 1 km of one spot in ${esc(busy.city || NAME[busy.g])}: the busiest corner`, `dans un rayon de 1 km d’un même point (${esc(busy.city || NAME[busy.g])}) : le coin le plus achalandé`)}</span></button>
       <div><b>${fmtKm(D.nn_median_km)}</b><span>${T('the typical distance from one to the next (median)', 'la distance habituelle de l’un au suivant (médiane)')}</span></div>
       ${D.drive_through ? `<div><b>${PCT(D.drive_through / D.n)}</b><span>${T('list a drive-through', 'indiquent un service au volant')}</span></div>` : ''}
     </div>
@@ -114,8 +114,8 @@ function detail() {
       ${S.g ? provCard(S.g) : ''}`; return; }
   const r = nearest(S.pin), p = D.pts[r.i];
   pin.hidden = false;
-  pin.innerHTML = `<b>${fmtKm(r.km)}</b><span>${T(`to the nearest ${isTims() ? 'Tims' : esc(BN())} (${esc(D.city[r.i])}) · ${NUM(r.n10)} within 10 km`, `jusqu’au ${isTims() ? 'Tim' : esc(BN())} le plus proche (${esc(D.city[r.i])}) · ${NUM(r.n10)} dans un rayon de 10 km`)}</span><button data-evclear aria-label="${T('Clear', 'Effacer')}">×</button>`;
-  box.innerHTML = `<div class="dt-h"><div><span class="kick">${NAME[PT[p[2]]]}</span><h3>${esc(D.city[r.i])}</h3></div><button data-evclear aria-label="${T('Close', 'Fermer')}">×</button></div>
+  pin.innerHTML = `<b>${fmtKm(r.km)}</b><span>${T(`to the nearest ${isTims() ? 'Tims' : esc(BN())} ${D.city[r.i] ? `(${esc(D.city[r.i])}) ` : ''}· ${NUM(r.n10)} within 10 km`, `jusqu’au ${isTims() ? 'Tim' : esc(BN())} le plus proche ${D.city[r.i] ? `(${esc(D.city[r.i])}) ` : ''}· ${NUM(r.n10)} dans un rayon de 10 km`)}</span><button data-evclear aria-label="${T('Clear', 'Effacer')}">×</button>`;
+  box.innerHTML = `<div class="dt-h"><div><span class="kick">${NAME[PT[p[2]]]}</span><h3>${esc(D.city[r.i] || BN())}</h3></div><button data-evclear aria-label="${T('Close', 'Fermer')}">×</button></div>
     <div class="dt-pop"><b>${fmtKm(r.km)}</b> ${T('from where you tapped, as the crow flies', 'de l’endroit touché, à vol d’oiseau')}</div>
     <p class="hint">${r.n10 === 0 ? T('None within 10 km.', 'Aucun dans un rayon de 10 km.') : r.n10 === 1 ? T('Just this one within 10 km.', 'Seulement celui-ci dans un rayon de 10 km.') : T(`${NUM(r.n10)} within 10 km (the ring).`, `${NUM(r.n10)} dans un rayon de 10 km (le cercle).`)}${p[3] ? ' ' + T('This one lists a drive-through.', 'Celui-ci indique un service au volant.') : ''}</p>
     <h4>${T('From that spot, the nearest…', 'De cet endroit, le plus proche…')}</h4><div class="ev-near" id="ev-near">${ALL ? nearAll() : `<p class="hint">${T('Measuring…', 'Calcul…')}</p>`}</div>
@@ -129,7 +129,7 @@ function provCard(g) { const v = D.prov[g]; if (!v) return '';
 function legend() {
   const L = el.querySelector('#ev-legend');
   if (S.mode === 'dots') L.innerHTML = `<div class="lg-t">${T('Each dot is one location', 'Chaque point est un emplacement')}</div><div class="lg2"><span><i style="background:rgb(${PAL.acc})"></i>${esc(BN())}</span></div>`;
-  else if (S.mode === 'towers') { const mx = D.hex.cells[0][2]; L.innerHTML = `<div class="lg-t">${T(`Height = locations in each ${D.hex.across_km} km hexagon`, `Hauteur = emplacements par hexagone de ${D.hex.across_km} km`)}</div><div class="lg2"><span>${T('tallest', 'la plus haute')}: ${NUM(mx)} (${esc(tallCity())})</span></div>`; }
+  else if (S.mode === 'towers') { const mx = D.hex.cells[0][2]; L.innerHTML = `<div class="lg-t">${T(`Height = locations in each ${D.hex.across_km} km hexagon`, `Hauteur = emplacements par hexagone de ${D.hex.across_km} km`)}</div><div class="lg2"><span>${T('tallest', 'la plus haute')}: ${NUM(mx)}${tallCity() ? ` (${esc(tallCity())})` : ''}</span></div>`; }
   else { L.innerHTML = `<div class="lg-t">${T('People per location, by province', 'Habitants par emplacement, par province')}</div><div class="ev-ramp">${perLabels().map((s, i, a) => `<span><i style="background:rgb(${PAL.seq[Math.max(0, 4 - i - (5 - a.length))]})"></i>${s}</span>`).join('')}</div><div class="lg2"><span>${document.body.classList.contains('pal-bluehour') ? T('Brighter = more per person', 'Plus clair = plus par habitant') : T('Darker = more per person', 'Plus foncé = plus par habitant')}</span></div>`; }
 }
 // five classes: under 9,000 · 9,000–11,000 · 11,000–13,000 · 13,000–15,000 · 15,000 or more people per location
