@@ -1,0 +1,66 @@
+{
+ "story": "mines",
+ "short": "story-mines",
+ "mode": "aurora",
+ "duration": 29.0,
+ "loop": true,
+ "map_y": 470,
+ "box": [
+  3600,
+  700,
+  9150,
+  4400
+ ],
+ "hook": {
+  "t1": 2.4,
+  "text": "Canada's abandoned mines, mapped"
+ },
+ "anim": {
+  "t0": 2.0,
+  "t1": 10.0
+ },
+ "gap": [
+  11.0,
+  17.2
+ ],
+ "only_a": [
+  17.4,
+  23.0
+ ],
+ "facts": {
+  "total": 8771,
+  "class_a": 86,
+  "none": [
+   "AB",
+   "MB",
+   "NB",
+   "PE",
+   "NT"
+  ]
+ },
+ "cards": [
+  {
+   "t0": 11.2,
+   "t1": 17.0,
+   "y": 1470,
+   "kick": "5 provinces and territories",
+   "big": "0 sent",
+   "sub": "Alberta, Manitoba, New Brunswick, PEI and the N.W.T. report no sites to the national list. Missing, not zero."
+  },
+  {
+   "t0": 17.6,
+   "t1": 22.8,
+   "y": 1470,
+   "kick": "Class A, highest concern",
+   "big": "86 sites",
+   "sub": "deep open shafts, tailings ponds, old buildings, chemicals"
+  }
+ ],
+ "question": {
+  "t0": 23.3,
+  "y": 1500,
+  "text": "Know an old mine near you?"
+ },
+ "credit": "Natural Resources Canada and the participating provinces and territories, National Inventory of Orphaned and Abandoned Mines (2024 update).",
+ "voice": "/nonexistent/none.wav"
+}

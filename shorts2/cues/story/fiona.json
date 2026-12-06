@@ -1,0 +1,71 @@
+{
+ "story": "storm",
+ "short": "story-fiona",
+ "storm": "AL072022",
+ "mode": "aurora",
+ "duration": 30.0,
+ "loop": true,
+ "map_y": 330,
+ "box": [
+  6600,
+  -1700,
+  9800,
+  2500
+ ],
+ "hook": {
+  "t1": 2.4,
+  "text": "The deepest storm to hit Canada"
+ },
+ "anim": [
+  [
+   2.0,
+   9.4,
+   0,
+   19
+  ],
+  [
+   9.4,
+   15.0,
+   19,
+   19
+  ],
+  [
+   15.0,
+   17.5,
+   19,
+   23
+  ]
+ ],
+ "facts": {
+  "mb": 931,
+  "next_mb": 948,
+  "with_pressure": 105,
+  "storms": 279,
+  "kmh_here": 160
+ },
+ "cards": [
+  {
+   "t0": 9.6,
+   "t1": 14.8,
+   "y": 1460,
+   "kick": "Sept 24, 2022, Nova Scotia",
+   "big": "931 mb",
+   "sub": "the lowest pressure on record near Canada, of 279 storms since 1851"
+  },
+  {
+   "t0": 15.2,
+   "t1": 20.6,
+   "y": 1460,
+   "kick": "The next lowest",
+   "big": "948 mb",
+   "sub": "Ginny, 1963. Lower pressure means a stronger storm"
+  }
+ ],
+ "question": {
+  "t0": 21.0,
+  "y": 1460,
+  "text": "Where were you for Fiona?"
+ },
+ "credit": "NOAA National Hurricane Center, HURDAT2 (1851-2025). Near Canada = centre within 100 km of land (dashed). Pressure is on file for 105 of the 279 storms.",
+ "voice": "/nonexistent/none.wav"
+}

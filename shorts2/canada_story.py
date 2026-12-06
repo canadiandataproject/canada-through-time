@@ -1,0 +1,326 @@
+"""Map-story Shorts from the explorer's new worlds (2026-12-06): drought, abandoned mines, wildfires, Fiona.
+
+  python3 shorts2/canada_story.py <cues.json> <out.mp4> [--stills t1,t2,...]
+
+One vertical map of Canada (StatCan Lambert, the explorer's own files), drawn in a route theme (style.py), with a hook,
+a moving counter, cards and a question ending. Every number on screen comes from web/data/... and is asserted here
+against the value the cue file prints, so a typo in a cue file stops the render. Music only (mix.py, steady bed).
+"""
+import json, math, subprocess, sys
+from functools import lru_cache
+from pathlib import Path
+import numpy as np
+from PIL import Image, ImageDraw
+from pyproj import Transformer
+from shapely.geometry import box as sbox, shape
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from style import MODE, font  # noqa: E402
+
+ROOT = Path(__file__).resolve().parents[1]; DATA = ROOT / "web/data"
+W, H, FPS, SS = 1080, 1920, 30, 2
+hexrgb = lambda h: tuple(int(h[i:i + 2], 16) for i in (1, 3, 5))  # noqa: E731
+mix = lambda a, b, t: tuple(int(round(a[i] + (b[i] - a[i]) * t)) for i in range(3))  # noqa: E731
+def ease(x): x = min(1, max(0, x)); return x * x * (3 - 2 * x)
+
+
+class Theme:
+    def __init__(self, mode):
+        M = MODE[mode]; self.mode = mode
+        self.bg, self.land, self.nb, self.border = hexrgb(M["bg"]), hexrgb(M["land"]), hexrgb(M["neighbour"]), hexrgb(M["border"])
+        self.ink, self.ink2, self.ink3, self.acc = hexrgb(M["ink"]), hexrgb(M["ink2"]), hexrgb(M["ink3"]), hexrgb(M["accent"])
+        self.glass = M["glass"]; self.less, self.more = hexrgb(M["less"]), hexrgb(M["more"])
+        self.sea = mix(self.bg, (0, 0, 0), 0.12) if mode != "light" else (196, 211, 229)
+
+
+class Map:
+    """Canada (and neighbours) in EPSG:3347 km, fitted into the frame width; drawn once, supersampled."""
+    def __init__(self, th, box, top, pad=30, neighbours="context"):
+        self.th, self.b, self.top, self.pad = th, box, top, pad
+        x0, y0, x1, y1 = box; self.s = (W - 2 * pad) / (x1 - x0); self.h = int(round((y1 - y0) * self.s))
+        self.base = self._draw(neighbours)
+
+    def px(self, x, y, ss=1):
+        return ((self.pad + (x - self.b[0]) * self.s) * ss, ((self.b[3] - y) * self.s) * ss)
+
+    def poly(self, d, rings, fill, ss=SS, hole=None):
+        for k, r in enumerate(rings):
+            pts = [self.px(x, y, ss) for x, y in r]
+            if len(pts) > 2: d.polygon(pts, fill=fill if k == 0 else (hole if hole is not None else fill))
+
+    def _geoms(self, path, scale=1e-3):
+        fc = json.loads(Path(path).read_text())
+        for f in fc["features"]:
+            g = f["geometry"]; polys = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
+            yield f["properties"], [[[(x * scale, y * scale) for x, y in r] for r in p] for p in polys]
+
+    def _draw(self, neighbours):
+        th = self.th; im = Image.new("RGB", (W * SS, self.h * SS), th.sea); d = ImageDraw.Draw(im)
+        if neighbours == "world":    # Natural Earth countries (lon/lat), clipped to a generous box and projected
+            tr = Transformer.from_crs("EPSG:4326", "EPSG:3347", always_xy=True)
+            fc = json.loads((ROOT / "data/raw/naturalearth/ne_50m_admin_0_countries.geojson").read_text())
+            clip = sbox(-110, 0, -20, 75)
+            for f in fc["features"]:
+                if f["properties"].get("ADMIN") == "Canada": continue
+                g = shape(f["geometry"]).intersection(clip)
+                if g.is_empty: continue
+                for p in getattr(g, "geoms", [g]):
+                    if p.geom_type != "Polygon": continue
+                    xs, ys = tr.transform(*np.array(p.exterior.coords).T)
+                    d.polygon([self.px(x / 1e3, y / 1e3, SS) for x, y in zip(xs, ys)], fill=th.nb)
+        else:
+            for _, polys in self._geoms(DATA / "context_countries.geojson"):
+                for p in polys: self.poly(d, p, th.nb, hole=th.sea)
+        self.prov = list(self._geoms(DATA / "provinces.geojson"))
+        for _, polys in self.prov:
+            for p in polys: self.poly(d, p, th.land, hole=th.sea)
+        for _, polys in self._geoms(DATA / "lakes.geojson"):
+            for p in polys: self.poly(d, p, th.sea)
+        return im
+
+    def borders(self, img_ss):
+        d = ImageDraw.Draw(img_ss, "RGBA")
+        for _, polys in self.prov:
+            for p in polys:
+                pts = [self.px(x, y, SS) for x, y in p[0]]
+                if len(pts) > 2: d.line(pts + [pts[0]], fill=(*self.th.border, 120), width=2)
+
+    def finish(self, img_ss):
+        return img_ss.resize((W, self.h), Image.LANCZOS)
+
+
+# ---------------------------------------------------------------- shared overlays
+def text_c(d, y, s, f, fill): d.text((W // 2, y), s, font=f, fill=fill, anchor="mm")
+
+def wrap(d, s, f, width):
+    out, cur = [], ""
+    for w_ in s.split():
+        if d.textlength((cur + " " + w_).strip(), font=f) > width: out.append(cur); cur = w_
+        else: cur = (cur + " " + w_).strip()
+    return out + [cur]
+
+def card(d, th, c, a, y):
+    fb = font("display", 128, 700); fk = font("ui", 46, 560); fs = font("ui", 44, 520)
+    big = c["big"]
+    while d.textlength(big, font=fb) > W - 170 and fb.size > 60: fb = font("display", fb.size - 8, 700)
+    subs = wrap(d, c.get("sub", ""), fs, W - 190) if c.get("sub") else []
+    top = y - (150 if c.get("kick") else 95); bot = y + 80 + 56 * len(subs) + (14 if subs else 0)
+    g = th.glass; d.rounded_rectangle([50, top, W - 50, bot], 30, fill=(g[0], g[1], g[2], int(min(255, g[3] * 1.35) * a)))
+    if c.get("kick"): text_c(d, y - 96, c["kick"], fk, (*th.acc, int(255 * a)))
+    text_c(d, y, big, fb, (*th.ink, int(255 * a)))
+    for j, ln in enumerate(subs): text_c(d, y + 104 + 56 * j, ln, fs, (*th.ink2, int(255 * a)))
+
+def chrome(img, d, th, cues, t):
+    """Hook (first seconds), cards, the question ending and the credit; cards fade 0.25 s."""
+    hk = cues["hook"]
+    if t < hk["t1"]:
+        a = 1 if t < hk["t1"] - 0.3 else (hk["t1"] - t) / 0.3; f = font("display", 96, 700); lines = wrap(d, hk["text"], f, W - 140)
+        for j, ln in enumerate(lines): text_c(d, 200 + 110 * j - 55 * (len(lines) - 1), ln, f, (*th.ink, int(255 * a)))
+    for c in cues["cards"]:
+        if c["t0"] <= t < c["t1"]:
+            a = min(1, (t - c["t0"]) / 0.25, (c["t1"] - t) / 0.25); card(d, th, c, a, c.get("y", 1420))
+    q = cues["question"]
+    if t >= q["t0"]:
+        a = min(1, (t - q["t0"]) / 0.3); f = font("display", 84, 700); lines = wrap(d, q["text"], f, W - 160)
+        for j, ln in enumerate(lines): text_c(d, q.get("y", 1430) + 100 * j, ln, f, (*th.ink, int(255 * a)))
+    fc = font("mono", 24, 500)
+    for j, ln in enumerate(wrap(d, cues["credit"], fc, W - 120)): text_c(d, H - 150 + 34 * j, ln, fc, (*th.ink3, 255))
+
+def strip(d, th, vals, upto, x0, y0, w, h, hi=None, col=None, label_years=None, cols=None):
+    """A bar per period up to index `upto`; bar height = value / max(vals). Bars after `upto` are ghosts."""
+    n = len(vals); mx = max(vals) or 1; bw = w / n
+    for i, v in enumerate(vals):
+        hh = max(1.5, v / mx * h); x = x0 + i * bw
+        c = (*(cols[i] if cols else (col or th.acc)), 255) if i <= upto else (*th.ink3, 46)
+        if hi is not None and i == hi and i <= upto: c = (*th.ink, 255)
+        d.rectangle([x, y0 + h - hh, x + max(1.2, bw - (1 if bw > 4 else 0)), y0 + h], fill=c)
+    if label_years:
+        f = font("mono", 24, 500)
+        for i, lab in label_years: d.text((x0 + (i + 0.5) * bw, y0 + h + 22), lab, font=f, fill=th.ink3, anchor="mm")
+
+
+# ---------------------------------------------------------------- stories
+MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+
+class Drought:
+    def __init__(self, cues):
+        self.c = cues; self.th = th = Theme(cues["mode"]); D = json.loads((DATA / "drought/cdm.json").read_text()); self.D = D
+        self.A = D["assessed_km2"]; self.sh = [a[1] / self.A for a in D["areas"]]
+        f = cues["facts"]; self.end = D["months"].index(f["peak_month"])
+        assert max(range(len(self.sh)), key=self.sh.__getitem__) == self.end and round(self.sh[self.end] * 100) == f["peak_pct"]
+        pre = [self.sh[i] for i, m in enumerate(D["months"]) if m < f["pre_before"]]; assert round(max(pre) * 100) == f["pre_max_pct"]
+        self.m = Map(th, cues["box"], cues["map_y"])
+        hot = th.less if th.mode != "light" else (205, 60, 125); deep = (110, 14, 66) if th.mode == "light" else (255, 220, 236)
+        self.cols = [mix(th.land, hot, 0.25), mix(th.land, hot, 0.5), mix(th.land, hot, 0.78), hot, mix(hot, deep, 0.55)]
+
+    @lru_cache(maxsize=4)
+    def layer(self, i):
+        mp = json.loads((DATA / f"drought/m/{self.D['months'][i]}.json").read_text())["d"]
+        im = self.m.base.copy(); d = ImageDraw.Draw(im)
+        for k in range(5):
+            for p in mp.get(str(k), []):
+                mask = Image.new("L", im.size, 0); md = ImageDraw.Draw(mask)
+                self.m.poly(md, p, 255, hole=0); im.paste(self.cols[k], mask=mask)
+        for _, polys in self.m._geoms(DATA / "lakes.geojson"):
+            for p in polys: self.m.poly(d, p, self.th.sea)
+        self.m.borders(im); return self.m.finish(im)
+
+    def idx(self, t):
+        a = self.c["anim"]; u = ease((t - a["t0"]) / (a["t1"] - a["t0"])) if a.get("ease") else min(1, max(0, (t - a["t0"]) / (a["t1"] - a["t0"])))
+        return int(round(u * self.end))
+
+    def frame(self, t):
+        th, m = self.th, self.m; i = self.idx(t)
+        img = Image.new("RGB", (W, H), th.bg); img.paste(self.layer(i), (0, m.top)); d = ImageDraw.Draw(img, "RGBA")
+        y, mo = self.D["months"][i].split("-")
+        if t >= self.c["hook"]["t1"] - 0.2:   # counter: month and the share in moderate drought or worse
+            text_c(d, 150, f"{MON[int(mo) - 1]} {y}", font("mono", 60, 600), th.ink2)
+            text_c(d, 290, f"{round(self.sh[i] * 100)}%", font("display", 200, 700), th.ink)
+            text_c(d, 420, "of the area monitored in drought", font("ui", 42, 520), th.ink2)
+        ky = m.top + m.h + 28; f = font("mono", 28, 560); x = 130
+        for k in range(5):
+            d.rounded_rectangle([x, ky, x + 34, ky + 24], 6, fill=self.cols[k]); d.text((x + 44, ky + 12), f"D{k}", font=f, fill=th.ink2, anchor="lm"); x += 170
+        d.text((W // 2, ky + 62), "abnormally dry  →  exceptional drought", font=font("ui", 30, 500), fill=th.ink3, anchor="mm")
+        sy = ky + 110; yrs = [(j, mm[:4]) for j, mm in enumerate(self.D["months"]) if mm.endswith("-01") and int(mm[:4]) % 5 == 0]
+        strip(d, th, self.sh, i, 60, sy, W - 120, 130, hi=i, col=self.cols[3], label_years=yrs)
+        chrome(img, d, th, self.c, t); return img
+
+
+class Mines:
+    CLS = "ABCDO"
+    def __init__(self, cues):
+        self.c = cues; self.th = th = Theme(cues["mode"]); O = json.loads((DATA / "mines/oam.json").read_text()); self.O = O
+        f = cues["facts"]; assert O["total"] == f["total"] and O["by_class"]["A"] == f["class_a"] and sorted(O["not_reporting"]) == sorted(f["none"])
+        self.m = Map(th, cues["box"], cues["map_y"]); rng = np.random.default_rng(7)
+        self.order = rng.permutation(len(O["sites"]))       # reveal order: random, so no province looks first
+        self.rank = np.empty(len(O["sites"]), int); self.rank[self.order] = np.arange(len(O["sites"]))
+        hot = th.less; self.cols = [hot, mix(th.land, hot, 0.72), mix(th.land, th.more, 0.75), mix(th.land, th.more, 0.45), mix(th.land, th.ink3, 0.55)]
+        base = self.m.base.copy(); self.m.borders(base); self.base = self.m.finish(base)
+        PT = O["provinces"]; self.none_polys = [p for pr, p in self.m.prov if pr["abbr"] in O["not_reporting"]]
+
+    def frame(self, t):
+        th, m, O = self.th, self.m, self.O; a = self.c["anim"]; u = min(1, max(0, (t - a["t0"]) / (a["t1"] - a["t0"])))
+        n = int(round(ease(u) * O["total"])); only_a = t >= self.c["only_a"][0] and t < self.c["only_a"][1]; gap = self.c["gap"][0] <= t < self.c["gap"][1]
+        img = Image.new("RGB", (W, H), th.bg); mp = self.base.copy(); d = ImageDraw.Draw(mp, "RGBA")
+        if gap:   # the five that send nothing: outlined and lit
+            ga = min(1, (t - self.c["gap"][0]) / 0.4, (self.c["gap"][1] - t) / 0.4)
+            for polys in self.none_polys:
+                for p in polys:
+                    pts = [m.px(x, y) for x, y in p[0]]
+                    if len(pts) > 2: d.polygon(pts, fill=(*th.more, int(70 * ga)), outline=(*th.more, int(255 * ga)))
+        for k, s in enumerate(O["sites"]):
+            if self.rank[k] >= n: continue
+            if only_a and s[2] != 0: continue
+            x, y = m.px(s[0], s[1]); r = (6 if only_a else 2.6 if s[2] <= 1 else 1.8)
+            d.ellipse([x - r, y - r, x + r, y + r], fill=(*self.cols[s[2]], 235 if s[2] <= 1 or only_a else 190))
+        img.paste(mp, (0, m.top)); d = ImageDraw.Draw(img, "RGBA")
+        if t >= self.c["hook"]["t1"] - 0.2:
+            shown = O["by_class"]["A"] if only_a else n
+            text_c(d, 200, f"{shown:,}", font("display", 200, 700), th.ink)
+            text_c(d, 330, "sites rated highest concern (class A)" if only_a else "orphaned and abandoned mine sites", font("ui", 44, 520), th.ink2)
+        ky = m.top + m.h + 40; f = font("ui", 32, 520); x = 70
+        for k, lab in enumerate(["A highest", "B", "C", "D lowest", "no class"]):
+            d.ellipse([x, ky - 11, x + 22, ky + 11], fill=self.cols[k]); d.text((x + 32, ky), lab, font=f, fill=th.ink2, anchor="lm"); x += 70 + d.textlength(lab, font=f) + 20
+        chrome(img, d, th, self.c, t); return img
+
+
+class Fires:
+    def __init__(self, cues):
+        self.c = cues; self.th = th = Theme(cues["mode"]); F = json.loads((DATA / "fires/nfdb.json").read_text()); self.F = F
+        f = cues["facts"]; Y, A = F["years"], F["area_ha"]; i23 = Y.index(f["year"])
+        assert round(A[i23] / 1e6, 1) == f["mha"] and sorted(A, reverse=True)[0] == A[i23] and A[i23] / sorted(A, reverse=True)[1] >= f["times"]
+        nxt = sorted(zip(A, Y), reverse=True)[1]; assert nxt[1] == f.get("next_year", nxt[1]) and round(nxt[0] / 1e6, 1) == f.get("next_mha", round(nxt[0] / 1e6, 1))
+        since = [k for k, y in enumerate(Y) if y >= 1990]; byc = [sum(F["area_by_cause"][k][c] for k in since) for c in range(3)]
+        assert round(byc[0] / sum(byc) * 100) == f["lightning_pct"]
+        self.m = Map(th, cues["box"], cues["map_y"]); base = self.m.base.copy(); self.m.borders(base); self.base = self.m.finish(base)
+        self.hot = th.less; self.by = {}
+        for r in F["fires"]: self.by.setdefault(r[2], []).append(r)
+        self.cum = {}
+
+    def year_at(self, t):
+        Y = self.F["years"]; segs = self.c["years"]   # [[t0, t1, y0, y1], ...] years advance linearly inside each segment
+        for t0, t1, y0, y1 in segs:
+            if t < t0: return y0
+            if t <= t1: return int(math.floor(y0 + (y1 - y0) * (t - t0) / (t1 - t0) + 1e-6))
+        return segs[-1][3]
+
+    def dots(self, im, yr, col, alpha):
+        d = ImageDraw.Draw(im, "RGBA")
+        for r in self.by.get(yr, []):
+            x, y = self.m.px(r[0], r[1]); rr = max(1.2, math.sqrt(r[5] / 100 / math.pi) * self.m.s)
+            d.ellipse([x - rr, y - rr, x + rr, y + rr], fill=(*col, alpha))
+
+    def cumulative(self, yr):   # every earlier year, dim
+        if yr in self.cum: return self.cum[yr]
+        prev = self.cumulative(yr - 1) if yr - 1 >= self.F["years"][0] else self.base
+        im = prev.copy(); self.dots(im, yr - 1, mix(self.th.land, self.th.ink3, 0.55), 150) if yr - 1 >= self.F["years"][0] else None
+        self.cum[yr] = im; return im
+
+    def frame(self, t):
+        th, F = self.th, self.F; yr = self.year_at(t); Y = F["years"]
+        mp = self.cumulative(yr).copy(); self.dots(mp, yr, self.hot, 225)
+        img = Image.new("RGB", (W, H), th.bg); img.paste(mp, (0, self.m.top)); d = ImageDraw.Draw(img, "RGBA")
+        if t >= self.c["hook"]["t1"] - 0.2:
+            text_c(d, 150, str(yr), font("mono", 72, 600), th.ink2)
+            text_c(d, 290, f"{F['area_ha'][Y.index(yr)] / 1e6:.1f} million ha", font("display", 128, 700), th.ink)
+            text_c(d, 400, "burned that year", font("ui", 44, 520), th.ink2)
+        sy = self.m.top + self.m.h + 50; yrs = [(k, str(y)) for k, y in enumerate(Y) if y % 10 == 0]
+        strip(d, th, F["area_ha"], Y.index(yr), 60, sy, W - 120, 170, hi=Y.index(yr), col=self.hot, label_years=yrs)
+        chrome(img, d, th, self.c, t); return img
+
+
+class Storm:
+    KMH = 1.852
+    def __init__(self, cues):
+        self.c = cues; self.th = th = Theme(cues["mode"]); S = json.loads((DATA / "storms/hurdat2.json").read_text())
+        st = next(s for s in S["storms"] if s["id"] == cues["storm"]); self.s = st; f = cues["facts"]
+        low = sorted((s for s in S["storms"] if s.get("near_min_mb")), key=lambda s: s["near_min_mb"])
+        assert low[0]["id"] == st["id"] and st["near_min_mb"] == f["mb"] and low[1]["near_min_mb"] == f["next_mb"] and len(low) == f["with_pressure"] and len(S["storms"]) == f["storms"]
+        assert round(st["near_max_kt"] * self.KMH, -1) == f["kmh_here"]
+        self.m = Map(th, cues["box"], cues["map_y"], neighbours="world"); base = self.m.base.copy(); self.m.borders(base); self.base = self.m.finish(base)
+        tr = st["track"]; self.pts = [self.m.px(p[0], p[1]) for p in tr]; self.kt = [p[3] for p in tr]
+        self.zone = S["zone"]
+
+    def frame(self, t):
+        th = self.th; n = len(self.pts); pos = 0.0
+        for t0, t1, p0, p1 in self.c["anim"]:   # segments [t0, t1, from point, to point]; equal ends = a hold
+            if t >= t0: pos = p0 + (p1 - p0) * min(1, (t - t0) / max(1e-9, t1 - t0))
+        k = min(int(math.floor(pos)), n - 1); fr = pos - k
+        mp = self.base.copy(); d = ImageDraw.Draw(mp, "RGBA")
+        for ring in self.zone:   # the 100 km rule, dashed
+            pts = [self.m.px(x, y) for x, y in ring]
+            for j in range(0, len(pts) - 1, 2): d.line([pts[j], pts[j + 1]], fill=(*th.ink3, 150), width=2)
+        for j in range(1, min(k + 1, n - 1) + 1):
+            w_ = 5 + self.kt[j] / 16; d.line([self.pts[j - 1], self.pts[j]], fill=(*th.less, 255), width=int(w_))
+        if k < n - 1:
+            x = self.pts[k][0] + (self.pts[k + 1][0] - self.pts[k][0]) * fr; y = self.pts[k][1] + (self.pts[k + 1][1] - self.pts[k][1]) * fr
+            d.line([self.pts[k], (x, y)], fill=(*th.less, 255), width=int(5 + self.kt[k] / 16))
+        else: x, y = self.pts[-1]
+        d.ellipse([x - 14, y - 14, x + 14, y + 14], fill=(*th.ink, 255)); d.ellipse([x - 7, y - 7, x + 7, y + 7], fill=(*th.less, 255))
+        img = Image.new("RGB", (W, H), th.bg); img.paste(mp, (0, self.m.top)); dd = ImageDraw.Draw(img, "RGBA")
+        if t >= self.c["hook"]["t1"] - 0.2:
+            kt = self.kt[min(n - 1, int(round(pos)))]
+            text_c(dd, 160, f"{round(kt * self.KMH, -1):.0f} km/h", font("display", 150, 700), th.ink)
+            text_c(dd, 280, "winds at the centre", font("ui", 42, 520), th.ink2)
+        chrome(img, dd, th, self.c, t); return img
+
+
+STORIES = {"drought": Drought, "mines": Mines, "fires": Fires, "storm": Storm}
+
+def render(cues, out):
+    S = STORIES[cues["story"]](cues); dur = cues["duration"]
+    def fr(t):
+        img = S.frame(t)
+        if cues.get("loop") and t > dur - 0.4: img = Image.blend(img, S.frame(0.0), ease((t - (dur - 0.4)) / 0.4))
+        return img
+    if "--stills" in sys.argv:
+        for t in [float(x) for x in sys.argv[sys.argv.index("--stills") + 1].split(",")]: fr(t).save(f"{out}_{t:05.1f}.png")
+        return
+    p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                          "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
+    n = int(round(dur * FPS))
+    for i in range(n): p.stdin.write(fr(i / FPS).tobytes())
+    p.stdin.close(); p.wait(); print("wrote", out, n, "frames")
+
+if __name__ == "__main__":
+    render(json.loads(Path(sys.argv[1]).read_text()), sys.argv[2])

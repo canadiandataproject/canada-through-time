@@ -2958,3 +2958,43 @@ sources:
     limitations:
       - "A monthly consensus map drawn by specialists from many indicators and reports, not a single measurement."
       - "A month with no file on the server is left out, not shown as no drought."
+  eccc_npri_releases_1993_2025:
+    title: "National Pollutant Release Inventory: bulk data, releases, 1993 to present (reporting years 1993–2025)"
+    publisher: "Environment and Climate Change Canada"
+    landing_url: "https://open.canada.ca/data/en/dataset/40e01423-7728-429c-ac9d-2954385ccdfb"
+    download_url: "https://data-donnees.az.ec.gc.ca/api/file?path=%2Fsubstances%2Fplansreports%2Freporting-facilities-pollutant-release-and-transfer-data%2Fbulk-data-files-for-all-years-releases-disposals-transfers-and-facility-locations%2FNPRI-INRP_ReleasesRejets_1993-present.csv"
+    raw_file: "data/raw/eccc/npri/NPRI-INRP_ReleasesRejets_1993-present.csv"
+    sha256: "a4d8a98ed6a401a59e8e63463186208246eb2011b2689171885b6d244523bae2"
+    retrieved: "2026-12-06"
+    reporting_period: "Reporting years 1993 to 2025; used here from 2002, the first year sulphur dioxide, nitrogen oxides and PM2.5 appear in the file"
+    coverage: "Facilities in Canada that meet NPRI reporting requirements"
+    units: "Tonnes released to air per facility, substance and year (mercury and lead in kilograms)"
+    licence: "Open Government Licence – Canada"
+    licence_url: "https://open.canada.ca/en/open-government-licence-canada"
+    attribution: "Contains information licensed under the Open Government Licence – Canada (Environment and Climate Change Canada, National Pollutant Release Inventory)."
+    quality_class: administrative_data
+    methodology_notes:
+      - "Releases to air only (stack, fugitive, storage and handling, spills, road dust and other air categories, summed per facility and year). Rows that report a sum to all media under one tonne are left out because they are not split by medium."
+      - "Substances: sulphur dioxide, nitrogen oxides (as NO2), PM2.5, mercury and lead (and their compounds). Quantities in kg, grams or tonnes are converted to one unit per substance."
+    limitations:
+      - "Facility self-reports above reporting thresholds. It does not cover vehicles, homes, farms or small sources, so it is not all pollution in Canada."
+      - "Who must report changes over time (thresholds, sectors such as oil and gas wells), so a national total from one year to the next mixes real change with changes in reporting."
+  eccc_npri_geolocations:
+    title: "National Pollutant Release Inventory: bulk data, facility locations (geolocations), 1993 to present"
+    publisher: "Environment and Climate Change Canada"
+    landing_url: "https://open.canada.ca/data/en/dataset/40e01423-7728-429c-ac9d-2954385ccdfb"
+    download_url: "https://data-donnees.az.ec.gc.ca/api/file?path=%2Fsubstances%2Fplansreports%2Freporting-facilities-pollutant-release-and-transfer-data%2Fbulk-data-files-for-all-years-releases-disposals-transfers-and-facility-locations%2FNPRI-INRP_GeolocationsGeolocalisation_1993-present.csv"
+    raw_file: "data/raw/eccc/npri/NPRI-INRP_GeolocationsGeolocalisation_1993-present.csv"
+    sha256: "6331822f2484981787ef35cfce42bf1bdb4f8e15e76cce80ee3f4bfb49c041a3"
+    retrieved: "2026-12-06"
+    reporting_period: "One row per facility that has ever reported, with its last filed report year"
+    coverage: "25,182 facilities"
+    units: "Latitude and longitude (NAD83), address, industry (NAICS) and key industrial sector"
+    licence: "Open Government Licence – Canada"
+    licence_url: "https://open.canada.ca/en/open-government-licence-canada"
+    attribution: "Contains information licensed under the Open Government Licence – Canada (Environment and Climate Change Canada, National Pollutant Release Inventory)."
+    quality_class: administrative_data
+    methodology_notes:
+      - "Locations moved to StatCan Lambert (EPSG:3347); sector groups are this project's, made from ECCC's key industrial sectors."
+    limitations:
+      - "One location per facility (its latest); facilities that moved are drawn where they last reported."

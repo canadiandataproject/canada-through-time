@@ -1,0 +1,71 @@
+{
+ "story": "fires",
+ "short": "story-fires",
+ "mode": "dark",
+ "duration": 29.0,
+ "loop": true,
+ "map_y": 470,
+ "box": [
+  3600,
+  700,
+  9150,
+  4300
+ ],
+ "hook": {
+  "t1": 2.4,
+  "text": "Every big wildfire in Canada since 1959"
+ },
+ "years": [
+  [
+   2.0,
+   10.5,
+   1959,
+   2022
+  ],
+  [
+   10.5,
+   16.0,
+   2023,
+   2023
+  ],
+  [
+   16.0,
+   17.0,
+   2023,
+   2025
+  ]
+ ],
+ "facts": {
+  "year": 2023,
+  "mha": 17.6,
+  "times": 2.0,
+  "lightning_pct": 88,
+  "next_year": 2025,
+  "next_mha": 8.7
+ },
+ "cards": [
+  {
+   "t0": 10.8,
+   "t1": 15.8,
+   "y": 1550,
+   "kick": "2023",
+   "big": "More than 2×",
+   "sub": "the area of the next-worst year (2025: 8.7 million ha)"
+  },
+  {
+   "t0": 17.2,
+   "t1": 22.6,
+   "y": 1550,
+   "kick": "Since 1990",
+   "big": "88%",
+   "sub": "of the area burned: fires started by lightning"
+  }
+ ],
+ "question": {
+  "t0": 23.0,
+  "y": 1580,
+  "text": "Where were you in 2023?"
+ },
+ "credit": "Canadian Wildland Fire Information System, National Fire Database (NRCan). Map: fires of 200 ha and up, each a circle of its burned area. Totals include all fires.",
+ "voice": "/nonexistent/none.wav"
+}

@@ -1,0 +1,53 @@
+{
+ "story": "drought",
+ "short": "story-drought",
+ "mode": "light",
+ "duration": 30.0,
+ "loop": true,
+ "map_y": 500,
+ "box": [
+  3650,
+  650,
+  9100,
+  3700
+ ],
+ "hook": {
+  "t1": 2.4,
+  "text": "How much of Canada dried out?"
+ },
+ "anim": {
+  "t0": 2.2,
+  "t1": 13.0
+ },
+ "facts": {
+  "peak_month": "2025-09",
+  "peak_pct": 69,
+  "pre_before": "2015-01",
+  "pre_max_pct": 15
+ },
+ "cards": [
+  {
+   "t0": 13.2,
+   "t1": 18.4,
+   "y": 1530,
+   "kick": "September 2025",
+   "big": "69%",
+   "sub": "in drought: the widest month since the monitor began in 2002"
+  },
+  {
+   "t0": 18.6,
+   "t1": 23.6,
+   "y": 1530,
+   "kick": "2002 to 2014",
+   "big": "15%",
+   "sub": "was the most any single month reached"
+  }
+ ],
+ "question": {
+  "t0": 24.0,
+  "y": 1540,
+  "text": "Did it reach where you live?"
+ },
+ "credit": "Agriculture and Agri-Food Canada, Canadian Drought Monitor (monthly maps, Nov 2002 to Oct 2026). Share of the area it covers: Canada except Nunavut and the Arctic islands.",
+ "voice": "/nonexistent/none.wav"
+}

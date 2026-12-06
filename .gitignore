@@ -47,3 +47,5 @@ data/raw/atp/dairy_queen_2026-11-28.geojson
 data/raw/noaa/hurdat2-1851-2025-092326.txt
 # Canadian Drought Monitor monthly zips (about 390 MB). Re-download from the URLs in data/raw/aafc/cdm/manifest.json; the pipeline checks every SHA-256.
 data/raw/aafc/cdm/*.zip
+# NPRI bulk files (ECCC, 425 MB + 14 MB). Re-download from the URLs in registry/sources.yaml (eccc_npri_*); the pipeline checks the SHA-256.
+data/raw/eccc/npri/*.csv
