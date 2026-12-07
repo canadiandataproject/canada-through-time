@@ -1,0 +1,56 @@
+{
+  "id": "collage-who-moved",
+  "title": "Who won Canada's moving game? (Collage test)",
+  "duration": 33.5,
+  "data": "timelapses/short-who-moved-where.json (Statistics Canada Table 17-10-0045-01, net interprovincial migration, July 1971 to June 2025)",
+  "cams": [
+    [0.0, 6350000, 2620000, 5900000], [3.2, 6250000, 2500000, 5200000],
+    [4.4, 7150000, 1850000, 2900000], [9.4, 7120000, 1870000, 2600000],
+    [10.6, 4750000, 2300000, 2100000], [16.0, 4780000, 2280000, 1850000],
+    [17.2, 5750000, 1950000, 3400000], [21.6, 5760000, 1960000, 3100000],
+    [22.8, 6300000, 2250000, 6600000], [29.8, 6300000, 2250000, 6300000], [33.5, 6300000, 2250000, 6050000]
+  ],
+  "highlights": [
+    {"p": "QC", "kind": "loss", "t0": 4.3, "t1": 9.4},
+    {"p": "AB", "kind": "gain", "t0": 10.4},
+    {"p": "ON", "kind": "loss", "t0": 17.6, "t1": 21.6},
+    {"p": "BC", "kind": "gain", "t0": 22.4},
+    {"p": "QC", "kind": "loss", "t0": 23.0}
+  ],
+  "arrows": [
+    {"from": [7350000, 2000000], "to": [6450000, 1550000], "t0": 4.9, "t1": 9.4, "bend": 0.3},
+    {"from": [6600000, 1500000], "to": [5000000, 2200000], "t0": 17.0, "t1": 21.6, "bend": -0.25}
+  ],
+  "cards": [
+    {"t0": 0.15, "t1": 3.1, "tab": "1971–2025", "text": "Who won Canada's moving game?"},
+    {"t0": 4.0, "t1": 9.3, "tab": "1977–78", "text": "Quebec to Ontario, in one year:", "small": "The largest one-year flow between two provinces since 1971."},
+    {"t0": 10.1, "t1": 15.9, "tab": "1980–81 → 1983–84", "text": "Alberta: boom, then bust."},
+    {"t0": 16.3, "t1": 21.5, "tab": "2023–24", "text": "Alberta's biggest gain since 1971:"},
+    {"t0": 21.8, "t1": 29.7, "tab": "JULY 1971 – JUNE 2025", "text": "Net, after 54 years:"},
+    {"t0": 29.9, "t1": 33.5, "tab": "YOUR TURN", "text": "Where does yours land?"}
+  ],
+  "ransom": [
+    {"t0": 0.9, "t1": 3.1, "text": "1971", "at": [540, 1250], "size": 160},
+    {"t0": 5.6, "t1": 9.3, "text": "46,453", "at": [540, 1330], "size": 140},
+    {"t0": 11.2, "t1": 13.4, "text": "+44,250", "at": [540, 1330], "size": 130},
+    {"t0": 13.6, "t1": 15.9, "text": "–31,986", "at": [540, 1330], "size": 130},
+    {"t0": 17.8, "t1": 21.5, "text": "+48,394", "at": [540, 1330], "size": 130},
+    {"t0": 23.2, "t1": 29.7, "text": "+718,665", "at": [330, 1275], "size": 76, "align": "left"},
+    {"t0": 24.8, "t1": 29.7, "text": "+713,526", "at": [330, 1370], "size": 76, "align": "left"},
+    {"t0": 26.4, "t1": 29.7, "text": "–652,072", "at": [330, 1465], "size": 76, "align": "left"}
+  ],
+  "pills": [
+    {"t0": 18.6, "t1": 21.5, "text": "ONTARIO –42,689", "at_m": [6650000, 1250000]},
+    {"t0": 23.0, "t1": 29.7, "text": "B.C.", "at": [230, 1275]},
+    {"t0": 24.6, "t1": 29.7, "text": "ALBERTA", "at": [210, 1370]},
+    {"t0": 26.2, "t1": 29.7, "text": "QUEBEC", "at": [215, 1465]}
+  ],
+  "marker": [
+    {"t0": 11.5, "t1": 13.4, "text": "Boom.", "at": [640, 1170], "rot": -7},
+    {"t0": 13.9, "t1": 15.9, "text": "Bust.", "at": [640, 1170], "rot": 5},
+    {"t0": 27.6, "t1": 29.7, "text": "Photo finish.", "at_m": [3700000, 3150000], "rot": -8}
+  ],
+  "source": "Source: Statistics Canada, Table 17-10-0045-01. Net = moved in from other provinces minus moved out, July 1971 to June 2025.",
+  "source_from": 29.9,
+  "source_y": 1440
+}
