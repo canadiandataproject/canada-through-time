@@ -590,12 +590,15 @@
     "caption": "Per person, it's not Ontario. P.E.I. took the most new permanent residents per 1,000 people in 8 of 11 years. Ontario's best rank: #3. 2025: Yukon. Surprised? 👇\n\nFree explorer, link in bio.\n\n#pei #canada #immigration #ontario #dataviz"
    },
    "status": {
-    "tiktok": "pending",
+    "tiktok": "scheduled",
     "youtube": "pending",
     "x": "pending"
    },
    "note": "TikTok-only race (world-cities tools/build_tiktok_races.py)",
-   "cover_ms": 20000
+   "cover_ms": 20000,
+   "buffer_ids": {
+    "tiktok": "6b1731e38f35f7986e7c5f37"
+   }
   },
   {
    "num": "41",
@@ -688,11 +691,15 @@
     "caption": "Vancouver from space: land under buildings went 165 → 252 km² since 1975. ×1.53 since 1975, #12 of 14 Canadian cities. Where would Vancouver go next? 🛰️\n\nFree explorer, link in bio.\n\n#vancouver #bc #canada #fromspace"
    },
    "status": {
-    "youtube": "pending",
-    "x": "pending",
+    "youtube": "scheduled",
+    "x": "scheduled",
     "tiktok": "pending"
    },
-   "cover_ms": 20000
+   "cover_ms": 20000,
+   "buffer_ids": {
+    "youtube": "6b1731e5471716df88496518",
+    "x": "6b1731e5e29892a89ee7eb38"
+   }
   },
   {
    "num": "N-halifax",
