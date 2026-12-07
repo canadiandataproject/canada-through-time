@@ -544,12 +544,15 @@
     "caption": "13 golden eagles tagged in the US West. 6 of them flew north to Canada for summer, one as far as 68.8°N in the Arctic. The farthest got 3,970 km from where it started. Seen one up north? 👇\n\nData: HawkWatch International (Movebank, CC0).\n\n#goldeneagle #birdmigration #canada #arctic #dataviz"
    },
    "status": {
-    "tiktok": "pending",
+    "tiktok": "scheduled",
     "youtube": "pending",
     "x": "pending"
    },
    "note": "TikTok-only migration (Aurora theme); YouTube/X cross-post added 2026-12-04",
-   "cover_ms": 22000
+   "cover_ms": 22000,
+   "buffer_ids": {
+    "tiktok": "6b16264533eb5c4cdc69cc63"
+   }
   },
   {
    "num": "40",
