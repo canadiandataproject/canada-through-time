@@ -635,10 +635,13 @@
     "caption": "Calgary, 328 neighbourhoods: household income $46.8K to $264K, born outside Canada 7% to 65%, median age 31 to 60. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#calgary #yyc #alberta #canada #dataviz"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
-   "cover_ms": 13000
+   "cover_ms": 13000,
+   "buffer_ids": {
+    "tiktok": "6b18818b368c47974a14511e"
+   }
   },
   {
    "num": "42",
@@ -747,11 +750,15 @@
     "caption": "Ottawa–Gatineau from space: land under buildings went 65 → 117 km² since 1975. ×1.80 since 1975, #6 of 14 Canadian cities. Ottawa side or Gatineau side? 🛰️\n\nFree explorer, link in bio.\n\n#ottawa #gatineau #canada #fromspace"
    },
    "status": {
-    "youtube": "pending",
-    "x": "pending",
+    "youtube": "scheduled",
+    "x": "scheduled",
     "tiktok": "pending"
    },
-   "cover_ms": 15000
+   "cover_ms": 15000,
+   "buffer_ids": {
+    "youtube": "6b18818dcd1ae0604e4f9bb4",
+    "x": "6b18818e935b6cbd932ee23f"
+   }
   },
   {
    "num": "N-fort-mcmurray-wood-buffalo",
