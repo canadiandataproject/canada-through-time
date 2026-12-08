@@ -615,11 +615,12 @@
    "status": {
     "youtube": "scheduled",
     "x": "scheduled",
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
    "buffer_ids": {
     "youtube": "6b148aaf1835e1e9e9ee8438",
-    "x": "6b148ab06f7991d6c5e8f666"
+    "x": "6b148ab06f7991d6c5e8f666",
+    "tiktok": "6b1777e12b7208a7613f74a4"
    },
    "cover_ms": 16000
   },
