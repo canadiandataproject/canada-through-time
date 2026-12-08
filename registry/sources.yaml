@@ -3043,3 +3043,181 @@ sources:
       - "Unaffordable housing (Statistics Canada): a household spends 30% or more of its total before-tax income on shelter costs. Renter households shown, with all households beside them."
     limitations:
       - "The 2021 census uses 2020 incomes, which included temporary pandemic income supports; Statistics Canada notes housing-need rates fell at the same time as those transfers rose, so 2016 and 2021 are compared with care."
+  statcan_25100015:
+    title: "Electric power generation, monthly generation by type of electricity"
+    publisher: "Statistics Canada"
+    table_id: "25-10-0015-01"
+    doi: "https://doi.org/10.25318/2510001501-eng"
+    landing_url: "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510001501"
+    download_url: "https://www150.statcan.gc.ca/n1/tbl/csv/25100015-eng.zip"
+    raw_file: "data/raw/power/25100015.zip"
+    sha256: "ba27bddc3ce30682995fcfaa9585069d79ccf3257268bc7113782afb0ccfe1ba"
+    retrieved: "2026-12-08"
+    release_in_file: "Covers January 2008 to September 2026"
+    reporting_period: "Monthly; whole years 2008 to 2025 used"
+    coverage: "Canada, the provinces and the territories; utilities and industrial producers"
+    units: "Megawatt hours"
+    licence: "Statistics Canada Open Licence"
+    licence_url: "https://www.statcan.gc.ca/en/reference/licence"
+    attribution: "Source: Statistics Canada, Table 25-10-0015-01."
+    quality_class: official_statistics
+    methodology_notes:
+      - "A year is the sum of its twelve months, all classes of producer. Hydro, nuclear, wind, solar and tidal are as published. Electricity from burning fuel is split into coal, natural gas, oil and biomass with the shares of each fuel in Tables 25-10-0019 (to 2019) and 25-10-0084 (from 2020); the split is this project's."
+    limitations:
+      - "Some provincial values are suppressed for confidentiality; a suppressed type is counted with 'other' when the province total is published."
+  statcan_25100016:
+    title: "Electric power generation, monthly receipts, deliveries and availability"
+    publisher: "Statistics Canada"
+    table_id: "25-10-0016-01"
+    doi: "https://doi.org/10.25318/2510001601-eng"
+    landing_url: "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510001601"
+    download_url: "https://www150.statcan.gc.ca/n1/tbl/csv/25100016-eng.zip"
+    raw_file: "data/raw/power/25100016.zip"
+    sha256: "71055510bfdb7b11cab672e0f34e980d5caa08638df0474b176c7808bd9afbbe"
+    retrieved: "2026-12-08"
+    release_in_file: "Covers January 2008 to September 2026"
+    reporting_period: "Monthly; whole years 2008 to 2025 used"
+    coverage: "Canada, the provinces and the territories"
+    units: "Megawatt hours"
+    licence: "Statistics Canada Open Licence"
+    licence_url: "https://www.statcan.gc.ca/en/reference/licence"
+    attribution: "Source: Statistics Canada, Table 25-10-0016-01."
+    quality_class: official_statistics
+    methodology_notes:
+      - "Receipts from and deliveries to other provinces, and purchases from and deliveries to the United States, summed over each year."
+    limitations:
+      - "The table does not say which province power came from or went to, only that it crossed a provincial or national border."
+  statcan_25100019:
+    title: "Electricity from fuels, annual generation by electric utility thermal plants (2005 to 2021)"
+    publisher: "Statistics Canada"
+    table_id: "25-10-0019-01"
+    doi: "https://doi.org/10.25318/2510001901-eng"
+    landing_url: "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510001901"
+    download_url: "https://www150.statcan.gc.ca/n1/tbl/csv/25100019-eng.zip"
+    raw_file: "data/raw/power/25100019.zip"
+    sha256: "18f0dc2765a549cc4987dd3cc2c21c2fc504973dedd41382340864e85b09e8e5"
+    retrieved: "2026-12-08"
+    reporting_period: "Annual, 2005 to 2021; used for 2008 to 2019"
+    coverage: "Canada, the provinces and the territories; electric utility thermal plants"
+    units: "Megawatt hours by fuel"
+    licence: "Statistics Canada Open Licence"
+    licence_url: "https://www.statcan.gc.ca/en/reference/licence"
+    attribution: "Source: Statistics Canada, Table 25-10-0019-01."
+    quality_class: official_statistics
+    methodology_notes:
+      - "Used only for each fuel's share of electricity from burning fuel: coal and petroleum coke, natural gas and other gases, oil products, and wood, pulping liquor and biogas."
+    limitations:
+      - "Utility plants only; industrial plants (such as pulp mills and oil sands sites) may burn a different mix."
+  statcan_25100084:
+    title: "Electricity from fuels, annual generation by electric thermal plants (2020 onward)"
+    publisher: "Statistics Canada"
+    table_id: "25-10-0084-01"
+    doi: "https://doi.org/10.25318/2510008401-eng"
+    landing_url: "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510008401"
+    download_url: "https://www150.statcan.gc.ca/n1/tbl/csv/25100084-eng.zip"
+    raw_file: "data/raw/power/25100084.zip"
+    sha256: "aad2f0d0e3d81adb41af127fdfa138d577763f289595fd4f35fa2db8c07bb226"
+    retrieved: "2026-12-08"
+    reporting_period: "Annual, 2020 to 2025"
+    coverage: "Canada, the provinces and the territories; all classes of thermal producer"
+    units: "Megawatt hours by fuel"
+    licence: "Statistics Canada Open Licence"
+    licence_url: "https://www.statcan.gc.ca/en/reference/licence"
+    attribution: "Source: Statistics Canada, Table 25-10-0084-01."
+    quality_class: official_statistics
+    methodology_notes:
+      - "Used only for each fuel's share of electricity from burning fuel, as with Table 25-10-0019."
+    limitations:
+      - "Some provincial fuel values are suppressed; where the shares cannot be worked out, that fuel power is shown as 'fuel, not split'."
+  nrcan_nacei_power_plants:
+    title: "Power Plants, 100 MW or more (North American Cooperation on Energy Information)"
+    publisher: "Natural Resources Canada"
+    landing_url: "https://open.canada.ca/data/en/dataset/40fbe40c-01cd-49d3-8add-0d20ed64c90d"
+    download_url: "https://geoappext.nrcan.gc.ca/arcgis/rest/services/NACEI/energy_infrastructure_of_north_america_en/MapServer/15/query?where=Country='Canada'&outFields=*&outSR=4326&f=json"
+    raw_file: "data/raw/power/nacei_layer15.json"
+    sha256: "8d31998ffe8766fb21d2d2687a232fc0fe17e8bc006b3246bf1f7196adf74a01"
+    retrieved: "2026-12-08"
+    reporting_period: "Plants as recorded 2015 to August 2017 (the 'Period' field of each record)"
+    coverage: "247 Canadian plants of 100 MW or more, every energy source"
+    units: "Installed capacity (MW) by energy source; point location"
+    licence: "Open Government Licence – Canada"
+    licence_url: "https://open.canada.ca/en/open-government-licence-canada"
+    attribution: "Contains information licensed under the Open Government Licence – Canada (Natural Resources Canada, North American Cooperation on Energy Information)."
+    quality_class: administrative_data
+    methodology_notes:
+      - "Locations moved to StatCan Lambert (EPSG:3347). Each plant takes the energy source the file gives as primary."
+      - "Changes since 2017 added by this project, each from a named public source: Alberta's six coal plants shown as converted to natural gas or closed (Alberta's last coal unit stopped in June 2024), and seven large plants built since (Site C, Muskrat Falls, Keeyask, Romaine-3, Napanee, Cascade, Travers Solar)."
+    limitations:
+      - "An inventory from 2017, not a live list: smaller plants built or closed since then are not shown. Capacities are as listed then."
+  nrcan_nacei_renewable_plants:
+    title: "Renewable Energy Power Plants, 1 MW or more (North American Cooperation on Energy Information)"
+    publisher: "Natural Resources Canada"
+    landing_url: "https://open.canada.ca/data/en/dataset/aae6619f-f9f3-435d-bc32-42decd58b674"
+    download_url: "https://geoappext.nrcan.gc.ca/arcgis/rest/services/NACEI/energy_infrastructure_of_north_america_en/MapServer/28/query?where=Country='Canada'&outFields=*&outSR=4326&f=json"
+    raw_file: "data/raw/power/nacei_layer28.json"
+    sha256: "6698939e544d5be79f1a457f4e5b98452c0c11fb217d509e15183e6268213e5b"
+    retrieved: "2026-12-08"
+    reporting_period: "Plants as recorded up to August 2017"
+    coverage: "1,049 Canadian renewable plants of 1 MW or more (hydro, wind, solar, biomass, tidal)"
+    units: "Installed capacity (MW); point location"
+    licence: "Open Government Licence – Canada"
+    licence_url: "https://open.canada.ca/en/open-government-licence-canada"
+    attribution: "Contains information licensed under the Open Government Licence – Canada (Natural Resources Canada, North American Cooperation on Energy Information)."
+    quality_class: administrative_data
+    methodology_notes:
+      - "Plants already in the 100 MW list (same name and province) are kept once."
+    limitations:
+      - "An inventory from 2017: wind and solar farms built since then are not shown."
+  nrcan_nacei_border_electric:
+    title: "Border Crossings, Electric Transmission Lines (North American Cooperation on Energy Information)"
+    publisher: "Natural Resources Canada"
+    landing_url: "https://open.canada.ca/data/en/dataset/aae6619f-f9f3-435d-bc32-42decd58b674"
+    download_url: "https://geoappext.nrcan.gc.ca/arcgis/rest/services/NACEI/energy_infrastructure_of_north_america_en/MapServer/1/query?where=Country='Canada'&outFields=*&outSR=4326&f=json"
+    raw_file: "data/raw/power/nacei_layer1.json"
+    sha256: "3ef33c55eeac8bff0027c60c462100982e2145c11c7e40e53145bfa74f23ea8a"
+    retrieved: "2026-12-08"
+    reporting_period: "As of August 2017"
+    coverage: "28 points where electric transmission lines cross the Canada–United States border"
+    units: "Point location, line name, owner, voltage (kV)"
+    licence: "Open Government Licence – Canada"
+    licence_url: "https://open.canada.ca/en/open-government-licence-canada"
+    attribution: "Contains information licensed under the Open Government Licence – Canada (Natural Resources Canada, North American Cooperation on Energy Information)."
+    quality_class: administrative_data
+    limitations:
+      - "Crossing points only, not the routes of the lines."
+  hydroquebec_prices_2025:
+    title: "Comparison of Electricity Prices in Major North American Cities, 2025 edition (rates in effect April 1, 2025)"
+    publisher: "Hydro-Québec"
+    landing_url: "https://www.hydroquebec.com/residential/customer-space/rates/comparison-electricity-prices.html"
+    download_url: "https://pannes.hydroquebec.com/data/documents-donnees/pdf/comparaison-prix-2025-en.pdf"
+    raw_file: "data/raw/power/hydroquebec_comparison_2025_en.pdf"
+    sha256: "ed85fe69a7a204d429109c0a7c8124000b38637a18a5c97cc02b7d0300343049"
+    retrieved: "2026-12-08"
+    reporting_period: "Rates in effect April 1 of 2021 to 2025"
+    coverage: "12 Canadian cities (2021–2025) and 10 American cities (2025)"
+    units: "Average price for a home using 1,000 kWh a month, cents per kWh, before taxes, Canadian dollars"
+    licence: "Publicly available publication; figures cited with attribution"
+    attribution: "Source: Hydro-Québec, Comparison of Electricity Prices in Major North American Cities, 2025."
+    quality_class: published_comparison
+    methodology_notes:
+      - "Monthly bill = average price × 1,000 kWh. Each place is shown the price of the nearest of the 12 cities in the same province (in Alberta, Edmonton or Calgary; in Ontario, Ottawa or Toronto)."
+    limitations:
+      - "One utility's rate in one city, for one level of use, before taxes. Rural customers, other utilities in the same province and homes using more or less power pay different prices. Published by a utility that is itself in the comparison."
+  nrcan_cgndb_hamlets_unincorporated:
+    title: "Canadian Geographical Names Database (CGNDB): hamlets and unincorporated areas"
+    publisher: "Natural Resources Canada (Geographical Names Board of Canada)"
+    landing_url: "https://natural-resources.canada.ca/earth-sciences/geography/geographical-names-board-canada"
+    download_url: "https://geogratis.gc.ca/services/geoname/en/geonames.json?concise=HAM and ?concise=UNP&generic=100 (paged)"
+    raw_file: "data/raw/nrcan/cgndb_ham_unp100.json"
+    sha256: "6f496509f554bf2ac97f84bbe741bbe2eac87e3d241e0c53b747c8bf91d9ec3d"
+    retrieved: "2026-12-08"
+    retrieved_via: "GeoNames web service (geogratis.gc.ca)"
+    reporting_period: "Names as recorded at retrieval"
+    coverage: "291 hamlets (most of the communities of Nunavut and the Northwest Territories) and 823 unincorporated areas such as Fort McMurray"
+    units: "Name and point location (latitude, longitude)"
+    licence: "Open Government Licence - Canada"
+    licence_url: "https://open.canada.ca/en/open-government-licence-canada"
+    attribution: "Contains information licensed under the Open Government Licence – Canada (Natural Resources Canada, Canadian Geographical Names Database)."
+    quality_class: administrative_data
+    methodology_notes:
+      - "Official names only. Used so that every community can be picked on the power map."
