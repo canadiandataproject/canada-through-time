@@ -654,7 +654,7 @@
    "status": {
     "youtube": "scheduled",
     "x": "scheduled",
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
    "tiktok": {
     "title": "Which province do Canadians leave? Every year since 1971",
@@ -662,7 +662,8 @@
    },
    "buffer_ids": {
     "youtube": "6b15cb5f083dff6f3f70e666",
-    "x": "6b15cb5f37b636f583f98839"
+    "x": "6b15cb5f37b636f583f98839",
+    "tiktok": "6b18cded94ff621856386de5"
    },
    "cover_ms": 21000
   },
