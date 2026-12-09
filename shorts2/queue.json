@@ -678,10 +678,13 @@
     "caption": "Red Deer, 28 neighbourhoods: household income $43.6K to $122K, median age 33 to 50, renters 7% to 80%. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#reddeer #alberta #canada #dataviz"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
-   "cover_ms": 13000
+   "cover_ms": 13000,
+   "buffer_ids": {
+    "tiktok": "6b19d679d456f1c6e627ccca"
+   }
   },
   {
    "num": "43",
@@ -806,11 +809,15 @@
     "caption": "Winnipeg from space: land under buildings went 57 → 87 km² since 1975. ×1.53 since 1975, #13 of 14 Canadian cities. Was your street here in 1975? 🛰️\n\nFree explorer, link in bio.\n\n#winnipeg #manitoba #canada #fromspace"
    },
    "status": {
-    "youtube": "pending",
-    "x": "pending",
+    "youtube": "scheduled",
+    "x": "scheduled",
     "tiktok": "pending"
    },
-   "cover_ms": 25000
+   "cover_ms": 25000,
+   "buffer_ids": {
+    "youtube": "6b19d67bc48a8497395ff227",
+    "x": "6b19d67bd456f1c6e627ccd0"
+   }
   },
   {
    "num": "N-kelowna",
