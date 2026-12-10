@@ -701,12 +701,13 @@
    "status": {
     "youtube": "scheduled",
     "x": "scheduled",
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
    "cover_ms": 20000,
    "buffer_ids": {
     "youtube": "6b1731e5471716df88496518",
-    "x": "6b1731e5e29892a89ee7eb38"
+    "x": "6b1731e5e29892a89ee7eb38",
+    "tiktok": "6b1a23cbea9a707d3940da70"
    }
   },
   {
