@@ -721,10 +721,13 @@
     "caption": "Halifax, 108 neighbourhoods: household income $42.4K to $168K, born outside Canada 2% to 33%, median age 26 to 59. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#halifax #novascotia #canada #dataviz"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
-   "cover_ms": 21000
+   "cover_ms": 21000,
+   "buffer_ids": {
+    "tiktok": "6b1b29bfffb008d725860bcb"
+   }
   },
   {
    "num": "N-saskatoon",
@@ -845,15 +848,19 @@
     "tiktok": "2026-12-19T19:00"
    },
    "status": {
-    "youtube": "pending",
-    "x": "pending",
+    "youtube": "scheduled",
+    "x": "scheduled",
     "tiktok": "pending"
    },
    "tiktok": {
     "title": "Canada's hardest city to rent in, every year since 1990",
     "caption": "Lowest apartment vacancy rate in Canada, every year since 1990: 17 different cities have been #1. Record: Kelowna, 0.0% empty (2007). 2025: Greater Sudbury, 1.3%. Is yours worse? 👇\n\nFree explorer, link in bio.\n\n#rent #housing #canada #sudbury #dataviz"
    },
-   "cover_ms": 11000
+   "cover_ms": 11000,
+   "buffer_ids": {
+    "youtube": "6b1b29c1fb84a69829edd455",
+    "x": "6b1b29c1ffb008d725860c66"
+   }
   },
   {
    "num": "N-ottawa-gatineau",
