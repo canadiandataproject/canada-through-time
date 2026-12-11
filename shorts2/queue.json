@@ -763,12 +763,13 @@
    "status": {
     "youtube": "scheduled",
     "x": "scheduled",
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
    "cover_ms": 15000,
    "buffer_ids": {
     "youtube": "6b18818dcd1ae0604e4f9bb4",
-    "x": "6b18818e935b6cbd932ee23f"
+    "x": "6b18818e935b6cbd932ee23f",
+    "tiktok": "6b1c7917f0acc85bade9603b"
    }
   },
   {
@@ -894,11 +895,15 @@
     "caption": "Saskatoon from space: land under buildings went 19 → 33 km² since 1975. ×1.78 since 1975, #7 of 14 Canadian cities. Saskatoon or Regina: which spread more? 🛰️\n\nFree explorer, link in bio.\n\n#saskatoon #saskatchewan #canada #fromspace"
    },
    "status": {
-    "youtube": "pending",
-    "x": "pending",
+    "youtube": "scheduled",
+    "x": "scheduled",
     "tiktok": "pending"
    },
-   "cover_ms": 10000
+   "cover_ms": 10000,
+   "buffer_ids": {
+    "youtube": "6b1c79198f298016c6676aa0",
+    "x": "6b1c791af0acc85bade96046"
+   }
   },
   {
    "num": "N-lethbridge",
