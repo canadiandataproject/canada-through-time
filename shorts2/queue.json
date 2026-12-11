@@ -740,10 +740,13 @@
     "caption": "Saskatoon, 65 neighbourhoods: household income $50.8K to $146K, median age 26 to 64, renters 4% to 75%. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#saskatoon #yxe #canada #dataviz"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
-   "cover_ms": 17000
+   "cover_ms": 17000,
+   "buffer_ids": {
+    "tiktok": "6b1b74c1623bb2854046197a"
+   }
   },
   {
    "num": "44",
