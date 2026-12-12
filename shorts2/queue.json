@@ -783,10 +783,13 @@
     "caption": "Fort McMurray (Wood Buffalo), 24 neighbourhoods: household income $72.0K to $240K, median age 28 to 37, renters 5% to 71%. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#fortmcmurray #woodbuffalo #alberta #canada #dataviz"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
-   "cover_ms": 9000
+   "cover_ms": 9000,
+   "buffer_ids": {
+    "tiktok": "6b1d7d93669944ad5fe649d1"
+   }
   },
   {
    "num": "N-regina",
