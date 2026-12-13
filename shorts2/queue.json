@@ -802,10 +802,13 @@
     "caption": "Regina, 61 neighbourhoods: household income $27.8K to $180K, born outside Canada 2% to 40%, median age 30 to 68. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#regina #yqr #canada #dataviz"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
-   "cover_ms": 9000
+   "cover_ms": 9000,
+   "buffer_ids": {
+    "tiktok": "6b1e60f174fb133409417190"
+   }
   },
   {
    "num": "45",
@@ -822,12 +825,13 @@
    "status": {
     "youtube": "scheduled",
     "x": "scheduled",
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
    "cover_ms": 25000,
    "buffer_ids": {
     "youtube": "6b19d67bc48a8497395ff227",
-    "x": "6b19d67bd456f1c6e627ccd0"
+    "x": "6b19d67bd456f1c6e627ccd0",
+    "tiktok": "6b1e60f2bee0e9daaece5587"
    }
   },
   {
@@ -953,11 +957,15 @@
     "caption": "Québec from space: land under buildings went 53 → 96 km² since 1975. ×1.82 since 1975, #5 of 14 Canadian cities. Was your street here in 1975? 🛰️\n\nFree explorer, link in bio.\n\n#quebeccity #quebec #canada #fromspace"
    },
    "status": {
-    "youtube": "pending",
-    "x": "pending",
+    "youtube": "scheduled",
+    "x": "scheduled",
     "tiktok": "pending"
    },
-   "cover_ms": 15000
+   "cover_ms": 15000,
+   "buffer_ids": {
+    "youtube": "6b1e60f4bee0e9daaece55ae",
+    "x": "6b1e60f474fb133409417247"
+   }
   },
   {
    "num": "N-victoria",
