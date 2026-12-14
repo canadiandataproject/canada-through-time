@@ -845,10 +845,13 @@
     "caption": "Kelowna, 52 neighbourhoods: household income $56.8K to $145K, born outside Canada 10% to 21%, median age 35 to 63. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#kelowna #okanagan #canada #dataviz"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
-   "cover_ms": 18000
+   "cover_ms": 18000,
+   "buffer_ids": {
+    "tiktok": "6b1f79ee5f81751efe4caf28"
+   }
   },
   {
    "num": "46",
@@ -861,7 +864,7 @@
    "status": {
     "youtube": "scheduled",
     "x": "scheduled",
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
    "tiktok": {
     "title": "Canada's hardest city to rent in, every year since 1990",
@@ -870,7 +873,8 @@
    "cover_ms": 11000,
    "buffer_ids": {
     "youtube": "6b1b29c1fb84a69829edd455",
-    "x": "6b1b29c1ffb008d725860c66"
+    "x": "6b1b29c1ffb008d725860c66",
+    "tiktok": "6b1f79ef5764005428be60a6"
    }
   },
   {
@@ -992,15 +996,19 @@
     "tiktok": "2026-12-23T19:00"
    },
    "status": {
-    "youtube": "pending",
-    "x": "pending",
+    "youtube": "scheduled",
+    "x": "scheduled",
     "tiktok": "pending"
    },
    "tiktok": {
     "title": "Highest median income by province, every year since 1976",
     "caption": "Ontario had Canada's highest median after-tax income 17 years straight (1984–2000). Alberta has been #1 every year since 2005. 2024: Alberta ahead by $5,800. Match your paycheque? 👇\n\nFree explorer, link in bio.\n\n#alberta #ontario #income #canada #dataviz"
    },
-   "cover_ms": 15000
+   "cover_ms": 15000,
+   "buffer_ids": {
+    "youtube": "6b1f79f1bee0e9daae22a563",
+    "x": "6b1f79f14e5641fbcc052a9f"
+   }
   },
   {
    "num": "N-winnipeg",
