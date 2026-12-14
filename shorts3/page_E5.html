@@ -1,0 +1,36 @@
+<style>
+body{background:#000;font-family:Over}
+#m{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:50% 45%}
+#m img{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.cap{position:absolute;left:60px;width:880px;text-align:center;font-weight:900;color:#fff;-webkit-text-stroke:4px #000;paint-order:stroke fill;text-shadow:0 5px 0 #000}
+#cap{top:520px;font-size:84px;line-height:1.05}
+#chip{position:absolute;left:60px;top:200px;font-weight:900;font-size:64px;padding:4px 22px;border-radius:14px;background:#fff;color:#000}
+#tag{position:absolute;left:60px;top:1190px;background:#ffe43c;color:#000;font-weight:900;font-size:56px;padding:8px 22px;border-radius:14px;opacity:0}
+#src{position:absolute;left:60px;top:1395px;width:880px;color:#fff;font-weight:600;font-size:22px;text-shadow:0 2px 4px #000}
+</style>
+<div id=m><img id=a src="" ><img id=b src=""></div>
+<div id=chip>2020</div><div class=cap id=cap></div><div id=tag>399 km² → 632 km²</div>
+<div id=src>Land covered by buildings, 1975 and 2020: EU JRC GHS-BUILT-S (satellite). Yellow = built after 1975. The Canadian Data Project</div>
+<script>
+const T=D.T,C=(x,a,b)=>Math.max(a,Math.min(b,x)),E=x=>{x=C(x,0,1);return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2},$=i=>document.getElementById(i);
+$('a').src=D.L75;$('b').src=D.L20;
+const CAP=[['t75','toronto in 1975 👀'],['now','and now'],['km','399 km² of buildings → 632 km²'],['dots','every yellow speck = built after 1975'],['ask','where\'s your street? 👇']];
+function render(t){
+ let yr=2020;
+ if(t>=T.t75&&t<T.now)yr=1975;
+ if(t>=T.km&&t<T.dots){yr=Math.floor((t-T.km)/0.6)%2?1975:2020}
+ if(t>=T.dots&&t<T.ask){yr=Math.floor((t-T.dots)/0.45)%2?1975:2020}
+ $('b').style.opacity=yr==2020?1:0;$('chip').textContent=yr;$('chip').style.background=yr==2020?'#ffe43c':'#fff';
+ // camera: push in during 'now' and 'km', zoom on a corner for 'dots', back to the opening frame for the loop
+ let s=1,x=0,y=0;
+ if(t>=T.now&&t<T.dots){const k=E((t-T.now)/(T.dots-T.now));s=1+0.35*k;y=-80*k}
+ if(t>=T.dots&&t<T.ask){const k=E((t-T.dots)/0.8);s=1.35+0.6*k;x=-120*k;y=-80-60*k}
+ if(t>=T.ask){const k=E((t-T.ask)/(D.dur-T.ask));s=1.95-0.95*k;x=-120*(1-k);y=-140*(1-k)}
+ $('m').style.transform=`translate(${x}px,${y}px) scale(${s})`;
+ let cap='toronto 1975 vs now';CAP.forEach(([b,c])=>{if(t>=T[b])cap=c});if(t>=D.dur-0.35)cap='';
+ const last=CAP.filter(([b])=>t>=T[b]).at(-1);const pop=last?C((t-T[last[0]])/0.12,0,1):1;
+ $('cap').textContent=cap;$('cap').style.transform=`scale(${0.85+0.15*pop})`;
+ $('tag').style.opacity=t>=T.km+0.8&&t<T.ask?1:0;
+}
+render(0)
+</script>

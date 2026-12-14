@@ -1,0 +1,67 @@
+<style>
+body{background:radial-gradient(ellipse at 40% 30%,#2f4a3c,#17241d 78%);color:#f3f1e8;font-family:Marker}
+#tex{position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.025) 0 3px,transparent 3px 11px)}
+.w{position:absolute;left:60px;width:880px;clip-path:inset(0 100% 0 0)}
+#q{top:186px;font-size:84px;line-height:1.02}
+#not{top:400px;font-size:58px;color:#ffe97a}
+svg{position:absolute;left:0;top:460px}
+#n1{top:930px;font-size:50px}#n2{top:1010px;font-size:50px}
+#big{top:900px;font-size:250px;line-height:1;color:#ffe97a;left:60px;width:460px}
+#bigl{top:960px;left:530px;width:420px;font-size:44px;line-height:1.1}
+#wind{top:400px;font-size:52px;color:#9fe3ff}
+#ask{top:1230px;font-size:62px;line-height:1.05;color:#ffe97a}
+#sub{position:absolute;left:60px;width:880px;top:1338px;font-family:Over;font-weight:700;font-size:32px;color:#dfe6dc;text-align:center}
+#src{position:absolute;left:60px;top:1400px;width:880px;font-family:Over;font-weight:500;font-size:22px;color:#a9b5ab}
+</style><div id=tex></div>
+<div class=w id=q>Where does P.E.I. get its power?</div>
+<div class=w id=not>Mostly... not from P.E.I.</div><div class=w id=wind>made here: wind 91% · solar 8%</div>
+<svg width=1080 height=900 viewBox="0 0 1080 900" fill=none stroke="#f3f1e8" stroke-width=7 stroke-linecap=round stroke-linejoin=round>
+ <path id=nb d="M40 330 C130 280 220 300 300 262 C360 236 400 262 450 236 C500 214 540 240 560 300 C580 360 620 380 600 430" opacity=.85 />
+ <path id=pei d="M560 170 C600 140 690 132 760 152 C830 142 900 162 950 202 C900 222 830 242 760 232 C700 242 630 232 580 212 Z" />
+ <path id=cable d="M455 240 C500 220 520 200 565 192" stroke="#ffe97a" stroke-dasharray="16 14" />
+ <path id=arrow d="M546 178 l24 14 l-22 18" stroke="#ffe97a" />
+ <g id=turb stroke="#9fe3ff" stroke-width=6><path d="M760 190 L760 110"/><path d="M760 110 l40 -22 M760 110 l-6 46 M760 110 l-36 -26"/></g>
+ <text x=640 y=110 fill="#f3f1e8" stroke=none font-family=Marker font-size=44 id=tpei>P.E.I.</text>
+ <text x=60 y=400 fill="#f3f1e8" stroke=none font-family=Marker font-size=42 id=tnb>New Brunswick</text>
+ <text x=320 y=170 fill="#ffe97a" stroke=none font-family=Marker font-size=34 id=tcab>cable</text>
+ <g id=chart opacity=0>
+  <path d="M80 380 L80 700 L960 700" stroke-width=5 />
+  <text x=86 y=370 fill="#f3f1e8" stroke=none font-family=Marker font-size=34>share brought in</text>
+  <text x=86 y=740 fill="#f3f1e8" stroke=none font-family=Marker font-size=30>2008</text><text x=880 y=740 fill="#f3f1e8" stroke=none font-family=Marker font-size=30>2025</text>
+  <path id=line stroke="#ffe97a" stroke-width=7 />
+  <text id=lab0 x=90 y=0 fill="#ffe97a" stroke=none font-family=Marker font-size=34></text><text id=lab1 x=860 y=0 fill="#ffe97a" stroke=none font-family=Marker font-size=34></text>
+ </g>
+</svg>
+<div class=w id=n1>made: 634 GWh <span id=b1 style="display:inline-block;height:22px;background:#f3f1e8;vertical-align:middle"></span></div>
+<div class=w id=n2>used: 1,690 GWh <span id=b2 style="display:inline-block;height:22px;background:#f3f1e8;vertical-align:middle"></span></div>
+<div class=w id=big>81%</div><div class=w id=bigl>of what it used came in from other provinces</div>
+<div class=w id=ask>Should the island build more of its own?</div>
+<div id=sub></div>
+<div id=src>Statistics Canada, Tables 25-10-0015 and 25-10-0016 (2025; receipts from other provinces ÷ power available). Map sketch not to scale</div>
+<script>
+const T=D.T,C=(x,a,b)=>Math.max(a,Math.min(b,x)),E=x=>1-Math.pow(1-C(x,0,1),2),$=i=>document.getElementById(i);
+const SUB=[['q','Where does P.E.I. get its power?'],['not','Mostly, not from P.E.I.'],['made','In 2025 the island made 634 GWh'],['used','It used about 1,700'],['cable','81% came in from other provinces, by cable'],['wind','What it makes is almost all wind, and a little solar'],['chart','Every year since 2008: about ¾ or more from off the island'],['ask','Should the island build more of its own?']];
+function draw(id,t0,d,t){const e=$(id),L=e.getTotalLength();e.style.strokeDasharray=L;e.style.strokeDashoffset=L*(1-E((t-t0)/d))}
+function write(id,t0,d,t){$(id).style.clipPath=`inset(0 ${100-100*E((t-t0)/d)}% 0 0)`}
+function vis(id,on){$(id).style.opacity=on?1:0}
+const W=(D.PE.length-1),px=i=>80+i*(880/W),py=v=>700-(v-50)/50*320;
+$('line').setAttribute('d',D.PE.map((v,i)=>(i?'L':'M')+px(i)+' '+py(v)).join(' '));
+$('lab0').setAttribute('y',py(D.PE[0])-16);$('lab0').textContent=Math.round(D.PE[0])+'%';$('lab1').setAttribute('y',py(D.PE.at(-1))-16);$('lab1').textContent=Math.round(D.PE.at(-1))+'%';
+function render(t){
+ write('q',0,1.6,t);
+ draw('pei',0,1.4,t);draw('nb',0.4,1.4,t);vis('tpei',t>1.0);vis('tnb',t>1.4);
+ write('not',T.not,0.9,t);vis('not',t<T.wind);
+ write('n1',T.made,0.8,t);$('b1').style.width=(634/1690*420*E((t-T.made-0.6)/0.8))+'px';
+ write('n2',T.used,0.8,t);$('b2').style.width=(420*E((t-T.used-0.6)/0.8))+'px';
+ const preChart=t<T.chart;vis('n1',t<T.cable);vis('n2',t<T.cable);
+ draw('cable',T.cable,1.2,t);draw('arrow',T.cable+1.1,0.3,t);vis('tcab',t>T.cable+0.6);
+ write('big',T.cable+0.4,0.9,t);write('bigl',T.cable+1.0,1.0,t);vis('big',preChart);vis('bigl',preChart);
+ write('wind',T.wind,1.0,t);vis('wind',t>=T.wind);vis('turb',t>=T.wind);$('turb').style.opacity=C((t-T.wind)/0.6,0,1);
+ const showMap=t<T.chart;['nb','pei','cable','arrow','tpei','tnb','tcab'].forEach(i=>$(i).style.visibility=showMap||i=='pei'||i=='tpei'?'visible':'hidden');
+ $('chart').setAttribute('opacity',t>=T.chart?1:0);draw('line',T.chart+0.3,2.2,t);vis('lab0',t>T.chart+0.5);vis('lab1',t>T.chart+2.4);
+ if(t>=T.chart){$('pei').style.opacity=0.25;$('tpei').style.opacity=0.25}
+ write('ask',T.ask,1.2,t);
+ let sub='';SUB.forEach(([b,x])=>{if(t>=T[b])sub=x});$('sub').textContent=t>=T.ask?'':sub;
+}
+render(0)
+</script>
