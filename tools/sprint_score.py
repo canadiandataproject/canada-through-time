@@ -28,7 +28,7 @@ def f(r, k):
 
 
 def metrics(r):
-    v = f(r, "views") or 0
+    v = f(r, "engaged_views") or f(r, "views") or 0   # engaged views first: public Shorts views count every start and replay
     per_k = lambda *ks: (sum(f(r, k) or 0 for k in ks) / v * 1000) if v else None   # noqa: E731
     avg = f(r, "avg_watched_s"); ln = f(r, "length_s")
     return {"stayed": f(r, "stayed_pct"), "avg_pct": (avg / ln * 100) if avg and ln else f(r, "full_watch_pct"),
@@ -52,20 +52,22 @@ for num in SP["shorts"]:
     idx[num] = {k: st.mean(v) for k, v in per.items()}
 
 metric_of = {j: X["judged_by"][j]["metric"] for j in X["judged_by"]}
-score = defaultdict(list)    # (attribute, value) -> indexes
+Wt = {k: v for k, v in X.get("weights", {}).items() if isinstance(v, (int, float))}
+score = defaultdict(list)    # (attribute, value) -> (index, weight)
 for num, s in SP["shorts"].items():
     for attr, val in s["genes"].items():
         for j in X["attributes"][attr]:
             i = idx[num].get(metric_of[j])
-            if i is not None: score[(attr, val)].append(i)
+            if i is not None: score[(attr, val)].append((i, Wt.get(j, 1)))
 
-out = [f"# {SID} scores ({SP['dates']})", "", "Index 100 = median of the last 10 regular Shorts on the same platform at 31.7 h.", "",
+out = [f"# {SID} scores ({SP['dates']})", "", "Index 100 = median of the last 10 regular Shorts on the same platform at 31.7 h. Metric weights: " + ", ".join(f"{k} {v}" for k, v in Wt.items()) + ".", "",
        "## Each Short", "", "| Short | " + " | ".join(metric_of.values()) + " |", "|---|" + "---|" * len(metric_of)]
 for num in SP["shorts"]:
     out.append(f"| {num} | " + " | ".join(f"{idx[num][m]:.0f}" if m in idx[num] else "–" for m in metric_of.values()) + " |")
 out += ["", "## Each attribute value", "", "| Attribute | Value | Score | Verdict |", "|---|---|---|---|"]
-for (attr, val), v in sorted(score.items(), key=lambda kv: -st.mean(kv[1])):
-    m = st.mean(v); verdict = "keep" if m >= 115 else "tweak" if m >= 90 else "drop"
+wmean = lambda v: sum(i * w for i, w in v) / sum(w for _, w in v)   # noqa: E731
+for (attr, val), v in sorted(score.items(), key=lambda kv: -wmean(kv[1])):
+    m = wmean(v); verdict = "keep" if m >= 115 else "tweak" if m >= 90 else "drop"
     out.append(f"| {attr} | {val} | {m:.0f} | {verdict} |")
 gut = {r["num"]: r.get("gut") for r in rows if r["num"] in SP["shorts"] and r.get("gut")}
 if gut: out += ["", "Tyson's gut score: " + ", ".join(f"{k} {v}/5" for k, v in gut.items())]

@@ -1848,12 +1848,17 @@
     "tiktok": "scheduled"
    },
    "cover_ms": 1000,
-   "note": "Sprint S1 E1: every attribute different on purpose; attributes in shorts2/experiments.json, scored by tools/sprint_score.py",
+   "note": "Sprint S1 E1: every attribute different on purpose; attributes in shorts2/experiments.json, scored by tools/sprint_score.py | Dec 14: subtitles added (research: most short-form video is watched muted)",
    "buffer_ids": {
     "youtube": "6b205a55716257528ba0034e",
     "x": "6b205a5595f1294aacdae986",
     "tiktok": "6b205a55716257528ba003e9"
-   }
+   },
+   "replace": [
+    "youtube",
+    "x",
+    "tiktok"
+   ]
   },
   {
    "num": "E2",
