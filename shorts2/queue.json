@@ -263,29 +263,23 @@
    "num": "T6",
    "media": "short-t6-fourth-city.mp4",
    "when": {
-    "tiktok": "2026-12-05T12:30",
-    "youtube": "2026-12-15T13:30",
-    "x": "2026-12-15T13:30"
+    "tiktok": "2026-12-05T12:30"
    },
    "tiktok": {
     "title": "Canada's 4th-biggest city keeps changing",
     "caption": "Calgary passed Ottawa–Gatineau for #4 in 2014. Ottawa–Gatineau took it back in 2021 by 98 people. Now Edmonton is 7,629 behind Ottawa–Gatineau for #5. Your call? 👇\n\nFree explorer, link in bio.\n\n#calgary #edmonton #ottawa #canada #dataviz"
    },
    "status": {
-    "tiktok": "scheduled",
-    "youtube": "scheduled",
-    "x": "scheduled"
+    "tiktok": "scheduled"
    },
    "note": "TikTok-only race (world-cities tools/build_tiktok_races.py)",
    "buffer_ids": {
-    "tiktok": "6b12fe3dd8e0a5f40ba0da15",
-    "youtube": "6b130a1ee6d8f4e4b99b534e",
-    "x": "6b130a1eeeb274c85cfa760d"
+    "tiktok": "6b12fe3dd8e0a5f40ba0da15"
    },
-   "cancel": [
-    "youtube",
-    "x"
-   ]
+   "cancelled": {
+    "youtube": "2026-12-15T13:30",
+    "x": "2026-12-15T13:30"
+   }
   },
   {
    "num": "34",
@@ -355,29 +349,23 @@
    "num": "T8",
    "media": "short-t8-where-canadians-move.mp4",
    "when": {
-    "tiktok": "2026-12-07T12:30",
-    "youtube": "2026-12-17T13:30",
-    "x": "2026-12-17T13:30"
+    "tiktok": "2026-12-07T12:30"
    },
    "tiktok": {
     "title": "Where Canadians move, every year since 1971",
     "caption": "Every year since 1971, one province gains the most people from the rest of Canada. Only 3 have ever been #1. 2023–24: Alberta +48,394, the most any province has ever gained. Ontario −42,689, its worst year on record. Where did you move from? 👇\n\nFree explorer, link in bio.\n\n#alberta #ontario #bc #canada #dataviz"
    },
    "status": {
-    "tiktok": "scheduled",
-    "youtube": "scheduled",
-    "x": "scheduled"
+    "tiktok": "scheduled"
    },
    "note": "TikTok-only race (world-cities tools/build_tiktok_races.py)",
    "buffer_ids": {
-    "tiktok": "6b130a1feeb274c85cfa7640",
-    "youtube": "6b130a1f8375ebce2d71e8ba",
-    "x": "6b130a206a4ff8487fa63ba9"
+    "tiktok": "6b130a1feeb274c85cfa7640"
    },
-   "cancel": [
-    "youtube",
-    "x"
-   ]
+   "cancelled": {
+    "youtube": "2026-12-17T13:30",
+    "x": "2026-12-17T13:30"
+   }
   },
   {
    "num": "36",
@@ -760,8 +748,6 @@
    "num": "44",
    "media": "short-44-space-ottawa.mp4",
    "when": {
-    "youtube": "2026-12-16T13:30",
-    "x": "2026-12-16T13:30",
     "tiktok": "2027-02-01T19:00"
    },
    "tiktok": {
@@ -769,24 +755,15 @@
     "caption": "Ottawa–Gatineau from space: land under buildings went 65 → 117 km² since 1975. ×1.80 since 1975, #6 of 14 Canadian cities. Ottawa side or Gatineau side? 🛰️\n\nFree explorer, link in bio.\n\n#ottawa #gatineau #canada #fromspace"
    },
    "status": {
-    "youtube": "scheduled",
-    "x": "scheduled",
-    "tiktok": "scheduled"
+    "tiktok": "pending"
    },
    "cover_ms": 15000,
-   "buffer_ids": {
-    "youtube": "6b18818dcd1ae0604e4f9bb4",
-    "x": "6b18818e935b6cbd932ee23f",
-    "tiktok": "6b1c7917f0acc85bade9603b"
-   },
-   "cancel": [
-    "youtube",
-    "x"
-   ],
-   "replace": [
-    "tiktok"
-   ],
-   "note": "Dec 14: off YouTube/X for sprint S1 (blue look paused on YouTube); TikTok moved to 2027-02-01"
+   "buffer_ids": {},
+   "note": "Dec 14: off YouTube/X for sprint S1 (blue look paused on YouTube); TikTok moved to 2027-02-01",
+   "cancelled": {
+    "youtube": "2026-12-16T13:30",
+    "x": "2026-12-16T13:30"
+   }
   },
   {
    "num": "N-fort-mcmurray-wood-buffalo",
@@ -830,8 +807,6 @@
    "num": "45",
    "media": "short-45-space-winnipeg.mp4",
    "when": {
-    "youtube": "2026-12-18T13:30",
-    "x": "2026-12-18T13:30",
     "tiktok": "2027-02-02T19:00"
    },
    "tiktok": {
@@ -839,24 +814,15 @@
     "caption": "Winnipeg from space: land under buildings went 57 → 87 km² since 1975. ×1.53 since 1975, #13 of 14 Canadian cities. Was your street here in 1975? 🛰️\n\nFree explorer, link in bio.\n\n#winnipeg #manitoba #canada #fromspace"
    },
    "status": {
-    "youtube": "scheduled",
-    "x": "scheduled",
-    "tiktok": "scheduled"
+    "tiktok": "pending"
    },
    "cover_ms": 25000,
-   "buffer_ids": {
-    "youtube": "6b19d67bc48a8497395ff227",
-    "x": "6b19d67bd456f1c6e627ccd0",
-    "tiktok": "6b1e60f2bee0e9daaece5587"
-   },
-   "cancel": [
-    "youtube",
-    "x"
-   ],
-   "replace": [
-    "tiktok"
-   ],
-   "note": "Dec 14: off YouTube/X for sprint S1 (blue look paused on YouTube); TikTok moved to 2027-02-02"
+   "buffer_ids": {},
+   "note": "Dec 14: off YouTube/X for sprint S1 (blue look paused on YouTube); TikTok moved to 2027-02-02",
+   "cancelled": {
+    "youtube": "2026-12-18T13:30",
+    "x": "2026-12-18T13:30"
+   }
   },
   {
    "num": "N-kelowna",
@@ -881,33 +847,22 @@
    "num": "46",
    "media": "short-46-hardest-to-rent.mp4",
    "when": {
-    "youtube": "2026-12-19T13:30",
-    "x": "2026-12-19T13:30",
     "tiktok": "2027-02-03T19:00"
    },
    "status": {
-    "youtube": "scheduled",
-    "x": "scheduled",
-    "tiktok": "scheduled"
+    "tiktok": "pending"
    },
    "tiktok": {
     "title": "Canada's hardest city to rent in, every year since 1990",
     "caption": "Lowest apartment vacancy rate in Canada, every year since 1990: 17 different cities have been #1. Record: Kelowna, 0.0% empty (2007). 2025: Greater Sudbury, 1.3%. Is yours worse? 👇\n\nFree explorer, link in bio.\n\n#rent #housing #canada #sudbury #dataviz"
    },
    "cover_ms": 11000,
-   "buffer_ids": {
-    "youtube": "6b1b29c1fb84a69829edd455",
-    "x": "6b1b29c1ffb008d725860c66",
-    "tiktok": "6b1f79ef5764005428be60a6"
-   },
-   "cancel": [
-    "youtube",
-    "x"
-   ],
-   "replace": [
-    "tiktok"
-   ],
-   "note": "Dec 14: off YouTube/X for sprint S1 (blue look paused on YouTube); TikTok moved to 2027-02-03"
+   "buffer_ids": {},
+   "note": "Dec 14: off YouTube/X for sprint S1 (blue look paused on YouTube); TikTok moved to 2027-02-03",
+   "cancelled": {
+    "youtube": "2026-12-19T13:30",
+    "x": "2026-12-19T13:30"
+   }
   },
   {
    "num": "N-ottawa-gatineau",
@@ -1071,11 +1026,15 @@
     "caption": "Regina from space: land under buildings went 19 → 31 km² since 1975. ×1.59 since 1975, #10 of 14 Canadian cities. Regina or Saskatoon: which spread more? 🛰️\n\nFree explorer, link in bio.\n\n#regina #saskatchewan #canada #fromspace"
    },
    "status": {
-    "youtube": "pending",
-    "x": "pending",
+    "youtube": "scheduled",
+    "x": "scheduled",
     "tiktok": "pending"
    },
-   "cover_ms": 10000
+   "cover_ms": 10000,
+   "buffer_ids": {
+    "youtube": "6b205a5e95f1294aacdaeb47",
+    "x": "6b205a5e95f1294aacdaeb48"
+   }
   },
   {
    "num": "N-st-john-s",
@@ -1884,12 +1843,17 @@
     "caption": "Alberta made 78% of its electricity from coal in 2008. In 2025: 0%. But most of it went to natural gas: 17% → 74%. What should power Alberta next? ⚡\n\nFree explorer, link in bio.\n\n#alberta #canada #electricity #coal"
    },
    "status": {
-    "youtube": "pending",
-    "x": "pending",
-    "tiktok": "pending"
+    "youtube": "scheduled",
+    "x": "scheduled",
+    "tiktok": "scheduled"
    },
    "cover_ms": 1000,
-   "note": "Sprint S1 E1: every attribute different on purpose; attributes in shorts2/experiments.json, scored by tools/sprint_score.py"
+   "note": "Sprint S1 E1: every attribute different on purpose; attributes in shorts2/experiments.json, scored by tools/sprint_score.py",
+   "buffer_ids": {
+    "youtube": "6b205a55716257528ba0034e",
+    "x": "6b205a5595f1294aacdae986",
+    "tiktok": "6b205a55716257528ba003e9"
+   }
   },
   {
    "num": "E2",
@@ -1904,12 +1868,17 @@
     "caption": "1,000 kWh a month, before taxes (April 2025): Montréal $83, Winnipeg $105, Toronto $156, Halifax $205, Calgary $229. New York: $525. Where's your city on this road? 💡\n\nFree explorer, link in bio.\n\n#canada #powerbill #electricity #costofliving"
    },
    "status": {
-    "youtube": "pending",
-    "x": "pending",
-    "tiktok": "pending"
+    "youtube": "scheduled",
+    "x": "scheduled",
+    "tiktok": "scheduled"
    },
    "cover_ms": 15000,
-   "note": "Sprint S1 E2: every attribute different on purpose; attributes in shorts2/experiments.json, scored by tools/sprint_score.py"
+   "note": "Sprint S1 E2: every attribute different on purpose; attributes in shorts2/experiments.json, scored by tools/sprint_score.py",
+   "buffer_ids": {
+    "youtube": "6b205a56716257528ba003eb",
+    "x": "6b205a5795f1294aacdae9c2",
+    "tiktok": "6b205a57716257528ba003ee"
+   }
   },
   {
    "num": "E3",
@@ -1924,12 +1893,17 @@
     "caption": "July 1977 to June 1978: Quebec lost 46,429 people (net) to the rest of Canada. Still the record. 2nd: Ontario, 2023–24 (−42,689). Did your family move provinces? 📺\n\nFree explorer, link in bio.\n\n#quebec #canada #history #1977"
    },
    "status": {
-    "youtube": "pending",
-    "x": "pending",
-    "tiktok": "pending"
+    "youtube": "scheduled",
+    "x": "scheduled",
+    "tiktok": "scheduled"
    },
    "cover_ms": 9500,
-   "note": "Sprint S1 E3: every attribute different on purpose; attributes in shorts2/experiments.json, scored by tools/sprint_score.py"
+   "note": "Sprint S1 E3: every attribute different on purpose; attributes in shorts2/experiments.json, scored by tools/sprint_score.py",
+   "buffer_ids": {
+    "youtube": "6b205a5893f8a271d9388603",
+    "x": "6b205a5993f8a271d938864e",
+    "tiktok": "6b205a598e94aac05a3b8b86"
+   }
   },
   {
    "num": "E4",
@@ -1944,12 +1918,17 @@
     "caption": "Mostly not from P.E.I. In 2025 the island made 634 GWh and used 1,690: about 81% came in from other provinces by cable. What it makes is almost all wind. Should it build more of its own? 🏝️\n\nFree explorer, link in bio.\n\n#pei #princeedwardisland #canada #energy"
    },
    "status": {
-    "youtube": "pending",
-    "x": "pending",
-    "tiktok": "pending"
+    "youtube": "scheduled",
+    "x": "scheduled",
+    "tiktok": "scheduled"
    },
    "cover_ms": 17500,
-   "note": "Sprint S1 E4: every attribute different on purpose; attributes in shorts2/experiments.json, scored by tools/sprint_score.py"
+   "note": "Sprint S1 E4: every attribute different on purpose; attributes in shorts2/experiments.json, scored by tools/sprint_score.py",
+   "buffer_ids": {
+    "youtube": "6b205a5a57d19cfb1657e720",
+    "x": "6b205a5a57d19cfb1657e721",
+    "tiktok": "6b205a5bf889dc38eb823afd"
+   }
   },
   {
    "num": "E5",
@@ -1964,12 +1943,16 @@
     "caption": "toronto in 1975 vs 2020 from space 👀 land covered by buildings: 399 km² → 632 km². yellow = built after 1975. where's your street? 👇\n\nFree explorer, link in bio.\n\n#toronto #ontario #canada #fromspace"
    },
    "status": {
-    "youtube": "pending",
-    "x": "pending",
+    "youtube": "scheduled",
+    "x": "scheduled",
     "tiktok": "pending"
    },
    "cover_ms": 4500,
-   "note": "Sprint S1 E5: every attribute different on purpose; attributes in shorts2/experiments.json, scored by tools/sprint_score.py"
+   "note": "Sprint S1 E5: every attribute different on purpose; attributes in shorts2/experiments.json, scored by tools/sprint_score.py",
+   "buffer_ids": {
+    "youtube": "6b205a5c57d19cfb1657e726",
+    "x": "6b205a5d716257528ba0044d"
+   }
   }
  ]
 }
