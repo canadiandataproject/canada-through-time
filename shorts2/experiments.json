@@ -1,0 +1,70 @@
+{
+ "about": "Shorts sprints (Tyson, Dec 14 2026): 5 Shorts, each different on every attribute; every attribute is judged only by the metric it controls (see 'judged_by'); after 5, keep / tweak / drop, then 5 more. Scored by tools/sprint_score.py from shorts2/metrics.csv.",
+ "judged_by": {
+  "first_look": {"metric": "stayed", "why": "YouTube 'stayed to watch' (viewed vs swiped away) is decided in the first second: look, typography, opening frame and hook"},
+  "hold": {"metric": "avg_pct", "why": "average % of the Short watched (TikTok: full-watch %) is decided by what happens after the first second: pace, voice, audio, visualization, graph style, length, captions"},
+  "talk": {"metric": "talk_per_k", "why": "likes + comments per 1,000 views: topic, hook type, ending"},
+  "spread": {"metric": "spread_per_k", "why": "shares + saves per 1,000 views: topic, visualization"},
+  "follow": {"metric": "follow_per_k", "why": "new followers/subscribers per 1,000 views: voice, look, topic"},
+  "reach": {"metric": "views_31h", "why": "views at 31.7 h: everything together (reported, not used to judge any one attribute)"}
+ },
+ "attributes": {
+  "look": ["first_look", "follow"],
+  "typography": ["first_look"],
+  "opening": ["first_look"],
+  "hook": ["first_look", "talk"],
+  "pace": ["hold"],
+  "length": ["hold"],
+  "voice": ["hold", "follow"],
+  "audio": ["hold"],
+  "visualization": ["hold", "spread"],
+  "graph": ["hold"],
+  "captions": ["hold"],
+  "ending": ["talk"],
+  "topic": ["talk", "spread", "follow"]
+ },
+ "rules": {
+  "baseline": "index 100 = median of the last 10 non-sprint posts on that platform at the same read (31.7 h)",
+  "keep": "attribute value scores >= 115 on its judging metrics: carry it into the next sprint",
+  "tweak": "90-115: carry it with one change",
+  "drop": "< 90: drop it",
+  "confidence": "a value seen in 1 Short is a hint; 3+ Shorts makes it a rule in claude/shorts-playbook.md",
+  "next_sprint": "each new Short keeps at least 2 'keep' values and tests at least 3 new ones; one Short ('champion') combines every 'keep' so far",
+  "gut": "Tyson's 1-5 rating per Short is recorded too (taste counts), shown beside the scores, not mixed into them"
+ },
+ "sprints": [
+  {
+   "id": "S1",
+   "dates": "2026-12-15 to 2026-12-19",
+   "controls": ["47 Saskatoon from space (YouTube Dec 20, old blue look)", "T7 Fastest-growing city race (YouTube Dec 21, old blue look)"],
+   "evaluate": "2026-12-21 night (31.7 h after the last control)",
+   "shorts": {
+    "E1": {"date": "2026-12-15", "title": "Alberta ran on coal. Then it stopped.", "genes": {
+     "look": "ink black + hot pink", "typography": "Climate Crisis melting display + Anton", "opening": "giant word COAL already on screen, year counter running at frame 0",
+     "hook": "bold claim", "pace": "fast: a new beat every ~2 s, first number at 0.5 s", "length": "short (~24 s)",
+     "voice": "synthetic US male, deadpan (Kokoro am_michael)", "audio": "pulse electronic, 120 bpm", "visualization": "kinetic typography",
+     "graph": "one 100% stacked bar morphing year by year", "captions": "none (the type is the caption)", "ending": "open question (what next?)", "topic": "energy, Alberta"}},
+    "E2": {"date": "2026-12-16", "title": "Same power. Very different bill.", "genes": {
+     "look": "highway signage (green, reflective white, night road)", "typography": "Overpass (highway lettering)", "opening": "driving toward a sign that already shows a price",
+     "hook": "'you' relatable", "pace": "medium: one sign every ~3 s", "length": "medium (~30 s)",
+     "voice": "synthetic US female, warm (Kokoro af_heart)", "audio": "chill keys, 84 bpm", "visualization": "signs passing overhead (ranked list)",
+     "graph": "ranked list, no bars", "captions": "small subtitles", "ending": "comment prompt (where's your city?)", "topic": "cost of living, power bills"}},
+    "E3": {"date": "2026-12-17", "title": "The biggest exodus from one province. Ever.", "genes": {
+     "look": "1977 TV text page (black, primary colours, scanlines)", "typography": "VT323 pixel mono", "opening": "page typing itself in at frame 0",
+     "hook": "superlative / curiosity", "pace": "slow: typewriter reveals", "length": "long (~35 s)",
+     "voice": "none (text only)", "audio": "calm pad, slow", "visualization": "retro text page",
+     "graph": "block bars + block-character timeline", "captions": "the text is the story", "ending": "punchline fact + personal question", "topic": "migration, history"}},
+    "E4": {"date": "2026-12-18", "title": "Where does P.E.I. get its power?", "genes": {
+     "look": "chalkboard (green-black, chalk yellow)", "typography": "Permanent Marker hand lettering", "opening": "chalk drawing the island at frame 0",
+     "hook": "question", "pace": "medium-slow: drawn live", "length": "medium (~32 s)",
+     "voice": "synthetic British male, teacher (Kokoro bm_george)", "audio": "channel's usual steady bed (control)", "visualization": "hand-drawn map with arrows",
+     "graph": "hand-drawn line chart", "captions": "chalk subtitles", "ending": "opinion question (should it build its own?)", "topic": "energy, Atlantic"}},
+    "E5": {"date": "2026-12-19", "title": "toronto 1975 vs now", "genes": {
+     "look": "native creator (full-bleed satellite, app-style captions)", "typography": "Overpass Black with outline, lowercase", "opening": "Toronto 2020 lit, hard cut to 1975 at 0.6 s",
+     "hook": "casual before/after", "pace": "very fast: a cut every ~1.2 s", "length": "very short (~18 s, loops)",
+     "voice": "synthetic US female, casual (Kokoro af_bella)", "audio": "pulse electronic, sped up (~132 bpm)", "visualization": "full-bleed satellite, before/after flicker",
+     "graph": "none (one number tag)", "captions": "big outlined app-style captions", "ending": "loop back to the start", "topic": "cities, sprawl"}}
+   }
+  }
+ ]
+}

@@ -281,7 +281,11 @@
     "tiktok": "6b12fe3dd8e0a5f40ba0da15",
     "youtube": "6b130a1ee6d8f4e4b99b534e",
     "x": "6b130a1eeeb274c85cfa760d"
-   }
+   },
+   "cancel": [
+    "youtube",
+    "x"
+   ]
   },
   {
    "num": "34",
@@ -369,7 +373,11 @@
     "tiktok": "6b130a1feeb274c85cfa7640",
     "youtube": "6b130a1f8375ebce2d71e8ba",
     "x": "6b130a206a4ff8487fa63ba9"
-   }
+   },
+   "cancel": [
+    "youtube",
+    "x"
+   ]
   },
   {
    "num": "36",
@@ -754,7 +762,7 @@
    "when": {
     "youtube": "2026-12-16T13:30",
     "x": "2026-12-16T13:30",
-    "tiktok": "2026-12-16T19:00"
+    "tiktok": "2027-02-01T19:00"
    },
    "tiktok": {
     "title": "Ottawa–Gatineau from space, 1975 to 2020",
@@ -770,7 +778,15 @@
     "youtube": "6b18818dcd1ae0604e4f9bb4",
     "x": "6b18818e935b6cbd932ee23f",
     "tiktok": "6b1c7917f0acc85bade9603b"
-   }
+   },
+   "cancel": [
+    "youtube",
+    "x"
+   ],
+   "replace": [
+    "tiktok"
+   ],
+   "note": "Dec 14: off YouTube/X for sprint S1 (blue look paused on YouTube); TikTok moved to 2027-02-01"
   },
   {
    "num": "N-fort-mcmurray-wood-buffalo",
@@ -816,7 +832,7 @@
    "when": {
     "youtube": "2026-12-18T13:30",
     "x": "2026-12-18T13:30",
-    "tiktok": "2026-12-18T19:00"
+    "tiktok": "2027-02-02T19:00"
    },
    "tiktok": {
     "title": "Winnipeg from space, 1975 to 2020",
@@ -832,7 +848,15 @@
     "youtube": "6b19d67bc48a8497395ff227",
     "x": "6b19d67bd456f1c6e627ccd0",
     "tiktok": "6b1e60f2bee0e9daaece5587"
-   }
+   },
+   "cancel": [
+    "youtube",
+    "x"
+   ],
+   "replace": [
+    "tiktok"
+   ],
+   "note": "Dec 14: off YouTube/X for sprint S1 (blue look paused on YouTube); TikTok moved to 2027-02-02"
   },
   {
    "num": "N-kelowna",
@@ -859,7 +883,7 @@
    "when": {
     "youtube": "2026-12-19T13:30",
     "x": "2026-12-19T13:30",
-    "tiktok": "2026-12-19T19:00"
+    "tiktok": "2027-02-03T19:00"
    },
    "status": {
     "youtube": "scheduled",
@@ -875,7 +899,15 @@
     "youtube": "6b1b29c1fb84a69829edd455",
     "x": "6b1b29c1ffb008d725860c66",
     "tiktok": "6b1f79ef5764005428be60a6"
-   }
+   },
+   "cancel": [
+    "youtube",
+    "x"
+   ],
+   "replace": [
+    "tiktok"
+   ],
+   "note": "Dec 14: off YouTube/X for sprint S1 (blue look paused on YouTube); TikTok moved to 2027-02-03"
   },
   {
    "num": "N-ottawa-gatineau",
@@ -1838,6 +1870,106 @@
     "tiktok": "pending"
    },
    "cover_ms": 16500
+  },
+  {
+   "num": "E1",
+   "media": "short-e1-alberta-coal.mp4",
+   "when": {
+    "youtube": "2026-12-15T13:30",
+    "x": "2026-12-15T13:30",
+    "tiktok": "2026-12-15T19:00"
+   },
+   "tiktok": {
+    "title": "Alberta ran on coal. Then it stopped.",
+    "caption": "Alberta made 78% of its electricity from coal in 2008. In 2025: 0%. But most of it went to natural gas: 17% → 74%. What should power Alberta next? ⚡\n\nFree explorer, link in bio.\n\n#alberta #canada #electricity #coal"
+   },
+   "status": {
+    "youtube": "pending",
+    "x": "pending",
+    "tiktok": "pending"
+   },
+   "cover_ms": 1000,
+   "note": "Sprint S1 E1: every attribute different on purpose; attributes in shorts2/experiments.json, scored by tools/sprint_score.py"
+  },
+  {
+   "num": "E2",
+   "media": "short-e2-power-bills.mp4",
+   "when": {
+    "youtube": "2026-12-16T13:30",
+    "x": "2026-12-16T13:30",
+    "tiktok": "2026-12-16T19:00"
+   },
+   "tiktok": {
+    "title": "Same power. Very different bill.",
+    "caption": "1,000 kWh a month, before taxes (April 2025): Montréal $83, Winnipeg $105, Toronto $156, Halifax $205, Calgary $229. New York: $525. Where's your city on this road? 💡\n\nFree explorer, link in bio.\n\n#canada #powerbill #electricity #costofliving"
+   },
+   "status": {
+    "youtube": "pending",
+    "x": "pending",
+    "tiktok": "pending"
+   },
+   "cover_ms": 15000,
+   "note": "Sprint S1 E2: every attribute different on purpose; attributes in shorts2/experiments.json, scored by tools/sprint_score.py"
+  },
+  {
+   "num": "E3",
+   "media": "short-e3-quebec-1977.mp4",
+   "when": {
+    "youtube": "2026-12-17T13:30",
+    "x": "2026-12-17T13:30",
+    "tiktok": "2026-12-17T19:00"
+   },
+   "tiktok": {
+    "title": "The biggest exodus from one province. Ever.",
+    "caption": "July 1977 to June 1978: Quebec lost 46,429 people (net) to the rest of Canada. Still the record. 2nd: Ontario, 2023–24 (−42,689). Did your family move provinces? 📺\n\nFree explorer, link in bio.\n\n#quebec #canada #history #1977"
+   },
+   "status": {
+    "youtube": "pending",
+    "x": "pending",
+    "tiktok": "pending"
+   },
+   "cover_ms": 9500,
+   "note": "Sprint S1 E3: every attribute different on purpose; attributes in shorts2/experiments.json, scored by tools/sprint_score.py"
+  },
+  {
+   "num": "E4",
+   "media": "short-e4-pei-power.mp4",
+   "when": {
+    "youtube": "2026-12-18T13:30",
+    "x": "2026-12-18T13:30",
+    "tiktok": "2026-12-18T19:00"
+   },
+   "tiktok": {
+    "title": "Where does P.E.I. get its power?",
+    "caption": "Mostly not from P.E.I. In 2025 the island made 634 GWh and used 1,690: about 81% came in from other provinces by cable. What it makes is almost all wind. Should it build more of its own? 🏝️\n\nFree explorer, link in bio.\n\n#pei #princeedwardisland #canada #energy"
+   },
+   "status": {
+    "youtube": "pending",
+    "x": "pending",
+    "tiktok": "pending"
+   },
+   "cover_ms": 17500,
+   "note": "Sprint S1 E4: every attribute different on purpose; attributes in shorts2/experiments.json, scored by tools/sprint_score.py"
+  },
+  {
+   "num": "E5",
+   "media": "short-e5-toronto-native.mp4",
+   "when": {
+    "youtube": "2026-12-19T13:30",
+    "x": "2026-12-19T13:30",
+    "tiktok": "2026-12-19T19:00"
+   },
+   "tiktok": {
+    "title": "toronto 1975 vs now",
+    "caption": "toronto in 1975 vs 2020 from space 👀 land covered by buildings: 399 km² → 632 km². yellow = built after 1975. where's your street? 👇\n\nFree explorer, link in bio.\n\n#toronto #ontario #canada #fromspace"
+   },
+   "status": {
+    "youtube": "pending",
+    "x": "pending",
+    "tiktok": "pending"
+   },
+   "cover_ms": 4500,
+   "note": "Sprint S1 E5: every attribute different on purpose; attributes in shorts2/experiments.json, scored by tools/sprint_score.py"
   }
  ]
 }

@@ -74,11 +74,11 @@ def main():
         if c and "x" in e["when"] and len(c["x"]) > 280: problems.append(f'#{e["num"]}: X text {len(c["x"])} > 280')
         if "tiktok" in e["when"] and (len(e["tiktok"]["caption"]) > 2200 or len(e["tiktok"]["title"]) > 90): problems.append(f'#{e["num"]}: TikTok text too long')
         for site, w in e["when"].items():
-            if e.get("status", {}).get(site, "pending") == "pending" and datetime.datetime.fromisoformat(w).replace(tzinfo=TZ) <= now + datetime.timedelta(minutes=10):
+            if site not in e.get("cancel", []) and e.get("status", {}).get(site, "pending") == "pending" and datetime.datetime.fromisoformat(w).replace(tzinfo=TZ) <= now + datetime.timedelta(minutes=10):
                 problems.append(f'#{e["num"]} {site}: {w} is in the past')
         days = {}
     for e in qd["shorts"]:   # never two of our new Shorts on YouTube the same day
-        if "youtube" not in e["when"]: continue   # TikTok-only Shorts
+        if "youtube" not in e["when"] or "youtube" in e.get("cancel", []): continue   # TikTok-only Shorts, or being taken off YouTube
         d = e["when"]["youtube"][:10]
         if d in days: problems.append(f'#{e["num"]} and #{days[d]} both on YouTube {d}')
         days[d] = e["num"]
@@ -94,6 +94,15 @@ def main():
                 print(f'#{e["num"]} {site}: delete {pid} -> {res.get("__typename") or json.dumps(r)[:200]}')
                 e["buffer_ids"].pop(site, None)
             e.setdefault("status", {})[site] = "pending"; e.get("errors", {}).pop(site, None); changed = True
+    for e in qd["shorts"]:   # "cancel": [sites] = take the post off that site: delete the Buffer post and drop the site from "when"
+        for site in e.pop("cancel", []):
+            pid = e.get("buffer_ids", {}).get(site)
+            if pid:
+                r = q(D, {"i": {"id": pid}}); res = (r.get("data") or {}).get("deletePost") or {}
+                print(f'#{e["num"]} {site}: cancel {pid} -> {res.get("__typename") or json.dumps(r)[:200]}')
+                e["buffer_ids"].pop(site, None)
+            w = e["when"].pop(site, None); e.get("status", {}).pop(site, None); e.get("errors", {}).pop(site, None)
+            e.setdefault("cancelled", {})[site] = w; changed = True
     for e in qd["shorts"]:   # Buffer's free plan holds 10 queued posts per channel: retry those once slots free up
         for site, err in list(e.get("errors", {}).items()):
             if "limit reached" in err and e.get("status", {}).get(site) == "error":
