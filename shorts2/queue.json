@@ -1945,13 +1945,14 @@
    "status": {
     "youtube": "scheduled",
     "x": "scheduled",
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
    "cover_ms": 4500,
    "note": "Sprint S1 E5: every attribute different on purpose; attributes in shorts2/experiments.json, scored by tools/sprint_score.py",
    "buffer_ids": {
     "youtube": "6b205a5c57d19cfb1657e726",
-    "x": "6b205a5d716257528ba0044d"
+    "x": "6b205a5d716257528ba0044d",
+    "tiktok": "6b212525bc6befd01e366270"
    }
   }
  ]
