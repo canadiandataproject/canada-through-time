@@ -439,29 +439,23 @@
    "num": "T7",
    "media": "short-t7-fastest-city.mp4",
    "when": {
-    "tiktok": "2026-12-09T12:30",
-    "youtube": "2026-12-21T13:30",
-    "x": "2026-12-21T13:30"
+    "tiktok": "2026-12-09T12:30"
    },
    "tiktok": {
     "title": "Canada's fastest-growing big city, every year",
     "caption": "6 different cities have been Canada's fastest-growing big metro since 2002. Calgary hit 6.15% in one year (2024). 2025: Edmonton. Who's next? 👇\n\nFree explorer, link in bio.\n\n#calgary #edmonton #kitchener #halifax #canada"
    },
    "status": {
-    "tiktok": "scheduled",
-    "youtube": "scheduled",
-    "x": "scheduled"
+    "tiktok": "scheduled"
    },
    "note": "TikTok-only race (world-cities tools/build_tiktok_races.py)",
    "buffer_ids": {
-    "tiktok": "6b12fe3f88def3dc6eb61f57",
-    "youtube": "6b130a20eeb274c85cfa7705",
-    "x": "6b130a21e6d8f4e4b99b5638"
+    "tiktok": "6b12fe3f88def3dc6eb61f57"
    },
-   "cancel": [
-    "youtube",
-    "x"
-   ]
+   "cancelled": {
+    "youtube": "2026-12-21T13:30",
+    "x": "2026-12-21T13:30"
+   }
   },
   {
    "num": "38",
@@ -581,28 +575,24 @@
    "num": "T9",
    "media": "short-t9-prs-per-person.mp4",
    "when": {
-    "tiktok": "2026-12-12T12:30",
-    "youtube": "2026-12-25T13:30",
-    "x": "2026-12-25T13:30"
+    "tiktok": "2026-12-12T12:30"
    },
    "tiktok": {
     "title": "Which province takes the most new PRs per person?",
     "caption": "Per person, it's not Ontario. P.E.I. took the most new permanent residents per 1,000 people in 8 of 11 years. Ontario's best rank: #3. 2025: Yukon. Surprised? 👇\n\nFree explorer, link in bio.\n\n#pei #canada #immigration #ontario #dataviz"
    },
    "status": {
-    "tiktok": "scheduled",
-    "youtube": "pending",
-    "x": "pending"
+    "tiktok": "scheduled"
    },
    "note": "TikTok-only race (world-cities tools/build_tiktok_races.py)",
    "cover_ms": 20000,
    "buffer_ids": {
     "tiktok": "6b1731e38f35f7986e7c5f37"
    },
-   "cancel": [
-    "youtube",
-    "x"
-   ]
+   "cancelled": {
+    "youtube": "2026-12-25T13:30",
+    "x": "2026-12-25T13:30"
+   }
   },
   {
    "num": "41",
@@ -736,24 +726,18 @@
   {
    "num": "N-saskatoon",
    "media": "short-n-saskatoon.mp4",
-   "when": {
-    "tiktok": "2026-12-16T12:30"
-   },
+   "when": {},
    "tiktok": {
     "title": "Saskatoon: one city, 65 neighbourhoods",
     "caption": "Saskatoon, 65 neighbourhoods: household income $50.8K to $146K, median age 26 to 64, renters 4% to 75%. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#saskatoon #yxe #canada #dataviz"
    },
-   "status": {
-    "tiktok": "scheduled"
-   },
+   "status": {},
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
    "cover_ms": 17000,
-   "buffer_ids": {
-    "tiktok": "6b1b74c1623bb2854046197a"
-   },
-   "cancel": [
-    "tiktok"
-   ]
+   "buffer_ids": {},
+   "cancelled": {
+    "tiktok": "2026-12-16T12:30"
+   }
   },
   {
    "num": "44",
@@ -779,46 +763,34 @@
   {
    "num": "N-fort-mcmurray-wood-buffalo",
    "media": "short-n-fort-mcmurray-wood-buffalo.mp4",
-   "when": {
-    "tiktok": "2026-12-17T12:30"
-   },
+   "when": {},
    "tiktok": {
     "title": "Fort McMurray (Wood Buffalo): one city, 24 neighbourhoods",
     "caption": "Fort McMurray (Wood Buffalo), 24 neighbourhoods: household income $72.0K to $240K, median age 28 to 37, renters 5% to 71%. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#fortmcmurray #woodbuffalo #alberta #canada #dataviz"
    },
-   "status": {
-    "tiktok": "scheduled"
-   },
+   "status": {},
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
    "cover_ms": 9000,
-   "buffer_ids": {
-    "tiktok": "6b1d7d93669944ad5fe649d1"
-   },
-   "cancel": [
-    "tiktok"
-   ]
+   "buffer_ids": {},
+   "cancelled": {
+    "tiktok": "2026-12-17T12:30"
+   }
   },
   {
    "num": "N-regina",
    "media": "short-n-regina.mp4",
-   "when": {
-    "tiktok": "2026-12-18T12:30"
-   },
+   "when": {},
    "tiktok": {
     "title": "Regina: one city, 61 neighbourhoods",
     "caption": "Regina, 61 neighbourhoods: household income $27.8K to $180K, born outside Canada 2% to 40%, median age 30 to 68. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#regina #yqr #canada #dataviz"
    },
-   "status": {
-    "tiktok": "scheduled"
-   },
+   "status": {},
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
    "cover_ms": 9000,
-   "buffer_ids": {
-    "tiktok": "6b1e60f174fb133409417190"
-   },
-   "cancel": [
-    "tiktok"
-   ]
+   "buffer_ids": {},
+   "cancelled": {
+    "tiktok": "2026-12-18T12:30"
+   }
   },
   {
    "num": "45",
@@ -844,24 +816,18 @@
   {
    "num": "N-kelowna",
    "media": "short-n-kelowna.mp4",
-   "when": {
-    "tiktok": "2026-12-19T12:30"
-   },
+   "when": {},
    "tiktok": {
     "title": "Kelowna: one city, 52 neighbourhoods",
     "caption": "Kelowna, 52 neighbourhoods: household income $56.8K to $145K, born outside Canada 10% to 21%, median age 35 to 63. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#kelowna #okanagan #canada #dataviz"
    },
-   "status": {
-    "tiktok": "scheduled"
-   },
+   "status": {},
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
    "cover_ms": 18000,
-   "buffer_ids": {
-    "tiktok": "6b1f79ee5f81751efe4caf28"
-   },
-   "cancel": [
-    "tiktok"
-   ]
+   "buffer_ids": {},
+   "cancelled": {
+    "tiktok": "2026-12-19T12:30"
+   }
   },
   {
    "num": "46",
@@ -887,486 +853,346 @@
   {
    "num": "N-ottawa-gatineau",
    "media": "short-n-ottawa-gatineau.mp4",
-   "when": {
-    "tiktok": "2026-12-20T12:30"
-   },
+   "when": {},
    "tiktok": {
     "title": "Ottawa–Gatineau: one city, 315 neighbourhoods",
     "caption": "Ottawa–Gatineau, 315 neighbourhoods: French mother tongue 3% to 94%, household income $42.0K to $250K, median age 27 to 61. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#ottawa #gatineau #canada #dataviz"
    },
-   "status": {
-    "tiktok": "pending"
-   },
+   "status": {},
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
    "cover_ms": 16000,
-   "cancel": [
-    "tiktok"
-   ]
+   "cancelled": {
+    "tiktok": "2026-12-20T12:30"
+   }
   },
   {
    "num": "47",
    "media": "short-47-space-saskatoon.mp4",
-   "when": {
-    "youtube": "2026-12-20T13:30",
-    "x": "2026-12-20T13:30",
-    "tiktok": "2026-12-20T19:00"
-   },
+   "when": {},
    "tiktok": {
     "title": "Saskatoon from space, 1975 to 2020",
     "caption": "Saskatoon from space: land under buildings went 19 → 33 km² since 1975. ×1.78 since 1975, #7 of 14 Canadian cities. Saskatoon or Regina: which spread more? 🛰️\n\nFree explorer, link in bio.\n\n#saskatoon #saskatchewan #canada #fromspace"
    },
-   "status": {
-    "youtube": "scheduled",
-    "x": "scheduled",
-    "tiktok": "pending"
-   },
+   "status": {},
    "cover_ms": 10000,
-   "buffer_ids": {
-    "youtube": "6b1c79198f298016c6676aa0",
-    "x": "6b1c791af0acc85bade96046"
-   },
-   "cancel": [
-    "youtube",
-    "x",
-    "tiktok"
-   ]
+   "buffer_ids": {},
+   "cancelled": {
+    "youtube": "2026-12-20T13:30",
+    "x": "2026-12-20T13:30",
+    "tiktok": "2026-12-20T19:00"
+   }
   },
   {
    "num": "N-lethbridge",
    "media": "short-n-lethbridge.mp4",
-   "when": {
-    "tiktok": "2026-12-21T12:30"
-   },
+   "when": {},
    "tiktok": {
     "title": "Lethbridge: one city, 34 neighbourhoods",
     "caption": "Lethbridge, 34 neighbourhoods: household income $29.6K to $141K, median age 27 to 68, renters 6% to 64%. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#lethbridge #alberta #canada #dataviz"
    },
-   "status": {
-    "tiktok": "pending"
-   },
+   "status": {},
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
    "cover_ms": 9000,
-   "cancel": [
-    "tiktok"
-   ]
+   "cancelled": {
+    "tiktok": "2026-12-21T12:30"
+   }
   },
   {
    "num": "N-hamilton",
    "media": "short-n-hamilton.mp4",
-   "when": {
-    "tiktok": "2026-12-22T12:30"
-   },
+   "when": {},
    "tiktok": {
     "title": "Hamilton: one city, 205 neighbourhoods",
     "caption": "Hamilton, 205 neighbourhoods: household income $32.4K to $180K, born outside Canada 9% to 45%, median age 29 to 65. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#hamilton #hamont #canada #dataviz"
    },
-   "status": {
-    "tiktok": "pending"
-   },
+   "status": {},
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
    "cover_ms": 9000,
-   "cancel": [
-    "tiktok"
-   ]
+   "cancelled": {
+    "tiktok": "2026-12-22T12:30"
+   }
   },
   {
    "num": "48",
    "media": "short-48-space-quebec.mp4",
-   "when": {
-    "youtube": "2026-12-22T13:30",
-    "x": "2026-12-22T13:30",
-    "tiktok": "2026-12-22T19:00"
-   },
+   "when": {},
    "tiktok": {
     "title": "Québec from space, 1975 to 2020",
     "caption": "Québec from space: land under buildings went 53 → 96 km² since 1975. ×1.82 since 1975, #5 of 14 Canadian cities. Was your street here in 1975? 🛰️\n\nFree explorer, link in bio.\n\n#quebeccity #quebec #canada #fromspace"
    },
-   "status": {
-    "youtube": "scheduled",
-    "x": "scheduled",
-    "tiktok": "pending"
-   },
+   "status": {},
    "cover_ms": 15000,
-   "buffer_ids": {
-    "youtube": "6b1e60f4bee0e9daaece55ae",
-    "x": "6b1e60f474fb133409417247"
-   },
-   "cancel": [
-    "youtube",
-    "x",
-    "tiktok"
-   ]
+   "buffer_ids": {},
+   "cancelled": {
+    "youtube": "2026-12-22T13:30",
+    "x": "2026-12-22T13:30",
+    "tiktok": "2026-12-22T19:00"
+   }
   },
   {
    "num": "N-victoria",
    "media": "short-n-victoria.mp4",
-   "when": {
-    "tiktok": "2026-12-23T12:30"
-   },
+   "when": {},
    "tiktok": {
     "title": "Victoria: one city, 84 neighbourhoods",
     "caption": "Victoria, 84 neighbourhoods: household income $45.6K to $166K, median age 32 to 64, renters 7% to 83%. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#victoria #yyj #canada #dataviz"
    },
-   "status": {
-    "tiktok": "pending"
-   },
+   "status": {},
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
    "cover_ms": 12000,
-   "cancel": [
-    "tiktok"
-   ]
+   "cancelled": {
+    "tiktok": "2026-12-23T12:30"
+   }
   },
   {
    "num": "49",
    "media": "short-49-top-income.mp4",
-   "when": {
-    "youtube": "2026-12-23T13:30",
-    "x": "2026-12-23T13:30",
-    "tiktok": "2026-12-23T19:00"
-   },
-   "status": {
-    "youtube": "scheduled",
-    "x": "scheduled",
-    "tiktok": "pending"
-   },
+   "when": {},
+   "status": {},
    "tiktok": {
     "title": "Highest median income by province, every year since 1976",
     "caption": "Ontario had Canada's highest median after-tax income 17 years straight (1984–2000). Alberta has been #1 every year since 2005. 2024: Alberta ahead by $5,800. Match your paycheque? 👇\n\nFree explorer, link in bio.\n\n#alberta #ontario #income #canada #dataviz"
    },
    "cover_ms": 15000,
-   "buffer_ids": {
-    "youtube": "6b1f79f1bee0e9daae22a563",
-    "x": "6b1f79f14e5641fbcc052a9f"
-   },
-   "cancel": [
-    "youtube",
-    "x",
-    "tiktok"
-   ]
+   "buffer_ids": {},
+   "cancelled": {
+    "youtube": "2026-12-23T13:30",
+    "x": "2026-12-23T13:30",
+    "tiktok": "2026-12-23T19:00"
+   }
   },
   {
    "num": "N-winnipeg",
    "media": "short-n-winnipeg.mp4",
-   "when": {
-    "tiktok": "2026-12-24T12:30"
-   },
+   "when": {},
    "tiktok": {
     "title": "Winnipeg: one city, 187 neighbourhoods",
     "caption": "Winnipeg, 187 neighbourhoods: household income $37.6K to $159K, born outside Canada 5% to 59%, median age 28 to 63. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#winnipeg #manitoba #canada #dataviz"
    },
-   "status": {
-    "tiktok": "pending"
-   },
+   "status": {},
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
    "cover_ms": 13000,
-   "cancel": [
-    "tiktok"
-   ]
+   "cancelled": {
+    "tiktok": "2026-12-24T12:30"
+   }
   },
   {
    "num": "50",
    "media": "short-50-space-regina.mp4",
-   "when": {
-    "youtube": "2026-12-24T13:30",
-    "x": "2026-12-24T13:30",
-    "tiktok": "2026-12-24T19:00"
-   },
+   "when": {},
    "tiktok": {
     "title": "Regina from space, 1975 to 2020",
     "caption": "Regina from space: land under buildings went 19 → 31 km² since 1975. ×1.59 since 1975, #10 of 14 Canadian cities. Regina or Saskatoon: which spread more? 🛰️\n\nFree explorer, link in bio.\n\n#regina #saskatchewan #canada #fromspace"
    },
-   "status": {
-    "youtube": "scheduled",
-    "x": "scheduled",
-    "tiktok": "pending"
-   },
+   "status": {},
    "cover_ms": 10000,
-   "buffer_ids": {
-    "youtube": "6b205a5e95f1294aacdaeb47",
-    "x": "6b205a5e95f1294aacdaeb48"
-   },
-   "cancel": [
-    "youtube",
-    "x",
-    "tiktok"
-   ]
+   "buffer_ids": {},
+   "cancelled": {
+    "youtube": "2026-12-24T13:30",
+    "x": "2026-12-24T13:30",
+    "tiktok": "2026-12-24T19:00"
+   }
   },
   {
    "num": "N-st-john-s",
    "media": "short-n-st-john-s.mp4",
-   "when": {
-    "tiktok": "2026-12-25T12:30"
-   },
+   "when": {},
    "tiktok": {
     "title": "St. John's: one city, 53 neighbourhoods",
     "caption": "St. John's, 53 neighbourhoods: household income $47.6K to $131K, median age 30 to 52, renters 8% to 62%. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#stjohns #newfoundland #canada #dataviz"
    },
-   "status": {
-    "tiktok": "pending"
-   },
+   "status": {},
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
    "cover_ms": 12000,
-   "cancel": [
-    "tiktok"
-   ]
+   "cancelled": {
+    "tiktok": "2026-12-25T12:30"
+   }
   },
   {
    "num": "N-london",
    "media": "short-n-london.mp4",
-   "when": {
-    "tiktok": "2026-12-26T12:30"
-   },
+   "when": {},
    "tiktok": {
     "title": "London: one city, 109 neighbourhoods",
     "caption": "London, 109 neighbourhoods: household income $44.8K to $140K, born outside Canada 5% to 42%, median age 25 to 63. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#londonontario #ldnont #canada #dataviz"
    },
-   "status": {
-    "tiktok": "pending"
-   },
+   "status": {},
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
    "cover_ms": 10000,
-   "cancel": [
-    "tiktok"
-   ]
+   "cancelled": {
+    "tiktok": "2026-12-26T12:30"
+   }
   },
   {
    "num": "51",
    "media": "short-51-space-kelowna.mp4",
-   "when": {
-    "youtube": "2026-12-26T13:30",
-    "x": "2026-12-26T13:30",
-    "tiktok": "2026-12-26T19:00"
-   },
+   "when": {},
    "tiktok": {
     "title": "Kelowna from space, 1975 to 2020",
     "caption": "Kelowna from space: land under buildings went 16 → 28 km² since 1975. ×1.84 since 1975, #4 of 14 Canadian cities. Was your street here in 1975? 🛰️\n\nFree explorer, link in bio.\n\n#kelowna #okanagan #canada #fromspace"
    },
-   "status": {
-    "youtube": "pending",
-    "x": "pending",
-    "tiktok": "pending"
-   },
+   "status": {},
    "cover_ms": 20000,
-   "cancel": [
-    "youtube",
-    "x",
-    "tiktok"
-   ]
+   "cancelled": {
+    "youtube": "2026-12-26T13:30",
+    "x": "2026-12-26T13:30",
+    "tiktok": "2026-12-26T19:00"
+   }
   },
   {
    "num": "N-quebec",
    "media": "short-n-quebec.mp4",
-   "when": {
-    "tiktok": "2026-12-27T12:30"
-   },
+   "when": {},
    "tiktok": {
     "title": "Québec: one city, 193 neighbourhoods",
     "caption": "Québec, 193 neighbourhoods: household income $40.0K to $160K, renters 4% to 91%, median age 27 to 64. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#quebeccity #quebec #canada #dataviz"
    },
-   "status": {
-    "tiktok": "pending"
-   },
+   "status": {},
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
    "cover_ms": 10000,
-   "cancel": [
-    "tiktok"
-   ]
+   "cancelled": {
+    "tiktok": "2026-12-27T12:30"
+   }
   },
   {
    "num": "52",
    "media": "short-52-oldest-province.mp4",
-   "when": {
-    "youtube": "2026-12-27T13:30",
-    "x": "2026-12-27T13:30",
-    "tiktok": "2026-12-27T19:00"
-   },
-   "status": {
-    "youtube": "pending",
-    "x": "pending",
-    "tiktok": "pending"
-   },
+   "when": {},
+   "status": {},
    "tiktok": {
     "title": "Canada's oldest province, every year since 1971",
     "caption": "In 1971, Newfoundland was Canada's youngest province (median age 20.9). Since 2006 it's been the oldest. Now: 47.8. Why do you think? 👇\n\nFree explorer, link in bio.\n\n#newfoundland #canada #aging #demographics #dataviz"
    },
    "cover_ms": 23000,
-   "cancel": [
-    "youtube",
-    "x",
-    "tiktok"
-   ]
+   "cancelled": {
+    "youtube": "2026-12-27T13:30",
+    "x": "2026-12-27T13:30",
+    "tiktok": "2026-12-27T19:00"
+   }
   },
   {
    "num": "N-kitchener-waterloo",
    "media": "short-n-kitchener-waterloo.mp4",
-   "when": {
-    "tiktok": "2026-12-28T12:30"
-   },
+   "when": {},
    "tiktok": {
     "title": "Kitchener–Waterloo: one city, 119 neighbourhoods",
     "caption": "Kitchener–Waterloo, 119 neighbourhoods: household income $35.6K to $192K, born outside Canada 4% to 47%, median age 23 to 64. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#kitchener #waterloo #canada #dataviz"
    },
-   "status": {
-    "tiktok": "pending"
-   },
+   "status": {},
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
    "cover_ms": 12000,
-   "cancel": [
-    "tiktok"
-   ]
+   "cancelled": {
+    "tiktok": "2026-12-28T12:30"
+   }
   },
   {
    "num": "53",
    "media": "short-53-space-victoria.mp4",
-   "when": {
-    "youtube": "2026-12-28T13:30",
-    "x": "2026-12-28T13:30",
-    "tiktok": "2026-12-28T19:00"
-   },
+   "when": {},
    "tiktok": {
     "title": "Victoria from space, 1975 to 2020",
     "caption": "Victoria from space: land under buildings went 24 → 36 km² since 1975. ×1.49 since 1975, slowest of 14 Canadian cities. Was your street here in 1975? 🛰️\n\nFree explorer, link in bio.\n\n#victoria #vancouverisland #canada #fromspace"
    },
-   "status": {
-    "youtube": "pending",
-    "x": "pending",
-    "tiktok": "pending"
-   },
+   "status": {},
    "cover_ms": 16000,
-   "cancel": [
-    "youtube",
-    "x",
-    "tiktok"
-   ]
+   "cancelled": {
+    "youtube": "2026-12-28T13:30",
+    "x": "2026-12-28T13:30",
+    "tiktok": "2026-12-28T19:00"
+   }
   },
   {
    "num": "N-kamloops",
    "media": "short-n-kamloops.mp4",
-   "when": {
-    "tiktok": "2026-12-29T12:30"
-   },
+   "when": {},
    "tiktok": {
     "title": "Kamloops: one city, 31 neighbourhoods",
     "caption": "Kamloops, 31 neighbourhoods: household income $50.4K to $123K, median age 36 to 60, renters 4% to 67%. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#kamloops #bc #canada #dataviz"
    },
-   "status": {
-    "tiktok": "pending"
-   },
+   "status": {},
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
    "cover_ms": 10000,
-   "cancel": [
-    "tiktok"
-   ]
+   "cancelled": {
+    "tiktok": "2026-12-29T12:30"
+   }
   },
   {
    "num": "54",
    "media": "short-54-most-babies.mp4",
-   "when": {
-    "youtube": "2026-12-29T13:30",
-    "x": "2026-12-29T13:30",
-    "tiktok": "2026-12-29T19:00"
-   },
-   "status": {
-    "youtube": "pending",
-    "x": "pending",
-    "tiktok": "pending"
-   },
+   "when": {},
+   "status": {},
    "tiktok": {
     "title": "Which province has the most babies? Every year since 1971",
     "caption": "In 1971, Newfoundland had the most births per person in Canada (24.01 per 1,000). It's been last in 36 of 55 years since. Alberta has been #1 33 times. How many siblings do you have? 👇\n\nFree explorer, link in bio.\n\n#alberta #newfoundland #canada #babies #dataviz"
    },
    "cover_ms": 3000,
-   "cancel": [
-    "youtube",
-    "x",
-    "tiktok"
-   ]
+   "cancelled": {
+    "youtube": "2026-12-29T13:30",
+    "x": "2026-12-29T13:30",
+    "tiktok": "2026-12-29T19:00"
+   }
   },
   {
    "num": "N-windsor",
    "media": "short-n-windsor.mp4",
-   "when": {
-    "tiktok": "2026-12-30T12:30"
-   },
+   "when": {},
    "tiktok": {
     "title": "Windsor: one city, 82 neighbourhoods",
     "caption": "Windsor, 82 neighbourhoods: household income $34.0K to $145K, born outside Canada 6% to 54%, median age 26 to 58. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#windsor #yqg #canada #dataviz"
    },
-   "status": {
-    "tiktok": "pending"
-   },
+   "status": {},
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
    "cover_ms": 16000,
-   "cancel": [
-    "tiktok"
-   ]
+   "cancelled": {
+    "tiktok": "2026-12-30T12:30"
+   }
   },
   {
    "num": "55",
    "media": "short-55-space-hamilton.mp4",
-   "when": {
-    "youtube": "2026-12-30T13:30",
-    "x": "2026-12-30T13:30",
-    "tiktok": "2026-12-30T19:00"
-   },
+   "when": {},
    "tiktok": {
     "title": "Hamilton from space, 1975 to 2020",
     "caption": "Hamilton from space: land under buildings went 58 → 100 km² since 1975. ×1.72 since 1975, #8 of 14 Canadian cities. Was your street here in 1975? 🛰️\n\nFree explorer, link in bio.\n\n#hamilton #ontario #canada #fromspace"
    },
-   "status": {
-    "youtube": "pending",
-    "x": "pending",
-    "tiktok": "pending"
-   },
+   "status": {},
    "cover_ms": 20000,
-   "cancel": [
-    "youtube",
-    "x",
-    "tiktok"
-   ]
+   "cancelled": {
+    "youtube": "2026-12-30T13:30",
+    "x": "2026-12-30T13:30",
+    "tiktok": "2026-12-30T19:00"
+   }
   },
   {
    "num": "N-moncton",
    "media": "short-n-moncton.mp4",
-   "when": {
-    "tiktok": "2026-12-31T12:30"
-   },
+   "when": {},
    "tiktok": {
     "title": "Moncton: one city, 36 neighbourhoods",
     "caption": "Moncton, 36 neighbourhoods: French mother tongue 2% to 73%, household income $42.8K to $120K, median age 32 to 54. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#moncton #newbrunswick #canada #dataviz"
    },
-   "status": {
-    "tiktok": "pending"
-   },
+   "status": {},
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
    "cover_ms": 17000,
-   "cancel": [
-    "tiktok"
-   ]
+   "cancelled": {
+    "tiktok": "2026-12-31T12:30"
+   }
   },
   {
    "num": "56",
    "media": "short-56-fastest-province.mp4",
-   "when": {
-    "youtube": "2026-12-31T13:30",
-    "x": "2026-12-31T13:30",
-    "tiktok": "2026-12-31T19:00"
-   },
-   "status": {
-    "youtube": "pending",
-    "x": "pending",
-    "tiktok": "pending"
-   },
+   "when": {},
+   "status": {},
    "tiktok": {
     "title": "Canada's fastest-growing province, every year since 1972",
     "caption": "Alberta has been Canada's fastest-growing province 28 times since 1972. P.E.I. took it 4 years straight (2019–22). Record since 2000: Alberta 4.56% (2024). 2026: Alberta again. Who takes 2027? 👇\n\nFree explorer, link in bio.\n\n#alberta #pei #bc #canada #dataviz"
    },
    "cover_ms": 20000,
-   "cancel": [
-    "youtube",
-    "x",
-    "tiktok"
-   ]
+   "cancelled": {
+    "youtube": "2026-12-31T13:30",
+    "x": "2026-12-31T13:30",
+    "tiktok": "2026-12-31T19:00"
+   }
   },
   {
    "num": "M-humpback-aus",
@@ -1964,99 +1790,61 @@
   {
    "num": "E2",
    "media": "short-e2-power-bills.mp4",
-   "when": {
-    "youtube": "2026-12-16T13:30",
-    "x": "2026-12-16T13:30",
-    "tiktok": "2026-12-16T19:00"
-   },
+   "when": {},
    "tiktok": {
     "title": "Same power. Very different bill.",
     "caption": "1,000 kWh a month, before taxes (April 2025): Montréal $83, Winnipeg $105, Toronto $156, Halifax $205, Calgary $229. New York: $525. Where's your city on this road? 💡\n\nFree explorer, link in bio.\n\n#canada #powerbill #electricity #costofliving"
    },
-   "status": {
-    "youtube": "scheduled",
-    "x": "scheduled",
-    "tiktok": "scheduled"
-   },
+   "status": {},
    "cover_ms": 15000,
    "note": "Sprint S1 E2: every attribute different on purpose; attributes in shorts2/experiments.json, scored by tools/sprint_score.py",
-   "buffer_ids": {
-    "youtube": "6b205a56716257528ba003eb",
-    "x": "6b205a5795f1294aacdae9c2",
-    "tiktok": "6b205a57716257528ba003ee"
-   },
-   "cancel": [
-    "youtube",
-    "x",
-    "tiktok"
-   ]
+   "buffer_ids": {},
+   "cancelled": {
+    "youtube": "2026-12-16T13:30",
+    "x": "2026-12-16T13:30",
+    "tiktok": "2026-12-16T19:00"
+   }
   },
   {
    "num": "E3",
    "media": "short-e3-quebec-1977.mp4",
-   "when": {
-    "youtube": "2026-12-17T13:30",
-    "x": "2026-12-17T13:30",
-    "tiktok": "2026-12-17T19:00"
-   },
+   "when": {},
    "tiktok": {
     "title": "The biggest exodus from one province. Ever.",
     "caption": "July 1977 to June 1978: Quebec lost 46,429 people (net) to the rest of Canada. Still the record. 2nd: Ontario, 2023–24 (−42,689). Did your family move provinces? 📺\n\nFree explorer, link in bio.\n\n#quebec #canada #history #1977"
    },
-   "status": {
-    "youtube": "scheduled",
-    "x": "scheduled",
-    "tiktok": "scheduled"
-   },
+   "status": {},
    "cover_ms": 9500,
    "note": "Sprint S1 E3: every attribute different on purpose; attributes in shorts2/experiments.json, scored by tools/sprint_score.py",
-   "buffer_ids": {
-    "youtube": "6b205a5893f8a271d9388603",
-    "x": "6b205a5993f8a271d938864e",
-    "tiktok": "6b205a598e94aac05a3b8b86"
-   },
-   "cancel": [
-    "youtube",
-    "x",
-    "tiktok"
-   ]
+   "buffer_ids": {},
+   "cancelled": {
+    "youtube": "2026-12-17T13:30",
+    "x": "2026-12-17T13:30",
+    "tiktok": "2026-12-17T19:00"
+   }
   },
   {
    "num": "E4",
    "media": "short-e4-pei-power.mp4",
-   "when": {
-    "youtube": "2026-12-18T13:30",
-    "x": "2026-12-18T13:30",
-    "tiktok": "2026-12-18T19:00"
-   },
+   "when": {},
    "tiktok": {
     "title": "Where does P.E.I. get its power?",
     "caption": "Mostly not from P.E.I. In 2025 the island made 634 GWh and used 1,690: about 81% came in from other provinces by cable. What it makes is almost all wind. Should it build more of its own? 🏝️\n\nFree explorer, link in bio.\n\n#pei #princeedwardisland #canada #energy"
    },
-   "status": {
-    "youtube": "scheduled",
-    "x": "scheduled",
-    "tiktok": "scheduled"
-   },
+   "status": {},
    "cover_ms": 17500,
    "note": "Sprint S1 E4: every attribute different on purpose; attributes in shorts2/experiments.json, scored by tools/sprint_score.py",
-   "buffer_ids": {
-    "youtube": "6b205a5a57d19cfb1657e720",
-    "x": "6b205a5a57d19cfb1657e721",
-    "tiktok": "6b205a5bf889dc38eb823afd"
-   },
-   "cancel": [
-    "youtube",
-    "x",
-    "tiktok"
-   ]
+   "buffer_ids": {},
+   "cancelled": {
+    "youtube": "2026-12-18T13:30",
+    "x": "2026-12-18T13:30",
+    "tiktok": "2026-12-18T19:00"
+   }
   },
   {
    "num": "E5",
    "media": "short-e5-toronto-native.mp4",
    "when": {
-    "youtube": "2026-12-19T13:30",
-    "x": "2026-12-19T13:30",
     "tiktok": "2026-12-19T19:00"
    },
    "tiktok": {
@@ -2064,21 +1852,17 @@
     "caption": "toronto in 1975 vs 2020 from space 👀 land covered by buildings: 399 km² → 632 km². yellow = built after 1975. where's your street? 👇\n\nFree explorer, link in bio.\n\n#toronto #ontario #canada #fromspace"
    },
    "status": {
-    "youtube": "scheduled",
-    "x": "scheduled",
     "tiktok": "scheduled"
    },
    "cover_ms": 4500,
    "note": "Sprint S1 E5: every attribute different on purpose; attributes in shorts2/experiments.json, scored by tools/sprint_score.py",
    "buffer_ids": {
-    "youtube": "6b205a5c57d19cfb1657e726",
-    "x": "6b205a5d716257528ba0044d",
     "tiktok": "6b212525bc6befd01e366270"
    },
-   "cancel": [
-    "youtube",
-    "x"
-   ]
+   "cancelled": {
+    "youtube": "2026-12-19T13:30",
+    "x": "2026-12-19T13:30"
+   }
   }
  ]
 }
