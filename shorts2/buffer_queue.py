@@ -20,6 +20,7 @@ ORG = "6afa9bec49dfc7619b94264c"
 CH = {"youtube": "6afa9c26ece6dfde5fdf8b01", "x": "6afa9c4eece6dfde5fdf8e92", "tiktok": "6afb4e3cece6dfde5fe8bdfc"}
 BASE = "https://canadiandataproject.github.io/canada-through-time/media/"
 TZ = ZoneInfo("America/Edmonton")
+DAYS_AHEAD = 2   # only posts due within this many days go to Buffer
 D = "mutation($i: DeletePostInput!){ deletePost(input:$i){ __typename ... on DeletePostSuccess { id } ... on MutationError { message } } }"
 M = "mutation($i: CreatePostInput!){ createPost(input:$i){ __typename ... on PostActionSuccess { post { id dueAt status } } ... on MutationError { message } } }"
 
@@ -110,6 +111,9 @@ def main():
         if not e.get("errors"): e.pop("errors", None)
     # earliest due post first on every channel, so Buffer's 10-queued-post cap always holds the next posts in date order
     todo = sorted(((w, e["num"], site, e) for e in qd["shorts"] for site, w in e["when"].items() if e.setdefault("status", {}).get(site, "pending") == "pending"), key=lambda x: x[0])
+    # Tyson, Dec 15 2026: never queue far ahead, so each result can change the next video. Later posts stay "pending" here.
+    horizon = now + datetime.timedelta(days=DAYS_AHEAD)
+    todo = [t for t in todo if datetime.datetime.fromisoformat(t[0]).replace(tzinfo=TZ) <= horizon]
     reach, full = {}, set()
     for w, _, site, e in todo:
         st = e["status"]

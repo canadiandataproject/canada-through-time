@@ -457,7 +457,11 @@
     "tiktok": "6b12fe3f88def3dc6eb61f57",
     "youtube": "6b130a20eeb274c85cfa7705",
     "x": "6b130a21e6d8f4e4b99b5638"
-   }
+   },
+   "cancel": [
+    "youtube",
+    "x"
+   ]
   },
   {
    "num": "38",
@@ -594,7 +598,11 @@
    "cover_ms": 20000,
    "buffer_ids": {
     "tiktok": "6b1731e38f35f7986e7c5f37"
-   }
+   },
+   "cancel": [
+    "youtube",
+    "x"
+   ]
   },
   {
    "num": "41",
@@ -742,7 +750,10 @@
    "cover_ms": 17000,
    "buffer_ids": {
     "tiktok": "6b1b74c1623bb2854046197a"
-   }
+   },
+   "cancel": [
+    "tiktok"
+   ]
   },
   {
    "num": "44",
@@ -782,7 +793,10 @@
    "cover_ms": 9000,
    "buffer_ids": {
     "tiktok": "6b1d7d93669944ad5fe649d1"
-   }
+   },
+   "cancel": [
+    "tiktok"
+   ]
   },
   {
    "num": "N-regina",
@@ -801,7 +815,10 @@
    "cover_ms": 9000,
    "buffer_ids": {
     "tiktok": "6b1e60f174fb133409417190"
-   }
+   },
+   "cancel": [
+    "tiktok"
+   ]
   },
   {
    "num": "45",
@@ -841,7 +858,10 @@
    "cover_ms": 18000,
    "buffer_ids": {
     "tiktok": "6b1f79ee5f81751efe4caf28"
-   }
+   },
+   "cancel": [
+    "tiktok"
+   ]
   },
   {
    "num": "46",
@@ -878,7 +898,10 @@
     "tiktok": "pending"
    },
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
-   "cover_ms": 16000
+   "cover_ms": 16000,
+   "cancel": [
+    "tiktok"
+   ]
   },
   {
    "num": "47",
@@ -901,7 +924,12 @@
    "buffer_ids": {
     "youtube": "6b1c79198f298016c6676aa0",
     "x": "6b1c791af0acc85bade96046"
-   }
+   },
+   "cancel": [
+    "youtube",
+    "x",
+    "tiktok"
+   ]
   },
   {
    "num": "N-lethbridge",
@@ -917,7 +945,10 @@
     "tiktok": "pending"
    },
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
-   "cover_ms": 9000
+   "cover_ms": 9000,
+   "cancel": [
+    "tiktok"
+   ]
   },
   {
    "num": "N-hamilton",
@@ -933,7 +964,10 @@
     "tiktok": "pending"
    },
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
-   "cover_ms": 9000
+   "cover_ms": 9000,
+   "cancel": [
+    "tiktok"
+   ]
   },
   {
    "num": "48",
@@ -956,7 +990,12 @@
    "buffer_ids": {
     "youtube": "6b1e60f4bee0e9daaece55ae",
     "x": "6b1e60f474fb133409417247"
-   }
+   },
+   "cancel": [
+    "youtube",
+    "x",
+    "tiktok"
+   ]
   },
   {
    "num": "N-victoria",
@@ -972,7 +1011,10 @@
     "tiktok": "pending"
    },
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
-   "cover_ms": 12000
+   "cover_ms": 12000,
+   "cancel": [
+    "tiktok"
+   ]
   },
   {
    "num": "49",
@@ -995,7 +1037,12 @@
    "buffer_ids": {
     "youtube": "6b1f79f1bee0e9daae22a563",
     "x": "6b1f79f14e5641fbcc052a9f"
-   }
+   },
+   "cancel": [
+    "youtube",
+    "x",
+    "tiktok"
+   ]
   },
   {
    "num": "N-winnipeg",
@@ -1011,7 +1058,10 @@
     "tiktok": "pending"
    },
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
-   "cover_ms": 13000
+   "cover_ms": 13000,
+   "cancel": [
+    "tiktok"
+   ]
   },
   {
    "num": "50",
@@ -1034,7 +1084,12 @@
    "buffer_ids": {
     "youtube": "6b205a5e95f1294aacdaeb47",
     "x": "6b205a5e95f1294aacdaeb48"
-   }
+   },
+   "cancel": [
+    "youtube",
+    "x",
+    "tiktok"
+   ]
   },
   {
    "num": "N-st-john-s",
@@ -1050,7 +1105,10 @@
     "tiktok": "pending"
    },
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
-   "cover_ms": 12000
+   "cover_ms": 12000,
+   "cancel": [
+    "tiktok"
+   ]
   },
   {
    "num": "N-london",
@@ -1066,7 +1124,10 @@
     "tiktok": "pending"
    },
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
-   "cover_ms": 10000
+   "cover_ms": 10000,
+   "cancel": [
+    "tiktok"
+   ]
   },
   {
    "num": "51",
@@ -1085,7 +1146,12 @@
     "x": "pending",
     "tiktok": "pending"
    },
-   "cover_ms": 20000
+   "cover_ms": 20000,
+   "cancel": [
+    "youtube",
+    "x",
+    "tiktok"
+   ]
   },
   {
    "num": "N-quebec",
@@ -1101,7 +1167,10 @@
     "tiktok": "pending"
    },
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
-   "cover_ms": 10000
+   "cover_ms": 10000,
+   "cancel": [
+    "tiktok"
+   ]
   },
   {
    "num": "52",
@@ -1120,7 +1189,12 @@
     "title": "Canada's oldest province, every year since 1971",
     "caption": "In 1971, Newfoundland was Canada's youngest province (median age 20.9). Since 2006 it's been the oldest. Now: 47.8. Why do you think? 👇\n\nFree explorer, link in bio.\n\n#newfoundland #canada #aging #demographics #dataviz"
    },
-   "cover_ms": 23000
+   "cover_ms": 23000,
+   "cancel": [
+    "youtube",
+    "x",
+    "tiktok"
+   ]
   },
   {
    "num": "N-kitchener-waterloo",
@@ -1136,7 +1210,10 @@
     "tiktok": "pending"
    },
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
-   "cover_ms": 12000
+   "cover_ms": 12000,
+   "cancel": [
+    "tiktok"
+   ]
   },
   {
    "num": "53",
@@ -1155,7 +1232,12 @@
     "x": "pending",
     "tiktok": "pending"
    },
-   "cover_ms": 16000
+   "cover_ms": 16000,
+   "cancel": [
+    "youtube",
+    "x",
+    "tiktok"
+   ]
   },
   {
    "num": "N-kamloops",
@@ -1171,7 +1253,10 @@
     "tiktok": "pending"
    },
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
-   "cover_ms": 10000
+   "cover_ms": 10000,
+   "cancel": [
+    "tiktok"
+   ]
   },
   {
    "num": "54",
@@ -1190,7 +1275,12 @@
     "title": "Which province has the most babies? Every year since 1971",
     "caption": "In 1971, Newfoundland had the most births per person in Canada (24.01 per 1,000). It's been last in 36 of 55 years since. Alberta has been #1 33 times. How many siblings do you have? 👇\n\nFree explorer, link in bio.\n\n#alberta #newfoundland #canada #babies #dataviz"
    },
-   "cover_ms": 3000
+   "cover_ms": 3000,
+   "cancel": [
+    "youtube",
+    "x",
+    "tiktok"
+   ]
   },
   {
    "num": "N-windsor",
@@ -1206,7 +1296,10 @@
     "tiktok": "pending"
    },
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
-   "cover_ms": 16000
+   "cover_ms": 16000,
+   "cancel": [
+    "tiktok"
+   ]
   },
   {
    "num": "55",
@@ -1225,7 +1318,12 @@
     "x": "pending",
     "tiktok": "pending"
    },
-   "cover_ms": 20000
+   "cover_ms": 20000,
+   "cancel": [
+    "youtube",
+    "x",
+    "tiktok"
+   ]
   },
   {
    "num": "N-moncton",
@@ -1241,7 +1339,10 @@
     "tiktok": "pending"
    },
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
-   "cover_ms": 17000
+   "cover_ms": 17000,
+   "cancel": [
+    "tiktok"
+   ]
   },
   {
    "num": "56",
@@ -1260,7 +1361,12 @@
     "title": "Canada's fastest-growing province, every year since 1972",
     "caption": "Alberta has been Canada's fastest-growing province 28 times since 1972. P.E.I. took it 4 years straight (2019–22). Record since 2000: Alberta 4.56% (2024). 2026: Alberta again. Who takes 2027? 👇\n\nFree explorer, link in bio.\n\n#alberta #pei #bc #canada #dataviz"
    },
-   "cover_ms": 20000
+   "cover_ms": 20000,
+   "cancel": [
+    "youtube",
+    "x",
+    "tiktok"
+   ]
   },
   {
    "num": "M-humpback-aus",
@@ -1878,7 +1984,12 @@
     "youtube": "6b205a56716257528ba003eb",
     "x": "6b205a5795f1294aacdae9c2",
     "tiktok": "6b205a57716257528ba003ee"
-   }
+   },
+   "cancel": [
+    "youtube",
+    "x",
+    "tiktok"
+   ]
   },
   {
    "num": "E3",
@@ -1903,7 +2014,12 @@
     "youtube": "6b205a5893f8a271d9388603",
     "x": "6b205a5993f8a271d938864e",
     "tiktok": "6b205a598e94aac05a3b8b86"
-   }
+   },
+   "cancel": [
+    "youtube",
+    "x",
+    "tiktok"
+   ]
   },
   {
    "num": "E4",
@@ -1928,7 +2044,12 @@
     "youtube": "6b205a5a57d19cfb1657e720",
     "x": "6b205a5a57d19cfb1657e721",
     "tiktok": "6b205a5bf889dc38eb823afd"
-   }
+   },
+   "cancel": [
+    "youtube",
+    "x",
+    "tiktok"
+   ]
   },
   {
    "num": "E5",
@@ -1953,7 +2074,11 @@
     "youtube": "6b205a5c57d19cfb1657e726",
     "x": "6b205a5d716257528ba0044d",
     "tiktok": "6b212525bc6befd01e366270"
-   }
+   },
+   "cancel": [
+    "youtube",
+    "x"
+   ]
   }
  ]
 }
