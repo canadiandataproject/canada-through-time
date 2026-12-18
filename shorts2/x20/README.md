@@ -9,3 +9,6 @@ europe_pack.py + europe_render.py = #2 "How many European countries fit inside C
 `python3 europe_render.py` needs flag-icons SVGs (`npm pack flag-icons`, unpacked to /tmp/flags) and Anton + Overpass fonts installed; music: tools/make_music.py pulse 16.
 
 pei_pack.py + pei_render.py = #9 "How many P.E.I.s fit in Alberta?" (YouTube, 14 s). Natural Earth 1:10m admin-1, 2 km grid, upright.
+
+states_pack.py + states_render.py = X21 "How many U.S. states fit inside Canada?" (YouTube, 16 s; render reads /home/claude/x21/packed_up.json).
+vs_edm_cgy.py = X04 Edmonton vs Calgary (TikTok, 18 s); inputs from web/data/sprawl on world-cities (edmonton*, calgary*, sprawl.json as s.json).

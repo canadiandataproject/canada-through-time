@@ -1912,6 +1912,34 @@
    "buffer_ids": {
     "youtube": "6b256578a03edf1240c849b6"
    }
+  },
+  {
+   "num": "X21",
+   "media": "short-x21-states-in-canada.mp4",
+   "when": {
+    "youtube": "2026-12-20T13:30"
+   },
+   "status": {
+    "youtube": "pending"
+   },
+   "cover_ms": 15500,
+   "note": "Follow-up to X02 (180 views in 19 min): same fit-inside engine, changed subject (U.S. states) and colours. Promise = 400+ views or 60%+ stayed at ~31 h."
+  },
+  {
+   "num": "X04",
+   "media": "short-x04-edmonton-vs-calgary.mp4",
+   "when": {
+    "tiktok": "2026-12-20T19:00"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "cover_ms": 16500,
+   "tiktok": {
+    "title": "edmonton vs calgary: who spread more?",
+    "caption": "edmonton vs calgary, 1975 → 2020 from space 🛰️ same 56 km square around each downtown. built-up land: edmonton 172 → 376 km², calgary 149 → 321 km². calgary has more people (1.53M vs 1.46M, 2020) but edmonton covers more ground. which side are you on? 👇\n\nFree explorer, link in bio.\n\n#edmonton #calgary #yeg #yyc #alberta"
+   },
+   "note": "20-concept test #4. Promise = 800+ views or 12%+ finished at ~31 h. Built-up = 100 m squares >=20% buildings (EU JRC GHS-BUILT-S), equal 56 km windows; people StatCan 17-10-0148 CMA 2020."
   }
  ]
 }
