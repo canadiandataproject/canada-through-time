@@ -1905,10 +1905,13 @@
     "youtube": "2026-12-19T13:30"
    },
    "status": {
-    "youtube": "pending"
+    "youtube": "scheduled"
    },
    "cover_ms": 13000,
-   "note": "20-concept test #9 (claude/shorts-adapt-plan.md), YouTube only. Promise = 400+ views or 60%+ stayed at ~31 h. Source shorts2/x20/pei_*.py."
+   "note": "20-concept test #9 (claude/shorts-adapt-plan.md), YouTube only. Promise = 400+ views or 60%+ stayed at ~31 h. Source shorts2/x20/pei_*.py.",
+   "buffer_ids": {
+    "youtube": "6b256578a03edf1240c849b6"
+   }
   }
  ]
 }
