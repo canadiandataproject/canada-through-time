@@ -3,3 +3,7 @@
 Plan: project doc claude/shorts-adapt-plan.md
 
 rewind.py + beat.py = #1 "Edmonton: black or orange?". Run in a folder holding edmonton.png, edmonton_relief.png, edmonton_water.png and sprawl.json (as s.json) from web/data/sprawl, and FunnelSans-Variable.ttf (as FunnelSans.ttf) from shorts2/fonts, all on branch world-cities.
+
+europe_pack.py + europe_render.py = #2 "How many European countries fit inside Canada?" (YouTube, 16 s).
+`python3 europe_pack.py 100` writes packed_up.json + missing.json (seeded restarts; best = most countries placed, upright, 8 km grid).
+`python3 europe_render.py` needs flag-icons SVGs (`npm pack flag-icons`, unpacked to /tmp/flags) and Anton + Overpass fonts installed; music: tools/make_music.py pulse 16.
