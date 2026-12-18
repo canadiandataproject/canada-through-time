@@ -383,5 +383,10 @@
   "title": "toronto 1975 vs now",
   "desc": "Toronto from space, 1975 vs 2020. Yellow = land built on after 1975.\n\n📊 The numbers (EU Joint Research Centre, GHS-BUILT-S)\n• Land covered by buildings: 399 km² (1975) → 632 km² (2020)\n\n💬 where's your street?\n\nGround under buildings inside a fixed square around the city, not the city limits. Narration: synthetic voice.\n\nSources: Pesaresi M., Politis P. (2023), GHS-BUILT-S R2023A, European Commission, Joint Research Centre (CC BY 4.0). Relief: Copernicus DEM GLO-30. Water: ESA WorldCover 2021 (CC BY 4.0).\n\nWatch Canadian cities spread, free: https://canadiandataproject.github.io/canada-through-time/#cl=sprawl/2020/ctoronto\n\n#Toronto #Canada #FromSpace",
   "x": "toronto, 1975 vs 2020, from space.\n\nLand covered by buildings: 399 km² → 632 km².\n\nData: EU JRC GHS-BUILT-S\nhttps://canadiandataproject.github.io/canada-through-time/#cl=sprawl/2020/ctoronto"
+ },
+ "X02": {
+  "title": "How many European countries fit inside Canada? 🇨🇦",
+  "desc": "Every country in Europe except Russia (44), dropped into Canada one at a time at true size, no rotating. 40 fit. Germany, the United Kingdom, Sweden and Finland didn't: there was room left, just not in their shape.\n\nHow it's made: Natural Earth 1:50m country borders, each drawn in an equal-area projection so its size is true. Countries were placed one at a time in the biggest gap that fit, on an 8 km grid; a different order can give a different result. Overseas parts (French Guiana, Svalbard and far islands) left out. Kosovo and Vatican City counted.\n\nAs drawn, the 44 countries add up to about 5.8 million km² and Canada to about 9.9 million km². The 40 that fit cover about 45% of Canada.\n\nSource: Natural Earth (public domain). Flags: flag-icons (MIT).\n\nExplore Canada through time, free: https://canadiandataproject.github.io/canada-through-time/\n\n#Canada #Europe #Maps #Geography",
+  "x": "How many European countries fit inside Canada at true size? 40 of 44 (Russia not counted). Germany didn't make it."
  }
 }

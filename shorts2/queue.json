@@ -1882,6 +1882,18 @@
    "buffer_ids": {
     "tiktok": "6b255f821e0027272aa7de42"
    }
+  },
+  {
+   "num": "X02",
+   "media": "short-x02-europe-in-canada.mp4",
+   "when": {
+    "youtube": "2026-12-18T13:30"
+   },
+   "status": {
+    "youtube": "pending"
+   },
+   "cover_ms": 15500,
+   "note": "20-concept test #2 (claude/shorts-adapt-plan.md), YouTube only. Promise = 400+ views or 60%+ stayed at ~31 h. Build: /home/claude/x02 (pack_up.py, render.py); Natural Earth 1:50m admin-0, LAEA equal-area, upright, 8 km grid."
   }
  ]
 }
