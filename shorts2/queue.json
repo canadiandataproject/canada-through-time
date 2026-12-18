@@ -1845,7 +1845,7 @@
    "num": "E5",
    "media": "short-e5-toronto-native.mp4",
    "when": {
-    "tiktok": "2026-12-17T20:40"
+    "tiktok": "2026-12-19T19:00"
    },
    "tiktok": {
     "title": "toronto 1975 vs now",
@@ -1855,17 +1855,14 @@
     "tiktok": "scheduled"
    },
    "cover_ms": 4500,
-   "note": "Sprint S1 E5: every attribute different on purpose; attributes in shorts2/experiments.json, scored by tools/sprint_score.py | Dec 17: moved up to tonight (nothing had posted since Dec 15)",
+   "note": "Sprint S1 E5: every attribute different on purpose; attributes in shorts2/experiments.json, scored by tools/sprint_score.py",
    "buffer_ids": {
     "tiktok": "6b212525bc6befd01e366270"
    },
    "cancelled": {
     "youtube": "2026-12-19T13:30",
     "x": "2026-12-19T13:30"
-   },
-   "replace": [
-    "tiktok"
-   ]
+   }
   }
  ]
 }
