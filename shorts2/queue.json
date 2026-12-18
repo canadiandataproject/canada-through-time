@@ -1920,10 +1920,10 @@
     "youtube": "2026-12-20T13:30"
    },
    "status": {
-    "youtube": "pending"
+    "youtube": "scheduled"
    },
    "cover_ms": 15500,
-   "note": "Follow-up to X02 (180 views in 19 min): same fit-inside engine, changed subject (U.S. states) and colours. Promise = 400+ views or 60%+ stayed at ~31 h."
+   "note": "Follow-up to X02 (180 views in 19 min): same fit-inside engine, changed subject (U.S. states) and colours. Promise = 400+ views or 60%+ stayed at ~31 h. | Dec 18: Buffer post was created at 19:58 UTC but the run failed to save its id (runner lost network on git push); marked scheduled by hand so it isn't posted twice. Id unknown: to cancel, delete it in Buffer's queue."
   },
   {
    "num": "X04",
