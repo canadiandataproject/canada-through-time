@@ -1875,10 +1875,13 @@
     "caption": "edmonton from space. black = built by 1975, orange = built since 🧡 land under buildings: 84 km² → 166 km², nearly double. is your home black or orange? 👇\n\nFree explorer, link in bio.\n\n#edmonton #yeg #alberta #canada #fromspace"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
    "cover_ms": 18000,
-   "note": "20-concept test #1 (claude/shorts-adapt-plan.md). Promise = 800+ views or 12%+ finished at ~31 h. Data: EU JRC GHS-BUILT-S via web/data/sprawl (world-cities)."
+   "note": "20-concept test #1 (claude/shorts-adapt-plan.md). Promise = 800+ views or 12%+ finished at ~31 h. Data: EU JRC GHS-BUILT-S via web/data/sprawl (world-cities).",
+   "buffer_ids": {
+    "tiktok": "6b255f821e0027272aa7de42"
+   }
   }
  ]
 }
