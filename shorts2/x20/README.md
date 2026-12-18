@@ -7,3 +7,5 @@ rewind.py + beat.py = #1 "Edmonton: black or orange?". Run in a folder holding e
 europe_pack.py + europe_render.py = #2 "How many European countries fit inside Canada?" (YouTube, 16 s).
 `python3 europe_pack.py 100` writes packed_up.json + missing.json (seeded restarts; best = most countries placed, upright, 8 km grid).
 `python3 europe_render.py` needs flag-icons SVGs (`npm pack flag-icons`, unpacked to /tmp/flags) and Anton + Overpass fonts installed; music: tools/make_music.py pulse 16.
+
+pei_pack.py + pei_render.py = #9 "How many P.E.I.s fit in Alberta?" (YouTube, 14 s). Natural Earth 1:10m admin-1, 2 km grid, upright.

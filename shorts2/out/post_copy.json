@@ -388,5 +388,10 @@
   "title": "How many European countries fit inside Canada? 🇨🇦",
   "desc": "Every country in Europe except Russia (44), dropped into Canada one at a time at true size, no rotating. 40 fit. Germany, the United Kingdom, Sweden and Finland didn't: there was room left, just not in their shape.\n\nHow it's made: Natural Earth 1:50m country borders, each drawn in an equal-area projection so its size is true. Countries were placed one at a time in the biggest gap that fit, on an 8 km grid; a different order can give a different result. Overseas parts (French Guiana, Svalbard and far islands) left out. Kosovo and Vatican City counted.\n\nAs drawn, the 44 countries add up to about 5.8 million km² and Canada to about 9.9 million km². The 40 that fit cover about 45% of Canada.\n\nSource: Natural Earth (public domain). Flags: flag-icons (MIT).\n\nExplore Canada through time, free: https://canadiandataproject.github.io/canada-through-time/\n\n#Canada #Europe #Maps #Geography",
   "x": "How many European countries fit inside Canada at true size? 40 of 44 (Russia not counted). Germany didn't make it."
+ },
+ "X09": {
+  "title": "How many P.E.I.s fit inside Alberta? 🇨🇦",
+  "desc": "By area, Alberta is about 116 times the size of Prince Edward Island. But drop P.E.I. in at true size, without turning it, and only 42 fit. Blame the shape.\n\nHow it's made: Natural Earth 1:10m province borders, drawn in an equal-area projection so sizes are true. P.E.I.'s main island (about 5,700 km²) was placed again and again in the snuggest gap left, on a 2 km grid, until none fit. Turning the pieces would fit more. Could you beat 42?\n\nSource: Natural Earth (public domain).\n\nExplore Canada through time, free: https://canadiandataproject.github.io/canada-through-time/\n\n#Alberta #PEI #Canada #Maps",
+  "x": "Alberta is ~116 times the size of P.E.I. But at true size, no turning, only 42 P.E.I.s fit."
  }
 }

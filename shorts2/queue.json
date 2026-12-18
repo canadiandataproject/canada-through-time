@@ -1897,6 +1897,18 @@
    "buffer_ids": {
     "youtube": "6b2563b51e0027272aa9392c"
    }
+  },
+  {
+   "num": "X09",
+   "media": "short-x09-pei-in-alberta.mp4",
+   "when": {
+    "youtube": "2026-12-19T13:30"
+   },
+   "status": {
+    "youtube": "pending"
+   },
+   "cover_ms": 13000,
+   "note": "20-concept test #9 (claude/shorts-adapt-plan.md), YouTube only. Promise = 400+ views or 60%+ stayed at ~31 h. Source shorts2/x20/pei_*.py."
   }
  ]
 }
