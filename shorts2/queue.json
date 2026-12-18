@@ -1863,6 +1863,22 @@
     "youtube": "2026-12-19T13:30",
     "x": "2026-12-19T13:30"
    }
+  },
+  {
+   "num": "X01",
+   "media": "short-x01-edmonton-rewind.mp4",
+   "when": {
+    "tiktok": "2026-12-18T19:00"
+   },
+   "tiktok": {
+    "title": "edmonton: black or orange?",
+    "caption": "edmonton from space. black = built by 1975, orange = built since 🧡 land under buildings: 84 km² → 166 km², nearly double. is your home black or orange? 👇\n\nFree explorer, link in bio.\n\n#edmonton #yeg #alberta #canada #fromspace"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "cover_ms": 18000,
+   "note": "20-concept test #1 (claude/shorts-adapt-plan.md). Promise = 800+ views or 12%+ finished at ~31 h. Data: EU JRC GHS-BUILT-S via web/data/sprawl (world-cities)."
   }
  ]
 }
