@@ -1951,10 +1951,13 @@
     "youtube": "2026-12-21T13:30"
    },
    "status": {
-    "youtube": "pending"
+    "youtube": "scheduled"
    },
    "cover_ms": 14500,
-   "note": "Fit-inside format, 3rd YouTube try after two hits (X02 1,269 @31.7 h, X09 989 @7.7 h). Texas 684,314 km² vs Canada 9,923,066 as drawn (ratio 14.5). Best of ~10,000 starting layouts: 3 fit."
+   "note": "Fit-inside format, 3rd YouTube try after two hits (X02 1,269 @31.7 h, X09 989 @7.7 h). Texas 684,314 km² vs Canada 9,923,066 as drawn (ratio 14.5). Best of ~10,000 starting layouts: 3 fit.",
+   "buffer_ids": {
+    "youtube": "6b274a4dba690c34a118b404"
+   }
   },
   {
    "num": "X02T",
@@ -1963,14 +1966,17 @@
     "tiktok": "2026-12-21T19:00"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
    "cover_ms": 16500,
    "tiktok": {
     "title": "how many european countries fit inside canada?",
     "caption": "every country in europe except russia, dropped into canada at true size, no rotating 🇨🇦 40 of 44 fit. germany, the uk, sweden and finland didn't. could you fit germany in? tell me where 👇\n\nFree explorer, link in bio.\n\n#canada #europe #maps #geography #truesize"
    },
-   "note": "TikTok re-cut of YouTube hit X02 (rule 4). Adds a comment question end card."
+   "note": "TikTok re-cut of YouTube hit X02 (rule 4). Adds a comment question end card.",
+   "buffer_ids": {
+    "tiktok": "6b274a4dba690c34a118b499"
+   }
   }
  ]
 }
