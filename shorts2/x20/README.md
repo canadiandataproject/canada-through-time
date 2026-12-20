@@ -12,3 +12,5 @@ pei_pack.py + pei_render.py = #9 "How many P.E.I.s fit in Alberta?" (YouTube, 14
 
 states_pack.py + states_render.py = X21 "How many U.S. states fit inside Canada?" (YouTube, 16 s; render reads /home/claude/x21/packed_up.json).
 vs_edm_cgy.py = X04 Edmonton vs Calgary (TikTok, 18 s); inputs from web/data/sprawl on world-cities (edmonton*, calgary*, sprawl.json as s.json).
+
+texas_pack.py/texas_search.py/texas_render.py = X22 "How many Texases fit inside Canada?" (YouTube). europe_render_tiktok.py = X02T TikTok cut of X02 (adds "Could you fit Germany in?" end card, 17.5 s).
