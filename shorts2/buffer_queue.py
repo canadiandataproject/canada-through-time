@@ -65,10 +65,37 @@ def inputs(e, copy, site):
                 metadata={"tiktok": {"title": e["tiktok"]["title"], "isAiGenerated": bool(e.get("ai"))}})
 
 
+YT_GAP = datetime.timedelta(hours=24, minutes=20)   # Buffer free plan: 1 YouTube Short per rolling 24 h, else
+# "The daily posting limit for this channel has been reached!" (X21 Dec 20, likely E1 Dec 15). Buffer publishes a
+# minute or so late, so same-time-every-day posts land just inside 24 h. Keep a margin.
+
+
+def space_youtube(qd):
+    """Push any *pending* YouTube post that is under YT_GAP after the previous YouTube post (pending or scheduled)
+    later, to previous + YT_GAP. If that lands after 7:30 PM, it rolls to 1:30 PM the next day (later posts follow),
+    so daily posts drift 20 min/day and reset instead of sliding into the night. Already-scheduled posts are left
+    alone. Returns True if anything moved."""
+    yt = sorted((e["when"]["youtube"], e) for e in qd["shorts"] if "youtube" in e["when"] and "youtube" not in e.get("cancel", [])
+                and e.get("status", {}).get("youtube", "pending") in ("pending", "scheduled"))
+    moved, prev = False, None
+    for w, e in yt:
+        t = datetime.datetime.fromisoformat(w)
+        if prev and t - prev < YT_GAP and e.get("status", {}).get("youtube", "pending") == "pending":
+            t = prev + YT_GAP
+            t = t.replace(minute=(t.minute + 9) // 10 * 10 % 60) + datetime.timedelta(hours=1 if t.minute > 50 else 0)   # round up to :x0
+            if t.time() > datetime.time(19, 30):
+                t = datetime.datetime.combine(t.date() + datetime.timedelta(days=1), datetime.time(13, 30))
+            print(f'#{e["num"]} youtube: {w} is under 24 h after the last YouTube post, moved to {t.isoformat()[:16]}')
+            e["when"]["youtube"] = t.isoformat()[:16]; moved = True
+        prev = t
+    return moved
+
+
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "check"
     qd, copy = json.loads(QUEUE.read_text()), json.loads(COPY.read_text())
     now, problems = datetime.datetime.now(TZ), []
+    spaced = space_youtube(qd)
     for e in qd["shorts"]:
         c = copy.get(e["num"])
         if not c and ({"youtube", "x"} & set(e["when"])): problems.append(f'#{e["num"]}: no post copy'); continue   # TikTok-only entries carry their own copy
@@ -86,7 +113,7 @@ def main():
     print("\n".join(problems) or "queue ok")
     if mode != "post":
         sys.exit(1 if problems else 0)
-    changed = False
+    changed = spaced
     for e in qd["shorts"]:   # "replace": [sites] = a new cut of the video: delete the scheduled Buffer post, then schedule it again (Buffer keeps the old file)
         for site in e.pop("replace", []):
             pid = e.get("buffer_ids", {}).get(site)
