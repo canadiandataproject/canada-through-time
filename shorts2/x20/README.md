@@ -14,3 +14,6 @@ states_pack.py + states_render.py = X21 "How many U.S. states fit inside Canada?
 vs_edm_cgy.py = X04 Edmonton vs Calgary (TikTok, 18 s); inputs from web/data/sprawl on world-cities (edmonton*, calgary*, sprawl.json as s.json).
 
 texas_pack.py/texas_search.py/texas_render.py = X22 "How many Texases fit inside Canada?" (YouTube). europe_render_tiktok.py = X02T TikTok cut of X02 (adds "Could you fit Germany in?" end card, 17.5 s).
+
+germany_pack.py/germany_search.py/germany_render.py = X23 "How many Germanys fit inside Canada?" (YouTube, 15.5 s; 10 fit, ratio 27.8). Music: tools/make_music.py (explorer-cleanup) pulse 15.5 with hits 10.8,12.8.
+vs_ssk_rgn.py = X04B Saskatoon vs Regina (TikTok, 18 s; same 32 km square). Inputs from web/data/sprawl on world-cities (saskatoon*, regina*, sprawl.json as s.json); music beat.py.

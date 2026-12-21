@@ -2011,6 +2011,34 @@
    "buffer_ids": {
     "tiktok": "6b289b7d544619e16058f964"
    }
+  },
+  {
+   "num": "X23",
+   "media": "short-x23-germanys-in-canada.mp4",
+   "when": {
+    "youtube": "2026-12-23T14:50"
+   },
+   "status": {
+    "youtube": "pending"
+   },
+   "cover_ms": 13500,
+   "note": "Fit-inside format, 5th YouTube try; subject changed only (callback: Germany didn't fit in X02). Germany 357,461 km² vs Canada 9,923,066 as drawn (ratio 27.8). Best of ~1,000 starting layouts on an 8 km grid: 10 fit. Source shorts2/x20/germany_pack.py + germany_render.py."
+  },
+  {
+   "num": "X04B",
+   "media": "short-x04b-saskatoon-vs-regina.mp4",
+   "when": {
+    "tiktok": "2026-12-23T19:00"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "cover_ms": 16500,
+   "tiktok": {
+    "title": "saskatoon vs regina: who spread more?",
+    "caption": "saskatoon vs regina, 1975 → 2020 from space 🛰️ same 32 km square around each downtown. built-up land: saskatoon 42 → 81 km², regina 45 → 77 km². regina was bigger in 1975, saskatoon passed it by 2010. which side are you on? 👇\n\nFree explorer, link in bio.\n\n#saskatoon #regina #yxe #yqr #saskatchewan"
+   },
+   "note": "Follow-up to X04 Edmonton vs Calgary (fast start), city pair changed only. Built-up = 100 m squares >=20% buildings (EU JRC GHS-BUILT-S R2023A), same 32 km window (Saskatoon's 36 km file cropped to centre). Source shorts2/x20/vs_ssk_rgn.py."
   }
  ]
 }
