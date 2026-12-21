@@ -2019,10 +2019,13 @@
     "youtube": "2026-12-23T14:50"
    },
    "status": {
-    "youtube": "pending"
+    "youtube": "scheduled"
    },
    "cover_ms": 13500,
-   "note": "Fit-inside format, 5th YouTube try; subject changed only (callback: Germany didn't fit in X02). Germany 357,461 km² vs Canada 9,923,066 as drawn (ratio 27.8). Best of ~1,000 starting layouts on an 8 km grid: 10 fit. Source shorts2/x20/germany_pack.py + germany_render.py."
+   "note": "Fit-inside format, 5th YouTube try; subject changed only (callback: Germany didn't fit in X02). Germany 357,461 km² vs Canada 9,923,066 as drawn (ratio 27.8). Best of ~1,000 starting layouts on an 8 km grid: 10 fit. Source shorts2/x20/germany_pack.py + germany_render.py.",
+   "buffer_ids": {
+    "youtube": "6b29a335365ff2272543289b"
+   }
   },
   {
    "num": "X04B",
