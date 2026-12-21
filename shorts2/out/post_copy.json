@@ -403,5 +403,10 @@
   "title": "How many Texases fit inside Canada? 🇨🇦🤠",
   "desc": "By area, Canada could hold about 14 Texases. At true size, without turning, only 3 fit. Texas is about 1,250 km wide, and Canada's mainland is broken up by Hudson Bay, so there's almost nowhere left wide enough.\n\nHow it's made: Natural Earth borders (Texas 1:10m, Canada 1:50m), each drawn in an equal-area projection so its size is true. We tried about 10,000 starting layouts on an 8 km grid; none fit a 4th. Turning Texas might fit more. Can you find a spot for #4?\n\nAs drawn: Texas about 684,000 km², Canada about 9.92 million km².\n\nSource: Natural Earth (public domain).\n\nExplore Canada through time, free: https://canadiandataproject.github.io/canada-through-time/\n\n#Canada #Texas #Maps #Geography",
   "x": "Canada is ~14.5 times the size of Texas. But at true size, no turning, only 3 Texases fit inside it."
+ },
+ "X21R": {
+  "title": "How many U.S. states fit inside Canada? 🇨🇦🇺🇸",
+  "desc": "Canada is bigger than all 50 U.S. states put together. So how many fit inside it at true size, without turning? Only 31. Alaska is one of the 19 that didn't.\n\nHow it's made: Natural Earth 1:10m state and country borders, each state drawn in its own equal-area projection so its size is true. States were placed one at a time in the snuggest gap that fit, on an 8 km grid; a different order can give a different result. Far islands (the outer Aleutians, for example) left out.\n\nAs drawn: the 50 states add up to about 9.46 million km², Canada about 9.92 million km².\n\nSource: Natural Earth (public domain).\n\nExplore Canada through time, free: https://canadiandataproject.github.io/canada-through-time/\n\n#Canada #USA #Maps #Geography",
+  "x": "Canada is bigger than all 50 U.S. states combined. At true size, no turning, only 31 fit inside it."
  }
 }
