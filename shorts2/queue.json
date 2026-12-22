@@ -2057,24 +2057,18 @@
   {
    "num": "X24",
    "media": "short-x24-saskatoon-vs-regina.mp4",
-   "when": {
-    "tiktok": "2026-12-23T19:00"
-   },
-   "status": {
-    "tiktok": "scheduled"
-   },
+   "when": {},
+   "status": {},
    "cover_ms": 16500,
    "tiktok": {
     "title": "saskatoon vs regina: who spread more?",
     "caption": "saskatoon vs regina, 1975 → 2020 from space 🛰️ same 32 km square around each downtown. built-up land: saskatoon 42 → 81 km², regina 45 → 77 km². regina was bigger in 1975. saskatoon passed it by 2000. which side are you on? 👇\n\nFree explorer, link in bio.\n\n#saskatoon #regina #yxe #yqr #saskatchewan"
    },
    "note": "City-vs-city follow-up to X04 (390 @1.2 h). Built-up = 100 m squares >=20% buildings (EU JRC GHS-BUILT-S), equal 32 km windows: Saskatoon 4,209 -> 8,140 cells, Regina 4,527 -> 7,692; Saskatoon 70.01 vs Regina 68.89 km² in 2000 (passed between 1990 and 2000). | Dec 22: duplicate of X04B (another session queued the same idea first); cancelled.",
-   "buffer_ids": {
-    "tiktok": "6b29ee8363db521ce11c7e4a"
-   },
-   "cancel": [
-    "tiktok"
-   ]
+   "buffer_ids": {},
+   "cancelled": {
+    "tiktok": "2026-12-23T19:00"
+   }
   }
  ]
 }
