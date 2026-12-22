@@ -2042,6 +2042,34 @@
     "caption": "saskatoon vs regina, 1975 → 2020 from space 🛰️ same 32 km square around each downtown. built-up land: saskatoon 42 → 81 km², regina 45 → 77 km². regina was bigger in 1975, saskatoon passed it by 2010. which side are you on? 👇\n\nFree explorer, link in bio.\n\n#saskatoon #regina #yxe #yqr #saskatchewan"
    },
    "note": "Follow-up to X04 Edmonton vs Calgary (fast start), city pair changed only. Built-up = 100 m squares >=20% buildings (EU JRC GHS-BUILT-S R2023A), same 32 km window (Saskatoon's 36 km file cropped to centre). Source shorts2/x20/vs_ssk_rgn.py."
+  },
+  {
+   "num": "X23",
+   "media": "short-x23-california-in-canada.mp4",
+   "when": {
+    "youtube": "2026-12-23T13:30"
+   },
+   "status": {
+    "youtube": "pending"
+   },
+   "cover_ms": 14500,
+   "note": "Fits-inside #5 (X02, X09, X22 hits). California 409,742 km² (1:10m) vs Canada 9,923,066 (1:50m) as drawn, ratio 24.2; best of ~10,000 starting layouts fits 7."
+  },
+  {
+   "num": "X24",
+   "media": "short-x24-saskatoon-vs-regina.mp4",
+   "when": {
+    "tiktok": "2026-12-23T19:00"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "cover_ms": 16500,
+   "tiktok": {
+    "title": "saskatoon vs regina: who spread more?",
+    "caption": "saskatoon vs regina, 1975 → 2020 from space 🛰️ same 32 km square around each downtown. built-up land: saskatoon 42 → 81 km², regina 45 → 77 km². regina was bigger in 1975. saskatoon passed it by 2000. which side are you on? 👇\n\nFree explorer, link in bio.\n\n#saskatoon #regina #yxe #yqr #saskatchewan"
+   },
+   "note": "City-vs-city follow-up to X04 (390 @1.2 h). Built-up = 100 m squares >=20% buildings (EU JRC GHS-BUILT-S), equal 32 km windows: Saskatoon 4,209 -> 8,140 cells, Regina 4,527 -> 7,692; Saskatoon 70.01 vs Regina 68.89 km² in 2000 (passed between 1990 and 2000)."
   }
  ]
 }
