@@ -2022,10 +2022,13 @@
     "youtube": "scheduled"
    },
    "cover_ms": 13500,
-   "note": "Fit-inside format, 5th YouTube try; subject changed only (callback: Germany didn't fit in X02). Germany 357,461 km² vs Canada 9,923,066 as drawn (ratio 27.8). Best of ~1,000 starting layouts on an 8 km grid: 10 fit. Source shorts2/x20/germany_pack.py + germany_render.py.",
+   "note": "Fit-inside format, 5th YouTube try; subject changed only (callback: Germany didn't fit in X02). Germany 357,461 km² vs Canada 9,923,066 as drawn (ratio 27.8). Best of ~1,000 starting layouts on an 8 km grid: 10 fit. Source shorts2/x20/germany_pack.py + germany_render.py. Pulled Dec 22, replaced by X25: one repeated shape, same weakness as Texas.",
    "buffer_ids": {
     "youtube": "6b29a335365ff2272543289b"
-   }
+   },
+   "cancel": [
+    "youtube"
+   ]
   },
   {
    "num": "X04B",
@@ -2069,6 +2072,18 @@
    "cancelled": {
     "tiktok": "2026-12-23T19:00"
    }
+  },
+  {
+   "num": "X25",
+   "media": "short-x25-countries-in-canada.mp4",
+   "when": {
+    "youtube": "2026-12-23T14:50"
+   },
+   "status": {
+    "youtube": "pending"
+   },
+   "cover_ms": 0,
+   "note": "Breakout try, replaces X23. Many different flags (Europe X02 went furthest), full map first then burst and refill, answer at 11.3 s, last map = first map (loop), payoff text above YouTube's overlay, landing sounds. 13.6 s. 106 of 194 fit, 107 not found. Source shorts2/x20/world_pack.py + world_render.py."
   }
  ]
 }

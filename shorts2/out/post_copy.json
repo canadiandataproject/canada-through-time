@@ -418,5 +418,10 @@
   "title": "How many Californias fit inside Canada? 🇨🇦",
   "desc": "By area, Canada could hold about 24 Californias. At true size, without turning, only 7 fit. California is long and slanted, so it wastes a lot of room.\n\nHow it's made: Natural Earth borders (California 1:10m, Canada 1:50m), each drawn in an equal-area projection so its size is true. We tried about 10,000 starting layouts on an 8 km grid; none fit an 8th. Turning California might fit more. Can you find room for #8?\n\nAs drawn: California about 410,000 km², Canada about 9.92 million km².\n\nSource: Natural Earth (public domain).\n\nExplore Canada through time, free: https://canadiandataproject.github.io/canada-through-time/\n\n#Canada #California #Maps #Geography",
   "x": "Canada is ~24 times the size of California. But at true size, no turning, only 7 Californias fit inside it."
+ },
+ "X25": {
+  "title": "How many countries fit inside Canada? 🇨🇦🌍",
+  "desc": "We packed the world's smaller countries into Canada at true size, without turning any of them. 106 fit at the same time. That's over half of the 194 other countries. Is yours in there? Tell us what to fit next.\n\nHow it's made: Natural Earth 1:50m borders, each country drawn in its own equal-area projection so its size is true, on an 8 km grid. 194 = the other UN members plus Vatican City and Palestine. Islands more than 400 km from a country's main body are left out. To fit the most, we used the 106 smallest countries, which cover about 45% of Canada. This is the most we could fit; a better packing may exist.\n\nSource: Natural Earth (public domain).\n\nExplore Canada through time, free: https://canadiandataproject.github.io/canada-through-time/\n\n#Canada #Geography #Maps #Countries",
+  "x": "At true size, no turning, 106 countries fit inside Canada at the same time. That's over half of the 194 others."
  }
 }

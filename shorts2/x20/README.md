@@ -17,3 +17,5 @@ texas_pack.py/texas_search.py/texas_render.py = X22 "How many Texases fit inside
 
 germany_pack.py/germany_search.py/germany_render.py = X23 "How many Germanys fit inside Canada?" (YouTube, 15.5 s; 10 fit, ratio 27.8). Music: tools/make_music.py (explorer-cleanup) pulse 15.5 with hits 10.8,12.8.
 vs_ssk_rgn.py = X04B Saskatoon vs Regina (TikTok, 18 s; same 32 km square). Inputs from web/data/sprawl on world-cities (saskatoon*, regina*, sprawl.json as s.json); music beat.py.
+
+world_pack.py/world_render.py = X25 "How many countries fit inside Canada?" (YouTube, 13.6 s; 106 of 194; packing saved as world_packed_106.json, render reads packed_106.json). Music: make_music.py pulse 13.6 with hits 0.9,11.3, mixed with pops.wav.
