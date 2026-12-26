@@ -2016,23 +2016,14 @@
   {
    "num": "X23",
    "media": "short-x23-germanys-in-canada.mp4",
-   "when": {
-    "youtube": "2026-12-27T13:32"
-   },
-   "status": {
-    "youtube": "scheduled"
-   },
+   "when": {},
+   "status": {},
    "cover_ms": 13500,
    "note": "Fit-inside format, 5th YouTube try; subject changed only (callback: Germany didn't fit in X02). Germany 357,461 km² vs Canada 9,923,066 as drawn (ratio 27.8). Best of ~1,000 starting layouts on an 8 km grid: 10 fit. Source shorts2/x20/germany_pack.py + germany_render.py. Pulled Dec 22, replaced by X25: one repeated shape, same weakness as Texas. | Dec 26: scheduled; fit-inside is 5 for 5 at 1,000+ on YouTube.",
-   "buffer_ids": {
-    "youtube": "6b2ffc42eecc05c0d3991622"
-   },
+   "buffer_ids": {},
    "cancelled": {
-    "youtube": "2026-12-23T14:50"
-   },
-   "cancel": [
-    "youtube"
-   ]
+    "youtube": "2026-12-27T13:32"
+   }
   },
   {
    "num": "X04B",
@@ -2102,24 +2093,18 @@
   {
    "num": "X21T",
    "media": "short-x21-states-in-canada.mp4",
-   "when": {
-    "tiktok": "2026-12-26T19:00"
-   },
-   "status": {
-    "tiktok": "scheduled"
-   },
+   "when": {},
+   "status": {},
    "cover_ms": 15500,
    "tiktok": {
     "title": "how many u.s. states fit inside canada?",
     "caption": "canada is bigger than all 50 u.s. states combined 🇨🇦🇺🇸 but at true size, no rotating, only 31 fit. alaska didn't. did your state make it? 👇\n\nFree explorer, link in bio.\n\n#canada #usa #maps #geography #truesize"
    },
    "note": "TikTok post of YouTube hit X21R (1.2K).",
-   "buffer_ids": {
-    "tiktok": "6b2ffa2608ffecf39e8e6e85"
-   },
-   "cancel": [
-    "tiktok"
-   ]
+   "buffer_ids": {},
+   "cancelled": {
+    "tiktok": "2026-12-26T19:00"
+   }
   },
   {
    "num": "X25T",
@@ -2128,7 +2113,7 @@
     "tiktok": "2026-12-28T19:00"
    },
    "status": {
-    "tiktok": "scheduled"
+    "tiktok": "pending"
    },
    "cover_ms": 12800,
    "tiktok": {
@@ -2136,12 +2121,7 @@
     "caption": "106 countries inside canada at the same time 🇨🇦🌍 true size, no rotating. that's over half of the 194 others. is yours in there? 👇\n\nFree explorer, link in bio.\n\n#canada #countries #maps #geography #truesize"
    },
    "note": "TikTok cut of YouTube hit X25 (1.4K); steady music, whoosh removed.",
-   "buffer_ids": {
-    "tiktok": "6b2ffa287049d377e5f25c71"
-   },
-   "replace": [
-    "tiktok"
-   ]
+   "buffer_ids": {}
   },
   {
    "num": "X26",
@@ -2150,13 +2130,16 @@
     "tiktok": "2026-12-26T19:00"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
    "cover_ms": 12800,
    "note": "Battle format (X04 1,301), biggest rivalry. 16 s, faster rewind, captions above TikTok text, argument ending. Source vs_tor_mtl.py.",
    "tiktok": {
     "title": "toronto vs montréal: which city wins?",
     "caption": "toronto vs montréal, 1975 → 2020 from space 🛰️ same 90 km square around each. toronto added more built-up land (+493 km²) but montréal grew faster (+76% vs +63%). so which city wins? 👇\n\nFree explorer, link in bio.\n\n#toronto #montreal #ontario #quebec #canada"
+   },
+   "buffer_ids": {
+    "tiktok": "6b3041e16a8dfd2bf76bf8b3"
    }
   },
   {
@@ -2166,13 +2149,16 @@
     "tiktok": "2026-12-27T19:00"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
    "cover_ms": 17000,
    "note": "Black-or-orange rewind (X01 Edmonton hit), city changed. web/data/sprawl vancouver km2 164.6 -> 252.13. Source rewind_van.py.",
    "tiktok": {
     "title": "vancouver: black or orange?",
     "caption": "metro vancouver from space. black = built by 1975, orange = built since 🧡 land under buildings: 165 km² → 252 km², up 53%. is your home black or orange? 👇\n\nFree explorer, link in bio.\n\n#vancouver #surrey #richmondbc #bc #canada"
+   },
+   "buffer_ids": {
+    "tiktok": "6b3041e337f76de5f0a8c12f"
    }
   },
   {
@@ -2182,10 +2168,13 @@
     "youtube": "2026-12-27T13:32"
    },
    "status": {
-    "youtube": "pending"
+    "youtube": "scheduled"
    },
    "cover_ms": 300,
-   "note": "NEW format: area fill. From competitor read Dec 26 (Sun 1.6M, Red Spot 577K, Africa 495K, Uzbekistan 347K, Quebec 123K): unexpected container, gap-free flags, % full, surprise claim in headline. 67 countries, 99.8%. Source fill_area.py."
+   "note": "NEW format: area fill. From competitor read Dec 26 (Sun 1.6M, Red Spot 577K, Africa 495K, Uzbekistan 347K, Quebec 123K): unexpected container, gap-free flags, % full, surprise claim in headline. 67 countries, 99.8%. Source fill_area.py.",
+   "buffer_ids": {
+    "youtube": "6b3041e1e8ca6160c7fe1eb2"
+   }
   },
   {
    "num": "X28",
@@ -2194,10 +2183,13 @@
     "youtube": "2026-12-28T13:34"
    },
    "status": {
-    "youtube": "pending"
+    "youtube": "scheduled"
    },
    "cover_ms": 300,
-   "note": "Area fill #2 (container changed only). 58 countries, 99.6%. BOX=baffin fill_area.py. Pull if X27 is a strike."
+   "note": "Area fill #2 (container changed only). 58 countries, 99.6%. BOX=baffin fill_area.py. Pull if X27 is a strike.",
+   "buffer_ids": {
+    "youtube": "6b3041e43b7750b7ea3194ca"
+   }
   }
  ],
  "reserve": {
