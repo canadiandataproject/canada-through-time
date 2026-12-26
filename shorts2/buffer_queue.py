@@ -65,15 +65,15 @@ def inputs(e, copy, site):
                 metadata={"tiktok": {"title": e["tiktok"]["title"], "isAiGenerated": bool(e.get("ai"))}})
 
 
-YT_GAP = datetime.timedelta(hours=24, minutes=20)   # Buffer free plan: 1 YouTube Short per rolling 24 h, else
+YT_GAP = datetime.timedelta(hours=24, minutes=10)   # Buffer free plan: 1 YouTube Short per rolling 24 h, else
 # "The daily posting limit for this channel has been reached!" (X21 Dec 20, likely E1 Dec 15). Buffer publishes a
 # minute or so late, so same-time-every-day posts land just inside 24 h. Keep a margin.
 
 
 def space_youtube(qd):
     """Push any *pending* YouTube post that is under YT_GAP after the previous YouTube post (pending or scheduled)
-    later, to previous + YT_GAP. If that lands after 7:30 PM, it rolls to 1:30 PM the next day (later posts follow),
-    so daily posts drift 20 min/day and reset instead of sliding into the night. Already-scheduled posts are left
+    later, to previous + YT_GAP. If that lands after 9 PM, it rolls to 1:30 PM the next day (later posts follow),
+    so daily posts drift 10 min/day (a skipped day only about every 45) and reset instead of sliding into the night. Already-scheduled posts are left
     alone. Returns True if anything moved."""
     yt = sorted((e["when"]["youtube"], e) for e in qd["shorts"] if "youtube" in e["when"] and "youtube" not in e.get("cancel", [])
                 and e.get("status", {}).get("youtube", "pending") in ("pending", "scheduled"))
@@ -83,7 +83,7 @@ def space_youtube(qd):
         if prev and t - prev < YT_GAP and e.get("status", {}).get("youtube", "pending") == "pending":
             t = prev + YT_GAP
             t = t.replace(minute=(t.minute + 9) // 10 * 10 % 60) + datetime.timedelta(hours=1 if t.minute > 50 else 0)   # round up to :x0
-            if t.time() > datetime.time(19, 30):
+            if t.time() > datetime.time(21, 0):
                 t = datetime.datetime.combine(t.date() + datetime.timedelta(days=1), datetime.time(13, 30))
             print(f'#{e["num"]} youtube: {w} is under 24 h after the last YouTube post, moved to {t.isoformat()[:16]}')
             e["when"]["youtube"] = t.isoformat()[:16]; moved = True
@@ -91,11 +91,41 @@ def space_youtube(qd):
     return moved
 
 
+SLOT = {"youtube": datetime.time(13, 30), "tiktok": datetime.time(19, 0)}   # default Edmonton slots for auto-fill
+LAST_START = datetime.time(21, 0)   # a missed slot can still be filled the same day until then
+
+
+def fill_gaps(qd, now):
+    """Tyson, Dec 26 2026: at least one post a day on YouTube and on TikTok, no exceptions. Any day from today to
+    DAYS_AHEAD with nothing pending or scheduled on a site takes the next finished video from qd["reserve"][site]
+    (a list of entry nums, used in order). Returns (changed, warnings)."""
+    changed, warn, by = False, [], {e["num"]: e for e in qd["shorts"]}
+    for site, slot in SLOT.items():
+        reserve = qd.setdefault("reserve", {}).setdefault(site, [])
+        for n in range(DAYS_AHEAD + 1):
+            day = (now + datetime.timedelta(days=n)).date()
+            if any(e["when"].get(site, "")[:10] == day.isoformat() and site not in e.get("cancel", [])
+                   and e.get("status", {}).get(site, "pending") in ("pending", "scheduled") for e in qd["shorts"]): continue
+            t, soon = datetime.datetime.combine(day, slot), now.replace(tzinfo=None, second=0, microsecond=0) + datetime.timedelta(minutes=30)
+            if t < soon:
+                t = soon
+                if t.date() != day or t.time() > LAST_START: continue   # too late today
+            while reserve and (reserve[0] not in by or site in by[reserve[0]]["when"]): reserve.pop(0); changed = True   # unknown or already used
+            if not reserve: warn.append(f"{site}: nothing to post on {day} and the reserve is empty"); continue
+            e = by[reserve.pop(0)]
+            e["when"][site] = t.isoformat()[:16]; e.setdefault("status", {})[site] = "pending"; changed = True
+            print(f'#{e["num"]} {site}: auto-filled empty day {day} from the reserve')
+        if len(reserve) < 3: warn.append(f"{site}: only {len(reserve)} videos left in the reserve")
+    return changed, warn
+
+
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "check"
     qd, copy = json.loads(QUEUE.read_text()), json.loads(COPY.read_text())
     now, problems = datetime.datetime.now(TZ), []
-    spaced = space_youtube(qd)
+    filled, warnings = fill_gaps(qd, now)
+    spaced = space_youtube(qd) or filled
+    for w in warnings: print("::warning::" + w)
     for e in qd["shorts"]:
         c = copy.get(e["num"])
         if not c and ({"youtube", "x"} & set(e["when"])): problems.append(f'#{e["num"]}: no post copy'); continue   # TikTok-only entries carry their own copy

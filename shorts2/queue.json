@@ -1,5 +1,5 @@
 {
- "note": "Edit and push to schedule. status per site: pending -> scheduled (or error). Times are Edmonton local. Run by .github/workflows/schedule-shorts.yml with the BUFFER_KEY repo secret. First run 2026-11-17. Last manual run: 2026-11-17 evening.",
+ "note": "Edit and push to schedule. status per site: pending -> scheduled (or error). Times are Edmonton local. Run by .github/workflows/schedule-shorts.yml with the BUFFER_KEY repo secret. First run 2026-11-17. Last manual run: 2026-11-17 evening. Never leave a day empty: \"reserve\" lists finished videos per site; any day in the next 2 days with no post takes the next one automatically (Dec 26 2026).",
  "shorts": [
   {
    "num": "17",
@@ -395,7 +395,7 @@
    "media": "short-m-white-stork.mp4",
    "when": {
     "tiktok": "2026-12-08T12:30",
-    "youtube": "2027-01-16T18:30",
+    "youtube": "2027-01-16T13:30",
     "x": "2027-01-16T13:30"
    },
    "tiktok": {
@@ -485,7 +485,7 @@
    "media": "short-m-arctic-tern.mp4",
    "when": {
     "tiktok": "2026-12-10T12:30",
-    "youtube": "2027-01-14T17:50",
+    "youtube": "2027-01-14T13:30",
     "x": "2027-01-14T13:30"
    },
    "tiktok": {
@@ -530,7 +530,7 @@
    "media": "short-m-golden-eagle.mp4",
    "when": {
     "tiktok": "2026-12-11T12:30",
-    "youtube": "2027-01-19T19:30",
+    "youtube": "2027-01-19T13:30",
     "x": "2027-01-19T13:30"
    },
    "tiktok": {
@@ -853,13 +853,17 @@
   {
    "num": "N-ottawa-gatineau",
    "media": "short-n-ottawa-gatineau.mp4",
-   "when": {},
+   "when": {
+    "tiktok": "2026-12-28T19:00"
+   },
    "tiktok": {
     "title": "Ottawa–Gatineau: one city, 315 neighbourhoods",
     "caption": "Ottawa–Gatineau, 315 neighbourhoods: French mother tongue 3% to 94%, household income $42.0K to $250K, median age 27 to 61. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#ottawa #gatineau #canada #dataviz"
    },
-   "status": {},
-   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py)",
+   "status": {
+    "tiktok": "pending"
+   },
+   "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py) | Dec 26: scheduled.",
    "cover_ms": 16000,
    "cancelled": {
     "tiktok": "2026-12-20T12:30"
@@ -947,8 +951,12 @@
   {
    "num": "49",
    "media": "short-49-top-income.mp4",
-   "when": {},
-   "status": {},
+   "when": {
+    "youtube": "2026-12-28T13:30"
+   },
+   "status": {
+    "youtube": "pending"
+   },
    "tiktok": {
     "title": "Highest median income by province, every year since 1976",
     "caption": "Ontario had Canada's highest median after-tax income 17 years straight (1984–2000). Alberta has been #1 every year since 2005. 2024: Alberta ahead by $5,800. Match your paycheque? 👇\n\nFree explorer, link in bio.\n\n#alberta #ontario #income #canada #dataviz"
@@ -959,7 +967,8 @@
     "youtube": "2026-12-23T13:30",
     "x": "2026-12-23T13:30",
     "tiktok": "2026-12-23T19:00"
-   }
+   },
+   "note": "Dec 26: scheduled; province comparison, breaks up the fit-inside run."
   },
   {
    "num": "N-winnipeg",
@@ -1199,7 +1208,7 @@
    "media": "short-m-humpback-aus.mp4",
    "when": {
     "tiktok": "2027-01-01T12:30",
-    "youtube": "2027-01-15T18:10",
+    "youtube": "2027-01-15T13:30",
     "x": "2027-01-15T13:30"
    },
    "tiktok": {
@@ -1258,7 +1267,7 @@
    "num": "H-cortes",
    "media": "short-h-cortes.mp4",
    "when": {
-    "youtube": "2027-01-02T13:50",
+    "youtube": "2027-01-02T13:30",
     "x": "2027-01-02T13:30",
     "tiktok": "2027-01-02T19:00"
    },
@@ -1279,7 +1288,7 @@
    "media": "short-m-blue-whale.mp4",
    "when": {
     "tiktok": "2027-01-03T12:30",
-    "youtube": "2027-01-17T18:50",
+    "youtube": "2027-01-17T13:30",
     "x": "2027-01-17T13:30"
    },
    "tiktok": {
@@ -1298,7 +1307,7 @@
    "num": "H-terry-fox",
    "media": "short-h-terry-fox.mp4",
    "when": {
-    "youtube": "2027-01-03T14:10",
+    "youtube": "2027-01-03T13:30",
     "x": "2027-01-03T13:30",
     "tiktok": "2027-01-03T19:00"
    },
@@ -1319,7 +1328,7 @@
    "media": "short-m-osprey.mp4",
    "when": {
     "tiktok": "2027-01-04T12:30",
-    "youtube": "2027-01-23T14:10",
+    "youtube": "2027-01-23T13:30",
     "x": "2027-01-22T13:30"
    },
    "tiktok": {
@@ -1338,7 +1347,7 @@
    "num": "H-crusade",
    "media": "short-h-crusade.mp4",
    "when": {
-    "youtube": "2027-01-04T14:30",
+    "youtube": "2027-01-04T13:30",
     "x": "2027-01-04T13:30",
     "tiktok": "2027-01-04T19:00"
    },
@@ -1359,7 +1368,7 @@
    "media": "short-m-wildebeest.mp4",
    "when": {
     "tiktok": "2027-01-05T12:30",
-    "youtube": "2027-01-18T19:10",
+    "youtube": "2027-01-18T13:30",
     "x": "2027-01-18T13:30"
    },
    "tiktok": {
@@ -1378,7 +1387,7 @@
    "num": "H-shackleton",
    "media": "short-h-shackleton.mp4",
    "when": {
-    "youtube": "2027-01-05T14:50",
+    "youtube": "2027-01-05T13:30",
     "x": "2027-01-05T13:30",
     "tiktok": "2027-01-05T19:00"
    },
@@ -1399,7 +1408,7 @@
    "media": "short-m-hudsonian-godwit.mp4",
    "when": {
     "tiktok": "2027-01-06T12:30",
-    "youtube": "2027-01-22T13:50",
+    "youtube": "2027-01-22T13:30",
     "x": "2027-01-21T13:30"
    },
    "tiktok": {
@@ -1418,7 +1427,7 @@
    "num": "H-tariq",
    "media": "short-h-tariq.mp4",
    "when": {
-    "youtube": "2027-01-06T15:10",
+    "youtube": "2027-01-06T13:30",
     "x": "2027-01-06T13:30",
     "tiktok": "2027-01-06T19:00"
    },
@@ -1454,7 +1463,7 @@
    "num": "H-mackenzie",
    "media": "short-h-mackenzie.mp4",
    "when": {
-    "youtube": "2027-01-07T15:30",
+    "youtube": "2027-01-07T13:30",
     "x": "2027-01-07T13:30",
     "tiktok": "2027-01-07T19:00"
    },
@@ -1490,7 +1499,7 @@
    "num": "H-napoleon",
    "media": "short-h-napoleon.mp4",
    "when": {
-    "youtube": "2027-01-08T15:50",
+    "youtube": "2027-01-08T13:30",
     "x": "2027-01-08T13:30",
     "tiktok": "2027-01-08T19:00"
    },
@@ -1526,7 +1535,7 @@
    "num": "H-magellan",
    "media": "short-h-magellan.mp4",
    "when": {
-    "youtube": "2027-01-09T16:10",
+    "youtube": "2027-01-09T13:30",
     "x": "2027-01-09T13:30",
     "tiktok": "2027-01-09T19:00"
    },
@@ -1546,7 +1555,7 @@
    "num": "H-cartier",
    "media": "short-h-cartier.mp4",
    "when": {
-    "youtube": "2027-01-10T16:30",
+    "youtube": "2027-01-10T13:30",
     "x": "2027-01-10T13:30",
     "tiktok": "2027-01-10T19:00"
    },
@@ -1566,7 +1575,7 @@
    "num": "H-amundsen",
    "media": "short-h-amundsen.mp4",
    "when": {
-    "youtube": "2027-01-11T16:50",
+    "youtube": "2027-01-11T13:30",
     "x": "2027-01-11T13:30",
     "tiktok": "2027-01-11T19:00"
    },
@@ -1586,7 +1595,7 @@
    "num": "H-lewis-clark",
    "media": "short-h-lewis-clark.mp4",
    "when": {
-    "youtube": "2027-01-12T17:10",
+    "youtube": "2027-01-12T13:30",
     "x": "2027-01-12T13:30",
     "tiktok": "2027-01-12T19:00"
    },
@@ -1606,7 +1615,7 @@
    "num": "H-columbus",
    "media": "short-h-columbus.mp4",
    "when": {
-    "youtube": "2027-01-13T17:30",
+    "youtube": "2027-01-13T13:30",
     "x": "2027-01-13T13:30",
     "tiktok": "2027-01-13T19:00"
    },
@@ -1626,7 +1635,7 @@
    "num": "S-drought",
    "media": "short-story-drought.mp4",
    "when": {
-    "youtube": "2027-01-24T14:30",
+    "youtube": "2027-01-24T13:30",
     "x": "2027-01-23T13:30",
     "tiktok": "2027-01-14T19:00"
    },
@@ -1646,7 +1655,7 @@
    "num": "S-mines",
    "media": "short-story-mines.mp4",
    "when": {
-    "youtube": "2027-01-25T14:50",
+    "youtube": "2027-01-25T13:30",
     "x": "2027-01-24T13:30",
     "tiktok": "2027-01-15T19:00"
    },
@@ -1666,7 +1675,7 @@
    "num": "S-fires",
    "media": "short-story-fires.mp4",
    "when": {
-    "youtube": "2027-01-26T15:10",
+    "youtube": "2027-01-26T13:30",
     "x": "2027-01-25T13:30",
     "tiktok": "2027-01-16T19:00"
    },
@@ -1686,7 +1695,7 @@
    "num": "S-fiona",
    "media": "short-story-fiona.mp4",
    "when": {
-    "youtube": "2027-01-27T15:30",
+    "youtube": "2027-01-27T13:30",
     "x": "2027-01-26T13:30",
     "tiktok": "2027-01-17T19:00"
    },
@@ -1706,7 +1715,7 @@
    "num": "S-so2",
    "media": "short-story-so2.mp4",
    "when": {
-    "youtube": "2027-01-28T15:50",
+    "youtube": "2027-01-28T13:30",
     "x": "2027-01-27T13:30",
     "tiktok": "2027-01-18T19:00"
    },
@@ -1726,7 +1735,7 @@
    "num": "S-lead",
    "media": "short-story-lead.mp4",
    "when": {
-    "youtube": "2027-01-29T16:10",
+    "youtube": "2027-01-29T13:30",
     "x": "2027-01-28T13:30",
     "tiktok": "2027-01-19T19:00"
    },
@@ -1746,7 +1755,7 @@
    "num": "S-rent",
    "media": "short-story-rent.mp4",
    "when": {
-    "youtube": "2027-01-30T16:30",
+    "youtube": "2027-01-30T13:30",
     "x": "2027-01-29T13:30",
     "tiktok": "2027-01-20T19:00"
    },
@@ -2015,10 +2024,14 @@
   {
    "num": "X23",
    "media": "short-x23-germanys-in-canada.mp4",
-   "when": {},
-   "status": {},
+   "when": {
+    "youtube": "2026-12-27T13:30"
+   },
+   "status": {
+    "youtube": "pending"
+   },
    "cover_ms": 13500,
-   "note": "Fit-inside format, 5th YouTube try; subject changed only (callback: Germany didn't fit in X02). Germany 357,461 km² vs Canada 9,923,066 as drawn (ratio 27.8). Best of ~1,000 starting layouts on an 8 km grid: 10 fit. Source shorts2/x20/germany_pack.py + germany_render.py. Pulled Dec 22, replaced by X25: one repeated shape, same weakness as Texas.",
+   "note": "Fit-inside format, 5th YouTube try; subject changed only (callback: Germany didn't fit in X02). Germany 357,461 km² vs Canada 9,923,066 as drawn (ratio 27.8). Best of ~1,000 starting layouts on an 8 km grid: 10 fit. Source shorts2/x20/germany_pack.py + germany_render.py. Pulled Dec 22, replaced by X25: one repeated shape, same weakness as Texas. | Dec 26: scheduled; fit-inside is 5 for 5 at 1,000+ on YouTube.",
    "buffer_ids": {},
    "cancelled": {
     "youtube": "2026-12-23T14:50"
@@ -2046,10 +2059,14 @@
   {
    "num": "X23C",
    "media": "short-x23-california-in-canada.mp4",
-   "when": {},
-   "status": {},
+   "when": {
+    "youtube": "2026-12-26T13:30"
+   },
+   "status": {
+    "youtube": "pending"
+   },
    "cover_ms": 14500,
-   "note": "Fits-inside #5 (X02, X09, X22 hits). California 409,742 km² (1:10m) vs Canada 9,923,066 (1:50m) as drawn, ratio 24.2; best of ~10,000 starting layouts fits 7. | Dec 22: held, not scheduled (Dec 23 YouTube slot already taken by X23 Germanys). Ready for a later day."
+   "note": "Fits-inside #5 (X02, X09, X22 hits). California 409,742 km² (1:10m) vs Canada 9,923,066 (1:50m) as drawn, ratio 24.2; best of ~10,000 starting layouts fits 7. | Dec 22: held, not scheduled (Dec 23 YouTube slot already taken by X23 Germanys). Ready for a later day. | Dec 26: scheduled to restart daily posting."
   },
   {
    "num": "X24",
@@ -2081,6 +2098,58 @@
    "buffer_ids": {
     "youtube": "6b2a96c573c50221fe6d245e"
    }
+  },
+  {
+   "num": "X21T",
+   "media": "short-x21-states-in-canada.mp4",
+   "when": {
+    "tiktok": "2026-12-26T19:00"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "cover_ms": 15500,
+   "tiktok": {
+    "title": "how many u.s. states fit inside canada?",
+    "caption": "canada is bigger than all 50 u.s. states combined 🇨🇦🇺🇸 but at true size, no rotating, only 31 fit. alaska didn't. did your state make it? 👇\n\nFree explorer, link in bio.\n\n#canada #usa #maps #geography #truesize"
+   },
+   "note": "TikTok post of YouTube hit X21R (1.2K)."
+  },
+  {
+   "num": "X25T",
+   "media": "short-x25t-countries-in-canada-tiktok.mp4",
+   "when": {
+    "tiktok": "2026-12-27T19:00"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "cover_ms": 12800,
+   "tiktok": {
+    "title": "how many countries fit inside canada?",
+    "caption": "106 countries inside canada at the same time 🇨🇦🌍 true size, no rotating. that's over half of the 194 others. is yours in there? 👇\n\nFree explorer, link in bio.\n\n#canada #countries #maps #geography #truesize"
+   },
+   "note": "TikTok cut of YouTube hit X25 (1.4K); steady music, whoosh removed."
   }
- ]
+ ],
+ "reserve": {
+  "youtube": [
+   "52",
+   "54",
+   "46",
+   "T7",
+   "56",
+   "T8"
+  ],
+  "tiktok": [
+   "N-quebec",
+   "47",
+   "N-winnipeg",
+   "50",
+   "N-hamilton",
+   "N-saskatoon",
+   "N-kelowna",
+   "N-regina"
+  ]
+ }
 }
