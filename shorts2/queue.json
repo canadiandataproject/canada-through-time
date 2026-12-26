@@ -2169,11 +2169,8 @@
    "cover_ms": 300,
    "note": "NEW format: area fill. From competitor read Dec 26 (Sun 1.6M, Red Spot 577K, Africa 495K, Uzbekistan 347K, Quebec 123K): unexpected container, gap-free flags, % full, surprise claim in headline. 67 countries, 99.8%. Source fill_area.py.",
    "buffer_ids": {
-    "youtube": "6b3041e1e8ca6160c7fe1eb2"
-   },
-   "replace": [
-    "youtube"
-   ]
+    "youtube": "6b3046e4e8ca6160c7ffc9a3"
+   }
   },
   {
    "num": "X28",
@@ -2182,16 +2179,11 @@
     "youtube": "2026-12-29T13:36"
    },
    "status": {
-    "youtube": "scheduled"
+    "youtube": "pending"
    },
    "cover_ms": 300,
    "note": "Area fill #2 (container changed only). 58 countries, 99.6%. BOX=baffin fill_area.py. Pull if X27 is a strike.",
-   "buffer_ids": {
-    "youtube": "6b3041e43b7750b7ea3194ca"
-   },
-   "replace": [
-    "youtube"
-   ]
+   "buffer_ids": {}
   },
   {
    "num": "X29",
@@ -2200,10 +2192,13 @@
     "youtube": "2026-12-28T13:34"
    },
    "status": {
-    "youtube": "pending"
+    "youtube": "scheduled"
    },
    "cover_ms": 300,
-   "note": "Area fill #3 (BOX=moon). Proven container: Pintar's Moon video 1.8M, Map Contest's Mercury 461K, Triton 246K. Canadian hook: Moon 37.93M km2 / Canada 9.92M = 3.8. 171 of 194 countries, 97%."
+   "note": "Area fill #3 (BOX=moon). Proven container: Pintar's Moon video 1.8M, Map Contest's Mercury 461K, Triton 246K. Canadian hook: Moon 37.93M km2 / Canada 9.92M = 3.8. 171 of 194 countries, 97%.",
+   "buffer_ids": {
+    "youtube": "6b3046e5b240e18b872656a2"
+   }
   },
   {
    "num": "X27T",
