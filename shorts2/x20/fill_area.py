@@ -28,7 +28,7 @@ HEAD, NOTE = {'moon': (("THE MOON ISN’T EVEN", '4 CANADAS BIG!'), 'Moon = 37.9
 'hudson': (('HUDSON BAY IS BIGGER', 'THAN TEXAS!'), 'Natural Earth, equal-area map. Hudson Bay drawn with James Bay.'),
               'baffin': (('BAFFIN ISLAND IS BIGGER', 'THAN CALIFORNIA!'), 'Natural Earth, equal-area map. Island area includes its lakes.')}[MODE]
 bay_only = pr(mar['Hudson Bay'].segmentize(.1)).area
-x0, y0, x1, y1 = bay.bounds; S = min(960 / (x1 - x0), {'hudson': 950, 'baffin': 930, 'moon': 925}[MODE] / (y1 - y0)); MX = W / 2 - (x0 + x1) / 2 * S; MY = 420 + y1 * S
+x0, y0, x1, y1 = bay.bounds; S = min(960 / (x1 - x0), {'hudson': 860, 'baffin': 850, 'moon': 860}[MODE] / (y1 - y0)); MX = W / 2 - (x0 + x1) / 2 * S; MY = 462 + y1 * S
 px = lambda x, y: (MX + x * S, MY - y * S)
 # --- mask and tiles (2x supersampled ids)
 K = 2; mask = np.zeros((H * K, W * K), np.uint8)
@@ -55,19 +55,30 @@ if __name__ == '__main__': print('bay km2', round(AREA), 'hudson only', round(ba
 for i, c in enumerate(cs[:N]): got = (ids == i + 1).sum() * km; assert abs(got - c['full']) < max(2.5 * km, .01 * c['full']), (c['name'], got, c['full'])
 # --- tile sprites
 NICE = {'Dem. Rep. Korea': 'North Korea', 'Republic of Korea': 'South Korea', 'The Gambia': 'Gambia', 'Czech Republic': 'Czechia', 'Kingdom of eSwatini': 'Eswatini', 'Macedonia': 'North Macedonia'}
-C = []; edge = cv2.dilate((cv2.morphologyEx(ids.astype(np.float32), cv2.MORPH_GRADIENT, np.ones((3, 3))) > 0).astype(np.uint8), np.ones((2, 2)))
-for i, c in enumerate(cs[:N]):
-    yy, xx = np.nonzero(ids == i + 1)
-    if len(yy) == 0: C.append(dict(C[-1], name=NICE.get(c['name'], c['name'])) if C and C[-1] else None); continue   # smaller than a pixel: counted, drawn under its neighbour
-    t, l, b, r = yy.min(), xx.min(), yy.max() + 1, xx.max() + 1; h, w = b - t, r - l
-    fw = max(w, int(math.ceil(h * 4 / 3))) + 2; fh = int(fw * .75) + 2
-    im = cv2.imdecode(np.frombuffer(cairosvg.svg2png(url=f"/tmp/flags/package/flags/4x3/{c['iso']}.svg", output_width=fw, output_height=fh), np.uint8), cv2.IMREAD_COLOR)
-    im = im[(fh - h) // 2:(fh - h) // 2 + h, (fw - w) // 2:(fw - w) // 2 + w].copy(); m = ids[t:b, l:r] == i + 1; e = edge[t:b, l:r].astype(bool) & m
-    if min(h, w) > 14: im[e] = (60, 30, 10)
-    a = (m * 255).astype(np.uint8); s = cairo.ImageSurface.create_for_data(bytearray(np.dstack([im * m[..., None], a]).astype(np.uint8).tobytes()), cairo.FORMAT_ARGB32, int(w), int(h), int(w) * 4)
-    C.append(dict(name=NICE.get(c['name'], c['name']), spr=s, x=l / K, y=t / K, w=w / K, h=h / K, cx=float(xx.mean()) / K, cy=float(yy.mean()) / K))
+def sprites(idm, lst):
+    out = []; edge = cv2.dilate((cv2.morphologyEx(idm.astype(np.float32), cv2.MORPH_GRADIENT, np.ones((3, 3))) > 0).astype(np.uint8), np.ones((2, 2)))
+    for i, c in enumerate(lst):
+        nm = NICE.get(c['name'], c['name']); yy, xx = np.nonzero(idm == i + 1)
+        if len(yy) == 0: out.append(dict(out[-1], name=nm) if out and out[-1] else None); continue   # smaller than a pixel: counted, drawn under its neighbour
+        t, l, b, r = yy.min(), xx.min(), yy.max() + 1, xx.max() + 1; h, w = b - t, r - l; fw = max(w, int(math.ceil(h * 4 / 3))) + 2; fh = int(fw * .75) + 2
+        im = cv2.imdecode(np.frombuffer(cairosvg.svg2png(url=f"/tmp/flags/package/flags/4x3/{c['iso']}.svg", output_width=fw, output_height=fh), np.uint8), cv2.IMREAD_COLOR)
+        im = im[(fh - h) // 2:(fh - h) // 2 + h, (fw - w) // 2:(fw - w) // 2 + w].copy(); m = idm[t:b, l:r] == i + 1; e = edge[t:b, l:r].astype(bool) & m
+        if min(h, w) > 14: im[e] = (255, 255, 255)
+        sf = cairo.ImageSurface.create_for_data(bytearray(np.dstack([im * m[..., None], (m * 255).astype(np.uint8)]).astype(np.uint8).tobytes()), cairo.FORMAT_ARGB32, int(w), int(h), int(w) * 4)
+        out.append(dict(name=nm, spr=sf, x=l / K, y=t / K, w=w / K, h=h / K, cx=float(xx.mean()) / K, cy=float(yy.mean()) / K))
+    return out
+C = sprites(ids, cs[:N])
+# the twist: the same space filled by one country (or by Canadas, on the Moon)
+CAN = next(shape(f['geometry']) for f in d['features'] if f['properties']['NAME'] == 'Canada'); CANKM = proj(CAN.segmentize(.25), CA).area
+_by = {c['iso']: c for c in cs}
+TW, TWT = {'hudson': ([_by['tr']], ('OR JUST ONE', 'TURKEY')), 'baffin': ([_by['es']], ('OR JUST ONE', 'SPAIN')), 'moon': ([dict(name='Canada', iso='ca', full=CANKM)] * 3, ('OR JUST', '3.8 CANADAS'))}[MODE]
+_first = ids.copy(); ids[:] = 0; left = AREA - sum(c['full'] for c in TW); assert left > 0
+if MODE == 'moon': assert round(AREA / CANKM, 1) == 3.8; TW = TW + [dict(name='Canada', iso='ca', full=left)]; left = 0
+split(np.arange(PIX), [(i + 1, c['full'] / km) for i, c in enumerate(TW)] + ([(len(TW) + 1, left / km)] if left else []))
+T = sprites(ids, TW); ids[:] = _first
+if __name__ == '__main__': print('twist', [(c['name'], round(c['full'])) for c in TW], f'{sum(c["full"] for c in TW) / AREA:.0%}')
 C = [c or next(q for q in C if q) for c in C]; C = [dict(c) for c in C]
-OPEN, FILL0, FILL1 = .75, 1.35, 11.2
+OPEN, FILL0, FILL1, TWIST = .7, 1.3, 9.4, 10.9
 big_u = .34 * np.linspace(0, 1, N) ** .8 + .66 * (np.concatenate([[0], cum[:N - 1]]) / cum[N - 1]) ** .8   # tiny ones fly in fast, the last big ones land slowly
 for c, u in zip(C, big_u): c['t'] = FILL0 + (FILL1 - FILL0) * u
 rnd = random.Random(3)
@@ -106,7 +117,7 @@ if MODE == 'moon':
         x, y = W / 2 + r.uniform(-480, 480), px(0, 0)[1] + r.uniform(-480, 480); q = float(min(70, 5 / r.uniform(.05, 1))); cr.new_path(); cr.arc(x, y, q, 0, 7); cr.set_source_rgba(.52, .52, .55, .5); cr.fill(); cr.arc(x + q * .12, y + q * .14, q * .84, 0, 7); cr.set_source_rgba(.80, .80, .82, .6); cr.fill()
     cr.restore(); bpath(cr)
 if True: cr.set_source_rgb(1, 1, 1); cr.set_line_width(5); cr.stroke()
-YEL = (1., .84, .18); clamp = lambda x: min(max(x, 0), 1); ease = lambda x: 1 - (1 - clamp(x)) ** 3
+RED = (.84, .07, .16); ICE = (.93, .97, 1.); clamp = lambda x: min(max(x, 0), 1); ease = lambda x: 1 - (1 - clamp(x)) ** 3
 def back(x): x = clamp(x) - 1; return x * x * (2.7 * x + 1.7) + 1
 def text(cr, s, x, y, size, font='Anton', rgb=(1, 1, 1), bold=False, alpha=1, al='c'):
     cr.select_font_face(font, 0, 1 if bold else 0); cr.set_font_size(size); e = cr.text_extents(s); assert e[4] < 1040, (s, e[4])
@@ -114,10 +125,15 @@ def text(cr, s, x, y, size, font='Anton', rgb=(1, 1, 1), bold=False, alpha=1, al
 def spr(cr, c, dx=0, dy=0, sc=1, rot=0, a=1):
     cr.save(); cr.translate(c['cx'] + dx, c['cy'] + dy); cr.rotate(rot); cr.scale(sc, sc); cr.translate(c['x'] - c['cx'], c['y'] - c['cy']); cr.scale(1 / K, 1 / K); cr.set_source_surface(c['spr'], 0, 0); cr.paint_with_alpha(a); cr.restore()
 AR = [c['full'] for c in cs[:N]]
-def hud(cr, cnt, pct, pop=1):
-    y = 1495; text(cr, str(cnt), 210, y, 190 * pop, rgb=YEL); text(cr, 'COUNTRIES IN', 210, y + 62, 40)
-    cr.rectangle(400, y - 105, 470, 56); cr.set_source_rgba(.01, .05, .12, .85); cr.fill_preserve(); cr.set_source_rgba(1, 1, 1, .8); cr.set_line_width(3); cr.stroke(); cr.rectangle(408, y - 97, 454 * pct, 40); cr.set_source_rgb(*YEL); cr.fill()
-    text(cr, f'{math.floor(pct * 100 + 1e-6)}% FULL', 635, y + 32, 72)
+def hud(cr, cnt, pct, pop=1):   # one ring: count inside, share filled around it
+    x, y, r = W / 2, 1462, 122; cr.new_path(); cr.arc(x, y, r + 16, 0, 7); cr.set_source_rgba(.02, .06, .13, .93); cr.fill()
+    cr.arc(x, y, r, 0, 7); cr.set_line_width(20); cr.set_source_rgba(1, 1, 1, .22); cr.stroke()
+    if pct > 0: cr.set_line_cap(cairo.LINE_CAP_ROUND); cr.arc(x, y, r, -math.pi / 2, -math.pi / 2 + 2 * math.pi * pct); cr.set_source_rgb(*RED); cr.stroke(); cr.set_line_cap(cairo.LINE_CAP_BUTT)
+    text(cr, str(cnt), x, y + 36, 112 * pop); text(cr, 'countries', x, y + 76, 30, 'Overpass', bold=True)
+    text(cr, f'{math.floor(pct * 100 + 1e-6)}%', x + 235, y + 24, 66); text(cr, 'full', x + 235, y + 62, 32, 'Overpass', bold=True)
+def band(cr, s, y, size):   # red ribbon behind the second line
+    cr.select_font_face('Anton', 0, 0); cr.set_font_size(size); w = cr.text_extents(s)[4] / 2 + 34; cr.rectangle(W / 2 - w, y - size * .98, 2 * w, size * 1.2); cr.set_source_rgb(*RED); cr.fill()
+    e = cr.text_extents(s); cr.move_to(W / 2 - e[4] / 2, y); cr.text_path(s); cr.set_source_rgb(1, 1, 1); cr.fill()
 def frame(tt):
     s = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); cr = cairo.Context(s); cr.set_source_surface(bgs, 0, 0); cr.paint(); last = None; cnt = 0; pct = 0
     if tt < FILL0:
@@ -129,27 +145,31 @@ def frame(tt):
         k = (tt - c['t']) / .26
         if k <= 0: break
         cnt = i + 1; pct += AR[i] / AREA; last = c; q = 1 + min(2.2, 60 / max(c['w'], 12)) * (1 - back(k)); spr(cr, c, 0, -90 * (1 - ease(k)), q, 0, ease(k * 2.5))
+    if tt >= TWIST:
+        bpath(cr); cr.set_source_rgb(.90, .95, .98); cr.fill()
+        for i, c in enumerate(T): k = (tt - TWIST - .16 * i) / .3; spr(cr, c, 0, -500 * (1 - ease(k)), 1, 0, clamp(k * 3)) if k > 0 else None
     bpath(cr); cr.set_source_rgba(1, 1, 1, .95); cr.set_line_width(4); cr.stroke()
-    text(cr, HEAD[0], W / 2, 215, {'hudson': 108, 'baffin': 96, 'moon': 112}[MODE]); text(cr, HEAD[1], W / 2, 345, 122, rgb=YEL)
-    if tt < FILL1 + .5:
-        text(cr, 'How many countries fit?', W / 2, 408, 48, 'Overpass', bold=True)
-        hud(cr, cnt, pct, 1 + .1 * (1 - clamp((tt - last['t']) / .15)) if last else 1)
-        if last and (last['w'] > 60):
-            cr.select_font_face('Overpass', 0, 1); cr.set_font_size(40); w = cr.text_extents(last['name'])[4] / 2 + 18; x = min(max(last['cx'], w + 20), W - w - 20); y = last['cy']
-            cr.rectangle(x - w, y - 30, 2 * w, 60); cr.set_source_rgba(.01, .05, .12, .88); cr.fill(); text(cr, last['name'], x, y + 13, 40, 'Overpass', bold=True)
+    text(cr, HEAD[0], W / 2, 215, {'hudson': 108, 'baffin': 96, 'moon': 112}[MODE]); band(cr, HEAD[1], 350, 104)
+    if tt < TWIST:
+        text(cr, 'How many countries fit?', W / 2, 432, 46, 'Overpass', bold=True); hud(cr, cnt, pct, 1 + .1 * (1 - clamp((tt - last['t']) / .15)) if last else 1)
+        if last and last['w'] > 60 and tt < FILL1 + .5:
+            cr.select_font_face('Overpass', 0, 1); cr.set_font_size(38); w = cr.text_extents(last['name'])[4] / 2 + 18; x = min(max(last['cx'], w + 20), W - w - 20); y = last['cy']
+            cr.rectangle(x - w, y - 29, 2 * w, 58); cr.set_source_rgb(1, 1, 1); cr.fill(); cr.move_to(x - w + 18, y + 13); cr.set_source_rgb(.02, .06, .13); cr.show_text(last['name'])
     else:
-        text(cr, 'Is yours in there?', W / 2, 408, 48, 'Overpass', bold=True); hud(cr, N, PCT, 1 + .12 * (1 - clamp((tt - FILL1 - .5) / .3)))
+        a = ease((tt - TWIST - .15) / .25); cr.select_font_face('Anton', 0, 0); cr.set_font_size(104); text(cr, TWT[0], W / 2, 1392, 76, alpha=a)
+        if tt > TWIST + .35: band(cr, TWT[1], 1520, 118)
+        text(cr, 'What should we fill next?', W / 2, 432, 46, 'Overpass', bold=True)
     text(cr, 'By area: every flag tile = that country’s true area. Shapes cut to fit. Smallest first, 194 countries.', W / 2, 1850, 20, 'Overpass', rgb=(.8, .87, .93)); text(cr, NOTE, W / 2, 1878, 20, 'Overpass', rgb=(.8, .87, .93))
     return s
 if __name__ == '__main__':
     if len(sys.argv) > 1:
-        for v in sys.argv[1:]: frame(float(v)).write_to_png(f'still_{MODE}_{v}.png')
+        for v in sys.argv[1:]: frame(float(v)).write_to_png(f'still2_{MODE}_{v}.png')
         sys.exit()
     from scipy.io import wavfile
     sr_ = 48000; a = np.zeros(int(sr_ * DUR)); sc = [0, 2, 4, 7, 9]
     for i, c in enumerate(C):
         st = i * 15 // N; f = 330 * 2 ** ((12 * (st // 5) + sc[st % 5]) / 12); n = int(.16 * sr_); q = np.arange(n) / sr_; j = int((c['t'] + .1) * sr_); a[j:j + n] += (np.sin(2 * np.pi * f * q) + .3 * np.sin(4 * np.pi * f * q)) * np.exp(-q * 28) * np.minimum(1, q * 400) * .7
-    wavfile.write(f'pops_{MODE}.wav', sr_, (np.tanh(a) * 26000).astype(np.int16))
-    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', f'video_{MODE}.mp4'], stdin=subprocess.PIPE)
+    wavfile.write(f'pops2_{MODE}.wav', sr_, (np.tanh(a) * 26000).astype(np.int16))
+    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', f'video2_{MODE}.mp4'], stdin=subprocess.PIPE)
     for i in range(int(DUR * FPS)): s = frame(i / FPS); s.flush(); p.stdin.write(bytes(s.get_data()))
     p.stdin.close(); p.wait()
