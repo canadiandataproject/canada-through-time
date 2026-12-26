@@ -2169,11 +2169,8 @@
    "cover_ms": 300,
    "note": "NEW format: area fill. From competitor read Dec 26 (Sun 1.6M, Red Spot 577K, Africa 495K, Uzbekistan 347K, Quebec 123K): unexpected container, gap-free flags, % full, surprise claim in headline. 67 countries, 99.8%. Source fill_area.py. | v2 Dec 26: own look (red ribbon, ring counter) and a twist ending, so it is not a copy of the channels it learned from.",
    "buffer_ids": {
-    "youtube": "6b3046e4e8ca6160c7ffc9a3"
-   },
-   "replace": [
-    "youtube"
-   ]
+    "youtube": "6b304914b240e18b87277674"
+   }
   },
   {
    "num": "X28",
@@ -2200,11 +2197,8 @@
    "cover_ms": 300,
    "note": "Area fill #3 (BOX=moon). Proven container: Pintar's Moon video 1.8M, Map Contest's Mercury 461K, Triton 246K. Canadian hook: Moon 37.93M km2 / Canada 9.92M = 3.8. 171 of 194 countries, 97%. | v2 Dec 26: own look (red ribbon, ring counter) and a twist ending, so it is not a copy of the channels it learned from.",
    "buffer_ids": {
-    "youtube": "6b3046e5b240e18b872656a2"
-   },
-   "replace": [
-    "youtube"
-   ]
+    "youtube": "6b304915eecc05c0d3b6ac10"
+   }
   },
   {
    "num": "X27T",
