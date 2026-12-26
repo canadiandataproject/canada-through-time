@@ -65,7 +65,7 @@ def inputs(e, copy, site):
                 metadata={"tiktok": {"title": e["tiktok"]["title"], "isAiGenerated": bool(e.get("ai"))}})
 
 
-YT_GAP = datetime.timedelta(hours=24, minutes=10)   # Buffer free plan: 1 YouTube Short per rolling 24 h, else
+YT_GAP = datetime.timedelta(hours=24, minutes=2)   # Buffer free plan: 1 YouTube Short per rolling 24 h, else
 # "The daily posting limit for this channel has been reached!" (X21 Dec 20, likely E1 Dec 15). Buffer publishes a
 # minute or so late, so same-time-every-day posts land just inside 24 h. Keep a margin.
 
@@ -73,7 +73,7 @@ YT_GAP = datetime.timedelta(hours=24, minutes=10)   # Buffer free plan: 1 YouTub
 def space_youtube(qd):
     """Push any *pending* YouTube post that is under YT_GAP after the previous YouTube post (pending or scheduled)
     later, to previous + YT_GAP. If that lands after 9 PM, it rolls to 1:30 PM the next day (later posts follow),
-    so daily posts drift 10 min/day (a skipped day only about every 45) and reset instead of sliding into the night. Already-scheduled posts are left
+    so daily posts drift 2 min/day (Tyson, Dec 26 2026) and reset instead of sliding into the night. Already-scheduled posts are left
     alone. Returns True if anything moved."""
     yt = sorted((e["when"]["youtube"], e) for e in qd["shorts"] if "youtube" in e["when"] and "youtube" not in e.get("cancel", [])
                 and e.get("status", {}).get("youtube", "pending") in ("pending", "scheduled"))
@@ -82,7 +82,6 @@ def space_youtube(qd):
         t = datetime.datetime.fromisoformat(w)
         if prev and t - prev < YT_GAP and e.get("status", {}).get("youtube", "pending") == "pending":
             t = prev + YT_GAP
-            t = t.replace(minute=(t.minute + 9) // 10 * 10 % 60) + datetime.timedelta(hours=1 if t.minute > 50 else 0)   # round up to :x0
             if t.time() > datetime.time(21, 0):
                 t = datetime.datetime.combine(t.date() + datetime.timedelta(days=1), datetime.time(13, 30))
             print(f'#{e["num"]} youtube: {w} is under 24 h after the last YouTube post, moved to {t.isoformat()[:16]}')

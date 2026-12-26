@@ -395,7 +395,7 @@
    "media": "short-m-white-stork.mp4",
    "when": {
     "tiktok": "2026-12-08T12:30",
-    "youtube": "2027-01-16T16:00",
+    "youtube": "2027-01-16T13:30",
     "x": "2027-01-16T13:30"
    },
    "tiktok": {
@@ -485,7 +485,7 @@
    "media": "short-m-arctic-tern.mp4",
    "when": {
     "tiktok": "2026-12-10T12:30",
-    "youtube": "2027-01-14T15:40",
+    "youtube": "2027-01-14T13:30",
     "x": "2027-01-14T13:30"
    },
    "tiktok": {
@@ -530,7 +530,7 @@
    "media": "short-m-golden-eagle.mp4",
    "when": {
     "tiktok": "2026-12-11T12:30",
-    "youtube": "2027-01-19T16:30",
+    "youtube": "2027-01-19T13:30",
     "x": "2027-01-19T13:30"
    },
    "tiktok": {
@@ -952,7 +952,7 @@
    "num": "49",
    "media": "short-49-top-income.mp4",
    "when": {
-    "youtube": "2026-12-28T13:50"
+    "youtube": "2026-12-28T13:30"
    },
    "status": {
     "youtube": "pending"
@@ -1208,7 +1208,7 @@
    "media": "short-m-humpback-aus.mp4",
    "when": {
     "tiktok": "2027-01-01T12:30",
-    "youtube": "2027-01-15T15:50",
+    "youtube": "2027-01-15T13:30",
     "x": "2027-01-15T13:30"
    },
    "tiktok": {
@@ -1267,7 +1267,7 @@
    "num": "H-cortes",
    "media": "short-h-cortes.mp4",
    "when": {
-    "youtube": "2027-01-02T13:40",
+    "youtube": "2027-01-02T13:30",
     "x": "2027-01-02T13:30",
     "tiktok": "2027-01-02T19:00"
    },
@@ -1288,7 +1288,7 @@
    "media": "short-m-blue-whale.mp4",
    "when": {
     "tiktok": "2027-01-03T12:30",
-    "youtube": "2027-01-17T16:10",
+    "youtube": "2027-01-17T13:30",
     "x": "2027-01-17T13:30"
    },
    "tiktok": {
@@ -1307,7 +1307,7 @@
    "num": "H-terry-fox",
    "media": "short-h-terry-fox.mp4",
    "when": {
-    "youtube": "2027-01-03T13:50",
+    "youtube": "2027-01-03T13:30",
     "x": "2027-01-03T13:30",
     "tiktok": "2027-01-03T19:00"
    },
@@ -1328,7 +1328,7 @@
    "media": "short-m-osprey.mp4",
    "when": {
     "tiktok": "2027-01-04T12:30",
-    "youtube": "2027-01-23T13:50",
+    "youtube": "2027-01-23T13:30",
     "x": "2027-01-22T13:30"
    },
    "tiktok": {
@@ -1347,7 +1347,7 @@
    "num": "H-crusade",
    "media": "short-h-crusade.mp4",
    "when": {
-    "youtube": "2027-01-04T14:00",
+    "youtube": "2027-01-04T13:30",
     "x": "2027-01-04T13:30",
     "tiktok": "2027-01-04T19:00"
    },
@@ -1368,7 +1368,7 @@
    "media": "short-m-wildebeest.mp4",
    "when": {
     "tiktok": "2027-01-05T12:30",
-    "youtube": "2027-01-18T16:20",
+    "youtube": "2027-01-18T13:30",
     "x": "2027-01-18T13:30"
    },
    "tiktok": {
@@ -1387,7 +1387,7 @@
    "num": "H-shackleton",
    "media": "short-h-shackleton.mp4",
    "when": {
-    "youtube": "2027-01-05T14:10",
+    "youtube": "2027-01-05T13:30",
     "x": "2027-01-05T13:30",
     "tiktok": "2027-01-05T19:00"
    },
@@ -1408,7 +1408,7 @@
    "media": "short-m-hudsonian-godwit.mp4",
    "when": {
     "tiktok": "2027-01-06T12:30",
-    "youtube": "2027-01-22T13:40",
+    "youtube": "2027-01-22T13:30",
     "x": "2027-01-21T13:30"
    },
    "tiktok": {
@@ -1427,7 +1427,7 @@
    "num": "H-tariq",
    "media": "short-h-tariq.mp4",
    "when": {
-    "youtube": "2027-01-06T14:20",
+    "youtube": "2027-01-06T13:30",
     "x": "2027-01-06T13:30",
     "tiktok": "2027-01-06T19:00"
    },
@@ -1463,7 +1463,7 @@
    "num": "H-mackenzie",
    "media": "short-h-mackenzie.mp4",
    "when": {
-    "youtube": "2027-01-07T14:30",
+    "youtube": "2027-01-07T13:30",
     "x": "2027-01-07T13:30",
     "tiktok": "2027-01-07T19:00"
    },
@@ -1499,7 +1499,7 @@
    "num": "H-napoleon",
    "media": "short-h-napoleon.mp4",
    "when": {
-    "youtube": "2027-01-08T14:40",
+    "youtube": "2027-01-08T13:30",
     "x": "2027-01-08T13:30",
     "tiktok": "2027-01-08T19:00"
    },
@@ -1535,7 +1535,7 @@
    "num": "H-magellan",
    "media": "short-h-magellan.mp4",
    "when": {
-    "youtube": "2027-01-09T14:50",
+    "youtube": "2027-01-09T13:30",
     "x": "2027-01-09T13:30",
     "tiktok": "2027-01-09T19:00"
    },
@@ -1555,7 +1555,7 @@
    "num": "H-cartier",
    "media": "short-h-cartier.mp4",
    "when": {
-    "youtube": "2027-01-10T15:00",
+    "youtube": "2027-01-10T13:30",
     "x": "2027-01-10T13:30",
     "tiktok": "2027-01-10T19:00"
    },
@@ -1575,7 +1575,7 @@
    "num": "H-amundsen",
    "media": "short-h-amundsen.mp4",
    "when": {
-    "youtube": "2027-01-11T15:10",
+    "youtube": "2027-01-11T13:30",
     "x": "2027-01-11T13:30",
     "tiktok": "2027-01-11T19:00"
    },
@@ -1595,7 +1595,7 @@
    "num": "H-lewis-clark",
    "media": "short-h-lewis-clark.mp4",
    "when": {
-    "youtube": "2027-01-12T15:20",
+    "youtube": "2027-01-12T13:30",
     "x": "2027-01-12T13:30",
     "tiktok": "2027-01-12T19:00"
    },
@@ -1615,7 +1615,7 @@
    "num": "H-columbus",
    "media": "short-h-columbus.mp4",
    "when": {
-    "youtube": "2027-01-13T15:30",
+    "youtube": "2027-01-13T13:30",
     "x": "2027-01-13T13:30",
     "tiktok": "2027-01-13T19:00"
    },
@@ -1635,7 +1635,7 @@
    "num": "S-drought",
    "media": "short-story-drought.mp4",
    "when": {
-    "youtube": "2027-01-24T14:00",
+    "youtube": "2027-01-24T13:30",
     "x": "2027-01-23T13:30",
     "tiktok": "2027-01-14T19:00"
    },
@@ -1655,7 +1655,7 @@
    "num": "S-mines",
    "media": "short-story-mines.mp4",
    "when": {
-    "youtube": "2027-01-25T14:10",
+    "youtube": "2027-01-25T13:30",
     "x": "2027-01-24T13:30",
     "tiktok": "2027-01-15T19:00"
    },
@@ -1675,7 +1675,7 @@
    "num": "S-fires",
    "media": "short-story-fires.mp4",
    "when": {
-    "youtube": "2027-01-26T14:20",
+    "youtube": "2027-01-26T13:30",
     "x": "2027-01-25T13:30",
     "tiktok": "2027-01-16T19:00"
    },
@@ -1695,7 +1695,7 @@
    "num": "S-fiona",
    "media": "short-story-fiona.mp4",
    "when": {
-    "youtube": "2027-01-27T14:30",
+    "youtube": "2027-01-27T13:30",
     "x": "2027-01-26T13:30",
     "tiktok": "2027-01-17T19:00"
    },
@@ -1715,7 +1715,7 @@
    "num": "S-so2",
    "media": "short-story-so2.mp4",
    "when": {
-    "youtube": "2027-01-28T14:40",
+    "youtube": "2027-01-28T13:30",
     "x": "2027-01-27T13:30",
     "tiktok": "2027-01-18T19:00"
    },
@@ -1735,7 +1735,7 @@
    "num": "S-lead",
    "media": "short-story-lead.mp4",
    "when": {
-    "youtube": "2027-01-29T14:50",
+    "youtube": "2027-01-29T13:30",
     "x": "2027-01-28T13:30",
     "tiktok": "2027-01-19T19:00"
    },
@@ -1755,7 +1755,7 @@
    "num": "S-rent",
    "media": "short-story-rent.mp4",
    "when": {
-    "youtube": "2027-01-30T15:00",
+    "youtube": "2027-01-30T13:30",
     "x": "2027-01-29T13:30",
     "tiktok": "2027-01-20T19:00"
    },
@@ -2025,7 +2025,7 @@
    "num": "X23",
    "media": "short-x23-germanys-in-canada.mp4",
    "when": {
-    "youtube": "2026-12-27T13:40"
+    "youtube": "2026-12-27T13:32"
    },
    "status": {
     "youtube": "scheduled"
@@ -2037,7 +2037,10 @@
    },
    "cancelled": {
     "youtube": "2026-12-23T14:50"
-   }
+   },
+   "replace": [
+    "youtube"
+   ]
   },
   {
    "num": "X04B",
