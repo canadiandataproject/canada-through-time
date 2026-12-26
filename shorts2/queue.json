@@ -853,16 +853,12 @@
   {
    "num": "N-ottawa-gatineau",
    "media": "short-n-ottawa-gatineau.mp4",
-   "when": {
-    "tiktok": "2026-12-28T19:00"
-   },
+   "when": {},
    "tiktok": {
     "title": "Ottawa–Gatineau: one city, 315 neighbourhoods",
     "caption": "Ottawa–Gatineau, 315 neighbourhoods: French mother tongue 3% to 94%, household income $42.0K to $250K, median age 27 to 61. Same city. Where do you land? 🏙️\n\nFree explorer, link in bio.\n\n#ottawa #gatineau #canada #dataviz"
    },
-   "status": {
-    "tiktok": "pending"
-   },
+   "status": {},
    "note": "TikTok-only neighbourhood ranking (2021 Census; shorts2/zoom_city.py) | Dec 26: scheduled.",
    "cover_ms": 16000,
    "cancelled": {
@@ -951,12 +947,8 @@
   {
    "num": "49",
    "media": "short-49-top-income.mp4",
-   "when": {
-    "youtube": "2026-12-28T13:34"
-   },
-   "status": {
-    "youtube": "pending"
-   },
+   "when": {},
+   "status": {},
    "tiktok": {
     "title": "Highest median income by province, every year since 1976",
     "caption": "Ontario had Canada's highest median after-tax income 17 years straight (1984–2000). Alberta has been #1 every year since 2005. 2024: Alberta ahead by $5,800. Match your paycheque? 👇\n\nFree explorer, link in bio.\n\n#alberta #ontario #income #canada #dataviz"
@@ -2037,7 +2029,10 @@
    },
    "cancelled": {
     "youtube": "2026-12-23T14:50"
-   }
+   },
+   "cancel": [
+    "youtube"
+   ]
   },
   {
    "num": "X04B",
@@ -2121,13 +2116,16 @@
    "note": "TikTok post of YouTube hit X21R (1.2K).",
    "buffer_ids": {
     "tiktok": "6b2ffa2608ffecf39e8e6e85"
-   }
+   },
+   "cancel": [
+    "tiktok"
+   ]
   },
   {
    "num": "X25T",
    "media": "short-x25t-countries-in-canada-tiktok.mp4",
    "when": {
-    "tiktok": "2026-12-27T19:00"
+    "tiktok": "2026-12-28T19:00"
    },
    "status": {
     "tiktok": "scheduled"
@@ -2140,11 +2138,72 @@
    "note": "TikTok cut of YouTube hit X25 (1.4K); steady music, whoosh removed.",
    "buffer_ids": {
     "tiktok": "6b2ffa287049d377e5f25c71"
+   },
+   "replace": [
+    "tiktok"
+   ]
+  },
+  {
+   "num": "X26",
+   "media": "short-x26-toronto-vs-montreal.mp4",
+   "when": {
+    "tiktok": "2026-12-26T19:00"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "cover_ms": 12800,
+   "note": "Battle format (X04 1,301), biggest rivalry. 16 s, faster rewind, captions above TikTok text, argument ending. Source vs_tor_mtl.py.",
+   "tiktok": {
+    "title": "toronto vs montréal: which city wins?",
+    "caption": "toronto vs montréal, 1975 → 2020 from space 🛰️ same 90 km square around each. toronto added more built-up land (+493 km²) but montréal grew faster (+76% vs +63%). so which city wins? 👇\n\nFree explorer, link in bio.\n\n#toronto #montreal #ontario #quebec #canada"
    }
+  },
+  {
+   "num": "X01V",
+   "media": "short-x01v-vancouver-rewind.mp4",
+   "when": {
+    "tiktok": "2026-12-27T19:00"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "cover_ms": 17000,
+   "note": "Black-or-orange rewind (X01 Edmonton hit), city changed. web/data/sprawl vancouver km2 164.6 -> 252.13. Source rewind_van.py.",
+   "tiktok": {
+    "title": "vancouver: black or orange?",
+    "caption": "metro vancouver from space. black = built by 1975, orange = built since 🧡 land under buildings: 165 km² → 252 km², up 53%. is your home black or orange? 👇\n\nFree explorer, link in bio.\n\n#vancouver #surrey #richmondbc #bc #canada"
+   }
+  },
+  {
+   "num": "X27",
+   "media": "short-x27-hudson-bay.mp4",
+   "when": {
+    "youtube": "2026-12-27T13:32"
+   },
+   "status": {
+    "youtube": "pending"
+   },
+   "cover_ms": 300,
+   "note": "NEW format: area fill. From competitor read Dec 26 (Sun 1.6M, Red Spot 577K, Africa 495K, Uzbekistan 347K, Quebec 123K): unexpected container, gap-free flags, % full, surprise claim in headline. 67 countries, 99.8%. Source fill_area.py."
+  },
+  {
+   "num": "X28",
+   "media": "short-x28-baffin-island.mp4",
+   "when": {
+    "youtube": "2026-12-28T13:34"
+   },
+   "status": {
+    "youtube": "pending"
+   },
+   "cover_ms": 300,
+   "note": "Area fill #2 (container changed only). 58 countries, 99.6%. BOX=baffin fill_area.py. Pull if X27 is a strike."
   }
  ],
  "reserve": {
   "youtube": [
+   "X23",
+   "49",
    "52",
    "54",
    "46",
@@ -2153,6 +2212,8 @@
    "T8"
   ],
   "tiktok": [
+   "X21T",
+   "N-ottawa-gatineau",
    "N-quebec",
    "47",
    "N-winnipeg",

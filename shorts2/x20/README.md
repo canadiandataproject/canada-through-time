@@ -19,3 +19,6 @@ germany_pack.py/germany_search.py/germany_render.py = X23 "How many Germanys fit
 vs_ssk_rgn.py = X04B Saskatoon vs Regina (TikTok, 18 s; same 32 km square). Inputs from web/data/sprawl on world-cities (saskatoon*, regina*, sprawl.json as s.json); music beat.py.
 
 world_pack.py/world_render.py = X25 "How many countries fit inside Canada?" (YouTube, 13.6 s; 106 of 194; packing saved as world_packed_106.json, render reads packed_106.json). Music: make_music.py pulse 13.6 with hits 0.9,11.3, mixed with pops.wav.
+
+fill_area.py = X27 Hudson Bay (default) and X28 Baffin Island (BOX=baffin), YouTube, 15 s. Area fill: flag tiles with each country's exact area, smallest first, no gaps, live count and % full. Run in a folder with SR_50M.tif (world-cities data/raw/naturalearth) and ne_10m_geography_marine_polys.geojson (nvkelso/natural-earth-vector); flag-icons in /tmp/flags. Audio: make_music.py pulse 15 + pops_<box>.wav.
+vs_tor_mtl.py = X26 Toronto vs Montréal (TikTok, 16 s). rewind_van.py = X01V Vancouver black or orange (TikTok, 19 s).
