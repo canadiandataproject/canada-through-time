@@ -17,6 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }   # newest queue, so a doubled push event can't book from a stale copy (happened Dec 26 2026)
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: Schedule pending Shorts
