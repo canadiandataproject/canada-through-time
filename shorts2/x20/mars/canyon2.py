@@ -65,7 +65,7 @@ def frame(k):
         for i in range(9):
             pts=[gc(446*i+22+(402)*t,-690) for t in np.linspace(0,1,12)];cr.set_line_cap(1);cr.set_line_join(1);cr.move_to(*pts[0]);[cr.line_to(*q) for q in pts[1:]];cr.set_line_width(28);cr.set_source_rgba(0,0,0,.65);cr.stroke_preserve();cr.set_line_width(20);cr.set_source_rgb(*((1,.66,.30) if i%2==0 else (1,.92,.76)));cr.stroke()
             q=gc(446*(i+.5),-690);text(cr,str(i+1),q[0],q[1]+64,46)
-        text(cr,'9 GRAND CANYONS',540,1450,130,rgb=(1,.85,.55));text(cr,'end to end',540,1518,54,'Overpass',bold=True)
+        text(cr,'9 GRAND CANYONS',540,1482,118,rgb=(1,.85,.55));text(cr,'end to end',540,1538,48,'Overpass',bold=True)
     text(cr,'Mars’s canyon: Valles Marineris, about 4,000 km (ESA). Grand Canyon: 446 km by river (U.S. National Park Service).',540,1850,19,'Overpass')
     text(cr,'Drawn on a globe at the same scale; colours and shadows are boosted. Imagery and elevation: NASA, USGS.',540,1878,19,'Overpass');s.write_to_png(f'c2_{k}.png')
 frame(0);frame(1)
