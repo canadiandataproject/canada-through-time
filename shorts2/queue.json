@@ -2176,26 +2176,26 @@
    "num": "X28",
    "media": "short-x28-baffin-island-v3.mp4",
    "when": {
-    "youtube": "2026-12-29T13:36"
-   },
-   "status": {
-    "youtube": "pending"
-   },
-   "cover_ms": 300,
-   "note": "Area fill #2 (container changed only). 58 countries, 99.6%. BOX=baffin fill_area.py. Pull if X27 is a strike. | v2 Dec 26: own look (red ribbon, ring counter) and a twist ending, so it is not a copy of the channels it learned from. | v3 Dec 26: answer hidden at the start (?), island ~27% bigger, ring moved to open water top right. Compare with X27.",
-   "buffer_ids": {}
-  },
-  {
-   "num": "X29",
-   "media": "short-x29-moon-v2.mp4",
-   "when": {
     "youtube": "2026-12-30T13:38"
    },
    "status": {
     "youtube": "pending"
    },
    "cover_ms": 300,
-   "note": "Area fill #3 (BOX=moon). Proven container: Pintar's Moon video 1.8M, Map Contest's Mercury 461K, Triton 246K. Canadian hook: Moon 37.93M km2 / Canada 9.92M = 3.8. 171 of 194 countries, 97%. | v2 Dec 26: own look (red ribbon, ring counter) and a twist ending, so it is not a copy of the channels it learned from. | Moved Dec 28 -> Dec 30 to get the elimination trend out sooner and avoid three area-fill Shorts in a row.",
+   "note": "Area fill #2 (container changed only). 58 countries, 99.6%. BOX=baffin fill_area.py. Pull if X27 is a strike. | v2 Dec 26: own look (red ribbon, ring counter) and a twist ending, so it is not a copy of the channels it learned from. | v3 Dec 26: answer hidden at the start (?), island ~27% bigger, ring moved to open water top right. Compare with X27. | Dec 27: swapped with X29, now Dec 30, for more space after Hudson Bay.",
+   "buffer_ids": {}
+  },
+  {
+   "num": "X29",
+   "media": "short-x29-moon-v2.mp4",
+   "when": {
+    "youtube": "2026-12-29T13:36"
+   },
+   "status": {
+    "youtube": "pending"
+   },
+   "cover_ms": 300,
+   "note": "Area fill #3 (BOX=moon). Proven container: Pintar's Moon video 1.8M, Map Contest's Mercury 461K, Triton 246K. Canadian hook: Moon 37.93M km2 / Canada 9.92M = 3.8. 171 of 194 countries, 97%. | v2 Dec 26: own look (red ribbon, ring counter) and a twist ending, so it is not a copy of the channels it learned from. | Moved Dec 28 -> Dec 30 to get the elimination trend out sooner and avoid three area-fill Shorts in a row. | Dec 27: swapped with X28 (Moon Dec 29, Baffin Dec 30), Tyson approved: best breakout shot sooner.",
    "buffer_ids": {}
   },
   {
