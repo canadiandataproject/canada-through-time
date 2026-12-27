@@ -2174,7 +2174,7 @@
   },
   {
    "num": "X28",
-   "media": "short-x28-baffin-island-v2.mp4",
+   "media": "short-x28-baffin-island-v3.mp4",
    "when": {
     "youtube": "2026-12-29T13:36"
    },
@@ -2182,23 +2182,26 @@
     "youtube": "pending"
    },
    "cover_ms": 300,
-   "note": "Area fill #2 (container changed only). 58 countries, 99.6%. BOX=baffin fill_area.py. Pull if X27 is a strike. | v2 Dec 26: own look (red ribbon, ring counter) and a twist ending, so it is not a copy of the channels it learned from.",
+   "note": "Area fill #2 (container changed only). 58 countries, 99.6%. BOX=baffin fill_area.py. Pull if X27 is a strike. | v2 Dec 26: own look (red ribbon, ring counter) and a twist ending, so it is not a copy of the channels it learned from. | v3 Dec 26: answer hidden at the start (?), island ~27% bigger, ring moved to open water top right. Compare with X27.",
    "buffer_ids": {}
   },
   {
    "num": "X29",
    "media": "short-x29-moon-v2.mp4",
    "when": {
-    "youtube": "2026-12-28T13:34"
+    "youtube": "2026-12-30T13:38"
    },
    "status": {
     "youtube": "scheduled"
    },
    "cover_ms": 300,
-   "note": "Area fill #3 (BOX=moon). Proven container: Pintar's Moon video 1.8M, Map Contest's Mercury 461K, Triton 246K. Canadian hook: Moon 37.93M km2 / Canada 9.92M = 3.8. 171 of 194 countries, 97%. | v2 Dec 26: own look (red ribbon, ring counter) and a twist ending, so it is not a copy of the channels it learned from.",
+   "note": "Area fill #3 (BOX=moon). Proven container: Pintar's Moon video 1.8M, Map Contest's Mercury 461K, Triton 246K. Canadian hook: Moon 37.93M km2 / Canada 9.92M = 3.8. 171 of 194 countries, 97%. | v2 Dec 26: own look (red ribbon, ring counter) and a twist ending, so it is not a copy of the channels it learned from. | Moved Dec 28 -> Dec 30 to get the elimination trend out sooner and avoid three area-fill Shorts in a row.",
    "buffer_ids": {
     "youtube": "6b304915eecc05c0d3b6ac10"
-   }
+   },
+   "replace": [
+    "youtube"
+   ]
   },
   {
    "num": "X27T",
@@ -2215,6 +2218,34 @@
     "caption": "hudson bay is bigger than texas 🇨🇦🤯 fill it with the world's smallest countries and 67 fit... or just one turkey 🇹🇷 is yours in there? 👇\n\nby area, shapes cut to fit. source: Natural Earth. bay drawn with james bay.\n\n#canada #hudsonbay #geography #maps #truesize"
    },
    "note": "Tests the area-fill format on TikTok; replaces X25T (older layout). | v2 Dec 26: own look (red ribbon, ring counter) and a twist ending, so it is not a copy of the channels it learned from."
+  },
+  {
+   "num": "X30",
+   "media": "short-x30-out-if-smaller.mp4",
+   "when": {
+    "youtube": "2026-12-28T13:34"
+   },
+   "status": {
+    "youtube": "pending"
+   },
+   "cover_ms": 300,
+   "note": "NEW style: elimination. Trend read Dec 26: 'If Your Flag Has Red, You're Out!' 88K in 1 day, Panic Maps 320K. Ours: Canadian places as the ruler, survivors regroup and grow, only Russia left. 194>163>123>58>38>17>1. Source eliminate.py."
+  },
+  {
+   "num": "X31",
+   "media": "short-x31-east-of-edmonton.mp4",
+   "when": {
+    "tiktok": "2026-12-29T19:00"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "cover_ms": 300,
+   "tiktok": {
+    "title": "what's straight east of edmonton?",
+    "caption": "go straight east from edmonton and you hit dublin, manchester and hamburg 🌍 yes, dublin is farther SOUTH than edmonton. which city should we do next? 👇\n\nsame latitude (53.5° N), city centres from Natural Earth.\n\nFree explorer, link in bio.\n\n#edmonton #yeg #alberta #canada #geography"
+   },
+   "note": "NEW style: spinning globe, Edmonton first (best TikTok subject). Source globe.py."
   }
  ],
  "reserve": {

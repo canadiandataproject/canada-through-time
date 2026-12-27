@@ -28,7 +28,7 @@ HEAD, NOTE = {'moon': (("THE MOON ISN’T EVEN", '4 CANADAS BIG!'), 'Moon = 37.9
 'hudson': (('HUDSON BAY IS BIGGER', 'THAN TEXAS!'), 'Natural Earth, equal-area map. Hudson Bay drawn with James Bay.'),
               'baffin': (('BAFFIN ISLAND IS BIGGER', 'THAN CALIFORNIA!'), 'Natural Earth, equal-area map. Island area includes its lakes.')}[MODE]
 bay_only = pr(mar['Hudson Bay'].segmentize(.1)).area
-x0, y0, x1, y1 = bay.bounds; S = min(960 / (x1 - x0), {'hudson': 860, 'baffin': 850, 'moon': 860}[MODE] / (y1 - y0)); MX = W / 2 - (x0 + x1) / 2 * S; MY = 462 + y1 * S
+x0, y0, x1, y1 = bay.bounds; S = min(960 / (x1 - x0), {'hudson': 860, 'baffin': 1075, 'moon': 860}[MODE] / (y1 - y0)); MX = W / 2 - (x0 + x1) / 2 * S; MY = 462 + y1 * S
 px = lambda x, y: (MX + x * S, MY - y * S)
 # --- mask and tiles (2x supersampled ids)
 K = 2; mask = np.zeros((H * K, W * K), np.uint8)
@@ -125,15 +125,18 @@ def text(cr, s, x, y, size, font='Anton', rgb=(1, 1, 1), bold=False, alpha=1, al
 def spr(cr, c, dx=0, dy=0, sc=1, rot=0, a=1):
     cr.save(); cr.translate(c['cx'] + dx, c['cy'] + dy); cr.rotate(rot); cr.scale(sc, sc); cr.translate(c['x'] - c['cx'], c['y'] - c['cy']); cr.scale(1 / K, 1 / K); cr.set_source_surface(c['spr'], 0, 0); cr.paint_with_alpha(a); cr.restore()
 AR = [c['full'] for c in cs[:N]]
-def hud(cr, cnt, pct, pop=1):   # one ring: count inside, share filled around it
-    x, y, r = W / 2, 1462, 122; cr.new_path(); cr.arc(x, y, r + 16, 0, 7); cr.set_source_rgba(.02, .06, .13, .93); cr.fill()
+HX, HY = (850, 640) if MODE == 'baffin' else (W / 2, 1462)   # baffin v3: bigger island, ring in the open water top right
+def hud(cr, cnt, pct, pop=1, hide=False):   # hide = show ? instead of the answer   # one ring: count inside, share filled around it
+    x, y, r = HX, HY, 122; cr.new_path(); cr.arc(x, y, r + 16, 0, 7); cr.set_source_rgba(.02, .06, .13, .93); cr.fill()
     cr.arc(x, y, r, 0, 7); cr.set_line_width(20); cr.set_source_rgba(1, 1, 1, .22); cr.stroke()
     if pct > 0: cr.set_line_cap(cairo.LINE_CAP_ROUND); cr.arc(x, y, r, -math.pi / 2, -math.pi / 2 + 2 * math.pi * pct); cr.set_source_rgb(*RED); cr.stroke(); cr.set_line_cap(cairo.LINE_CAP_BUTT)
-    text(cr, str(cnt), x, y + 36, 112 * pop); text(cr, 'countries', x, y + 76, 30, 'Overpass', bold=True)
-    text(cr, f'{math.floor(pct * 100 + 1e-6)}%', x + 235, y + 24, 66); text(cr, 'full', x + 235, y + 62, 32, 'Overpass', bold=True)
-def band(cr, s, y, size):   # red ribbon behind the second line
-    cr.select_font_face('Anton', 0, 0); cr.set_font_size(size); w = cr.text_extents(s)[4] / 2 + 34; cr.rectangle(W / 2 - w, y - size * .98, 2 * w, size * 1.2); cr.set_source_rgb(*RED); cr.fill()
-    e = cr.text_extents(s); cr.move_to(W / 2 - e[4] / 2, y); cr.text_path(s); cr.set_source_rgb(1, 1, 1); cr.fill()
+    text(cr, '?' if hide else str(cnt), x, y + 36, 112 * pop); text(cr, 'countries', x, y + 76, 30, 'Overpass', bold=True)
+    if hide: return
+    px_, py_ = (x - 8, y + 214) if MODE == 'baffin' else (x + 235, y + 24)
+    text(cr, f'{math.floor(pct * 100 + 1e-6)}%', px_, py_, 66); text(cr, 'full', *((px_ + 102, py_) if MODE == 'baffin' else (px_, py_ + 38)), 32 if MODE != 'baffin' else 40, 'Overpass', bold=True)
+def band(cr, s, y, size, X=W / 2):   # red ribbon behind the second line
+    cr.select_font_face('Anton', 0, 0); cr.set_font_size(size); w = cr.text_extents(s)[4] / 2 + 34; cr.rectangle(X - w, y - size * .98, 2 * w, size * 1.2); cr.set_source_rgb(*RED); cr.fill()
+    e = cr.text_extents(s); cr.move_to(X - e[4] / 2, y); cr.text_path(s); cr.set_source_rgb(1, 1, 1); cr.fill()
 def frame(tt):
     s = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); cr = cairo.Context(s); cr.set_source_surface(bgs, 0, 0); cr.paint(); last = None; cnt = 0; pct = 0
     if tt < FILL0:
@@ -151,13 +154,13 @@ def frame(tt):
     bpath(cr); cr.set_source_rgba(1, 1, 1, .95); cr.set_line_width(4); cr.stroke()
     text(cr, HEAD[0], W / 2, 215, {'hudson': 108, 'baffin': 96, 'moon': 112}[MODE]); band(cr, HEAD[1], 350, 104)
     if tt < TWIST:
-        text(cr, 'How many countries fit?', W / 2, 432, 46, 'Overpass', bold=True); hud(cr, cnt, pct, 1 + .1 * (1 - clamp((tt - last['t']) / .15)) if last else 1)
+        text(cr, 'How many countries fit?', W / 2, 432, 46, 'Overpass', bold=True); hud(cr, cnt, pct, 1 + (.45 if MODE == 'baffin' and cnt == N else .1) * (1 - clamp((tt - last['t']) / (.35 if cnt == N else .15))) if last else 1, hide=MODE == 'baffin' and tt < OPEN)
         if last and last['w'] > 60 and tt < FILL1 + .5:
             cr.select_font_face('Overpass', 0, 1); cr.set_font_size(38); w = cr.text_extents(last['name'])[4] / 2 + 18; x = min(max(last['cx'], w + 20), W - w - 20); y = last['cy']
             cr.rectangle(x - w, y - 29, 2 * w, 58); cr.set_source_rgb(1, 1, 1); cr.fill(); cr.move_to(x - w + 18, y + 13); cr.set_source_rgb(.02, .06, .13); cr.show_text(last['name'])
     else:
-        a = ease((tt - TWIST - .15) / .25); cr.select_font_face('Anton', 0, 0); cr.set_font_size(104); text(cr, TWT[0], W / 2, 1392, 76, alpha=a)
-        if tt > TWIST + .35: band(cr, TWT[1], 1520, 118)
+        a = ease((tt - TWIST - .15) / .25); cr.select_font_face('Anton', 0, 0); cr.set_font_size(104); TX, TY = (850, 610) if MODE == 'baffin' else (W / 2, 1392); text(cr, TWT[0], TX, TY, 76, alpha=a)
+        if tt > TWIST + .35: band(cr, TWT[1], TY + 128, 118, TX)
         text(cr, 'What should we fill next?', W / 2, 432, 46, 'Overpass', bold=True)
     text(cr, 'By area: every flag tile = that country’s true area. Shapes cut to fit. Smallest first, 194 countries.', W / 2, 1850, 20, 'Overpass', rgb=(.8, .87, .93)); text(cr, NOTE, W / 2, 1878, 20, 'Overpass', rgb=(.8, .87, .93))
     return s

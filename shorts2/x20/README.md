@@ -22,3 +22,6 @@ world_pack.py/world_render.py = X25 "How many countries fit inside Canada?" (You
 
 fill_area.py = X27 Hudson Bay (default) and X28 Baffin Island (BOX=baffin) and X29 Moon (BOX=moon), YouTube, 15 s. Area fill: flag tiles with each country's exact area, smallest first, no gaps, live count and % full. Run in a folder with SR_50M.tif (world-cities data/raw/naturalearth) and ne_10m_geography_marine_polys.geojson (nvkelso/natural-earth-vector); flag-icons in /tmp/flags. Audio: make_music.py pulse 15 + pops_<box>.wav.
 vs_tor_mtl.py = X26 Toronto vs Montréal (TikTok, 16 s). rewind_van.py = X01V Vancouver black or orange (TikTok, 19 s).
+
+fill_area.py BOX=baffin is now v3 (X28): answer hidden at the start, bigger island, ring top right. Audio track reused from v2 (same timing).
+eliminate.py = X30 "Your country is OUT if it's smaller than..." (YouTube, 15 s). globe.py = X31 "What's straight east of Edmonton?" (TikTok, 16 s). Inputs in each file's header. Music: make_music.py pulse 15 with hits 1.3,3.3,5.3,7.3,9.2,12.7 (X30); beat.py with D=16 (X31). SR_50M.tif comes from world-cities and isn't committed on main.
