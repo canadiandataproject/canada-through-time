@@ -2192,16 +2192,11 @@
     "youtube": "2026-12-30T13:38"
    },
    "status": {
-    "youtube": "scheduled"
+    "youtube": "pending"
    },
    "cover_ms": 300,
    "note": "Area fill #3 (BOX=moon). Proven container: Pintar's Moon video 1.8M, Map Contest's Mercury 461K, Triton 246K. Canadian hook: Moon 37.93M km2 / Canada 9.92M = 3.8. 171 of 194 countries, 97%. | v2 Dec 26: own look (red ribbon, ring counter) and a twist ending, so it is not a copy of the channels it learned from. | Moved Dec 28 -> Dec 30 to get the elimination trend out sooner and avoid three area-fill Shorts in a row.",
-   "buffer_ids": {
-    "youtube": "6b304915eecc05c0d3b6ac10"
-   },
-   "replace": [
-    "youtube"
-   ]
+   "buffer_ids": {}
   },
   {
    "num": "X27T",
@@ -2210,14 +2205,17 @@
     "tiktok": "2026-12-28T19:00"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
    "cover_ms": 300,
    "tiktok": {
     "title": "how many countries fit in hudson bay?",
     "caption": "hudson bay is bigger than texas 🇨🇦🤯 fill it with the world's smallest countries and 67 fit... or just one turkey 🇹🇷 is yours in there? 👇\n\nby area, shapes cut to fit. source: Natural Earth. bay drawn with james bay.\n\n#canada #hudsonbay #geography #maps #truesize"
    },
-   "note": "Tests the area-fill format on TikTok; replaces X25T (older layout). | v2 Dec 26: own look (red ribbon, ring counter) and a twist ending, so it is not a copy of the channels it learned from."
+   "note": "Tests the area-fill format on TikTok; replaces X25T (older layout). | v2 Dec 26: own look (red ribbon, ring counter) and a twist ending, so it is not a copy of the channels it learned from.",
+   "buffer_ids": {
+    "tiktok": "6b30830837f76de5f0be196e"
+   }
   },
   {
    "num": "X30",
@@ -2226,10 +2224,13 @@
     "youtube": "2026-12-28T13:34"
    },
    "status": {
-    "youtube": "pending"
+    "youtube": "scheduled"
    },
    "cover_ms": 300,
-   "note": "NEW style: elimination. Trend read Dec 26: 'If Your Flag Has Red, You're Out!' 88K in 1 day, Panic Maps 320K. Ours: Canadian places as the ruler, survivors regroup and grow, only Russia left. 194>163>123>58>38>17>1. Source eliminate.py."
+   "note": "NEW style: elimination. Trend read Dec 26: 'If Your Flag Has Red, You're Out!' 88K in 1 day, Panic Maps 320K. Ours: Canadian places as the ruler, survivors regroup and grow, only Russia left. 194>163>123>58>38>17>1. Source eliminate.py.",
+   "buffer_ids": {
+    "youtube": "6b3083083b7750b7ea4790d5"
+   }
   },
   {
    "num": "X31",
