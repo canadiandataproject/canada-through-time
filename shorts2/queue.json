@@ -2192,11 +2192,13 @@
     "youtube": "2026-12-29T13:36"
    },
    "status": {
-    "youtube": "pending"
+    "youtube": "scheduled"
    },
    "cover_ms": 300,
    "note": "Area fill #3 (BOX=moon). Proven container: Pintar's Moon video 1.8M, Map Contest's Mercury 461K, Triton 246K. Canadian hook: Moon 37.93M km2 / Canada 9.92M = 3.8. 171 of 194 countries, 97%. | v2 Dec 26: own look (red ribbon, ring counter) and a twist ending, so it is not a copy of the channels it learned from. | Moved Dec 28 -> Dec 30 to get the elimination trend out sooner and avoid three area-fill Shorts in a row. | Dec 27: swapped with X28 (Moon Dec 29, Baffin Dec 30), Tyson approved: best breakout shot sooner.",
-   "buffer_ids": {}
+   "buffer_ids": {
+    "youtube": "6b31b927ff2c8162daa38540"
+   }
   },
   {
    "num": "X27T",
@@ -2239,14 +2241,17 @@
     "tiktok": "2026-12-29T19:00"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
    "cover_ms": 300,
    "tiktok": {
     "title": "what's straight east of edmonton?",
     "caption": "go straight east from edmonton and you hit dublin, manchester and hamburg 🌍 yes, dublin is farther SOUTH than edmonton. which city should we do next? 👇\n\nsame latitude (53.5° N), city centres from Natural Earth.\n\nFree explorer, link in bio.\n\n#edmonton #yeg #alberta #canada #geography"
    },
-   "note": "NEW style: spinning globe, Edmonton first (best TikTok subject). Source globe.py."
+   "note": "NEW style: spinning globe, Edmonton first (best TikTok subject). Source globe.py.",
+   "buffer_ids": {
+    "tiktok": "6b31b928cd21efd262d44164"
+   }
   }
  ],
  "reserve": {
