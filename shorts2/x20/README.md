@@ -25,3 +25,4 @@ vs_tor_mtl.py = X26 Toronto vs Montréal (TikTok, 16 s). rewind_van.py = X01V Va
 
 fill_area.py BOX=baffin is now v3 (X28): answer hidden at the start, bigger island, ring top right. Audio track reused from v2 (same timing).
 eliminate.py = X30 "Your country is OUT if it's smaller than..." (YouTube, 15 s). globe.py = X31 "What's straight east of Edmonton?" (TikTok, 16 s). Inputs in each file's header. Music: make_music.py pulse 15 with hits 1.3,3.3,5.3,7.3,9.2,12.7 (X30); beat.py with D=16 (X31). SR_50M.tif comes from world-cities and isn't committed on main.
+vs_edm_van.py = X32 Edmonton vs Vancouver (TikTok, 14.5 s). Inputs from web/data/sprawl on world-cities (edmonton*, vancouver*, sprawl.json as s.json); music beat.py with D=14.5. Winner hidden at the start, score = land added.

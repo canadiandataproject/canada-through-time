@@ -2252,6 +2252,22 @@
    "buffer_ids": {
     "tiktok": "6b31b928cd21efd262d44164"
    }
+  },
+  {
+   "num": "X32",
+   "media": "short-x32-edmonton-vs-vancouver.mp4",
+   "when": {
+    "tiktok": "2026-12-30T19:00"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "cover_ms": 300,
+   "tiktok": {
+    "title": "edmonton vs vancouver: who grew more?",
+    "caption": "edmonton vs vancouver, 1975 → 2020 from space 🛰️ vancouver led for decades. then edmonton passed it 👀 vancouver is still bigger, so who wins? 👇\n\nland added in the same 56 km square around each city: edmonton +204 km², vancouver +194 km². source: EU JRC satellite data (GHS-BUILT-S).\n\nFree explorer, link in bio.\n\n#edmonton #yeg #vancouver #alberta #bc"
+   },
+   "note": "Battle #4. One change from the X26 day-after review: winner hidden (?) at the start and the lead changes late (~9 s). Score = land added since 1975. Source vs_edm_van.py."
   }
  ],
  "reserve": {
