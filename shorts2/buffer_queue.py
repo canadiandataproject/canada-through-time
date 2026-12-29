@@ -44,6 +44,40 @@ def q(query, v):
             ra = err.headers.get("Retry-After"); time.sleep(min(int(ra), 300) if ra and ra.isdigit() else wait)
 
 
+P = "query($i: PostInput!){ post(input:$i){ id status dueAt sentAt externalLink error { message } } }"
+L = "query($i: DailyPostingLimitsInput!){ dailyPostingLimits(input:$i){ channelId isAtLimit limit scheduled sent } }"
+
+
+def read_back(qd, now):
+    """Dec 28 2026: X30 said "scheduled" here but never went live. Ask Buffer what really happened to every post due in
+    the last 3 days and write it to e["live"][site] ("sent <link>" or "failed: <reason>"). Read-only on Buffer's side,
+    and never stops the run. Does not change status, so a failed post is not re-booked by itself. Returns True if
+    anything changed."""
+    changed = False
+    for e in qd["shorts"]:
+        for site, w in e["when"].items():
+            pid, t = e.get("buffer_ids", {}).get(site), datetime.datetime.fromisoformat(w).replace(tzinfo=TZ)
+            if not pid or not now - datetime.timedelta(days=3) <= t <= now or e.get("live", {}).get(site, "").startswith("sent"): continue
+            try:
+                r = q(P, {"i": {"id": pid}}); post = (r.get("data") or {}).get("post") or {}
+            except Exception as err:
+                print(f'#{e["num"]} {site}: could not read the post back ({type(err).__name__})'); continue
+            if not post: print(f'#{e["num"]} {site}: read-back empty {json.dumps(r)[:300]}'); continue
+            why = (post.get("error") or {}).get("message", "")
+            state = f'sent {post.get("externalLink") or ""}'.strip() if post["status"] == "sent" else f'failed: {why}' if post["status"] == "error" else post["status"]
+            print(("::warning::" if post["status"] == "error" else "") + f'#{e["num"]} {site}: due {w}, Buffer says {state} (sentAt {post.get("sentAt")})')
+            if e.get("live", {}).get(site) != state: e.setdefault("live", {})[site] = state; changed = True
+    for n in range(DAYS_AHEAD + 2):
+        d = now if n == 0 else datetime.datetime.combine(now.date() + datetime.timedelta(days=n), SLOT["youtube"], TZ)
+        try: print(f'YouTube limit for {d.isoformat()[:16]}:', json.dumps(q(L, {"i": {"channelIds": [CH["youtube"]], "date": d.isoformat()}}))[:300])
+        except Exception as err: print(f"limit check failed ({type(err).__name__})")
+    return changed
+
+
+def is_limit(msg):
+    return "limit reached" in (msg or "") or "maximum number of posts" in (msg or "")   # retry on the next run, not an error
+
+
 def media_ok(name):
     try:
         return urllib.request.urlopen(urllib.request.Request(BASE + name, method="HEAD"), timeout=60).status == 200
@@ -142,7 +176,7 @@ def main():
     print("\n".join(problems) or "queue ok")
     if mode != "post":
         sys.exit(1 if problems else 0)
-    changed = spaced
+    changed = read_back(qd, now) or spaced
     for e in qd["shorts"]:   # "replace": [sites] = a new cut of the video: delete the scheduled Buffer post, then schedule it again (Buffer keeps the old file)
         for site in e.pop("replace", []):
             pid = e.get("buffer_ids", {}).get(site)
@@ -162,7 +196,7 @@ def main():
             e.setdefault("cancelled", {})[site] = w; changed = True
     for e in qd["shorts"]:   # Buffer's free plan holds 10 queued posts per channel: retry those once slots free up
         for site, err in list(e.get("errors", {}).items()):
-            if "limit reached" in err and e.get("status", {}).get(site) == "error":
+            if is_limit(err) and e.get("status", {}).get(site) == "error":
                 e["status"][site] = "pending"; del e["errors"][site]; changed = True
         if not e.get("errors"): e.pop("errors", None)
     # earliest due post first on every channel, so Buffer's 10-queued-post cap always holds the next posts in date order
@@ -186,9 +220,9 @@ def main():
             if res.get("__typename") == "PostActionSuccess":
                 st[site] = "scheduled"; e.setdefault("buffer_ids", {})[site] = res["post"]["id"]; changed = True
                 print(f'#{e["num"]} {site}: scheduled {res["post"]["dueAt"]}')
-            elif "limit reached" in (res.get("message") or ""):
+            elif is_limit(res.get("message")):
                 full.add(site); st[site] = "pending"; e.get("errors", {}).pop(site, None); changed = True
-                print(f'{site}: Buffer full (10 queued); #{e["num"]} and later {site} posts wait for the next run')
+                print(f'{site}: Buffer refused for now ({res["message"][:160]}); #{e["num"]} and later {site} posts wait for the next run')
             else:
                 st[site] = "error"; e.setdefault("errors", {})[site] = (res.get("message") or json.dumps(r))[:300]; changed = True
                 print(f'#{e["num"]} {site}: ERROR {e["errors"][site]}')
