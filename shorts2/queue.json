@@ -2110,18 +2110,14 @@
   {
    "num": "X25T",
    "media": "short-x25t-countries-in-canada-tiktok.mp4",
-   "when": {
-    "tiktok": "2026-12-31T19:00"
-   },
-   "status": {
-    "tiktok": "pending"
-   },
+   "when": {},
+   "status": {},
    "cover_ms": 12800,
    "tiktok": {
     "title": "how many countries fit inside canada?",
     "caption": "106 countries inside canada at the same time 🇨🇦🌍 true size, no rotating. that's over half of the 194 others. is yours in there? 👇\n\nFree explorer, link in bio.\n\n#canada #countries #maps #geography #truesize"
    },
-   "note": "TikTok cut of YouTube hit X25 (1.4K); steady music, whoosh removed.",
+   "note": "TikTok cut of YouTube hit X25 (1.4K); steady music, whoosh removed. | Dec 29: off Dec 31 (fit-inside is weak on TikTok: 391, 378), back of the reserve.",
    "buffer_ids": {}
   },
   {
@@ -2382,6 +2378,22 @@
    "cover_ms": 300,
    "note": "Elimination #3, new mechanic (Tyson Dec 29: 'yes dooooo it'): flag-filled spinning globe, countries vanish. 195>98>48>18>10>2>1, final two Japan and Canada, 'Sorry, eh.' Dec 29 search read: flag grids 1-1.5K, globe/map versions 93-128K. US falls in round 3 so US viewers stay longer. Source x20/flag_globe/. | Dec 29: moved Jan 1 -> Dec 30, the trend moves fast (Tyson: do that).",
    "yt_id": "k83RNhMLtO4"
+  },
+  {
+   "num": "X35",
+   "media": "short-x35-calgary-vs-winnipeg.mp4",
+   "when": {
+    "tiktok": "2026-12-31T19:00"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "cover_ms": 300,
+   "tiktok": {
+    "title": "has calgary added a whole winnipeg since 1975?",
+    "caption": "calgary vs winnipeg, 1975 → 2020 from space 🛰️ calgary's new built-up land passed all of 1975 winnipeg around 2012. today's winnipeg? only 81% of the way there. which one's yours? 👇\n\nsame 48 km square around each city. built-up = 100 m squares at least 20% buildings. data: EU JRC GHS-BUILT-S.\n\n#calgary #winnipeg #alberta #manitoba #canada"
+   },
+   "note": "Battle look with a goal bar (new twist): land Calgary added vs Winnipeg. Calgary 147 -> 308 (+160 km2), Winnipeg 123 -> 198, 81%. 2012 is interpolated between 2010 and 2020, so say 'around'. Replaces X25T. Source x20/vs_cgy_wpg.py."
   }
  ],
  "reserve": {
@@ -2398,7 +2410,6 @@
    "T8"
   ],
   "tiktok": [
-   "X21T",
    "N-ottawa-gatineau",
    "N-quebec",
    "47",
@@ -2418,7 +2429,9 @@
    "N-moncton",
    "N-kamloops",
    "N-fort-mcmurray-wood-buffalo",
-   "N-kitchener-waterloo"
+   "N-kitchener-waterloo",
+   "X21T",
+   "X25T"
   ]
  }
 }

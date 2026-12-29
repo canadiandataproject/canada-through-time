@@ -152,30 +152,33 @@ def space_youtube(qd):
 # YouTube slot moved from 1:30 PM to just after 2:00 AM (08:00 UTC) on Dec 28 2026: since December all Buffer users share a
 # daily YouTube cap. Once it is used up Buffer pauses the free plan until 08:00 UTC, which stopped X30 at 1:34 PM on Dec 28.
 SLOT = {"youtube": datetime.time(13, 30) if YT_MODE == "notification" else datetime.time(2, 10), "tiktok": datetime.time(19, 0)}   # default Edmonton slots for auto-fill
+SLOTS = {"youtube": [SLOT["youtube"]], "tiktok": [datetime.time(12, 30), SLOT["tiktok"]]}   # Tyson, Dec 29 2026: two TikToks a day, 12:30 PM and 7 PM
+NOON = datetime.time(16, 0)   # a TikTok before 4 PM fills the 12:30 slot, a later one fills the 7 PM slot
 LAST_START = datetime.time(21, 0)   # a missed slot can still be filled the same day until then
 
 
 def fill_gaps(qd, now):
-    """Tyson, Dec 26 2026: at least one post a day on YouTube and on TikTok, no exceptions. Any day from today to
-    DAYS_AHEAD with nothing pending or scheduled on a site takes the next finished video from qd["reserve"][site]
+    """Tyson, Dec 26 2026: at least one post a day on YouTube and on TikTok, no exceptions (Dec 29: two a day on TikTok, SLOTS).
+    Any slot from today to DAYS_AHEAD with nothing pending or scheduled takes the next finished video from qd["reserve"][site]
     (a list of entry nums, used in order). Returns (changed, warnings)."""
     changed, warn, by = False, [], {e["num"]: e for e in qd["shorts"]}
-    for site, slot in SLOT.items():
+    for site, slots in SLOTS.items():
         reserve = qd.setdefault("reserve", {}).setdefault(site, [])
-        for n in range(DAYS_AHEAD + 1):
-            day = (now + datetime.timedelta(days=n)).date()
-            if any(e["when"].get(site, "")[:10] == day.isoformat() and site not in e.get("cancel", [])
-                   and e.get("status", {}).get(site, "pending") in ("pending", "scheduled") for e in qd["shorts"]): continue
+        for n, slot in [(n, slot) for n in range(DAYS_AHEAD + 1) for slot in slots]:
+            day, early = (now + datetime.timedelta(days=n)).date(), len(slots) > 1 and slot < NOON
+            booked = [datetime.datetime.fromisoformat(e["when"][site]).time() for e in qd["shorts"] if e["when"].get(site, "")[:10] == day.isoformat()
+                      and site not in e.get("cancel", []) and e.get("status", {}).get(site, "pending") in ("pending", "scheduled")]
+            if booked if len(slots) == 1 else any((w < NOON) == early for w in booked): continue
             t, soon = datetime.datetime.combine(day, slot), now.replace(tzinfo=None, second=0, microsecond=0) + datetime.timedelta(minutes=30)
             if t < soon:
                 t = soon
-                if t.date() != day or t.time() > LAST_START: continue   # too late today
+                if t.date() != day or t.time() > LAST_START or early and t.time() >= NOON: continue   # too late today
             while reserve and (reserve[0] not in by or site in by[reserve[0]]["when"]): reserve.pop(0); changed = True   # unknown or already used
             if not reserve: warn.append(f"{site}: nothing to post on {day} and the reserve is empty"); continue
             e = by[reserve.pop(0)]
             e["when"][site] = t.isoformat()[:16]; e.setdefault("status", {})[site] = "pending"; changed = True
             print(f'#{e["num"]} {site}: auto-filled empty day {day} from the reserve')
-        if len(reserve) < 3: warn.append(f"{site}: only {len(reserve)} videos left in the reserve")
+        if len(reserve) < 3 * len(slots): warn.append(f"{site}: only {len(reserve)} videos left in the reserve")
     return changed, warn
 
 
