@@ -1219,7 +1219,6 @@
    "num": "H-franklin",
    "media": "short-h-franklin.mp4",
    "when": {
-    "youtube": "2027-01-01T13:30",
     "x": "2027-01-01T13:30",
     "tiktok": "2027-01-01T19:00"
    },
@@ -1227,9 +1226,8 @@
     "title": "129 men vanished in Canada's Arctic: the Franklin route",
     "caption": "Franklin's 1845 expedition, mapped: Greenhithe to Beechey Island to the ice off King William Island. 134 sailed, 129 went on from Greenland, none came home. Erebus was found in 2014 and Terror in 2016, where Inuit testimony said they'd be. Have you seen the wrecks? 👇\n\nDates and sources in the video; lines between dated stops are approximate.\n\n#franklinexpedition #arctic #nunavut #canadianhistory #history"
    },
-   "note": "History route (world-cities shorts2/journey.py)",
+   "note": "History route (world-cities shorts2/journey.py) | Dec 29: YouTube moved to the reserve, X34 took Jan 1.",
    "status": {
-    "youtube": "pending",
     "x": "pending",
     "tiktok": "pending"
    },
@@ -2372,11 +2370,24 @@
    },
    "cover_ms": 300,
    "note": "Elimination #2 (Tyson Dec 29: 'yes do that'), sequel to X30 with the same timings and X30's sound track. 50 U.S. states as outline cards, provinces as the ruler: 50>48>41>40>2>1>0, twist: even Alaska is smaller than Nunavut. Land vs land (Census totals include coastal water). 64-77% of YouTube views are U.S. Source eliminate_states.py."
+  },
+  {
+   "num": "X34",
+   "media": "short-x34-flag-globe.mp4",
+   "when": {
+    "youtube": "2027-01-01T13:30"
+   },
+   "status": {
+    "youtube": "pending"
+   },
+   "cover_ms": 300,
+   "note": "Elimination #3, new mechanic (Tyson Dec 29: 'yes dooooo it'): flag-filled spinning globe, countries vanish. 195>98>48>18>10>2>1, final two Japan and Canada, 'Sorry, eh.' Dec 29 search read: flag grids 1-1.5K, globe/map versions 93-128K. US falls in round 3 so US viewers stay longer. Source x20/flag_globe/."
   }
  ],
  "reserve": {
   "youtube": [
    "X28",
+   "H-franklin",
    "X23",
    "49",
    "52",

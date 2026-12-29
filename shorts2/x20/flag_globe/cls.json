@@ -1,0 +1,1757 @@
+{
+"ad": {
+"name": "Andorra",
+"green": 0.0,
+"yellow": 32.9,
+"orange": 1.43,
+"blue": 32.05,
+"black": 0.0,
+"red": 33.42
+},
+"ae": {
+"name": "United Arab Emirates",
+"green": 25.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 25.0,
+"red": 25.0
+},
+"af": {
+"name": "Afghanistan",
+"green": 33.28,
+"yellow": 0.17,
+"orange": 1.45,
+"blue": 0.0,
+"black": 33.28,
+"red": 28.72
+},
+"ag": {
+"name": "Antigua and Barbuda",
+"green": 0.0,
+"yellow": 6.25,
+"orange": 0.0,
+"blue": 10.83,
+"black": 25.09,
+"red": 50.04
+},
+"al": {
+"name": "Albania",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 12.36,
+"red": 87.56
+},
+"am": {
+"name": "Armenia",
+"green": 0.0,
+"yellow": 33.33,
+"orange": 0.0,
+"blue": 33.33,
+"black": 0.0,
+"red": 33.33
+},
+"ao": {
+"name": "Angola",
+"green": 0.0,
+"yellow": 4.93,
+"orange": 0.06,
+"blue": 0.0,
+"black": 46.9,
+"red": 47.98
+},
+"ar": {
+"name": "Argentina",
+"green": 0.0,
+"yellow": 1.54,
+"orange": 0.98,
+"blue": 66.67,
+"black": 0.0,
+"red": 0.0
+},
+"at": {
+"name": "Austria",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 66.67
+},
+"au": {
+"name": "Australia",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 76.09,
+"black": 0.0,
+"red": 10.59
+},
+"az": {
+"name": "Azerbaijan",
+"green": 33.33,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 33.33,
+"black": 0.0,
+"red": 30.73
+},
+"ba": {
+"name": "Bosnia and Herzegovina",
+"green": 0.0,
+"yellow": 37.58,
+"orange": 0.0,
+"blue": 56.6,
+"black": 0.0,
+"red": 0.0
+},
+"bb": {
+"name": "Barbados",
+"green": 0.0,
+"yellow": 30.03,
+"orange": 0.0,
+"blue": 66.56,
+"black": 3.28,
+"red": 0.0
+},
+"bd": {
+"name": "Bangladesh",
+"green": 73.75,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 26.2
+},
+"be": {
+"name": "Belgium",
+"green": 0.0,
+"yellow": 33.44,
+"orange": 0.0,
+"blue": 0.0,
+"black": 33.28,
+"red": 33.28
+},
+"bf": {
+"name": "Burkina Faso",
+"green": 48.94,
+"yellow": 2.34,
+"orange": 0.02,
+"blue": 0.0,
+"black": 0.0,
+"red": 48.7
+},
+"bg": {
+"name": "Bulgaria",
+"green": 33.33,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 33.33
+},
+"bh": {
+"name": "Bahrain",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 67.5
+},
+"bi": {
+"name": "Burundi",
+"green": 32.46,
+"yellow": 0.0,
+"orange": 0.02,
+"blue": 0.0,
+"black": 0.0,
+"red": 30.03
+},
+"bj": {
+"name": "Benin",
+"green": 39.84,
+"yellow": 30.08,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 30.08
+},
+"bn": {
+"name": "Brunei",
+"green": 0.0,
+"yellow": 54.25,
+"orange": 0.21,
+"blue": 0.0,
+"black": 16.17,
+"red": 8.65
+},
+"bo": {
+"name": "Bolivia",
+"green": 34.04,
+"yellow": 30.26,
+"orange": 0.34,
+"blue": 0.43,
+"black": 0.0,
+"red": 34.57
+},
+"br": {
+"name": "Brazil",
+"green": 69.44,
+"yellow": 16.21,
+"orange": 0.0,
+"blue": 12.86,
+"black": 0.0,
+"red": 0.0
+},
+"bs": {
+"name": "Bahamas",
+"green": 0.0,
+"yellow": 15.29,
+"orange": 0.0,
+"blue": 52.24,
+"black": 32.42,
+"red": 0.0
+},
+"bt": {
+"name": "Bhutan",
+"green": 0.0,
+"yellow": 43.21,
+"orange": 40.1,
+"blue": 0.0,
+"black": 0.01,
+"red": 0.13
+},
+"bw": {
+"name": "Botswana",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 75.0,
+"black": 16.67,
+"red": 0.0
+},
+"by": {
+"name": "Belarus",
+"green": 27.6,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 65.06
+},
+"bz": {
+"name": "Belize",
+"green": 4.31,
+"yellow": 0.91,
+"orange": 1.04,
+"blue": 60.31,
+"black": 0.22,
+"red": 20.48
+},
+"ca": {
+"name": "Canada",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 56.75
+},
+"cd": {
+"name": "DR Congo",
+"green": 0.01,
+"yellow": 12.85,
+"orange": 0.08,
+"blue": 66.99,
+"black": 0.0,
+"red": 19.96
+},
+"cf": {
+"name": "Central African Republic",
+"green": 20.86,
+"yellow": 21.87,
+"orange": 0.0,
+"blue": 19.83,
+"black": 0.0,
+"red": 16.56
+},
+"cg": {
+"name": "Republic of the Congo",
+"green": 33.35,
+"yellow": 33.3,
+"orange": 0.07,
+"blue": 0.0,
+"black": 0.0,
+"red": 33.28
+},
+"ch": {
+"name": "Switzerland",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 85.06
+},
+"ci": {
+"name": "Ivory Coast",
+"green": 33.28,
+"yellow": 0.0,
+"orange": 33.28,
+"blue": 0.0,
+"black": 0.0,
+"red": 0.0
+},
+"cl": {
+"name": "Chile",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 17.45,
+"black": 0.0,
+"red": 50.0
+},
+"cm": {
+"name": "Cameroon",
+"green": 33.28,
+"yellow": 34.76,
+"orange": 0.03,
+"blue": 0.0,
+"black": 0.0,
+"red": 31.92
+},
+"cn": {
+"name": "China",
+"green": 0.0,
+"yellow": 2.72,
+"orange": 0.12,
+"blue": 0.0,
+"black": 0.0,
+"red": 97.15
+},
+"co": {
+"name": "Colombia",
+"green": 0.0,
+"yellow": 50.0,
+"orange": 0.0,
+"blue": 25.0,
+"black": 0.0,
+"red": 25.0
+},
+"cr": {
+"name": "Costa Rica",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 33.33,
+"black": 0.0,
+"red": 33.33
+},
+"cu": {
+"name": "Cuba",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 43.08,
+"black": 0.0,
+"red": 30.13
+},
+"cv": {
+"name": "Cape Verde",
+"green": 0.0,
+"yellow": 1.83,
+"orange": 0.0,
+"blue": 73.85,
+"black": 0.0,
+"red": 8.32
+},
+"cy": {
+"name": "Cyprus",
+"green": 1.86,
+"yellow": 12.9,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 0.0
+},
+"cz": {
+"name": "Czechia",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 28.09,
+"black": 0.0,
+"red": 35.94
+},
+"de": {
+"name": "Germany",
+"green": 0.0,
+"yellow": 33.33,
+"orange": 0.0,
+"blue": 0.0,
+"black": 33.33,
+"red": 33.33
+},
+"dj": {
+"name": "Djibouti",
+"green": 33.76,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 33.73,
+"black": 0.0,
+"red": 1.61
+},
+"dk": {
+"name": "Denmark",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 76.71
+},
+"dm": {
+"name": "Dominica",
+"green": 60.28,
+"yellow": 9.72,
+"orange": 0.09,
+"blue": 0.44,
+"black": 8.28,
+"red": 11.93
+},
+"do": {
+"name": "Dominican Republic",
+"green": 0.5,
+"yellow": 0.07,
+"orange": 0.04,
+"blue": 34.37,
+"black": 0.0,
+"red": 34.5
+},
+"dz": {
+"name": "Algeria",
+"green": 45.52,
+"yellow": 0.0,
+"orange": 0.01,
+"blue": 0.0,
+"black": 0.0,
+"red": 6.77
+},
+"ec": {
+"name": "Ecuador",
+"green": 0.71,
+"yellow": 47.27,
+"orange": 1.64,
+"blue": 21.44,
+"black": 0.14,
+"red": 26.41
+},
+"ee": {
+"name": "Estonia",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 33.33,
+"black": 33.33,
+"red": 0.0
+},
+"eg": {
+"name": "Egypt",
+"green": 0.0,
+"yellow": 2.22,
+"orange": 0.0,
+"blue": 0.0,
+"black": 33.33,
+"red": 33.33
+},
+"er": {
+"name": "Eritrea",
+"green": 24.95,
+"yellow": 7.95,
+"orange": 0.43,
+"blue": 24.97,
+"black": 0.0,
+"red": 41.65
+},
+"es": {
+"name": "Spain",
+"green": 0.04,
+"yellow": 45.01,
+"orange": 0.28,
+"blue": 0.26,
+"black": 0.02,
+"red": 52.43
+},
+"et": {
+"name": "Ethiopia",
+"green": 28.21,
+"yellow": 21.31,
+"orange": 0.0,
+"blue": 22.09,
+"black": 0.0,
+"red": 28.21
+},
+"fi": {
+"name": "Finland",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 41.95,
+"black": 0.0,
+"red": 0.0
+},
+"fj": {
+"name": "Fiji",
+"green": 1.07,
+"yellow": 1.61,
+"orange": 0.0,
+"blue": 65.9,
+"black": 0.99,
+"red": 15.74
+},
+"fm": {
+"name": "Micronesia",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 96.54,
+"black": 0.0,
+"red": 0.0
+},
+"fr": {
+"name": "France",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 33.28,
+"black": 0.0,
+"red": 33.28
+},
+"ga": {
+"name": "Gabon",
+"green": 33.33,
+"yellow": 33.33,
+"orange": 0.0,
+"blue": 33.33,
+"black": 0.0,
+"red": 0.0
+},
+"gb": {
+"name": "United Kingdom",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 21.18,
+"black": 0.0,
+"red": 42.24
+},
+"gd": {
+"name": "Grenada",
+"green": 26.12,
+"yellow": 30.39,
+"orange": 0.22,
+"blue": 0.0,
+"black": 0.0,
+"red": 43.25
+},
+"ge": {
+"name": "Georgia",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 38.18
+},
+"gh": {
+"name": "Ghana",
+"green": 33.33,
+"yellow": 30.48,
+"orange": 0.0,
+"blue": 0.0,
+"black": 2.81,
+"red": 33.33
+},
+"gm": {
+"name": "Gambia",
+"green": 33.33,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 22.08,
+"black": 0.0,
+"red": 33.33
+},
+"gn": {
+"name": "Guinea",
+"green": 33.28,
+"yellow": 33.44,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 33.28
+},
+"gq": {
+"name": "Equatorial Guinea",
+"green": 30.58,
+"yellow": 0.17,
+"orange": 0.16,
+"blue": 14.06,
+"black": 0.06,
+"red": 30.21
+},
+"gr": {
+"name": "Greece",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 56.42,
+"black": 0.0,
+"red": 0.0
+},
+"gt": {
+"name": "Guatemala",
+"green": 1.58,
+"yellow": 0.51,
+"orange": 0.02,
+"blue": 66.56,
+"black": 0.0,
+"red": 0.19
+},
+"gw": {
+"name": "Guinea-Bissau",
+"green": 33.36,
+"yellow": 33.36,
+"orange": 0.0,
+"blue": 0.0,
+"black": 2.27,
+"red": 30.99
+},
+"gy": {
+"name": "Guyana",
+"green": 49.95,
+"yellow": 18.46,
+"orange": 0.0,
+"blue": 0.0,
+"black": 3.89,
+"red": 21.05
+},
+"hn": {
+"name": "Honduras",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 67.91,
+"black": 0.0,
+"red": 0.0
+},
+"hr": {
+"name": "Croatia",
+"green": 0.02,
+"yellow": 0.38,
+"orange": 0.0,
+"blue": 34.65,
+"black": 0.03,
+"red": 35.03
+},
+"ht": {
+"name": "Haiti",
+"green": 3.53,
+"yellow": 2.31,
+"orange": 0.09,
+"blue": 41.57,
+"black": 0.2,
+"red": 40.68
+},
+"hu": {
+"name": "Hungary",
+"green": 33.33,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 33.33
+},
+"id": {
+"name": "Indonesia",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 50.0
+},
+"ie": {
+"name": "Ireland",
+"green": 33.28,
+"yellow": 0.0,
+"orange": 33.28,
+"blue": 0.0,
+"black": 0.0,
+"red": 0.0
+},
+"il": {
+"name": "Israel",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 35.56,
+"black": 0.0,
+"red": 0.0
+},
+"in": {
+"name": "India",
+"green": 33.33,
+"yellow": 0.0,
+"orange": 33.33,
+"blue": 2.55,
+"black": 0.0,
+"red": 0.0
+},
+"iq": {
+"name": "Iraq",
+"green": 2.7,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 33.33,
+"red": 33.33
+},
+"ir": {
+"name": "Iran",
+"green": 31.1,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 33.04
+},
+"is": {
+"name": "Iceland",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 65.01,
+"black": 0.0,
+"red": 18.74
+},
+"it": {
+"name": "Italy",
+"green": 33.28,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 33.28
+},
+"jm": {
+"name": "Jamaica",
+"green": 31.34,
+"yellow": 37.33,
+"orange": 0.0,
+"blue": 0.0,
+"black": 31.21,
+"red": 0.0
+},
+"jo": {
+"name": "Jordan",
+"green": 25.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 24.95,
+"red": 37.09
+},
+"jp": {
+"name": "Japan",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 21.22
+},
+"ke": {
+"name": "Kenya",
+"green": 28.77,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 30.27,
+"red": 30.02
+},
+"kg": {
+"name": "Kyrgyzstan",
+"green": 0.0,
+"yellow": 9.59,
+"orange": 0.69,
+"blue": 0.0,
+"black": 0.0,
+"red": 89.72
+},
+"kh": {
+"name": "Cambodia",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 50.0,
+"black": 1.57,
+"red": 38.13
+},
+"ki": {
+"name": "Kiribati",
+"green": 0.0,
+"yellow": 10.69,
+"orange": 0.31,
+"blue": 23.69,
+"black": 0.0,
+"red": 40.78
+},
+"km": {
+"name": "Comoros",
+"green": 26.96,
+"yellow": 21.09,
+"orange": 0.0,
+"blue": 21.1,
+"black": 0.0,
+"red": 13.27
+},
+"kn": {
+"name": "Saint Kitts and Nevis",
+"green": 27.2,
+"yellow": 11.59,
+"orange": 0.08,
+"blue": 0.0,
+"black": 30.46,
+"red": 27.16
+},
+"kp": {
+"name": "North Korea",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 33.33,
+"black": 0.0,
+"red": 49.38
+},
+"kr": {
+"name": "South Korea",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 7.36,
+"black": 8.65,
+"red": 7.35
+},
+"kw": {
+"name": "Kuwait",
+"green": 27.08,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 24.92,
+"red": 27.12
+},
+"kz": {
+"name": "Kazakhstan",
+"green": 1.61,
+"yellow": 12.18,
+"orange": 0.0,
+"blue": 86.21,
+"black": 0.0,
+"red": 0.0
+},
+"la": {
+"name": "Laos",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 40.57,
+"black": 0.0,
+"red": 50.0
+},
+"lb": {
+"name": "Lebanon",
+"green": 8.45,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 50.0
+},
+"lc": {
+"name": "Saint Lucia",
+"green": 0.0,
+"yellow": 10.4,
+"orange": 0.0,
+"blue": 79.16,
+"black": 5.43,
+"red": 0.0
+},
+"li": {
+"name": "Liechtenstein",
+"green": 0.0,
+"yellow": 2.91,
+"orange": 0.0,
+"blue": 45.08,
+"black": 1.62,
+"red": 50.0
+},
+"lk": {
+"name": "Sri Lanka",
+"green": 9.65,
+"yellow": 44.71,
+"orange": 9.9,
+"blue": 0.0,
+"black": 1.92,
+"red": 33.34
+},
+"lr": {
+"name": "Liberia",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 13.89,
+"black": 0.0,
+"red": 45.5
+},
+"ls": {
+"name": "Lesotho",
+"green": 30.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 30.0,
+"black": 3.59,
+"red": 0.0
+},
+"lt": {
+"name": "Lithuania",
+"green": 33.75,
+"yellow": 33.12,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 33.12
+},
+"lu": {
+"name": "Luxembourg",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 33.33,
+"black": 0.0,
+"red": 33.33
+},
+"lv": {
+"name": "Latvia",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 80.0
+},
+"ly": {
+"name": "Libya",
+"green": 25.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 48.21,
+"red": 25.0
+},
+"ma": {
+"name": "Morocco",
+"green": 3.29,
+"yellow": 0.0,
+"orange": 0.05,
+"blue": 0.0,
+"black": 0.0,
+"red": 96.62
+},
+"mc": {
+"name": "Monaco",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 50.0
+},
+"md": {
+"name": "Moldova",
+"green": 0.48,
+"yellow": 29.81,
+"orange": 0.1,
+"blue": 33.92,
+"black": 0.43,
+"red": 34.56
+},
+"me": {
+"name": "Montenegro",
+"green": 0.41,
+"yellow": 25.87,
+"orange": 3.09,
+"blue": 0.82,
+"black": 0.0,
+"red": 69.73
+},
+"mg": {
+"name": "Madagascar",
+"green": 33.36,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 33.36
+},
+"mh": {
+"name": "Marshall Islands",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 10.61,
+"blue": 74.47,
+"black": 0.0,
+"red": 0.0
+},
+"mk": {
+"name": "North Macedonia",
+"green": 0.0,
+"yellow": 36.96,
+"orange": 0.43,
+"blue": 0.0,
+"black": 0.0,
+"red": 62.61
+},
+"ml": {
+"name": "Mali",
+"green": 33.28,
+"yellow": 33.44,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 33.28
+},
+"mm": {
+"name": "Myanmar",
+"green": 25.13,
+"yellow": 32.72,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 31.34
+},
+"mn": {
+"name": "Mongolia",
+"green": 0.0,
+"yellow": 9.6,
+"orange": 0.19,
+"blue": 33.44,
+"black": 0.0,
+"red": 56.77
+},
+"mr": {
+"name": "Mauritania",
+"green": 54.16,
+"yellow": 5.84,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 40.0
+},
+"mt": {
+"name": "Malta",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.12,
+"red": 50.41
+},
+"mu": {
+"name": "Mauritius",
+"green": 25.0,
+"yellow": 25.0,
+"orange": 0.0,
+"blue": 25.0,
+"black": 0.0,
+"red": 25.0
+},
+"mv": {
+"name": "Maldives",
+"green": 29.69,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 68.75
+},
+"mw": {
+"name": "Malawi",
+"green": 33.33,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 26.83,
+"red": 39.77
+},
+"mx": {
+"name": "Mexico",
+"green": 33.33,
+"yellow": 0.69,
+"orange": 1.35,
+"blue": 0.38,
+"black": 0.12,
+"red": 33.34
+},
+"my": {
+"name": "Malaysia",
+"green": 0.0,
+"yellow": 4.92,
+"orange": 0.02,
+"blue": 23.47,
+"black": 0.0,
+"red": 35.83
+},
+"mz": {
+"name": "Mozambique",
+"green": 26.41,
+"yellow": 28.27,
+"orange": 0.06,
+"blue": 0.02,
+"black": 19.87,
+"red": 20.14
+},
+"na": {
+"name": "Namibia",
+"green": 31.34,
+"yellow": 3.18,
+"orange": 0.0,
+"blue": 28.05,
+"black": 0.0,
+"red": 28.81
+},
+"ne": {
+"name": "Niger",
+"green": 33.33,
+"yellow": 0.0,
+"orange": 38.08,
+"blue": 0.0,
+"black": 0.0,
+"red": 0.0
+},
+"ng": {
+"name": "Nigeria",
+"green": 66.56,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 0.0
+},
+"ni": {
+"name": "Nicaragua",
+"green": 0.32,
+"yellow": 0.63,
+"orange": 0.01,
+"blue": 67.12,
+"black": 0.0,
+"red": 0.04
+},
+"nl": {
+"name": "Netherlands",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 33.33,
+"black": 0.0,
+"red": 33.33
+},
+"no": {
+"name": "Norway",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 20.7,
+"black": 0.0,
+"red": 60.94
+},
+"np": {
+"name": "Nepal",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 8.44,
+"black": 64.11,
+"red": 22.45
+},
+"nr": {
+"name": "Nauru",
+"green": 0.0,
+"yellow": 8.75,
+"orange": 0.0,
+"blue": 87.85,
+"black": 0.0,
+"red": 0.0
+},
+"nz": {
+"name": "New Zealand",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 78.28,
+"black": 0.0,
+"red": 11.44
+},
+"om": {
+"name": "Oman",
+"green": 22.24,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 54.12
+},
+"pa": {
+"name": "Panama",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 26.58,
+"black": 0.0,
+"red": 26.61
+},
+"pe": {
+"name": "Peru",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 66.56
+},
+"pg": {
+"name": "Papua New Guinea",
+"green": 0.0,
+"yellow": 5.51,
+"orange": 0.13,
+"blue": 0.0,
+"black": 48.26,
+"red": 44.41
+},
+"ph": {
+"name": "Philippines",
+"green": 0.0,
+"yellow": 5.43,
+"orange": 0.0,
+"blue": 33.76,
+"black": 0.0,
+"red": 33.76
+},
+"pk": {
+"name": "Pakistan",
+"green": 67.87,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 0.0
+},
+"pl": {
+"name": "Poland",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 50.0
+},
+"ps": {
+"name": "Palestine",
+"green": 27.76,
+"yellow": 0.0,
+"orange": 0.02,
+"blue": 0.0,
+"black": 27.76,
+"red": 25.0
+},
+"pt": {
+"name": "Portugal",
+"green": 33.66,
+"yellow": 4.92,
+"orange": 0.15,
+"blue": 0.54,
+"black": 0.18,
+"red": 56.79
+},
+"pw": {
+"name": "Palau",
+"green": 0.05,
+"yellow": 21.2,
+"orange": 0.0,
+"blue": 78.71,
+"black": 0.0,
+"red": 0.0
+},
+"py": {
+"name": "Paraguay",
+"green": 0.39,
+"yellow": 0.06,
+"orange": 0.0,
+"blue": 33.33,
+"black": 0.31,
+"red": 33.33
+},
+"qa": {
+"name": "Qatar",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 67.55
+},
+"ro": {
+"name": "Romania",
+"green": 0.0,
+"yellow": 33.44,
+"orange": 0.0,
+"blue": 33.28,
+"black": 0.0,
+"red": 33.28
+},
+"rs": {
+"name": "Serbia",
+"green": 0.0,
+"yellow": 2.45,
+"orange": 0.22,
+"blue": 24.06,
+"black": 0.03,
+"red": 34.88
+},
+"ru": {
+"name": "Russia",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 33.33,
+"black": 0.0,
+"red": 33.33
+},
+"rw": {
+"name": "Rwanda",
+"green": 25.32,
+"yellow": 26.65,
+"orange": 0.0,
+"blue": 48.03,
+"black": 0.0,
+"red": 0.0
+},
+"sa": {
+"name": "Saudi Arabia",
+"green": 91.44,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 0.0
+},
+"sb": {
+"name": "Solomon Islands",
+"green": 44.48,
+"yellow": 10.98,
+"orange": 0.0,
+"blue": 41.4,
+"black": 0.0,
+"red": 0.0
+},
+"sc": {
+"name": "Seychelles",
+"green": 16.67,
+"yellow": 16.61,
+"orange": 0.07,
+"blue": 16.63,
+"black": 0.0,
+"red": 33.3
+},
+"sd": {
+"name": "Sudan",
+"green": 24.98,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 27.76,
+"red": 27.78
+},
+"se": {
+"name": "Sweden",
+"green": 0.0,
+"yellow": 32.0,
+"orange": 0.0,
+"blue": 68.0,
+"black": 0.0,
+"red": 0.0
+},
+"sg": {
+"name": "Singapore",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 46.97
+},
+"si": {
+"name": "Slovenia",
+"green": 0.0,
+"yellow": 0.08,
+"orange": 0.0,
+"blue": 34.14,
+"black": 0.0,
+"red": 33.86
+},
+"sk": {
+"name": "Slovakia",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 25.89,
+"black": 0.0,
+"red": 39.82
+},
+"sl": {
+"name": "Sierra Leone",
+"green": 33.33,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 33.33,
+"black": 0.0,
+"red": 0.0
+},
+"sm": {
+"name": "San Marino",
+"green": 4.58,
+"yellow": 3.42,
+"orange": 0.4,
+"blue": 43.9,
+"black": 0.41,
+"red": 0.46
+},
+"sn": {
+"name": "Senegal",
+"green": 35.65,
+"yellow": 31.07,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 33.28
+},
+"so": {
+"name": "Somalia",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 95.11,
+"black": 0.0,
+"red": 0.0
+},
+"sr": {
+"name": "Suriname",
+"green": 40.0,
+"yellow": 3.32,
+"orange": 0.09,
+"blue": 0.0,
+"black": 0.0,
+"red": 36.59
+},
+"ss": {
+"name": "South Sudan",
+"green": 24.12,
+"yellow": 2.29,
+"orange": 0.0,
+"blue": 30.12,
+"black": 24.0,
+"red": 13.43
+},
+"st": {
+"name": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+"green": 50.93,
+"yellow": 26.79,
+"orange": 0.07,
+"blue": 0.0,
+"black": 3.32,
+"red": 18.67
+},
+"sv": {
+"name": "El Salvador",
+"green": 0.61,
+"yellow": 0.84,
+"orange": 0.0,
+"blue": 67.33,
+"black": 0.01,
+"red": 0.04
+},
+"sy": {
+"name": "Syria",
+"green": 33.33,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 33.33,
+"red": 4.83
+},
+"sz": {
+"name": "Eswatini",
+"green": 0.0,
+"yellow": 13.58,
+"orange": 0.0,
+"blue": 37.5,
+"black": 7.77,
+"red": 31.0
+},
+"td": {
+"name": "Chad",
+"green": 0.0,
+"yellow": 33.44,
+"orange": 0.0,
+"blue": 33.28,
+"black": 0.0,
+"red": 33.28
+},
+"tg": {
+"name": "Togo",
+"green": 42.0,
+"yellow": 31.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 23.98
+},
+"th": {
+"name": "Thailand",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 33.33,
+"black": 0.0,
+"red": 33.33
+},
+"tj": {
+"name": "Tajikistan",
+"green": 28.54,
+"yellow": 2.02,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 28.54
+},
+"tl": {
+"name": "Timor-Leste",
+"green": 0.0,
+"yellow": 12.5,
+"orange": 0.0,
+"blue": 0.0,
+"black": 22.55,
+"red": 62.5
+},
+"tm": {
+"name": "Turkmenistan",
+"green": 81.54,
+"yellow": 4.17,
+"orange": 0.62,
+"blue": 0.0,
+"black": 0.0,
+"red": 11.26
+},
+"tn": {
+"name": "Tunisia",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 89.5
+},
+"to": {
+"name": "Tonga",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 85.0
+},
+"tr": {
+"name": "T\u00fcrkiye",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.0,
+"red": 93.26
+},
+"tt": {
+"name": "Trinidad and Tobago",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 22.16,
+"red": 66.58
+},
+"tv": {
+"name": "Tuvalu",
+"green": 0.28,
+"yellow": 2.47,
+"orange": 0.0,
+"blue": 77.54,
+"black": 0.0,
+"red": 10.56
+},
+"tz": {
+"name": "Tanzania",
+"green": 28.42,
+"yellow": 12.31,
+"orange": 0.0,
+"blue": 28.28,
+"black": 30.86,
+"red": 0.0
+},
+"ua": {
+"name": "Ukraine",
+"green": 0.0,
+"yellow": 50.0,
+"orange": 0.0,
+"blue": 50.0,
+"black": 0.0,
+"red": 0.0
+},
+"ug": {
+"name": "Uganda",
+"green": 0.0,
+"yellow": 33.37,
+"orange": 0.05,
+"blue": 0.0,
+"black": 31.21,
+"red": 30.7
+},
+"us": {
+"name": "United States",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 26.32,
+"black": 0.0,
+"red": 35.48
+},
+"uy": {
+"name": "Uruguay",
+"green": 0.0,
+"yellow": 3.52,
+"orange": 0.0,
+"blue": 35.32,
+"black": 1.23,
+"red": 0.0
+},
+"uz": {
+"name": "Uzbekistan",
+"green": 31.88,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 30.57,
+"black": 0.0,
+"red": 3.75
+},
+"va": {
+"name": "Vatican City",
+"green": 0.0,
+"yellow": 51.71,
+"orange": 0.0,
+"blue": 0.0,
+"black": 0.26,
+"red": 0.58
+},
+"vc": {
+"name": "Saint Vincent and the Grenadines",
+"green": 31.87,
+"yellow": 43.13,
+"orange": 0.0,
+"blue": 25.0,
+"black": 0.0,
+"red": 0.0
+},
+"ve": {
+"name": "Venezuela",
+"green": 0.0,
+"yellow": 33.33,
+"orange": 0.0,
+"blue": 32.07,
+"black": 0.0,
+"red": 33.33
+},
+"vn": {
+"name": "Vietnam",
+"green": 0.0,
+"yellow": 7.62,
+"orange": 0.07,
+"blue": 0.0,
+"black": 0.0,
+"red": 92.31
+},
+"vu": {
+"name": "Vanuatu",
+"green": 31.25,
+"yellow": 11.61,
+"orange": 0.0,
+"blue": 0.0,
+"black": 25.34,
+"red": 31.28
+},
+"ws": {
+"name": "Samoa",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 23.6,
+"black": 0.0,
+"red": 75.0
+},
+"ye": {
+"name": "Yemen",
+"green": 0.0,
+"yellow": 0.0,
+"orange": 0.0,
+"blue": 0.0,
+"black": 33.33,
+"red": 33.33
+},
+"za": {
+"name": "South Africa",
+"green": 32.58,
+"yellow": 6.11,
+"orange": 0.0,
+"blue": 19.58,
+"black": 10.07,
+"red": 19.56
+},
+"zm": {
+"name": "Zambia",
+"green": 71.63,
+"yellow": 0.06,
+"orange": 10.76,
+"blue": 0.0,
+"black": 8.82,
+"red": 8.49
+},
+"zw": {
+"name": "Zimbabwe",
+"green": 25.82,
+"yellow": 23.05,
+"orange": 0.0,
+"blue": 0.0,
+"black": 10.3,
+"red": 20.09
+}
+}
