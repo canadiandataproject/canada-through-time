@@ -2363,7 +2363,10 @@
    },
    "cover_ms": 300,
    "note": "Elimination #2 (Tyson Dec 29: 'yes do that'), sequel to X30 with the same timings and X30's sound track. 50 U.S. states as outline cards, provinces as the ruler: 50>48>41>40>2>1>0, twist: even Alaska is smaller than Nunavut. Land vs land (Census totals include coastal water). 64-77% of YouTube views are U.S. Source eliminate_states.py.",
-   "yt_id": "HvVuTyKO2KE"
+   "yt_id": "HvVuTyKO2KE",
+   "live": {
+    "youtube": "scheduled for 2026-12-31T19:30:00Z"
+   }
   },
   {
    "num": "X34",
