@@ -14,8 +14,8 @@ cs.sort(key=lambda e: e['full'])
 LAT, LON = 59.0, -86.0
 T_ = Transformer.from_crs(4326, f"+proj=laea +lat_0={LAT} +lon_0={LON} +units=km", always_xy=True); pr = lambda g: stf(g, lambda c: np.column_stack(T_.transform(c[:, 0], c[:, 1])))
 MODE = os.environ.get('BOX', 'hudson')
-mar = {f['properties']['name']: shape(f['geometry']).buffer(0) for f in json.load(open('ne_10m_geography_marine_polys.geojson'))['features'] if f['properties'].get('name') in ('Hudson Bay', 'James Bay')}
-bay = pr(unary_union(list(mar.values())).buffer(.01).segmentize(.1)).buffer(0); AREA = bay.area
+if MODE != 'moon': mar = {f['properties']['name']: shape(f['geometry']).buffer(0) for f in json.load(open('ne_10m_geography_marine_polys.geojson'))['features'] if f['properties'].get('name') in ('Hudson Bay', 'James Bay')}
+if MODE != 'moon': bay = pr(unary_union(list(mar.values())).buffer(.01).segmentize(.1)).buffer(0); AREA = bay.area
 if MODE == 'baffin':
     LAT, LON = 68.0, -73.0; T_ = Transformer.from_crs(4326, f"+proj=laea +lat_0={LAT} +lon_0={LON} +units=km", always_xy=True)
     _n = [shape(f['geometry']) for f in json.load(open(NE + 'ne_10m_admin_1_states_provinces.geojson'))['features'] if f['properties']['name'] == 'Nunavut'][0]
@@ -27,7 +27,7 @@ if MODE == 'moon':   # whole lunar surface on one equal-area disc (Lambert azimu
 HEAD, NOTE = {'moon': (("THE MOON ISN’T EVEN", '4 CANADAS BIG!'), 'Moon = 37.9 million km², whole surface laid flat (equal-area). Natural Earth country areas.'),
 'hudson': (('HUDSON BAY IS BIGGER', 'THAN TEXAS!'), 'Natural Earth, equal-area map. Hudson Bay drawn with James Bay.'),
               'baffin': (('BAFFIN ISLAND IS BIGGER', 'THAN CALIFORNIA!'), 'Natural Earth, equal-area map. Island area includes its lakes.')}[MODE]
-bay_only = pr(mar['Hudson Bay'].segmentize(.1)).area
+bay_only = 0 if MODE == 'moon' else pr(mar['Hudson Bay'].segmentize(.1)).area
 x0, y0, x1, y1 = bay.bounds; S = min(960 / (x1 - x0), {'hudson': 860, 'baffin': 1075, 'moon': 860}[MODE] / (y1 - y0)); MX = W / 2 - (x0 + x1) / 2 * S; MY = 462 + y1 * S
 px = lambda x, y: (MX + x * S, MY - y * S)
 # --- mask and tiles (2x supersampled ids)
@@ -79,7 +79,8 @@ T = sprites(ids, TW); ids[:] = _first
 if __name__ == '__main__': print('twist', [(c['name'], round(c['full'])) for c in TW], f'{sum(c["full"] for c in TW) / AREA:.0%}')
 C = [c or next(q for q in C if q) for c in C]; C = [dict(c) for c in C]
 OPEN, FILL0, FILL1, TWIST = .7, 1.3, 9.4, 10.9
-big_u = .34 * np.linspace(0, 1, N) ** .8 + .66 * (np.concatenate([[0], cum[:N - 1]]) / cum[N - 1]) ** .8   # tiny ones fly in fast, the last big ones land slowly
+QUICK = .10 if MODE == 'moon' else .34   # moon v3 (Dec 28 review of X27): share of the fill spent on specks. .34 left the shape ~2% full at 3 s
+big_u = QUICK * np.linspace(0, 1, N) ** .8 + (1 - QUICK) * (np.concatenate([[0], cum[:N - 1]]) / cum[N - 1]) ** .8   # tiny ones fly in fast, the last big ones land slowly
 for c, u in zip(C, big_u): c['t'] = FILL0 + (FILL1 - FILL0) * u
 rnd = random.Random(3)
 for c in C: c['fall'] = (rnd.uniform(-260, 260), rnd.uniform(-2, 2), rnd.uniform(0, .16))
@@ -154,7 +155,7 @@ def frame(tt):
     bpath(cr); cr.set_source_rgba(1, 1, 1, .95); cr.set_line_width(4); cr.stroke()
     text(cr, HEAD[0], W / 2, 215, {'hudson': 108, 'baffin': 96, 'moon': 112}[MODE]); band(cr, HEAD[1], 350, 104)
     if tt < TWIST:
-        text(cr, 'How many countries fit?', W / 2, 432, 46, 'Overpass', bold=True); hud(cr, cnt, pct, 1 + (.45 if MODE == 'baffin' and cnt == N else .1) * (1 - clamp((tt - last['t']) / (.35 if cnt == N else .15))) if last else 1, hide=MODE == 'baffin' and tt < OPEN)
+        text(cr, 'How many countries fit?', W / 2, 432, 46, 'Overpass', bold=True); hud(cr, cnt, pct, 1 + (.45 if MODE != 'hudson' and cnt == N else .1) * (1 - clamp((tt - last['t']) / (.35 if cnt == N else .15))) if last else 1, hide=MODE in ('baffin', 'moon') and tt < OPEN)
         if last and last['w'] > 60 and tt < FILL1 + .5:
             cr.select_font_face('Overpass', 0, 1); cr.set_font_size(38); w = cr.text_extents(last['name'])[4] / 2 + 18; x = min(max(last['cx'], w + 20), W - w - 20); y = last['cy']
             cr.rectangle(x - w, y - 29, 2 * w, 58); cr.set_source_rgb(1, 1, 1); cr.fill(); cr.move_to(x - w + 18, y + 13); cr.set_source_rgb(.02, .06, .13); cr.show_text(last['name'])
