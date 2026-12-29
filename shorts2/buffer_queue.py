@@ -74,6 +74,18 @@ def read_back(qd, now):
     return changed
 
 
+def roll_overdue(qd, now):
+    """A pending YouTube post whose time passed before Buffer would take it (pause, late workflow run) goes out as soon
+    as possible instead of being skipped as "in the past". space_youtube then keeps later posts 24 h behind it."""
+    moved, soon = False, now.replace(tzinfo=None, second=0, microsecond=0) + datetime.timedelta(minutes=15)
+    for e in qd["shorts"]:
+        w = e["when"].get("youtube")
+        if w and "youtube" not in e.get("cancel", []) and e.get("status", {}).get("youtube", "pending") == "pending" and datetime.datetime.fromisoformat(w) < soon:
+            e["when"]["youtube"] = soon.isoformat()[:16]; moved = True
+            print(f'#{e["num"]} youtube: {w} has passed, now {soon.isoformat()[:16]}')
+    return moved
+
+
 def is_limit(msg):
     return "limit reached" in (msg or "") or "maximum number of posts" in (msg or "")   # retry on the next run, not an error
 
@@ -106,7 +118,7 @@ YT_GAP = datetime.timedelta(hours=24, minutes=2)   # Buffer free plan: 1 YouTube
 
 def space_youtube(qd):
     """Push any *pending* YouTube post that is under YT_GAP after the previous YouTube post (pending or scheduled)
-    later, to previous + YT_GAP. If that lands after 9 PM, it rolls to 1:30 PM the next day (later posts follow),
+    later, to previous + YT_GAP. If that lands after 9 PM, it rolls to the usual slot the next day (later posts follow),
     so daily posts drift 2 min/day (Tyson, Dec 26 2026) and reset instead of sliding into the night. Already-scheduled posts are left
     alone. Returns True if anything moved."""
     yt = sorted((e["when"]["youtube"], e) for e in qd["shorts"] if "youtube" in e["when"] and "youtube" not in e.get("cancel", [])
@@ -117,14 +129,16 @@ def space_youtube(qd):
         if prev and t - prev < YT_GAP and e.get("status", {}).get("youtube", "pending") == "pending":
             t = prev + YT_GAP
             if t.time() > datetime.time(21, 0):
-                t = datetime.datetime.combine(t.date() + datetime.timedelta(days=1), datetime.time(13, 30))
+                t = datetime.datetime.combine(t.date() + datetime.timedelta(days=1), SLOT["youtube"])
             print(f'#{e["num"]} youtube: {w} is under 24 h after the last YouTube post, moved to {t.isoformat()[:16]}')
             e["when"]["youtube"] = t.isoformat()[:16]; moved = True
         prev = t
     return moved
 
 
-SLOT = {"youtube": datetime.time(13, 30), "tiktok": datetime.time(19, 0)}   # default Edmonton slots for auto-fill
+# YouTube slot moved from 1:30 PM to just after 2:00 AM (08:00 UTC) on Dec 28 2026: since December all Buffer users share a
+# daily YouTube cap. Once it is used up Buffer pauses the free plan until 08:00 UTC, which stopped X30 at 1:34 PM on Dec 28.
+SLOT = {"youtube": datetime.time(2, 10), "tiktok": datetime.time(19, 0)}   # default Edmonton slots for auto-fill
 LAST_START = datetime.time(21, 0)   # a missed slot can still be filled the same day until then
 
 
@@ -157,7 +171,8 @@ def main():
     qd, copy = json.loads(QUEUE.read_text()), json.loads(COPY.read_text())
     now, problems = datetime.datetime.now(TZ), []
     filled, warnings = fill_gaps(qd, now)
-    spaced = space_youtube(qd) or filled
+    rolled = roll_overdue(qd, now)
+    spaced = space_youtube(qd) or filled or rolled
     for w in warnings: print("::warning::" + w)
     for e in qd["shorts"]:
         c = copy.get(e["num"])
