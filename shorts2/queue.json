@@ -1199,7 +1199,6 @@
    "num": "M-humpback-aus",
    "media": "short-m-humpback-aus.mp4",
    "when": {
-    "tiktok": "2027-01-01T12:30",
     "youtube": "2027-01-15T13:30",
     "x": "2027-01-15T13:30"
    },
@@ -1208,11 +1207,10 @@
     "caption": "Humpback whales from eastern Australia to the Antarctic: 29 animals with tracking tags. The farthest got 4,290 km from where it started and covered at least 5,850 km in 98 days. Which ocean should we track next? 👇\n\nData: Andrews-Goff et al. 2023 (Movebank, CC0).\n\n#humpbackwhale #whales #australia #antarctica #animalmigration"
    },
    "status": {
-    "tiktok": "pending",
     "youtube": "pending",
     "x": "pending"
    },
-   "note": "TikTok-only migration (expedition theme); YouTube/X cross-post added 2026-12-04",
+   "note": "TikTok-only migration (expedition theme); YouTube/X cross-post added 2026-12-04 | Dec 29: TikTok slot given to a new format, now at the back of the TikTok reserve.",
    "cover_ms": 26000
   },
   {
@@ -1237,7 +1235,6 @@
    "num": "M-zebra",
    "media": "short-m-zebra.mp4",
    "when": {
-    "tiktok": "2027-01-02T12:30",
     "youtube": "2027-01-21T13:30",
     "x": "2027-01-20T13:30"
    },
@@ -1246,11 +1243,10 @@
     "caption": "Zebras of northern Botswana, between the Chobe River wetlands and the Makgadikgadi pans: 7 animals with tracking tags. The farthest got 220 km from where it started and covered at least 750 km in 111 days. Which animal should we track next? 👇\n\nData: Bartlam-Brooks & Harris 2013 (Movebank, CC0).\n\n#zebra #botswana #africa #animalmigration #wildlife"
    },
    "status": {
-    "tiktok": "pending",
     "youtube": "pending",
     "x": "pending"
    },
-   "note": "TikTok-only migration (light theme); YouTube/X cross-post added 2026-12-04",
+   "note": "TikTok-only migration (light theme); YouTube/X cross-post added 2026-12-04 | Dec 29: TikTok slot given to a new format, now at the back of the TikTok reserve.",
    "cover_ms": 22000
   },
   {
@@ -1277,7 +1273,6 @@
    "num": "M-blue-whale",
    "media": "short-m-blue-whale.mp4",
    "when": {
-    "tiktok": "2027-01-03T12:30",
     "youtube": "2027-01-17T13:30",
     "x": "2027-01-17T13:30"
    },
@@ -1286,11 +1281,10 @@
     "caption": "Blue whales of the eastern North Pacific, California to Central America: 26 animals with tracking tags. The farthest got 4,710 km from where it started and covered at least 6,700 km in 155 days. Ever seen a whale? 👇\n\nData: Bailey, Mate et al. (Movebank, CC0).\n\n#bluewhale #whales #pacific #animalmigration #wildlife"
    },
    "status": {
-    "tiktok": "pending",
     "youtube": "pending",
     "x": "pending"
    },
-   "note": "TikTok-only migration (dark theme); YouTube/X cross-post added 2026-12-04",
+   "note": "TikTok-only migration (dark theme); YouTube/X cross-post added 2026-12-04 | Dec 29: TikTok slot given to a new format, now at the back of the TikTok reserve.",
    "cover_ms": 26000
   },
   {
@@ -2397,6 +2391,54 @@
     "caption": "calgary vs winnipeg, 1975 → 2020 from space 🛰️ calgary's new built-up land passed all of 1975 winnipeg around 2012. today's winnipeg? only 81% of the way there. which one's yours? 👇\n\nsame 48 km square around each city. built-up = 100 m squares at least 20% buildings. data: EU JRC GHS-BUILT-S.\n\n#calgary #winnipeg #alberta #manitoba #canada"
    },
    "note": "Battle look with a goal bar (new twist): land Calgary added vs Winnipeg. Calgary 147 -> 308 (+160 km2), Winnipeg 123 -> 198, 81%. 2012 is interpolated between 2010 and 2020, so say 'around'. Replaces X25T. Source x20/vs_cgy_wpg.py."
+  },
+  {
+   "num": "X36",
+   "media": "short-x36-name-this-city.mp4",
+   "when": {
+    "tiktok": "2027-01-01T12:30"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "cover_ms": 300,
+   "tiktok": {
+    "title": "can you name these 4 canadian cities from space?",
+    "caption": "easy, medium, hard... and one we're not telling you 👀 what's city #4? 👇\n\nlights = 100 m squares at least 20% covered by buildings, 2020. it's a drawing from data, not a night photo. data: EU JRC GHS-BUILT-S.\n\n#canada #geography #quiz #fromspace #maps"
+   },
+   "note": "NEW format: quiz with countdown, last answer left to comments (it is Saskatoon). Night-lights look. Watch comments, not only views. Source x20/new_formats/quiz_city.py."
+  },
+  {
+   "num": "X37",
+   "media": "short-x37-edmonton-to-iqaluit.mp4",
+   "when": {
+    "tiktok": "2027-01-02T12:30"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "cover_ms": 300,
+   "tiktok": {
+    "title": "can you drive from edmonton to iqaluit?",
+    "caption": "about 4,400 km, then the road just... ends 😅 you'd be at the caniapiscau reservoir in northern quebec, 745 km by road from the nearest town, with about 1,000 km still to go. no road reaches any community in nunavut. would you drive to the end anyway? 👇\n\ndriving distance: openstreetmap / OSRM. road end: jamesbayroad.com. map: natural earth.\n\n#edmonton #iqaluit #nunavut #roadtrip #canada"
+   },
+   "note": "NEW format: route that fails, navigation-app look. Route Shorts elsewhere: Alaska to Argentina 337K in 1 day, India to Canada 25K in 16 h. Good YouTube candidate if it hits. Source x20/new_formats/drive.py."
+  },
+  {
+   "num": "X38",
+   "media": "short-x38-edmonton-dropped.mp4",
+   "when": {
+    "tiktok": "2027-01-03T12:30"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "cover_ms": 300,
+   "tiktok": {
+    "title": "we dropped edmonton on vancouver, toronto, montréal and calgary",
+    "caption": "same scale, downtown on downtown 📍 west edmonton mall lands on ubc, mill woods ends up in lake ontario, st. albert moves to laval, and 66% of calgary's built-up land disappears. where should we drop edmonton next? 👇\n\nedmonton-area built-up land, 2020. data: EU JRC GHS-BUILT-S.\n\n#edmonton #calgary #vancouver #toronto #alberta"
+   },
+   "note": "NEW format: true-size city drop, ends on \"Where next?\" so comments pick the sequel. West Ed to UBC gap is 0.5 km. Source x20/new_formats/drop.py."
   }
  ],
  "reserve": {
@@ -2434,7 +2476,10 @@
    "N-fort-mcmurray-wood-buffalo",
    "N-kitchener-waterloo",
    "X21T",
-   "X25T"
+   "X25T",
+   "M-humpback-aus",
+   "M-zebra",
+   "M-blue-whale"
   ]
  }
 }
