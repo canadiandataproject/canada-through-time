@@ -2057,6 +2057,9 @@
    "note": "Fits-inside #5 (X02, X09, X22 hits). California 409,742 km² (1:10m) vs Canada 9,923,066 (1:50m) as drawn, ratio 24.2; best of ~10,000 starting layouts fits 7. | Dec 22: held, not scheduled (Dec 23 YouTube slot already taken by X23 Germanys). Ready for a later day. | Dec 26: scheduled to restart daily posting.",
    "buffer_ids": {
     "youtube": "6b2ffa252b0a8710745c8733"
+   },
+   "live": {
+    "youtube": "sent https://www.youtube.com/shorts/x0HzQvH6Q4A"
    }
   },
   {
@@ -2136,6 +2139,9 @@
    },
    "buffer_ids": {
     "tiktok": "6b3041e16a8dfd2bf76bf8b3"
+   },
+   "live": {
+    "tiktok": "sent https://www.tiktok.com/@thecanadiandataproject/video/7723782333840559412?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    }
   },
   {
@@ -2155,6 +2161,9 @@
    },
    "buffer_ids": {
     "tiktok": "6b3041e337f76de5f0a8c12f"
+   },
+   "live": {
+    "tiktok": "sent https://www.tiktok.com/@thecanadiandataproject/video/7724153860905864449?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    }
   },
   {
@@ -2170,6 +2179,9 @@
    "note": "NEW format: area fill. From competitor read Dec 26 (Sun 1.6M, Red Spot 577K, Africa 495K, Uzbekistan 347K, Quebec 123K): unexpected container, gap-free flags, % full, surprise claim in headline. 67 countries, 99.8%. Source fill_area.py. | v2 Dec 26: own look (red ribbon, ring counter) and a twist ending, so it is not a copy of the channels it learned from.",
    "buffer_ids": {
     "youtube": "6b304914b240e18b87277674"
+   },
+   "live": {
+    "youtube": "sent https://www.youtube.com/shorts/m8QoEzOgrdA"
    }
   },
   {
@@ -2217,6 +2229,9 @@
    "note": "Tests the area-fill format on TikTok; replaces X25T (older layout). | v2 Dec 26: own look (red ribbon, ring counter) and a twist ending, so it is not a copy of the channels it learned from.",
    "buffer_ids": {
     "tiktok": "6b30830837f76de5f0be196e"
+   },
+   "live": {
+    "tiktok": "sent https://tiktok.com/@thecanadiandataproject/video/7724525155371732244"
    }
   },
   {
@@ -2232,6 +2247,9 @@
    "note": "NEW style: elimination. Trend read Dec 26: 'If Your Flag Has Red, You're Out!' 88K in 1 day, Panic Maps 320K. Ours: Canadian places as the ruler, survivors regroup and grow, only Russia left. 194>163>123>58>38>17>1. Source eliminate.py.",
    "buffer_ids": {
     "youtube": "6b3083083b7750b7ea4790d5"
+   },
+   "live": {
+    "youtube": "failed: This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel."
    }
   },
   {
@@ -2260,14 +2278,17 @@
     "tiktok": "2026-12-30T19:00"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
    "cover_ms": 300,
    "tiktok": {
     "title": "edmonton vs vancouver: who grew more?",
     "caption": "edmonton vs vancouver, 1975 → 2020 from space 🛰️ vancouver led for decades. then edmonton passed it 👀 vancouver is still bigger, so who wins? 👇\n\nland added in the same 56 km square around each city: edmonton +204 km², vancouver +194 km². source: EU JRC satellite data (GHS-BUILT-S).\n\nFree explorer, link in bio.\n\n#edmonton #yeg #vancouver #alberta #bc"
    },
-   "note": "Battle #4. One change from the X26 day-after review: winner hidden (?) at the start and the lead changes late (~9 s). Score = land added since 1975. Source vs_edm_van.py."
+   "note": "Battle #4. One change from the X26 day-after review: winner hidden (?) at the start and the lead changes late (~9 s). Score = land added since 1975. Source vs_edm_van.py.",
+   "buffer_ids": {
+    "tiktok": "6b331e48eb7d1987e4daa58b"
+   }
   }
  ],
  "reserve": {
