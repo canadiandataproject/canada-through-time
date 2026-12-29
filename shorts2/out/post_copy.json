@@ -463,5 +463,10 @@
   "title": "If Mars's Canyon Was in Canada 🔴 Which Cities Fall In?",
   "desc": "Valles Marineris, the biggest canyon on Mars, laid across Canada at the same scale. Put one end at Vancouver and it runs all the way to Québec City. Winnipeg, Saskatoon, Ottawa and Montréal are gone. Edmonton is right on the edge. Did your city make it?\n\nHow it's made: about 4,000 km long and up to 7 km deep (European Space Agency). The Grand Canyon is 446 km long (U.S. National Park Service), so about nine fit end to end. The shape comes from NASA elevation data. We chose where to put it, and the city calls are approximate.\n\nGlobe image: NASA Blue Marble.\n\nExplore Canada through time, free: https://canadiandataproject.github.io/canada-through-time/\n\n#Mars #Canada #Space #Geography #Maps",
   "x": "Mars's biggest canyon would reach from Vancouver to Québec City. Winnipeg is gone. Edmonton is right on the edge."
+ },
+ "X39": {
+  "title": "Every Country's Lakes, Stacked Into the Sky 🌊 Wait for Canada",
+  "desc": "Every country rises by how many lakes it has. Sweden: 22,626. Russia: 201,288. USA: 104,419. Then Canada: 879,987, more than the rest of the world combined (547,701).\n\nHow it's made: lakes over 10 hectares (0.1 km²) in the HydroLAKES database, 1,427,688 in total, each counted once for one country. Counts of smaller lakes are far less certain, so they're left out. Height shows the number of lakes, not their size or depth.\n\nData: HydroLAKES (Messager et al., 2016). Land image: NASA Blue Marble. Map: Natural Earth.\n\nExplore Canada through time, free: https://canadiandataproject.github.io/canada-through-time/\n\n#Canada #Lakes #Geography #Maps #3D",
+  "x": "Canada has 879,987 lakes over 10 hectares. The rest of the world combined: 547,701."
  }
 }

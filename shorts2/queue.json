@@ -2362,11 +2362,14 @@
     "youtube": "scheduled"
    },
    "cover_ms": 300,
-   "note": "Elimination #2 (Tyson Dec 29: 'yes do that'), sequel to X30 with the same timings and X30's sound track. 50 U.S. states as outline cards, provinces as the ruler: 50>48>41>40>2>1>0, twist: even Alaska is smaller than Nunavut. Land vs land (Census totals include coastal water). 64-77% of YouTube views are U.S. Source eliminate_states.py.",
+   "note": "Elimination #2 (Tyson Dec 29: 'yes do that'), sequel to X30 with the same timings and X30's sound track. 50 U.S. states as outline cards, provinces as the ruler: 50>48>41>40>2>1>0, twist: even Alaska is smaller than Nunavut. Land vs land (Census totals include coastal water). 64-77% of YouTube views are U.S. Source eliminate_states.py. | Dec 29 (Tyson: yes): off Dec 31 for X39 lakes; front of the YouTube reserve. The scheduled private upload is deleted by \"cancel\".",
    "yt_id": "HvVuTyKO2KE",
    "live": {
     "youtube": "scheduled for 2026-12-31T19:30:00Z"
-   }
+   },
+   "cancel": [
+    "youtube"
+   ]
   },
   {
    "num": "X34",
@@ -2403,18 +2406,14 @@
   {
    "num": "X36",
    "media": "short-x36-name-this-city.mp4",
-   "when": {
-    "tiktok": "2027-01-01T12:30"
-   },
-   "status": {
-    "tiktok": "pending"
-   },
+   "when": {},
+   "status": {},
    "cover_ms": 300,
    "tiktok": {
     "title": "can you name these 4 canadian cities from space?",
     "caption": "easy, medium, hard... and one we're not telling you 👀 what's city #4? 👇\n\nlights = 100 m squares at least 20% covered by buildings, 2020. it's a drawing from data, not a night photo. data: EU JRC GHS-BUILT-S.\n\n#canada #geography #quiz #fromspace #maps"
    },
-   "note": "NEW format: quiz with countdown, last answer left to comments (it is Saskatoon). Night-lights look. Watch comments, not only views. Source x20/new_formats/quiz_city.py."
+   "note": "NEW format: quiz with countdown, last answer left to comments (it is Saskatoon). Night-lights look. Watch comments, not only views. Source x20/new_formats/quiz_city.py. | Dec 29: TikTok Jan 1 12:30 given to X39T; front of the TikTok reserve."
   },
   {
    "num": "X37",
@@ -2471,10 +2470,39 @@
     "caption": "mars's biggest canyon is 4,000 km long. put one end at vancouver and it rips all the way to québec city 😳 winnipeg? gone. saskatoon? gone. edmonton? right on the edge. calgary just misses. did your city make it? 👇\n\nsame scale, we picked where to put it. elevation: NASA. sizes: ESA, U.S. National Park Service. city calls are approximate.\n\n#edmonton #mars #canada #space #geography"
    },
    "note": "Valles Marineris at true scale, laid Vancouver to Québec City. Old map draws itself, canyon rips across, 9 Grand Canyons, map burns away into a realistic globe, then which cities fall in. City calls checked against the elevation outline (Edmonton ~1 km outside at map resolution = \"on the edge\", Calgary ~27 km). Source x20/mars/anim.py. Edmonton cut (EDM=1)."
+  },
+  {
+   "num": "X39",
+   "media": "short-x39-lakes.mp4",
+   "when": {
+    "youtube": "2026-12-31T13:30"
+   },
+   "status": {
+    "youtube": "pending"
+   },
+   "cover_ms": 300,
+   "note": "3D: every country rises by its number of lakes (HydroLAKES, 10+ hectares, 1,427,688 lakes). Canada 879,987 vs 547,701 for everyone else together. Must keep \"over 10 hectares\": the claim is not safe for smaller lakes. Source x20/stack3d/ (scene.py, over.py, tex*.py)."
+  },
+  {
+   "num": "X39T",
+   "media": "short-x39-lakes.mp4",
+   "when": {
+    "tiktok": "2027-01-01T12:30"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "cover_ms": 300,
+   "tiktok": {
+    "title": "every country's lakes, stacked into the sky",
+    "caption": "russia: 201,288 lakes. usa: 104,419. canada? just wait for it 🇨🇦😳 what's the best lake you've ever swum in? 👇\n\ncounts lakes over 10 hectares (about 14 soccer fields). border lakes are counted once, for one country. data: HydroLAKES.\n\n#canada #lakes #geography #maps #3d"
+   },
+   "note": "3D: every country rises by its number of lakes (HydroLAKES, 10+ hectares, 1,427,688 lakes). Canada 879,987 vs 547,701 for everyone else together. Must keep \"over 10 hectares\": the claim is not safe for smaller lakes. Source x20/stack3d/ (scene.py, over.py, tex*.py)."
   }
  ],
  "reserve": {
   "youtube": [
+   "X33",
    "H-cortes",
    "X28",
    "H-franklin",
@@ -2488,6 +2516,7 @@
    "T8"
   ],
   "tiktok": [
+   "X36",
    "X37",
    "N-ottawa-gatineau",
    "N-quebec",
