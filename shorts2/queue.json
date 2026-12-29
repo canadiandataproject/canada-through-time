@@ -2204,16 +2204,11 @@
     "youtube": "2026-12-30T02:12"
    },
    "status": {
-    "youtube": "scheduled"
+    "youtube": "pending"
    },
    "cover_ms": 300,
    "note": "Area fill #3 (BOX=moon). Proven container: Pintar's Moon video 1.8M, Map Contest's Mercury 461K, Triton 246K. Canadian hook: Moon 37.93M km2 / Canada 9.92M = 3.8. 171 of 194 countries, 97%. | v2 Dec 26: own look (red ribbon, ring counter) and a twist ending, so it is not a copy of the channels it learned from. | Moved Dec 28 -> Dec 30 to get the elimination trend out sooner and avoid three area-fill Shorts in a row. | Dec 27: swapped with X28 (Moon Dec 29, Baffin Dec 30), Tyson approved: best breakout shot sooner. | Dec 28: moved to Dec 30 2:12 AM behind the X30 retry.",
-   "buffer_ids": {
-    "youtube": "6b31b927ff2c8162daa38540"
-   },
-   "replace": [
-    "youtube"
-   ]
+   "buffer_ids": {}
   },
   {
    "num": "X27T",
@@ -2240,23 +2235,17 @@
   {
    "num": "X30",
    "media": "short-x30-out-if-smaller.mp4",
-   "when": {
-    "youtube": "2026-12-28T13:34"
-   },
-   "status": {
-    "youtube": "scheduled"
-   },
+   "when": {},
+   "status": {},
    "cover_ms": 300,
    "note": "NEW style: elimination. Trend read Dec 26: 'If Your Flag Has Red, You're Out!' 88K in 1 day, Panic Maps 320K. Ours: Canadian places as the ruler, survivors regroup and grow, only Russia left. 194>163>123>58>38>17>1. Source eliminate.py. | Never published Dec 28 (Buffer pause); retried as X30R.",
-   "buffer_ids": {
-    "youtube": "6b3083083b7750b7ea4790d5"
-   },
+   "buffer_ids": {},
    "live": {
     "youtube": "failed: This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel."
    },
-   "cancel": [
-    "youtube"
-   ]
+   "cancelled": {
+    "youtube": "2026-12-28T13:34"
+   }
   },
   {
    "num": "X30R",
