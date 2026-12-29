@@ -1253,7 +1253,6 @@
    "num": "H-cortes",
    "media": "short-h-cortes.mp4",
    "when": {
-    "youtube": "2027-01-02T13:30",
     "x": "2027-01-02T13:30",
     "tiktok": "2027-01-02T19:00"
    },
@@ -1261,9 +1260,8 @@
     "title": "How did 508 men take the Aztec Empire?",
     "caption": "Cortés, 1519–1521, mapped: Veracruz, Tlaxcala, the Cholula massacre, Tenochtitlan, the Night of Sorrows, smallpox, and the fall of the city on August 13, 1521. Tlaxcalan and other Indigenous allies fought alongside the Spaniards. Did you learn this in school? 👇\n\nDates and sources in the video; lines between dated stops are approximate.\n\n#aztec #cortes #mexico #history #maps"
    },
-   "note": "History route (world-cities shorts2/journey.py)",
+   "note": "History route (world-cities shorts2/journey.py) | Dec 29: YouTube Jan 2 slot given to X40 Mars canyon; front of the YouTube reserve.",
    "status": {
-    "youtube": "pending",
     "x": "pending",
     "tiktok": "pending"
    },
@@ -2418,18 +2416,14 @@
   {
    "num": "X37",
    "media": "short-x37-edmonton-to-iqaluit.mp4",
-   "when": {
-    "tiktok": "2027-01-02T12:30"
-   },
-   "status": {
-    "tiktok": "pending"
-   },
+   "when": {},
+   "status": {},
    "cover_ms": 300,
    "tiktok": {
     "title": "can you drive from edmonton to iqaluit?",
     "caption": "about 4,400 km, then the road just... ends 😅 you'd be at the caniapiscau reservoir in northern quebec, 745 km by road from the nearest town, with about 1,000 km still to go. no road reaches any community in nunavut. would you drive to the end anyway? 👇\n\ndriving distance: openstreetmap / OSRM. road end: jamesbayroad.com. map: natural earth.\n\n#edmonton #iqaluit #nunavut #roadtrip #canada"
    },
-   "note": "NEW format: route that fails, navigation-app look. Route Shorts elsewhere: Alaska to Argentina 337K in 1 day, India to Canada 25K in 16 h. Good YouTube candidate if it hits. Source x20/new_formats/drive.py."
+   "note": "NEW format: route that fails, navigation-app look. Route Shorts elsewhere: Alaska to Argentina 337K in 1 day, India to Canada 25K in 16 h. Good YouTube candidate if it hits. Source x20/new_formats/drive.py. | Dec 29: TikTok Jan 2 12:30 given to X40T; front of the TikTok reserve."
   },
   {
    "num": "X38",
@@ -2446,10 +2440,39 @@
     "caption": "same scale, downtown on downtown 📍 west edmonton mall lands on ubc, mill woods ends up in lake ontario, st. albert moves to laval, and 66% of calgary's built-up land disappears. where should we drop edmonton next? 👇\n\nedmonton-area built-up land, 2020. data: EU JRC GHS-BUILT-S.\n\n#edmonton #calgary #vancouver #toronto #alberta"
    },
    "note": "NEW format: true-size city drop, ends on \"Where next?\" so comments pick the sequel. West Ed to UBC gap is 0.5 km. Source x20/new_formats/drop.py."
+  },
+  {
+   "num": "X40",
+   "media": "short-x40-mars-canyon.mp4",
+   "when": {
+    "youtube": "2027-01-02T13:30"
+   },
+   "status": {
+    "youtube": "pending"
+   },
+   "cover_ms": 3700,
+   "note": "Valles Marineris at true scale, laid Vancouver to Québec City. Old map draws itself, canyon rips across, 9 Grand Canyons, map burns away into a realistic globe, then which cities fall in. City calls checked against the elevation outline (Edmonton ~1 km outside at map resolution = \"on the edge\", Calgary ~27 km). Source x20/mars/anim.py."
+  },
+  {
+   "num": "X40T",
+   "media": "short-x40-mars-canyon-edmonton.mp4",
+   "when": {
+    "tiktok": "2027-01-02T12:30"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "cover_ms": 3700,
+   "tiktok": {
+    "title": "if mars's canyon was in canada, does edmonton fall in?",
+    "caption": "mars's biggest canyon is 4,000 km long. put one end at vancouver and it rips all the way to québec city 😳 winnipeg? gone. saskatoon? gone. edmonton? right on the edge. calgary just misses. did your city make it? 👇\n\nsame scale, we picked where to put it. elevation: NASA. sizes: ESA, U.S. National Park Service. city calls are approximate.\n\n#edmonton #mars #canada #space #geography"
+   },
+   "note": "Valles Marineris at true scale, laid Vancouver to Québec City. Old map draws itself, canyon rips across, 9 Grand Canyons, map burns away into a realistic globe, then which cities fall in. City calls checked against the elevation outline (Edmonton ~1 km outside at map resolution = \"on the edge\", Calgary ~27 km). Source x20/mars/anim.py. Edmonton cut (EDM=1)."
   }
  ],
  "reserve": {
   "youtube": [
+   "H-cortes",
    "X28",
    "H-franklin",
    "X23",
@@ -2462,6 +2485,7 @@
    "T8"
   ],
   "tiktok": [
+   "X37",
    "N-ottawa-gatineau",
    "N-quebec",
    "47",
