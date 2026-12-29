@@ -14,6 +14,9 @@ import datetime, json, os, sys, urllib.request
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import youtube_direct as yt
+
 ROOT = Path(__file__).resolve().parents[1]
 QUEUE, COPY = ROOT / "shorts2/queue.json", ROOT / "shorts2/out/post_copy.json"
 ORG = "6afa9bec49dfc7619b94264c"
@@ -57,6 +60,13 @@ def read_back(qd, now):
     for e in qd["shorts"]:
         for site, w in e["when"].items():
             pid, t = e.get("buffer_ids", {}).get(site), datetime.datetime.fromisoformat(w).replace(tzinfo=TZ)
+            vid = e.get("yt_id") if site == "youtube" else None
+            if vid and yt.ready() and now - datetime.timedelta(days=3) <= t <= now + datetime.timedelta(days=DAYS_AHEAD) and not e.get("live", {}).get(site, "").startswith("sent"):
+                try: state = yt.state(vid)
+                except Exception as err: print(f'#{e["num"]} youtube: could not read it back ({str(err)[:200]})'); continue
+                print(("::warning::" if state.startswith("failed") else "") + f'#{e["num"]} youtube: due {w}, YouTube says {state}')
+                if e.get("live", {}).get(site) != state: e.setdefault("live", {})[site] = state; changed = True
+                continue
             if not pid or not now - datetime.timedelta(days=3) <= t <= now or e.get("live", {}).get(site, "").startswith("sent"): continue
             try:
                 r = q(P, {"i": {"id": pid}}); post = (r.get("data") or {}).get("post") or {}
@@ -195,9 +205,20 @@ def main():
     if mode != "post":
         sys.exit(1 if problems else 0)
     changed = read_back(qd, now) or spaced
+    if yt.ready():   # direct upload switched on: take future YouTube posts back from Buffer
+        for e in qd["shorts"]:
+            w = e["when"].get("youtube")
+            if w and e.get("buffer_ids", {}).get("youtube") and e.get("status", {}).get("youtube") == "scheduled" and datetime.datetime.fromisoformat(w).replace(tzinfo=TZ) > now + datetime.timedelta(minutes=10):
+                e["replace"] = sorted(set(e.get("replace", [])) | {"youtube"})
     for e in qd["shorts"]:   # "replace": [sites] = a new cut of the video: delete the scheduled Buffer post, then schedule it again (Buffer keeps the old file)
         for site in e.pop("replace", []):
             pid = e.get("buffer_ids", {}).get(site)
+            if site == "youtube" and e.get("yt_id"):
+                try: gone = yt.remove(e["yt_id"])
+                except Exception as err: gone = f"could not remove ({str(err)[:200]})"
+                print(f'#{e["num"]} youtube: {e["yt_id"]} {gone}')
+                if gone != "deleted": continue   # still on YouTube: leave the entry as it is
+                e.pop("yt_id")
             if pid:
                 r = q(D, {"i": {"id": pid}}); res = (r.get("data") or {}).get("deletePost") or {}
                 print(f'#{e["num"]} {site}: delete {pid} -> {res.get("__typename") or json.dumps(r)[:200]}')
@@ -206,6 +227,12 @@ def main():
     for e in qd["shorts"]:   # "cancel": [sites] = take the post off that site: delete the Buffer post and drop the site from "when"
         for site in e.pop("cancel", []):
             pid = e.get("buffer_ids", {}).get(site)
+            if site == "youtube" and e.get("yt_id"):
+                try: gone = yt.remove(e["yt_id"])
+                except Exception as err: gone = f"could not remove ({str(err)[:200]})"
+                print(f'#{e["num"]} youtube: {e["yt_id"]} {gone}')
+                if gone != "deleted": continue   # still on YouTube: leave the entry as it is
+                e.pop("yt_id")
             if pid:
                 r = q(D, {"i": {"id": pid}}); res = (r.get("data") or {}).get("deletePost") or {}
                 print(f'#{e["num"]} {site}: cancel {pid} -> {res.get("__typename") or json.dumps(r)[:200]}')
@@ -230,6 +257,13 @@ def main():
         if not reach[e["media"]]: print(f'#{e["num"]} {site}: {BASE + e["media"]} not reachable, skipped'); continue
         if True:
             if any(p.startswith(f'#{e["num"]} {site}:') or p.startswith(f'#{e["num"]}:') for p in problems): print(f'#{e["num"]} {site}: skipped (see above)'); continue
+            if site == "youtube" and yt.ready():
+                try:
+                    e["yt_id"], how = yt.upload(BASE + e["media"], copy[e["num"]], datetime.datetime.fromisoformat(w).replace(tzinfo=TZ))
+                    st[site] = "scheduled"; changed = True; print(f'#{e["num"]} youtube: {how} {e["yt_id"]}, due {e["when"][site]}')
+                    if "WARNING" in how: print(f'::error::#{e["num"]} youtube: {how}')
+                except Exception as err: print(f'::error::#{e["num"]} youtube: direct upload failed, will retry next run: {str(err)[:300]}')
+                continue
             try:
                 r = q(M, {"i": inputs(e, copy.get(e["num"], {}), site)})
             except RateLimited:

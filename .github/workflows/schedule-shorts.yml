@@ -24,6 +24,9 @@ jobs:
       - name: Schedule pending Shorts
         env:
           BUFFER_KEY: ${{ secrets.BUFFER_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
           if [ -z "$BUFFER_KEY" ]; then echo "::error::Add the BUFFER_KEY repository secret first"; exit 1; fi
           python3 shorts2/buffer_queue.py post
