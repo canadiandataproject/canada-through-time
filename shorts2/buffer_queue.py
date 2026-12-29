@@ -103,7 +103,7 @@ def inputs(e, copy, site):
     vid = lambda meta: [{"video": {"url": BASE + e["media"], "metadata": meta}}]
     cover = int(e.get("cover_ms", 0))   # cover frame (ms into the video; Buffer applies it on TikTok). tools/pick_cover.py picks it
     if site == "youtube":
-        return dict(base, text=copy["desc"], assets=vid({"thumbnailOffset": cover, "title": copy["title"]}),
+        return dict(base, schedulingType=YT_MODE, text=copy["desc"], assets=vid({"thumbnailOffset": cover, "title": copy["title"]}),
                     metadata={"youtube": {"title": copy["title"], "categoryId": "27", "privacy": "public", "madeForKids": False, "notifySubscribers": True, "embeddable": True}})
     if site == "x":
         return dict(base, text=copy["x"], assets=vid({"thumbnailOffset": 0}))
@@ -111,7 +111,10 @@ def inputs(e, copy, site):
                 metadata={"tiktok": {"title": e["tiktok"]["title"], "isAiGenerated": bool(e.get("ai"))}})
 
 
-YT_GAP = datetime.timedelta(hours=24, minutes=2)   # Buffer free plan: 1 YouTube Short per rolling 24 h, else
+# Dec 29 2026: Buffer switched automatic YouTube publishing off on the free plan (status.buffer.com). "notification" = Buffer
+# reminds Tyson's phone and he publishes in the YouTube app. After an upgrade to a paid plan set this back to "automatic".
+YT_MODE = "notification"
+YT_GAP = datetime.timedelta(hours=23) if YT_MODE == "notification" else datetime.timedelta(hours=24, minutes=2)   # Buffer free plan: 1 YouTube Short per rolling 24 h, else
 # "The daily posting limit for this channel has been reached!" (X21 Dec 20, likely E1 Dec 15). Buffer publishes a
 # minute or so late, so same-time-every-day posts land just inside 24 h. Keep a margin.
 
@@ -138,7 +141,7 @@ def space_youtube(qd):
 
 # YouTube slot moved from 1:30 PM to just after 2:00 AM (08:00 UTC) on Dec 28 2026: since December all Buffer users share a
 # daily YouTube cap. Once it is used up Buffer pauses the free plan until 08:00 UTC, which stopped X30 at 1:34 PM on Dec 28.
-SLOT = {"youtube": datetime.time(2, 10), "tiktok": datetime.time(19, 0)}   # default Edmonton slots for auto-fill
+SLOT = {"youtube": datetime.time(13, 30) if YT_MODE == "notification" else datetime.time(2, 10), "tiktok": datetime.time(19, 0)}   # default Edmonton slots for auto-fill
 LAST_START = datetime.time(21, 0)   # a missed slot can still be filled the same day until then
 
 
