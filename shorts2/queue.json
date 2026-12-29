@@ -2331,14 +2331,17 @@
     "tiktok": "2026-12-30T12:30"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
    "cover_ms": 17000,
    "tiktok": {
     "title": "ottawa–gatineau: black or orange?",
     "caption": "ottawa–gatineau from space. black = built by 1975, orange = built since 🧡 land under buildings: 65 km² → 117 km², up 80%. is your home black or orange? 👇\n\nFree explorer, link in bio.\n\n#ottawa #gatineau #ontario #quebec #canada"
    },
-   "note": "Black-or-orange rewind, Ottawa-Gatineau (web/data/sprawl ottawa km2 64.84 -> 116.63). Source shorts2/x20/rewind_city.py (generic rewind, same look as X01). 12:30 PM TikTok-only slot back (Tyson Dec 29). Black-or-orange so far: Edmonton 1,246, Vancouver 1,172, Calgary 708."
+   "note": "Black-or-orange rewind, Ottawa-Gatineau (web/data/sprawl ottawa km2 64.84 -> 116.63). Source shorts2/x20/rewind_city.py (generic rewind, same look as X01). 12:30 PM TikTok-only slot back (Tyson Dec 29). Black-or-orange so far: Edmonton 1,246, Vancouver 1,172, Calgary 708.",
+   "buffer_ids": {
+    "tiktok": "6b33d3dc131484acae079d3c"
+   }
   },
   {
    "num": "X01W",
