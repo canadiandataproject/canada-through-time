@@ -2202,18 +2202,14 @@
     "youtube": "2027-01-01T13:30"
    },
    "status": {
-    "youtube": "scheduled"
+    "youtube": "pending"
    },
    "cover_ms": 300,
    "note": "Area fill #3 (BOX=moon). Proven container: Pintar's Moon video 1.8M, Map Contest's Mercury 461K, Triton 246K. Canadian hook: Moon 37.93M km2 / Canada 9.92M = 3.8. 171 of 194 countries, 97%. | v2 Dec 26: own look (red ribbon, ring counter) and a twist ending, so it is not a copy of the channels it learned from. | Moved Dec 28 -> Dec 30 to get the elimination trend out sooner and avoid three area-fill Shorts in a row. | Dec 27: swapped with X28 (Moon Dec 29, Baffin Dec 30), Tyson approved: best breakout shot sooner. | Dec 28: moved to Dec 30 2:12 AM behind the X30 retry. | v3 Dec 28 (X27 day-after review): answer hidden (?) at the start, specks go faster so it is ~20% full at 4 s instead of 5 s, sound no longer clips. | Dec 29: moved Dec 30 -> Jan 1 so X34 can catch the flag trend.",
    "buffer_ids": {},
-   "yt_id": "iykLiNiCg44",
    "live": {
     "youtube": "scheduled for 2026-12-30T19:30:00Z"
-   },
-   "replace": [
-    "youtube"
-   ]
+   }
   },
   {
    "num": "X27T",
@@ -2381,10 +2377,11 @@
     "youtube": "2026-12-30T13:30"
    },
    "status": {
-    "youtube": "pending"
+    "youtube": "scheduled"
    },
    "cover_ms": 300,
-   "note": "Elimination #3, new mechanic (Tyson Dec 29: 'yes dooooo it'): flag-filled spinning globe, countries vanish. 195>98>48>18>10>2>1, final two Japan and Canada, 'Sorry, eh.' Dec 29 search read: flag grids 1-1.5K, globe/map versions 93-128K. US falls in round 3 so US viewers stay longer. Source x20/flag_globe/. | Dec 29: moved Jan 1 -> Dec 30, the trend moves fast (Tyson: do that)."
+   "note": "Elimination #3, new mechanic (Tyson Dec 29: 'yes dooooo it'): flag-filled spinning globe, countries vanish. 195>98>48>18>10>2>1, final two Japan and Canada, 'Sorry, eh.' Dec 29 search read: flag grids 1-1.5K, globe/map versions 93-128K. US falls in round 3 so US viewers stay longer. Source x20/flag_globe/. | Dec 29: moved Jan 1 -> Dec 30, the trend moves fast (Tyson: do that).",
+   "yt_id": "k83RNhMLtO4"
   }
  ],
  "reserve": {
