@@ -2308,6 +2308,22 @@
    "buffer_ids": {
     "tiktok": "6b331e48eb7d1987e4daa58b"
    }
+  },
+  {
+   "num": "X30T",
+   "media": "short-x30-out-if-smaller.mp4",
+   "when": {
+    "tiktok": "2026-12-29T12:30"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "cover_ms": 300,
+   "tiktok": {
+    "title": "your country is OUT if it's smaller than alberta",
+    "caption": "194 countries. canada's provinces decide who survives 🇨🇦 smaller than p.e.i.? out. smaller than alberta? out. only one country is bigger than all of canada 👀 did yours make it? 👇\n\nby total area (land + fresh water). sources: Statistics Canada, world-countries (mledoze).\n\n#canada #geography #maps #flags #alberta"
+   },
+   "note": "12:30 PM TikTok-only slot is back (Tyson Dec 29: 'yes do that'). TikTok test of X30R, the fastest YouTube start ever (1,044 in 5.3 h). Same media as X30R."
   }
  ],
  "reserve": {
