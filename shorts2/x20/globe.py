@@ -1,12 +1,14 @@
 """X31: "What's straight east of Edmonton?" (TikTok, 16 s). A globe spins once along Edmonton's latitude.
 Coordinates: Natural Earth 1:10m populated places. Relief: Natural Earth SR_50M. Run in a folder with SR_50M.tif.
+X42 (Dec 30 2026): the same trip from Tokyo, asked for in X31's comments: CITY=tokyo python3 globe.py
     python3 globe.py 0 4 8   # stills      python3 globe.py   # video_globe.mp4 + fx_globe.wav"""
-import sys, json, math, subprocess, numpy as np, cv2, cairocffi as cairo
+import os, sys, json, math, subprocess, numpy as np, cv2, cairocffi as cairo
 from PIL import Image
 W, H, FPS, DUR = 1080, 1920, 30, 16.0
 NE = '/home/claude/canada-through-time/data/raw/naturalearth/'
 Image.MAX_IMAGE_PIXELS = None
-LAT, LON0 = 53.546, -113.49
+CITY = os.environ.get('CITY', 'edmonton'); TOK = CITY == 'tokyo'
+LAT, LON0 = (35.687, 139.749) if TOK else (53.546, -113.49)
 TW, TH = 5400, 2700
 sr = cv2.resize(np.asarray(Image.open('SR_50M.tif').convert('L')), (TW, TH), interpolation=cv2.INTER_AREA).astype(np.float32) / 255
 land = np.zeros((TH, TW), np.uint8); own = np.zeros((TH, TW), np.uint8)
@@ -38,6 +40,14 @@ km = lambda la: round(abs(LAT - la) * 111.2)
 STOPS = [(2.0, 0, None), (4.0, -6.251 - LON0, ('DUBLIN', 53.335, 'Ireland')), (6.1, -2.250 - LON0, ('MANCHESTER', 53.502, 'England')), (8.2, 9.998 - LON0, ('HAMBURG', 53.552, 'Germany'))]
 HOLD = 1.25; KEY = [(0, 0), (.7, 0), (3.6, STOPS[1][1]), (4.9, STOPS[1][1]), (5.35, STOPS[2][1]), (6.6, STOPS[2][1]), (7.2, STOPS[3][1]), (8.7, STOPS[3][1]), (12.9, 360), (16, 360)]
 SHOW = [(3.5, 5.05, STOPS[1][2]), (5.3, 6.75, STOPS[2][2]), (7.1, 8.95, STOPS[3][2])]
+LONS = {'DUBLIN': -6.251, 'MANCHESTER': -2.25, 'HAMBURG': 9.998}
+LAP, NOTE, GUESS, DEG = '23,800 KM', (9.4, 11.3, 'THEN RUSSIA… FOR A WHILE'), 'Guess before it lands', '53.5'
+if TOK:   # Las Vegas 53 km north, Valletta 24 km north, Tehran 1.5 km south. Southernmost Canada is 41.7 N, so all of it is north of the line
+    LONS = {'LAS VEGAS': -115.151 + 360, 'MALTA': 14.515 + 360, 'TEHRAN': 51.422 + 360}
+    v, m, h = (x - LON0 for x in LONS.values())
+    KEY = [(0, 0), (.7, 0), (3.6, v), (4.8, v), (7.2, m), (8.4, m), (9.0, h), (10.5, h), (12.9, 360), (16, 360)]
+    SHOW = [(3.5, 5.0, ('LAS VEGAS', 36.165, 'United States')), (7.1, 8.55, ('MALTA', 35.900, 'Malta')), (8.95, 10.75, ('TEHRAN', 35.674, 'Iran'))]
+    LAP, NOTE, GUESS, DEG = '32,600 KM', (5.15, 6.85, 'ALL OF CANADA IS NORTH OF THIS LINE'), 'You asked for Tokyo', '35.7'
 def ang(t):
     for (a, x), (b, y) in zip(KEY, KEY[1:]):
         if t <= b: u = (t - a) / (b - a); u = u * u * (3 - 2 * u); return x + (y - x) * u
@@ -67,19 +77,19 @@ def frame(t):
         cr.set_line_cap(cairo.LINE_CAP_ROUND); cr.set_source_rgba(*col); cr.set_line_width(wd); cr.stroke()
     dot(cr, LAT, LON0, c, 13)
     for _, _, q in SHOW:
-        lo = {'DUBLIN': -6.251, 'MANCHESTER': -2.25, 'HAMBURG': 9.998}[q[0]]
+        lo = LONS[q[0]]
         if lo - LON0 <= a + .3: dot(cr, q[1], lo, c, 10)
     if 0 < a < 360: dot(cr, LAT, LON0 + a, c, 15)
     if t < 12.7:
-        text(cr, 'WHAT’S STRAIGHT EAST', W / 2, 235, 104); ribbon(cr, 'OF EDMONTON?', 368, 104)
-    else: text(cr, 'ONE LAP OF THE PLANET', W / 2, 235, 104); ribbon(cr, '23,800 KM', 368, 104, .7 + .3 * back((t - 12.7) / .25))
+        text(cr, 'WHAT’S STRAIGHT EAST', W / 2, 235, 104); ribbon(cr, f'OF {CITY.upper()}?', 368, 104)
+    else: text(cr, 'ONE LAP OF THE PLANET', W / 2, 235, 104); ribbon(cr, LAP, 368, 104, .7 + .3 * back((t - 12.7) / .25))
     for t0, t1, (n, la, ctry) in SHOW:
         if t0 <= t < t1:
-            k = .7 + .3 * back((t - t0) / .22); d = km(la); ribbon(cr, n, 1330, 120, k); text(cr, 'SAME LINE AS EDMONTON!' if d <= 1 else f'{d} KM SOUTH OF EDMONTON', W / 2, 1450, 70, a=clamp((t - t0 - .1) / .15))
-    if 9.4 <= t < 11.3: text(cr, 'THEN RUSSIA… FOR A WHILE', W / 2, 1450, 70, a=clamp((t - 9.4) / .2))
-    if 1.5 > t: text(cr, 'Guess before it lands', W / 2, 1450, 58, 'Overpass', bold=True)
+            k = .7 + .3 * back((t - t0) / .22); d = km(la); ribbon(cr, n, 1330, 120, k); text(cr, f'SAME LINE AS {CITY.upper()}!' if d <= 1 else f'{d} KM {"NORTH" if la > LAT else "SOUTH"} OF {CITY.upper()}', W / 2, 1450, 70, a=clamp((t - t0 - .1) / .15))
+    if NOTE[0] <= t < NOTE[1]: text(cr, NOTE[2], W / 2, 1450, 70, mx=840, a=clamp((t - NOTE[0]) / .2))
+    if 1.5 > t: text(cr, GUESS, W / 2, 1450, 58, 'Overpass', bold=True)
     if t >= 13.3: text(cr, 'Which city next?', W / 2, 1450, 84, a=clamp((t - 13.3) / .2))
-    text(cr, 'Same latitude, 53.5° N. City centres: Natural Earth.', W / 2, 1530, 26, 'Overpass', rgb=(.8, .87, .93)); return s
+    text(cr, f'Same latitude, {DEG}° N. City centres: Natural Earth.', W / 2, 1530, 26, 'Overpass', rgb=(.8, .87, .93)); return s
 if __name__ == '__main__':
     if len(sys.argv) > 1:
         for v in sys.argv[1:]: frame(float(v)).write_to_png(f'globe_{v}.png')
