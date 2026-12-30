@@ -1289,7 +1289,6 @@
    "num": "H-terry-fox",
    "media": "short-h-terry-fox.mp4",
    "when": {
-    "youtube": "2027-01-03T13:30",
     "x": "2027-01-03T13:30",
     "tiktok": "2027-01-03T19:00"
    },
@@ -1297,9 +1296,8 @@
     "title": "Terry Fox's Marathon of Hope, mapped",
     "caption": "April 12 to September 1, 1980: St. John's to just outside Thunder Bay. 5,373 km in 143 days, about 42 km a day, on one leg. Donations to the Marathon of Hope reached $23.4 million. Did you do the Terry Fox Run at school? 👇\n\nDates and sources in the video; lines between dated stops are approximate.\n\n#terryfox #marathonofhope #canada #canadianhistory #running"
    },
-   "note": "History route (world-cities shorts2/journey.py)",
+   "note": "History route (world-cities shorts2/journey.py) | Dec 29 review: YouTube slot Jan 3 given to X41 (this one opens on ~4 s with no movement and a half-empty screen); YouTube copy in the reserve, TikTok and X stay as the history test.",
    "status": {
-    "youtube": "pending",
     "x": "pending",
     "tiktok": "pending"
    },
@@ -1309,7 +1307,6 @@
    "num": "M-osprey",
    "media": "short-m-osprey.mp4",
    "when": {
-    "tiktok": "2027-01-04T12:30",
     "youtube": "2027-01-23T13:30",
     "x": "2027-01-22T13:30"
    },
@@ -1318,11 +1315,10 @@
     "caption": "Ospreys from the upper Midwest and Great Lakes to South America and back: 38 animals with tracking tags. The farthest got 4,660 km from where it started and covered at least 7,570 km in 212 days. Is there a nest near you? 👇\n\nData: Martell & Douglas 2019 (Movebank, CC0).\n\n#osprey #birdmigration #raptors #southamerica #animalmigration"
    },
    "status": {
-    "tiktok": "pending",
     "youtube": "pending",
     "x": "pending"
    },
-   "note": "TikTok-only migration (expedition theme); YouTube/X cross-post added 2026-12-04",
+   "note": "TikTok-only migration (expedition theme); YouTube/X cross-post added 2026-12-04 | Dec 29 review: TikTok slot Jan 4 given to X41T, back to the reserve.",
    "cover_ms": 1000
   },
   {
@@ -2494,6 +2490,34 @@
     "caption": "russia: 201,288 lakes. usa: 104,419. canada? just wait for it 🇨🇦😳 what's the best lake you've ever swum in? 👇\n\ncounts lakes over 10 hectares (about 14 soccer fields). border lakes are counted once, for one country. data: HydroLAKES.\n\n#canada #lakes #geography #maps #3d"
    },
    "note": "3D: every country rises by its number of lakes (HydroLAKES, 10+ hectares, 1,427,688 lakes). Canada 879,987 vs 547,701 for everyone else together. Must keep \"over 10 hectares\": the claim is not safe for smaller lakes. Source x20/stack3d/ (scene.py, over.py, tex*.py)."
+  },
+  {
+   "num": "X41",
+   "media": "short-x41-empty-land.mp4",
+   "when": {
+    "youtube": "2027-01-03T13:30"
+   },
+   "status": {
+    "youtube": "pending"
+   },
+   "cover_ms": 300,
+   "note": "New format, Dec 29 3-day review. All land under 1 person per km2 (Kontur 2023, ~36 km2 hexagons) sinks, emptiest first; Canada last. Land left, lakes excluded: Canada 7.6%, USA 46.1% (4.27M vs 0.72M km2 = 5.9x), Russia 14.1%, Australia 5.5%, Libya 6.1%, India 91%. Don't state a new world rank or 'Alberta has the most left': both change with the cut-off. Source x20/empty_land/."
+  },
+  {
+   "num": "X41T",
+   "media": "short-x41-empty-land-alberta.mp4",
+   "when": {
+    "tiktok": "2027-01-04T12:30"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "cover_ms": 300,
+   "tiktok": {
+    "title": "sink all the land where almost nobody lives",
+    "caption": "libya: 94% gone. australia: 94% gone. canada? 😳🇨🇦 alberta keeps about a quarter of its land. b.c. keeps 6%. would your town still be here? 👇\n\nland with fewer than 1 person per km² sinks. population: Kontur 2023, in hexagons of about 36 km².\n\n#alberta #canada #edmonton #geography #maps"
+   },
+   "note": "New format, Dec 29 3-day review. All land under 1 person per km2 (Kontur 2023, ~36 km2 hexagons) sinks, emptiest first; Canada last. Land left, lakes excluded: Canada 7.6%, USA 46.1% (4.27M vs 0.72M km2 = 5.9x), Russia 14.1%, Australia 5.5%, Libya 6.1%, India 91%. Don't state a new world rank or 'Alberta has the most left': both change with the cut-off. Source x20/empty_land/. Alberta 23.5% left, B.C. 6.2%."
   }
  ],
  "reserve": {
@@ -2501,6 +2525,7 @@
    "X33",
    "H-cortes",
    "X28",
+   "H-terry-fox",
    "H-franklin",
    "X23",
    "49",
@@ -2534,11 +2559,10 @@
    "N-kamloops",
    "N-fort-mcmurray-wood-buffalo",
    "N-kitchener-waterloo",
-   "X21T",
-   "X25T",
    "M-humpback-aus",
    "M-zebra",
-   "M-blue-whale"
+   "M-blue-whale",
+   "M-osprey"
   ]
  }
 }

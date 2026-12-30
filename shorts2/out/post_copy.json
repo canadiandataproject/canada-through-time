@@ -468,5 +468,10 @@
   "title": "Every Country's Lakes, Stacked Into the Sky 🌊 Wait for Canada",
   "desc": "Every country rises by how many lakes it has. Sweden: 22,626. Russia: 201,288. USA: 104,419. Then Canada: 879,987, more than the rest of the world combined (547,701).\n\nHow it's made: lakes over 10 hectares (0.1 km²) in the HydroLAKES database, 1,427,688 in total, each counted once for one country. Counts of smaller lakes are far less certain, so they're left out. Height shows the number of lakes, not their size or depth.\n\nData: HydroLAKES (Messager et al., 2016). Land image: NASA Blue Marble. Map: Natural Earth.\n\nExplore Canada through time, free: https://canadiandataproject.github.io/canada-through-time/\n\n#Canada #Lakes #Geography #Maps #3D",
   "x": "Canada has 879,987 lakes over 10 hectares. The rest of the world combined: 547,701."
+ },
+ "X41": {
+  "title": "Sink All the Land Where Almost Nobody Lives 🌍 Wait for Canada",
+  "desc": "What if every place with almost no people sank into the sea? Libya: 94% gone. India: 9%. Then Canada: only 8% of its land is left, and the U.S. is suddenly almost 6 times bigger. Would your town still be here?\n\nHow it's made: land with fewer than 1 person per km² sinks, measured in hexagons of about 36 km². Big lakes are left out of the land totals. Population is modelled, so small places can be off, and a different cut-off gives different numbers.\n\nData: Kontur Population 2023 (CC BY). Land image: NASA Blue Marble. Map: Natural Earth.\n\nExplore Canada through time, free: https://canadiandataproject.github.io/canada-through-time/\n\n#Canada #Geography #Maps #Population #3D",
+  "x": "Sink all the land with under 1 person per km² and only 8% of Canada is left. The U.S. would be almost 6 times bigger."
  }
 }
