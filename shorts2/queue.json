@@ -2267,6 +2267,9 @@
    "note": "NEW style: spinning globe, Edmonton first (best TikTok subject). Source globe.py.",
    "buffer_ids": {
     "tiktok": "6b31b928cd21efd262d44164"
+   },
+   "live": {
+    "tiktok": "sent https://tiktok.com/@thecanadiandataproject/video/7724896282862472449"
    }
   },
   {
@@ -2385,14 +2388,17 @@
     "tiktok": "2026-12-31T19:00"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
    "cover_ms": 300,
    "tiktok": {
     "title": "has calgary added a whole winnipeg since 1975?",
     "caption": "calgary vs winnipeg, 1975 → 2020 from space 🛰️ calgary's new built-up land passed all of 1975 winnipeg around 2012. today's winnipeg? only 81% of the way there. which one's yours? 👇\n\nsame 48 km square around each city. built-up = 100 m squares at least 20% buildings. data: EU JRC GHS-BUILT-S.\n\n#calgary #winnipeg #alberta #manitoba #canada"
    },
-   "note": "Battle look with a goal bar (new twist): land Calgary added vs Winnipeg. Calgary 147 -> 308 (+160 km2), Winnipeg 123 -> 198, 81%. 2012 is interpolated between 2010 and 2020, so say 'around'. Replaces X25T. Source x20/vs_cgy_wpg.py."
+   "note": "Battle look with a goal bar (new twist): land Calgary added vs Winnipeg. Calgary 147 -> 308 (+160 km2), Winnipeg 123 -> 198, 81%. 2012 is interpolated between 2010 and 2020, so say 'around'. Replaces X25T. Source x20/vs_cgy_wpg.py.",
+   "buffer_ids": {
+    "tiktok": "6b34797a816c717eb7719437"
+   }
   },
   {
    "num": "X36",
@@ -2473,7 +2479,10 @@
    },
    "cover_ms": 300,
    "note": "3D: every country rises by its number of lakes (HydroLAKES, 10+ hectares, 1,427,688 lakes). Canada 879,987 vs 547,701 for everyone else together. Must keep \"over 10 hectares\": the claim is not safe for smaller lakes. Source x20/stack3d/ (scene.py, over.py, tex*.py).",
-   "yt_id": "L_XottSQ8xw"
+   "yt_id": "L_XottSQ8xw",
+   "live": {
+    "youtube": "scheduled for 2026-12-31T19:30:00Z"
+   }
   },
   {
    "num": "X39T",
