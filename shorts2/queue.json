@@ -2277,7 +2277,7 @@
     "tiktok": "2027-01-01T19:00"
    },
    "status": {
-    "tiktok": "scheduled"
+    "tiktok": "pending"
    },
    "cover_ms": 300,
    "tiktok": {
@@ -2285,12 +2285,7 @@
     "caption": "edmonton vs vancouver, 1975 → 2020 from space 🛰️ vancouver led for decades. then edmonton passed it 👀 vancouver is still bigger, so who wins? 👇\n\nland added in the same 56 km square around each city: edmonton +204 km², vancouver +194 km². source: EU JRC satellite data (GHS-BUILT-S).\n\nFree explorer, link in bio.\n\n#edmonton #yeg #vancouver #alberta #bc"
    },
    "note": "Battle #4. One change from the X26 day-after review: winner hidden (?) at the start and the lead changes late (~9 s). Score = land added since 1975. Source vs_edm_van.py.",
-   "buffer_ids": {
-    "tiktok": "6b331e48eb7d1987e4daa58b"
-   },
-   "replace": [
-    "tiktok"
-   ]
+   "buffer_ids": {}
   },
   {
    "num": "X30T",
@@ -2536,14 +2531,17 @@
     "tiktok": "2026-12-30T19:00"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
    "cover_ms": 300,
    "tiktok": {
     "title": "what's straight east of tokyo?",
     "caption": "you asked for tokyo 🗼 go straight east and you hit las vegas, malta and tehran 🌍 tehran is almost exactly on tokyo's line, and every bit of canada is north of it. which city should we do next? 👇\n\nsame latitude (35.7° N), city centres from Natural Earth.\n\nFree explorer, link in bio.\n\n#tokyo #japan #canada #geography #map"
    },
-   "note": "Follow-up to X31 (Edmonton, ~2,500 at ~17 h per Tyson), asked for in the comments. Took X32's 7 PM slot; X32 moved to Jan 1. Source globe.py CITY=tokyo."
+   "note": "Follow-up to X31 (Edmonton, ~2,500 at ~17 h per Tyson), asked for in the comments. Took X32's 7 PM slot; X32 moved to Jan 1. Source globe.py CITY=tokyo.",
+   "buffer_ids": {
+    "tiktok": "6b354cb3897ea29066a5c322"
+   }
   }
  ],
  "reserve": {
