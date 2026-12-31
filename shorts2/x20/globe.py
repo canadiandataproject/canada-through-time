@@ -1,13 +1,14 @@
 """X31: "What's straight east of Edmonton?" (TikTok, 16 s). A globe spins once along Edmonton's latitude.
 Coordinates: Natural Earth 1:10m populated places. Relief: Natural Earth SR_50M. Run in a folder with SR_50M.tif.
 X42 (Dec 30 2026): the same trip from Tokyo, asked for in X31's comments: CITY=tokyo python3 globe.py
+X43 (Dec 30 2026): faster YouTube cut of X31, CUT=yt: spins from the first frame, first landing 1 s sooner, 13.6 s.
     python3 globe.py 0 4 8   # stills      python3 globe.py   # video_globe.mp4 + fx_globe.wav"""
 import os, sys, json, math, subprocess, numpy as np, cv2, cairocffi as cairo
 from PIL import Image
 W, H, FPS, DUR = 1080, 1920, 30, 16.0
 NE = '/home/claude/canada-through-time/data/raw/naturalearth/'
 Image.MAX_IMAGE_PIXELS = None
-CITY = os.environ.get('CITY', 'edmonton'); TOK = CITY == 'tokyo'
+CITY = os.environ.get('CITY', 'edmonton'); TOK = CITY == 'tokyo'; YT = os.environ.get('CUT') == 'yt'
 LAT, LON0 = (35.687, 139.749) if TOK else (53.546, -113.49)
 TW, TH = 5400, 2700
 sr = cv2.resize(np.asarray(Image.open('SR_50M.tif').convert('L')), (TW, TH), interpolation=cv2.INTER_AREA).astype(np.float32) / 255
@@ -48,6 +49,11 @@ if TOK:   # Las Vegas 53 km north, Valletta 24 km north, Tehran 1.5 km south. So
     KEY = [(0, 0), (.7, 0), (3.6, v), (4.8, v), (7.2, m), (8.4, m), (9.0, h), (10.5, h), (12.9, 360), (16, 360)]
     SHOW = [(3.5, 5.0, ('LAS VEGAS', 36.165, 'United States')), (7.1, 8.55, ('MALTA', 35.900, 'Malta')), (8.95, 10.75, ('TEHRAN', 35.674, 'Iran'))]
     LAP, NOTE, GUESS, DEG = '32,600 KM', (5.15, 6.85, 'ALL OF CANADA IS NORTH OF THIS LINE'), 'You asked for Tokyo', '35.7'
+END, ASK = 12.7, 13.3
+if YT:   # Edmonton only
+    D, M, H_ = (STOPS[i][1] for i in (1, 2, 3)); DUR, END, ASK = 13.6, 10.7, 11.4
+    KEY = [(-.5, 0), (2.5, D), (3.7, D), (4.15, M), (5.3, M), (5.85, H_), (7.1, H_), (10.9, 360), (14, 360)]
+    SHOW = [(2.4, 3.85, STOPS[1][2]), (4.1, 5.45, STOPS[2][2]), (5.8, 7.3, STOPS[3][2])]; NOTE = (7.8, 9.6, NOTE[2])
 def ang(t):
     for (a, x), (b, y) in zip(KEY, KEY[1:]):
         if t <= b: u = (t - a) / (b - a); u = u * u * (3 - 2 * u); return x + (y - x) * u
@@ -79,16 +85,18 @@ def frame(t):
     for _, _, q in SHOW:
         lo = LONS[q[0]]
         if lo - LON0 <= a + .3: dot(cr, q[1], lo, c, 10)
+    if YT and t < 2.1:
+        x, y, z = pt(LAT, LON0, c); text(cr, 'EDMONTON, CANADA', max(x, 260), y - 42, 44, a=clamp((2.1 - t) / .3))
     if 0 < a < 360: dot(cr, LAT, LON0 + a, c, 15)
-    if t < 12.7:
+    if t < END:
         text(cr, 'WHAT’S STRAIGHT EAST', W / 2, 235, 104); ribbon(cr, f'OF {CITY.upper()}?', 368, 104)
-    else: text(cr, 'ONE LAP OF THE PLANET', W / 2, 235, 104); ribbon(cr, LAP, 368, 104, .7 + .3 * back((t - 12.7) / .25))
+    else: text(cr, 'ONE LAP OF THE PLANET', W / 2, 235, 104); ribbon(cr, LAP, 368, 104, .7 + .3 * back((t - END) / .25))
     for t0, t1, (n, la, ctry) in SHOW:
         if t0 <= t < t1:
             k = .7 + .3 * back((t - t0) / .22); d = km(la); ribbon(cr, n, 1330, 120, k); text(cr, f'SAME LINE AS {CITY.upper()}!' if d <= 1 else f'{d} KM {"NORTH" if la > LAT else "SOUTH"} OF {CITY.upper()}', W / 2, 1450, 70, a=clamp((t - t0 - .1) / .15))
     if NOTE[0] <= t < NOTE[1]: text(cr, NOTE[2], W / 2, 1450, 70, mx=840, a=clamp((t - NOTE[0]) / .2))
     if 1.5 > t: text(cr, GUESS, W / 2, 1450, 58, 'Overpass', bold=True)
-    if t >= 13.3: text(cr, 'Which city next?', W / 2, 1450, 84, a=clamp((t - 13.3) / .2))
+    if t >= ASK: text(cr, 'Which city next?', W / 2, 1450, 84, a=clamp((t - ASK) / .2))
     text(cr, f'Same latitude, {DEG}° N. City centres: Natural Earth.', W / 2, 1530, 26, 'Overpass', rgb=(.8, .87, .93)); return s
 if __name__ == '__main__':
     if len(sys.argv) > 1:
@@ -96,7 +104,7 @@ if __name__ == '__main__':
         sys.exit()
     from scipy.io import wavfile
     q = 48000; a = np.zeros(int(q * DUR)); T = lambda d: np.arange(int(d * q)) / q
-    for i, (t0, _, _) in enumerate(SHOW + [(12.7, 0, 0)]):
+    for i, (t0, _, _) in enumerate(SHOW + [(END, 0, 0)]):
         for f, g in ((523 * 2 ** (i * 2 / 12), .35), (784 * 2 ** (i * 2 / 12), .25)): z = T(.4); j = int(t0 * q); a[j:j + len(z)] += np.sin(2 * np.pi * f * z) * np.exp(-z * 10) * np.minimum(1, z * 400) * g
     wavfile.write('fx_globe.wav', q, (np.tanh(a) * 26000).astype(np.int16))
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', 'video_globe.mp4'], stdin=subprocess.PIPE)

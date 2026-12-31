@@ -1326,7 +1326,6 @@
    "num": "H-crusade",
    "media": "short-h-crusade.mp4",
    "when": {
-    "youtube": "2027-01-04T13:30",
     "x": "2027-01-04T13:30",
     "tiktok": "2027-01-04T19:00"
    },
@@ -1336,7 +1335,6 @@
    },
    "note": "History route (world-cities shorts2/journey.py)",
    "status": {
-    "youtube": "pending",
     "x": "pending",
     "tiktok": "pending"
    },
@@ -2557,6 +2555,18 @@
    "live": {
     "tiktok": "sent https://tiktok.com/@thecanadiandataproject/video/7725266746109644050"
    }
+  },
+  {
+   "num": "X43",
+   "media": "short-x43-east-of-edmonton-yt.mp4",
+   "when": {
+    "youtube": "2027-01-04T13:30"
+   },
+   "status": {
+    "youtube": "pending"
+   },
+   "cover_ms": 300,
+   "note": "YouTube cut of X31 (TikTok hit, 3,368 at ~26 h). Dec 30 review change: spins from the first frame, first landing 1 s sooner, Edmonton labelled for non-Canadians, 13.6 s. Took H-crusade's YouTube slot. Source globe.py CUT=yt."
   }
  ],
  "reserve": {
@@ -2573,7 +2583,8 @@
    "46",
    "T7",
    "56",
-   "T8"
+   "T8",
+   "H-crusade"
   ],
   "tiktok": [
    "X36",
