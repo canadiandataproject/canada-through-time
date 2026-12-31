@@ -1263,10 +1263,13 @@
    },
    "note": "History route (world-cities shorts2/journey.py) | Dec 29: YouTube Jan 2 slot given to X40 Mars canyon; front of the YouTube reserve.",
    "status": {
-    "x": "pending",
+    "x": "scheduled",
     "tiktok": "pending"
    },
-   "cover_ms": 1000
+   "cover_ms": 1000,
+   "buffer_ids": {
+    "x": "6b36c1b5392b2fb2d3593c50"
+   }
   },
   {
    "num": "M-blue-whale",
@@ -2352,6 +2355,9 @@
    "note": "Black-or-orange rewind, Winnipeg (web/data/sprawl winnipeg km2 56.68 -> 86.63). Source shorts2/x20/rewind_city.py (generic rewind, same look as X01). 12:30 PM TikTok-only slot back (Tyson Dec 29). Black-or-orange so far: Edmonton 1,246, Vancouver 1,172, Calgary 708.",
    "buffer_ids": {
     "tiktok": "6b3423b02a68e87cc6879049"
+   },
+   "live": {
+    "tiktok": "sent https://tiktok.com/@thecanadiandataproject/video/7725537763801582868"
    }
   },
   {
@@ -2450,10 +2456,11 @@
     "youtube": "2027-01-02T13:30"
    },
    "status": {
-    "youtube": "pending"
+    "youtube": "scheduled"
    },
    "cover_ms": 3700,
-   "note": "Valles Marineris at true scale, laid Vancouver to Québec City. Old map draws itself, canyon rips across, 9 Grand Canyons, map burns away into a realistic globe, then which cities fall in. City calls checked against the elevation outline (Edmonton ~1 km outside at map resolution = \"on the edge\", Calgary ~27 km). Source x20/mars/anim.py."
+   "note": "Valles Marineris at true scale, laid Vancouver to Québec City. Old map draws itself, canyon rips across, 9 Grand Canyons, map burns away into a realistic globe, then which cities fall in. City calls checked against the elevation outline (Edmonton ~1 km outside at map resolution = \"on the edge\", Calgary ~27 km). Source x20/mars/anim.py.",
+   "yt_id": "M5kcfdNckQ0"
   },
   {
    "num": "X40T",
@@ -2462,14 +2469,17 @@
     "tiktok": "2027-01-02T12:30"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
    "cover_ms": 3700,
    "tiktok": {
     "title": "if mars's canyon was in canada, does edmonton fall in?",
     "caption": "mars's biggest canyon is 4,000 km long. put one end at vancouver and it rips all the way to québec city 😳 winnipeg? gone. saskatoon? gone. edmonton? right on the edge. calgary just misses. did your city make it? 👇\n\nsame scale, we picked where to put it. elevation: NASA. sizes: ESA, U.S. National Park Service. city calls are approximate.\n\n#edmonton #mars #canada #space #geography"
    },
-   "note": "Valles Marineris at true scale, laid Vancouver to Québec City. Old map draws itself, canyon rips across, 9 Grand Canyons, map burns away into a realistic globe, then which cities fall in. City calls checked against the elevation outline (Edmonton ~1 km outside at map resolution = \"on the edge\", Calgary ~27 km). Source x20/mars/anim.py. Edmonton cut (EDM=1)."
+   "note": "Valles Marineris at true scale, laid Vancouver to Québec City. Old map draws itself, canyon rips across, 9 Grand Canyons, map burns away into a realistic globe, then which cities fall in. City calls checked against the elevation outline (Edmonton ~1 km outside at map resolution = \"on the edge\", Calgary ~27 km). Source x20/mars/anim.py. Edmonton cut (EDM=1).",
+   "buffer_ids": {
+    "tiktok": "6b36c1b31ce30ac4b7ae891e"
+   }
   },
   {
    "num": "X39",
@@ -2484,7 +2494,7 @@
    "note": "3D: every country rises by its number of lakes (HydroLAKES, 10+ hectares, 1,427,688 lakes). Canada 879,987 vs 547,701 for everyone else together. Must keep \"over 10 hectares\": the claim is not safe for smaller lakes. Source x20/stack3d/ (scene.py, over.py, tex*.py).",
    "yt_id": "L_XottSQ8xw",
    "live": {
-    "youtube": "scheduled for 2026-12-31T19:30:00Z"
+    "youtube": "sent https://www.youtube.com/shorts/L_XottSQ8xw"
    }
   },
   {
