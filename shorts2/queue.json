@@ -2193,7 +2193,7 @@
    "note": "Area fill #3 (BOX=moon). Proven container: Pintar's Moon video 1.8M, Map Contest's Mercury 461K, Triton 246K. Canadian hook: Moon 37.93M km2 / Canada 9.92M = 3.8. 171 of 194 countries, 97%. | v2 Dec 26: own look (red ribbon, ring counter) and a twist ending, so it is not a copy of the channels it learned from. | Moved Dec 28 -> Dec 30 to get the elimination trend out sooner and avoid three area-fill Shorts in a row. | Dec 27: swapped with X28 (Moon Dec 29, Baffin Dec 30), Tyson approved: best breakout shot sooner. | Dec 28: moved to Dec 30 2:12 AM behind the X30 retry. | v3 Dec 28 (X27 day-after review): answer hidden (?) at the start, specks go faster so it is ~20% full at 4 s instead of 5 s, sound no longer clips. | Dec 29: moved Dec 30 -> Jan 1 so X34 can catch the flag trend.",
    "buffer_ids": {},
    "live": {
-    "youtube": "scheduled for 2026-12-30T19:30:00Z"
+    "youtube": "scheduled for 2027-01-01T19:30:00Z"
    },
    "yt_id": "RepyVl66kdI"
   },
@@ -2281,7 +2281,7 @@
     "tiktok": "2027-01-01T19:00"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
    "cover_ms": 300,
    "tiktok": {
@@ -2289,7 +2289,9 @@
     "caption": "edmonton vs vancouver, 1975 → 2020 from space 🛰️ vancouver led for decades. then edmonton passed it 👀 vancouver is still bigger, so who wins? 👇\n\nland added in the same 56 km square around each city: edmonton +204 km², vancouver +194 km². source: EU JRC satellite data (GHS-BUILT-S).\n\nFree explorer, link in bio.\n\n#edmonton #yeg #vancouver #alberta #bc"
    },
    "note": "Battle #4. One change from the X26 day-after review: winner hidden (?) at the start and the lead changes late (~9 s). Score = land added since 1975. Source vs_edm_van.py.",
-   "buffer_ids": {}
+   "buffer_ids": {
+    "tiktok": "6b35b3b50ddb17bb3e2dc282"
+   }
   },
   {
    "num": "X30T",
@@ -2551,6 +2553,9 @@
    "note": "Follow-up to X31 (Edmonton, ~2,500 at ~17 h per Tyson), asked for in the comments. Took X32's 7 PM slot; X32 moved to Jan 1. Source globe.py CITY=tokyo.",
    "buffer_ids": {
     "tiktok": "6b354cb3897ea29066a5c322"
+   },
+   "live": {
+    "tiktok": "sent https://tiktok.com/@thecanadiandataproject/video/7725266746109644050"
    }
   }
  ],
