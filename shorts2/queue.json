@@ -1230,6 +1230,9 @@
    "cover_ms": 9000,
    "buffer_ids": {
     "x": "6b356e1f6fcef7f14c2bc52f"
+   },
+   "live": {
+    "x": "sent https://x.com/2120583779253469185/status/2139082092285739151"
    }
   },
   {
@@ -1303,10 +1306,13 @@
    },
    "note": "History route (world-cities shorts2/journey.py) | Dec 29 review: YouTube slot Jan 3 given to X41 (this one opens on ~4 s with no movement and a half-empty screen); YouTube copy in the reserve, TikTok and X stay as the history test.",
    "status": {
-    "x": "pending",
+    "x": "scheduled",
     "tiktok": "pending"
    },
-   "cover_ms": 28000
+   "cover_ms": 28000,
+   "buffer_ids": {
+    "x": "6b381929392b2fb2d3eaf592"
+   }
   },
   {
    "num": "M-osprey",
@@ -2193,7 +2199,7 @@
    "note": "Area fill #3 (BOX=moon). Proven container: Pintar's Moon video 1.8M, Map Contest's Mercury 461K, Triton 246K. Canadian hook: Moon 37.93M km2 / Canada 9.92M = 3.8. 171 of 194 countries, 97%. | v2 Dec 26: own look (red ribbon, ring counter) and a twist ending, so it is not a copy of the channels it learned from. | Moved Dec 28 -> Dec 30 to get the elimination trend out sooner and avoid three area-fill Shorts in a row. | Dec 27: swapped with X28 (Moon Dec 29, Baffin Dec 30), Tyson approved: best breakout shot sooner. | Dec 28: moved to Dec 30 2:12 AM behind the X30 retry. | v3 Dec 28 (X27 day-after review): answer hidden (?) at the start, specks go faster so it is ~20% full at 4 s instead of 5 s, sound no longer clips. | Dec 29: moved Dec 30 -> Jan 1 so X34 can catch the flag trend.",
    "buffer_ids": {},
    "live": {
-    "youtube": "scheduled for 2027-01-01T19:30:00Z"
+    "youtube": "sent https://www.youtube.com/shorts/RepyVl66kdI"
    },
    "yt_id": "RepyVl66kdI"
   },
@@ -2442,14 +2448,17 @@
     "tiktok": "2027-01-03T12:30"
    },
    "status": {
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
    "cover_ms": 300,
    "tiktok": {
     "title": "we dropped edmonton on vancouver, toronto, montréal and calgary",
     "caption": "same scale, downtown on downtown 📍 west edmonton mall lands on ubc, mill woods ends up in lake ontario, st. albert moves to laval, and 66% of calgary's built-up land disappears. where should we drop edmonton next? 👇\n\nedmonton-area built-up land, 2020. data: EU JRC GHS-BUILT-S.\n\n#edmonton #calgary #vancouver #toronto #alberta"
    },
-   "note": "NEW format: true-size city drop, ends on \"Where next?\" so comments pick the sequel. West Ed to UBC gap is 0.5 km. Source x20/new_formats/drop.py."
+   "note": "NEW format: true-size city drop, ends on \"Where next?\" so comments pick the sequel. West Ed to UBC gap is 0.5 km. Source x20/new_formats/drop.py.",
+   "buffer_ids": {
+    "tiktok": "6b3819285491fab3505cd445"
+   }
   },
   {
    "num": "X40",
@@ -2519,6 +2528,9 @@
    "note": "3D: every country rises by its number of lakes (HydroLAKES, 10+ hectares, 1,427,688 lakes). Canada 879,987 vs 547,701 for everyone else together. Must keep \"over 10 hectares\": the claim is not safe for smaller lakes. Source x20/stack3d/ (scene.py, over.py, tex*.py).",
    "buffer_ids": {
     "tiktok": "6b356e1e0ddb17bb3e116544"
+   },
+   "live": {
+    "tiktok": "sent https://tiktok.com/@thecanadiandataproject/video/7725908723666898196"
    }
   },
   {
@@ -2590,10 +2602,11 @@
     "youtube": "2027-01-03T13:30"
    },
    "status": {
-    "youtube": "pending"
+    "youtube": "scheduled"
    },
    "cover_ms": 300,
-   "note": "Follow-up to X34 (3,242 at ~31 h, first Short past 1,700). Same globe engine, RED first: 195>38>21>9>7>2>1, last two Greece and Finland. One change from the Dec 31 review: Canada falls off in the first half second (X34 sat still ~1.3 s), survivors named a round sooner. Bhutan counted as orange, not red. Source x20/flag_globe/flag_globe_red.py."
+   "note": "Follow-up to X34 (3,242 at ~31 h, first Short past 1,700). Same globe engine, RED first: 195>38>21>9>7>2>1, last two Greece and Finland. One change from the Dec 31 review: Canada falls off in the first half second (X34 sat still ~1.3 s), survivors named a round sooner. Bhutan counted as orange, not red. Source x20/flag_globe/flag_globe_red.py.",
+   "yt_id": "DRh5e55Y3pw"
   }
  ],
  "reserve": {
