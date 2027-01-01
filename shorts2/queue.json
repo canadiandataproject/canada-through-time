@@ -1264,11 +1264,12 @@
    "note": "History route (world-cities shorts2/journey.py) | Dec 29: YouTube Jan 2 slot given to X40 Mars canyon; front of the YouTube reserve.",
    "status": {
     "x": "scheduled",
-    "tiktok": "pending"
+    "tiktok": "scheduled"
    },
    "cover_ms": 1000,
    "buffer_ids": {
-    "x": "6b36c1b5392b2fb2d3593c50"
+    "x": "6b36c1b5392b2fb2d3593c50",
+    "tiktok": "6b3707ce4ded4d9c91b5434f"
    }
   },
   {
@@ -2407,6 +2408,9 @@
    "note": "Battle look with a goal bar (new twist): land Calgary added vs Winnipeg. Calgary 147 -> 308 (+160 km2), Winnipeg 123 -> 198, 81%. 2012 is interpolated between 2010 and 2020, so say 'around'. Replaces X25T. Source x20/vs_cgy_wpg.py.",
    "buffer_ids": {
     "tiktok": "6b34797a816c717eb7719437"
+   },
+   "live": {
+    "tiktok": "sent https://tiktok.com/@thecanadiandataproject/video/7725638473767587092"
    }
   },
   {
@@ -2460,7 +2464,10 @@
    },
    "cover_ms": 3700,
    "note": "Valles Marineris at true scale, laid Vancouver to Québec City. Old map draws itself, canyon rips across, 9 Grand Canyons, map burns away into a realistic globe, then which cities fall in. City calls checked against the elevation outline (Edmonton ~1 km outside at map resolution = \"on the edge\", Calgary ~27 km). Source x20/mars/anim.py.",
-   "yt_id": "M5kcfdNckQ0"
+   "yt_id": "M5kcfdNckQ0",
+   "live": {
+    "youtube": "scheduled for 2027-01-02T19:30:00Z"
+   }
   },
   {
    "num": "X40T",
