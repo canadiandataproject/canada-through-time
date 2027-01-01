@@ -478,5 +478,10 @@
   "title": "What's Straight East of Edmonton? 🌍 Dublin Is Farther South",
   "desc": "Leave Edmonton, Canada and go straight east. You reach Dublin, Manchester and Hamburg, and Dublin is actually 23 km farther south than Edmonton. Then it's Russia for a very long time. Which city should we do next?\n\nHow it's made: the line follows Edmonton's latitude, 53.5° N, all the way around, about 23,800 km. It stays due east the whole way, so it isn't the shortest route. Distances compare city centres by latitude.\n\nCity centres and map: Natural Earth (public domain).\n\nExplore Canada through time, free: https://canadiandataproject.github.io/canada-through-time/\n\n#Edmonton #Canada #Geography #Maps",
   "x": "Go straight east from Edmonton and you hit Dublin, Manchester and Hamburg. Dublin is farther south than Edmonton."
+ },
+ "X44": {
+  "title": "Your Country Vanishes If Its Flag Has RED 🔴 Canada Goes First",
+  "desc": "195 countries, six rules, one survivor. Red? Gone, and Canada goes first. Then green, yellow, black, a star and stripes. Which round got yours?\n\nHow it's made: 193 UN members plus Vatican City and Palestine. Any amount of a colour counts, even inside a small crest. 38 flags have no red, 21 of those have no green, 9 of those have no yellow, 7 of those have no black, 2 of those have no star, and 1 has no stripes. Judgment calls: Bhutan's lower half counts as orange, not red, gold suns count as yellow, and the Star of David counts as a star. Overseas territories are drawn with their country's flag; areas outside the 195 are left plain.\n\nFlags: flag-icons. Map: Natural Earth (public domain).\n\nExplore Canada through time, free: https://canadiandataproject.github.io/canada-through-time/\n\n#Flags #Geography #Countries #Canada",
+  "x": "195 flags, six rules, one survivor. Canada is the first one out."
  }
 }

@@ -1368,7 +1368,6 @@
    "num": "H-shackleton",
    "media": "short-h-shackleton.mp4",
    "when": {
-    "youtube": "2027-01-05T13:30",
     "x": "2027-01-05T13:30",
     "tiktok": "2027-01-05T19:00"
    },
@@ -1376,9 +1375,8 @@
     "title": "Shackleton's Endurance: trapped in the ice, every man survived",
     "caption": "December 5, 1914 to May 1916: frozen in the Weddell Sea, Endurance crushed and sunk, 497 days to the next land, then a 22-ft boat across 1,300 km of ocean. All 28 men survived. Could you have survived it? 👇\n\nDates and sources in the video; lines between dated stops are approximate.\n\n#shackleton #endurance #antarctica #history #survival"
    },
-   "note": "History route (world-cities shorts2/journey.py)",
+   "note": "History route (world-cities shorts2/journey.py) | Dec 31: YouTube moved to the reserve, X43 took Jan 5.",
    "status": {
-    "youtube": "pending",
     "x": "pending",
     "tiktok": "pending"
    },
@@ -2527,13 +2525,13 @@
    "num": "X41",
    "media": "short-x41-empty-land.mp4",
    "when": {
-    "youtube": "2027-01-03T13:30"
+    "youtube": "2027-01-04T13:30"
    },
    "status": {
     "youtube": "pending"
    },
    "cover_ms": 300,
-   "note": "New format, Dec 29 3-day review. All land under 1 person per km2 (Kontur 2023, ~36 km2 hexagons) sinks, emptiest first; Canada last. Land left, lakes excluded: Canada 7.6%, USA 46.1% (4.27M vs 0.72M km2 = 5.9x), Russia 14.1%, Australia 5.5%, Libya 6.1%, India 91%. Don't state a new world rank or 'Alberta has the most left': both change with the cut-off. Source x20/empty_land/."
+   "note": "New format, Dec 29 3-day review. All land under 1 person per km2 (Kontur 2023, ~36 km2 hexagons) sinks, emptiest first; Canada last. Land left, lakes excluded: Canada 7.6%, USA 46.1% (4.27M vs 0.72M km2 = 5.9x), Russia 14.1%, Australia 5.5%, Libya 6.1%, India 91%. Don't state a new world rank or 'Alberta has the most left': both change with the cut-off. Source x20/empty_land/. | Dec 31: YouTube Jan 3 -> Jan 4, X44 takes Jan 3."
   },
   {
    "num": "X41T",
@@ -2577,13 +2575,25 @@
    "num": "X43",
    "media": "short-x43-east-of-edmonton-yt.mp4",
    "when": {
-    "youtube": "2027-01-04T13:30"
+    "youtube": "2027-01-05T13:30"
    },
    "status": {
     "youtube": "pending"
    },
    "cover_ms": 300,
-   "note": "YouTube cut of X31 (TikTok hit, 3,368 at ~26 h). Dec 30 review change: spins from the first frame, first landing 1 s sooner, Edmonton labelled for non-Canadians, 13.6 s. Took H-crusade's YouTube slot. Source globe.py CUT=yt."
+   "note": "YouTube cut of X31 (TikTok hit, 3,368 at ~26 h). Dec 30 review change: spins from the first frame, first landing 1 s sooner, Edmonton labelled for non-Canadians, 13.6 s. Took H-crusade's YouTube slot. Source globe.py CUT=yt. | Dec 31: Jan 4 -> Jan 5."
+  },
+  {
+   "num": "X44",
+   "media": "short-x44-flag-globe-red.mp4",
+   "when": {
+    "youtube": "2027-01-03T13:30"
+   },
+   "status": {
+    "youtube": "pending"
+   },
+   "cover_ms": 300,
+   "note": "Follow-up to X34 (3,242 at ~31 h, first Short past 1,700). Same globe engine, RED first: 195>38>21>9>7>2>1, last two Greece and Finland. One change from the Dec 31 review: Canada falls off in the first half second (X34 sat still ~1.3 s), survivors named a round sooner. Bhutan counted as orange, not red. Source x20/flag_globe/flag_globe_red.py."
   }
  ],
  "reserve": {
@@ -2601,7 +2611,8 @@
    "T7",
    "56",
    "T8",
-   "H-crusade"
+   "H-crusade",
+   "H-shackleton"
   ],
   "tiktok": [
    "X36",
