@@ -2640,6 +2640,22 @@
    },
    "cover_ms": 300,
    "note": "YouTube cut of X45: asks about the line, labels Edmonton, Canada, ends 'Which side are you on?'. Source x20/north/north.py CUT=yt."
+  },
+  {
+   "num": "X46",
+   "media": "short-x46-province-lakes.mp4",
+   "when": {
+    "tiktok": "2027-01-04T19:00"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "cover_ms": 300,
+   "tiktok": {
+    "title": "which province has the most lakes? (trick question)",
+    "caption": "alberta: 13,528 lakes. ontario: 79,164. québec: 191,876. and it still loses 😳🇨🇦 nunavut alone has more than twice as many as the whole u.s. best lake you've ever swum in? 👇\n\ncounts lakes over 10 hectares (about 14 soccer fields). a lake on a border counts once, for the side its outlet is on. data: HydroLAKES.\n\n#canada #lakes #alberta #nunavut #geography"
+   },
+   "note": "Follow-up to X39T (lakes, 1,596 at ~8 h on TikTok). Same 3D look, provinces instead of countries, Alberta first, answer last. HydroLAKES 10 ha+: NU 270,605, QC 191,876, NT 161,312, ON 79,164, MB 53,000, SK 42,759, NL 41,621, BC 15,048, AB 13,528, YT 7,338, NS 2,883, NB 786, PE 67; sums to 879,987. USA 104,419. Split by point location in Natural Earth provinces (3,345 points just offshore went to the nearest one). TikTok only: lakes as a topic sit near 1K on YouTube. Source x20/stack3d/provinces/."
   }
  ],
  "reserve": {
