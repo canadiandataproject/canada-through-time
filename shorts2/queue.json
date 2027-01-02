@@ -1298,13 +1298,13 @@
    "media": "short-h-terry-fox.mp4",
    "when": {
     "x": "2027-01-03T13:30",
-    "tiktok": "2027-01-03T19:00"
+    "tiktok": "2027-01-05T19:00"
    },
    "tiktok": {
     "title": "Terry Fox's Marathon of Hope, mapped",
     "caption": "April 12 to September 1, 1980: St. John's to just outside Thunder Bay. 5,373 km in 143 days, about 42 km a day, on one leg. Donations to the Marathon of Hope reached $23.4 million. Did you do the Terry Fox Run at school? 👇\n\nDates and sources in the video; lines between dated stops are approximate.\n\n#terryfox #marathonofhope #canada #canadianhistory #running"
    },
-   "note": "History route (world-cities shorts2/journey.py) | Dec 29 review: YouTube slot Jan 3 given to X41 (this one opens on ~4 s with no movement and a half-empty screen); YouTube copy in the reserve, TikTok and X stay as the history test.",
+   "note": "History route (world-cities shorts2/journey.py) | Dec 29 review: YouTube slot Jan 3 given to X41 (this one opens on ~4 s with no movement and a half-empty screen); YouTube copy in the reserve, TikTok and X stay as the history test. | Jan 1 review: TikTok Jan 3 -> Jan 5, 7 PM.",
    "status": {
     "x": "scheduled",
     "tiktok": "pending"
@@ -1336,17 +1336,15 @@
    "num": "H-crusade",
    "media": "short-h-crusade.mp4",
    "when": {
-    "x": "2027-01-04T13:30",
-    "tiktok": "2027-01-04T19:00"
+    "x": "2027-01-04T13:30"
    },
    "tiktok": {
     "title": "How far did the First Crusade march?",
     "caption": "The First Crusade, 1096–1099, mapped along Godfrey's route: Constantinople, Nicaea, Antioch, Jerusalem. When the city fell on July 15, 1099, estimates of the Muslims and Jews massacred range from 3,000 to 70,000. Which crusade should we map next? 👇\n\nDates and sources in the video; lines between dated stops are approximate.\n\n#crusades #medievalhistory #jerusalem #history #maps"
    },
-   "note": "History route (world-cities shorts2/journey.py)",
+   "note": "History route (world-cities shorts2/journey.py) | Jan 1 review: tiktok moved to the reserve, slot given to a follow-up of a winner.",
    "status": {
-    "x": "pending",
-    "tiktok": "pending"
+    "x": "pending"
    },
    "cover_ms": 29000
   },
@@ -1354,7 +1352,6 @@
    "num": "M-wildebeest",
    "media": "short-m-wildebeest.mp4",
    "when": {
-    "tiktok": "2027-01-05T12:30",
     "youtube": "2027-01-18T13:30",
     "x": "2027-01-18T13:30"
    },
@@ -1363,28 +1360,25 @@
     "caption": "White-bearded wildebeest of the Mara, Loita and Athi-Kaputiei plains, Kenya: 34 animals with tracking tags. The farthest got 120 km from where it started and covered at least 1,140 km in 364 days. Which animal should we track next? 👇\n\nData: Stabach et al. 2020 (Movebank, CC0).\n\n#wildebeest #kenya #maasaimara #animalmigration #wildlife"
    },
    "status": {
-    "tiktok": "pending",
     "youtube": "pending",
     "x": "pending"
    },
-   "note": "TikTok-only migration (aurora theme); YouTube/X cross-post added 2026-12-04",
+   "note": "TikTok-only migration (aurora theme); YouTube/X cross-post added 2026-12-04 | Jan 1 review: tiktok moved to the reserve, slot given to a follow-up of a winner.",
    "cover_ms": 26000
   },
   {
    "num": "H-shackleton",
    "media": "short-h-shackleton.mp4",
    "when": {
-    "x": "2027-01-05T13:30",
-    "tiktok": "2027-01-05T19:00"
+    "x": "2027-01-05T13:30"
    },
    "tiktok": {
     "title": "Shackleton's Endurance: trapped in the ice, every man survived",
     "caption": "December 5, 1914 to May 1916: frozen in the Weddell Sea, Endurance crushed and sunk, 497 days to the next land, then a 22-ft boat across 1,300 km of ocean. All 28 men survived. Could you have survived it? 👇\n\nDates and sources in the video; lines between dated stops are approximate.\n\n#shackleton #endurance #antarctica #history #survival"
    },
-   "note": "History route (world-cities shorts2/journey.py) | Dec 31: YouTube moved to the reserve, X43 took Jan 5.",
+   "note": "History route (world-cities shorts2/journey.py) | Dec 31: YouTube moved to the reserve, X43 took Jan 5. | Jan 1 review: tiktok moved to the reserve, slot given to a follow-up of a winner.",
    "status": {
-    "x": "pending",
-    "tiktok": "pending"
+    "x": "pending"
    },
    "cover_ms": 17000
   },
@@ -1392,7 +1386,6 @@
    "num": "M-hudsonian-godwit",
    "media": "short-m-hudsonian-godwit.mp4",
    "when": {
-    "tiktok": "2027-01-06T12:30",
     "youtube": "2027-01-22T13:30",
     "x": "2027-01-21T13:30"
    },
@@ -1401,11 +1394,10 @@
     "caption": "Hudsonian godwits flying north from Chile, over the Pacific to the Gulf of Mexico: 13 animals with tracking tags. The farthest got 8,260 km from where it started and covered at least 8,380 km in 22 days. Would you fly that far? 👇\n\nData: Linscott, Senner et al. (Movebank, CC0).\n\n#shorebirds #birdmigration #chile #godwit #animalmigration"
    },
    "status": {
-    "tiktok": "pending",
     "youtube": "pending",
     "x": "pending"
    },
-   "note": "TikTok-only migration (expedition theme); YouTube/X cross-post added 2026-12-04",
+   "note": "TikTok-only migration (expedition theme); YouTube/X cross-post added 2026-12-04 | Jan 1 review: tiktok moved to the reserve, slot given to a follow-up of a winner.",
    "cover_ms": 25000
   },
   {
@@ -2420,26 +2412,34 @@
   {
    "num": "X36",
    "media": "short-x36-name-this-city.mp4",
-   "when": {},
-   "status": {},
+   "when": {
+    "tiktok": "2027-01-06T12:30"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
    "cover_ms": 300,
    "tiktok": {
     "title": "can you name these 4 canadian cities from space?",
     "caption": "easy, medium, hard... and one we're not telling you 👀 what's city #4? 👇\n\nlights = 100 m squares at least 20% covered by buildings, 2020. it's a drawing from data, not a night photo. data: EU JRC GHS-BUILT-S.\n\n#canada #geography #quiz #fromspace #maps"
    },
-   "note": "NEW format: quiz with countdown, last answer left to comments (it is Saskatoon). Night-lights look. Watch comments, not only views. Source x20/new_formats/quiz_city.py. | Dec 29: TikTok Jan 1 12:30 given to X39T; front of the TikTok reserve."
+   "note": "NEW format: quiz with countdown, last answer left to comments (it is Saskatoon). Night-lights look. Watch comments, not only views. Source x20/new_formats/quiz_city.py. | Dec 29: TikTok Jan 1 12:30 given to X39T; front of the TikTok reserve. | Jan 1 review: TikTok 2027-01-06T12:30."
   },
   {
    "num": "X37",
    "media": "short-x37-edmonton-to-iqaluit.mp4",
-   "when": {},
-   "status": {},
+   "when": {
+    "tiktok": "2027-01-05T12:30"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
    "cover_ms": 300,
    "tiktok": {
     "title": "can you drive from edmonton to iqaluit?",
     "caption": "about 4,400 km, then the road just... ends 😅 you'd be at the caniapiscau reservoir in northern quebec, 745 km by road from the nearest town, with about 1,000 km still to go. no road reaches any community in nunavut. would you drive to the end anyway? 👇\n\ndriving distance: openstreetmap / OSRM. road end: jamesbayroad.com. map: natural earth.\n\n#edmonton #iqaluit #nunavut #roadtrip #canada"
    },
-   "note": "NEW format: route that fails, navigation-app look. Route Shorts elsewhere: Alaska to Argentina 337K in 1 day, India to Canada 25K in 16 h. Good YouTube candidate if it hits. Source x20/new_formats/drive.py. | Dec 29: TikTok Jan 2 12:30 given to X40T; front of the TikTok reserve."
+   "note": "NEW format: route that fails, navigation-app look. Route Shorts elsewhere: Alaska to Argentina 337K in 1 day, India to Canada 25K in 16 h. Good YouTube candidate if it hits. Source x20/new_formats/drive.py. | Dec 29: TikTok Jan 2 12:30 given to X40T; front of the TikTok reserve. | Jan 1 review: TikTok 2027-01-05T12:30."
   },
   {
    "num": "X38",
@@ -2586,14 +2586,10 @@
   {
    "num": "X43",
    "media": "short-x43-east-of-edmonton-yt.mp4",
-   "when": {
-    "youtube": "2027-01-05T13:30"
-   },
-   "status": {
-    "youtube": "pending"
-   },
+   "when": {},
+   "status": {},
    "cover_ms": 300,
-   "note": "YouTube cut of X31 (TikTok hit, 3,368 at ~26 h). Dec 30 review change: spins from the first frame, first landing 1 s sooner, Edmonton labelled for non-Canadians, 13.6 s. Took H-crusade's YouTube slot. Source globe.py CUT=yt. | Dec 31: Jan 4 -> Jan 5."
+   "note": "YouTube cut of X31 (TikTok hit, 3,368 at ~26 h). Dec 30 review change: spins from the first frame, first landing 1 s sooner, Edmonton labelled for non-Canadians, 13.6 s. Took H-crusade's YouTube slot. Source globe.py CUT=yt. | Dec 31: Jan 4 -> Jan 5. | Jan 1 review: youtube moved to the reserve, X45Y takes Jan 5 (same subject, stronger question)."
   },
   {
    "num": "X44",
@@ -2607,10 +2603,39 @@
    "cover_ms": 300,
    "note": "Follow-up to X34 (3,242 at ~31 h, first Short past 1,700). Same globe engine, RED first: 195>38>21>9>7>2>1, last two Greece and Finland. One change from the Dec 31 review: Canada falls off in the first half second (X34 sat still ~1.3 s), survivors named a round sooner. Bhutan counted as orange, not red. Source x20/flag_globe/flag_globe_red.py.",
    "yt_id": "DRh5e55Y3pw"
+  },
+  {
+   "num": "X45",
+   "media": "short-x45-north-of-edmonton.mp4",
+   "when": {
+    "tiktok": "2027-01-03T19:00"
+   },
+   "status": {
+    "tiktok": "pending"
+   },
+   "cover_ms": 9000,
+   "tiktok": {
+    "title": "how many people live north of edmonton?",
+    "caption": "only about 2% of humanity lives farther north than edmonton 🥶 that's 162 million people, and barely 1.8 million of them are in canada. which city should we do next? 👇\n\nline: 53.5° N, through the middle of edmonton. people: Kontur Population 2023, a modelled map of where everyone lives.\n\n#edmonton #yeg #alberta #canada #geography"
+   },
+   "note": "Follow-up to X31 (East of Edmonton, 3,983 at ~3 d). Same globe and city, new question. Idea from latitude Shorts elsewhere (Germany's latitude 692K in 2 days; 'Who lives at the same latitudes as...' 17-41K). 162.4M of 8.03B north of 53.546 N = 2.0%; Canada 1.78M, UK 17.4M, Nordics 27.9M, Russia 90.2M. Moves from the first frame. Source x20/north/north.py."
+  },
+  {
+   "num": "X45Y",
+   "media": "short-x45-north-of-edmonton-yt.mp4",
+   "when": {
+    "youtube": "2027-01-05T13:30"
+   },
+   "status": {
+    "youtube": "pending"
+   },
+   "cover_ms": 300,
+   "note": "YouTube cut of X45: asks about the line, labels Edmonton, Canada, ends 'Which side are you on?'. Source x20/north/north.py CUT=yt."
   }
  ],
  "reserve": {
   "youtube": [
+   "X43",
    "X33",
    "H-cortes",
    "X28",
@@ -2628,8 +2653,6 @@
    "H-shackleton"
   ],
   "tiktok": [
-   "X36",
-   "X37",
    "N-ottawa-gatineau",
    "N-quebec",
    "47",
@@ -2654,7 +2677,11 @@
    "M-zebra",
    "M-blue-whale",
    "M-osprey",
-   "H-franklin"
+   "H-franklin",
+   "H-crusade",
+   "H-shackleton",
+   "M-wildebeest",
+   "M-hudsonian-godwit"
   ]
  }
 }
